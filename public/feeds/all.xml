@@ -2,32 +2,67 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 更新情報（すべて）</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/all.xml</id>
-  <updated>2026-11-28T07:33:05Z</updated>
+  <updated>2026-11-28T22:32:52Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 株式会社マクロミルによる臨床研究情報「食品成分の心理に及ぼす影響に関するヒト試験－プラセボ対照ダブルブラインド　クロスオーバー試験－」（R000068471）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/9ac1cdb6d0b570d7e7e36680d2e0887a677f0b02</id>
+    <updated>2026-11-28T22:32:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 株式会社マクロミルによる臨床研究情報「食品成分の心理に及ぼす影響に関するヒト試験－プラセボ対照ダブルブラインド　クロスオーバー試験－」（R000068471）&lt;/li&gt;&lt;li&gt;追加: 湘南医療大学保健医療学研究科による臨床研究情報「心身ステップ研究」（R000072998）&lt;/li&gt;&lt;li&gt;追加: 学校法人文京学院　文京学院大学による臨床研究情報「高齢者多感覚VR研究（BGU-POTIONS-RCT）」（R000073002）&lt;/li&gt;&lt;li&gt;変更: 「若年成人における中鎖脂肪酸の単回摂取による認知疲労抑制効果」「REMAIN Study」「ナッジとインセンティブの組み合わせによる健診等受診率の比較」ほか3件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_9ac1cdb.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>厚生労働省 - 近畿厚生局: 変更: 「令和8年度麻薬・覚醒剤・大麻乱用防止運動大阪大会を開催します。STOP薬物乱用！笑える未来へ怪しい誘いに乗ったらアカ～ン！」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-kinki/b3710c32c2200720f9ed7fdf5a79ab824d2b79ed</id>
+    <updated>2026-11-28T22:32:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-kinki/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和8年度麻薬・覚醒剤・大麻乱用防止運動大阪大会を開催します。STOP薬物乱用！笑える未来へ怪しい誘いに乗ったらアカ～ン！」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 指導医療官（医科担当）の募集ページ（勤務地：大阪市内）への案内が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://kouseikyoku.mhlw.go.jp/kinki/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-kinki/diff_b3710c3.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/a8eff98b59a0382b0c65954f35870c3cbd2f28e0</id>
+    <updated>2026-11-28T22:32:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_a8eff98.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本消化器内視鏡学会: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jges/2842cb07b463782e4ba85f54abf47b21ea2c21ee</id>
+    <updated>2026-11-28T22:32:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jges/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jges.net/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jges/diff_2842cb0.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gemmed: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/529ea7d48ca6ef16432189951129068754bdc902</id>
+    <updated>2026-11-28T22:32:51Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_529ea7d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>中谷財団 - 事業ニュース（助成）: 追加: 「2026年11月28日 その他 お知らせ BMB2026合同大会に出展します。」の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/nakatani-foundation/588f2de32bfdf871e4425b4d98a9be2b04111915</id>
     <updated>2026-11-28T07:33:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/nakatani-foundation/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年11月28日 その他 お知らせ BMB2026合同大会に出展します。」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年09月15日 海外留学 2026（令和8）年度 海外留学 募集を終了しました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nakatani-foundation.jp/news/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/nakatani-foundation/diff_588f2de.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年11月28日 その他 お知らせ BMB2026合同大会に出展します。」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年09月15日 海外留学 2026（令和8）年度 海外留学 募集を終了しました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nakatani-foundation.jp/news/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/nakatani-foundation/diff_588f2de.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128133617/https://www.nakatani-foundation.jp/news/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/86f74b6f6b597c8176a6e4b30ba2a5201c243f9e</id>
     <updated>2026-11-28T07:33:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_86f74b6.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_86f74b6.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131124/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/22dedbcde03028fd7e011ed09329b6439c34e2f6</id>
     <updated>2026-11-28T03:32:55Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_22dedbc.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_22dedbc.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131124/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: プレスリリース・タイトルリスト　2026/11/27（2026年11月27日 (金)）</title>
@@ -48,14 +83,14 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/wamgojpgyosei/063622ca907acf862828a9db03f7e7835492de25</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/wamgojpgyosei/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「「介護保険資格確認等WEBサービスとの連携におけるAPI仕様書（第1.01版）」について」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第69回 厚生科学審議会 疾病対策部会 指定難病検討委員会（令和8年11月25日開催）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護保険最新情報Vol.1550（PDF：2.5MB）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.wam.go.jp/gyoseiShiryou/top"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/wamgojpgyosei/diff_063622c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「「介護保険資格確認等WEBサービスとの連携におけるAPI仕様書（第1.01版）」について」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第69回 厚生科学審議会 疾病対策部会 指定難病検討委員会（令和8年11月25日開催）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護保険最新情報Vol.1550（PDF：2.5MB）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.wam.go.jp/gyoseiShiryou/top"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/wamgojpgyosei/diff_063622c.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131731/https://www.wam.go.jp/gyoseiShiryou/top"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加：国立大学法人旭川医科大学 看護学講座（公衆衛生看護学領域） 助教公募</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/ee5457d72dbc7f1e511a012c2fb3e7ca01f7d61f</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：国立大学法人旭川医科大学 看護学講座（公衆衛生看護学領域） 助教公募&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年度)　国際交流助成事業（国際会議出席）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年)　論文等表彰事業&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回（2026年度）国際交流助成事業（研究留学）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第37回(2026年度)　国際交流助成事業（研究者招聘）【後期分】&lt;/li&gt;&lt;li&gt;変更：「国立大学法人筑波大学 医学医療系　顎口腔外科学分野 特任助教公募」「木村看護教育振興財団 看護研究助成」「木村看護教育振興財団 専門看護師奨学金助成」「健康・体力づくり事業財団 令和９年度健康運動指導研究助成」「公益推進協会 大洋基金　ハラスメント研究助成（2027年度）」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_ee5457d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：国立大学法人旭川医科大学 看護学講座（公衆衛生看護学領域） 助教公募&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年度)　国際交流助成事業（国際会議出席）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年)　論文等表彰事業&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回（2026年度）国際交流助成事業（研究留学）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第37回(2026年度)　国際交流助成事業（研究者招聘）【後期分】&lt;/li&gt;&lt;li&gt;変更：「国立大学法人筑波大学 医学医療系　顎口腔外科学分野 特任助教公募」「木村看護教育振興財団 看護研究助成」「木村看護教育振興財団 専門看護師奨学金助成」「健康・体力づくり事業財団 令和９年度健康運動指導研究助成」「公益推進協会 大洋基金　ハラスメント研究助成（2027年度）」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_ee5457d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131314/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>独立行政法人 医薬品医療機器総合機構(PMDA): 内容に実質的な変更はありません（表示の調整のみ）。</title>
@@ -69,7 +104,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/neurologyjpguidelines/2478699e774ebe54a057c1e844052a9049b5687b</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/neurologyjpguidelines/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.neurology-jp.org/guidelinem/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/neurologyjpguidelines/diff_2478699.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.neurology-jp.org/guidelinem/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/neurologyjpguidelines/diff_2478699.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131253/https://www.neurology-jp.org/guidelinem/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>厚生労働省 - 新着情報: 追加: 「令和８年１１月２７日付大臣会見概要」（大臣会見等）が追加されました。</title>
@@ -83,28 +118,28 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-hokkaido/2c07a7e8d94d4c047d11325e0ce55d4d90ce0297</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-hokkaido/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「認知症サポーター養成講座を開催しました。」（令和8年11月5日実施）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和8年度年金委員・健康保険委員功労者表彰が行われました。」（令和8年11月実施、厚生労働大臣表彰ほか）の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://kouseikyoku.mhlw.go.jp/hokkaido/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-hokkaido/diff_2c07a7e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「認知症サポーター養成講座を開催しました。」（令和8年11月5日実施）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和8年度年金委員・健康保険委員功労者表彰が行われました。」（令和8年11月実施、厚生労働大臣表彰ほか）の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://kouseikyoku.mhlw.go.jp/hokkaido/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-hokkaido/diff_2c07a7e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131217/https://kouseikyoku.mhlw.go.jp/hokkaido/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>厚生労働省: 追加: 「大臣会見等」に「令和８年１１月２７日付大臣会見概要」が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw/61f0e4f568e5d4be735b9a9024db2b564074a90b</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「大臣会見等」に「令和８年１１月２７日付大臣会見概要」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「その他」に「雇用保険コールセンターを設置します！」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「労働災害発生状況」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「最近の調剤医療費（電算処理分）の動向　令和8年度7月号」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_61f0e4f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「大臣会見等」に「令和８年１１月２７日付大臣会見概要」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「その他」に「雇用保険コールセンターを設置します！」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「労働災害発生状況」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「最近の調剤医療費（電算処理分）の動向　令和8年度7月号」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_61f0e4f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.mhlw.go.jp/index.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加：「Retatrutideが結ぶ「肥満」と「循環器」」ほか新規記事・連載の記載が加わりました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d7e603e95ffb4b5057a485d1446d53e32bd6afe5</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「Retatrutideが結ぶ「肥満」と「循環器」」ほか新規記事・連載の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「乳癌学会・乳癌検診学会が広告表示に注意喚起」「1型糖尿病のステージ分類を採用へ」「重症AKIの腎代替療法、「持続」か「間欠」か」「五十肩の短期的な症状改善には体外衝撃波療法と麻酔下徒手授動術が有望」「対面とデジタルの融合で情報提供を進化医師一人ひとりの疑問に応える「オンラインMR」」「がんが「転移する力」はいつ備わるのか」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d7e603e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「Retatrutideが結ぶ「肥満」と「循環器」」ほか新規記事・連載の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「乳癌学会・乳癌検診学会が広告表示に注意喚起」「1型糖尿病のステージ分類を採用へ」「重症AKIの腎代替療法、「持続」か「間欠」か」「五十肩の短期的な症状改善には体外衝撃波療法と麻酔下徒手授動術が有望」「対面とデジタルの融合で情報提供を進化医師一人ひとりの疑問に応える「オンラインMR」」「がんが「転移する力」はいつ備わるのか」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d7e603e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131124/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本消化器外科学会: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/jsgs/f75a6832b0a82df40fec5dfa2dfcef07f3c40f24</id>
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsgs/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsgs.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsgs/diff_f75a683.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsgs.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsgs/diff_f75a683.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131043/https://www.jsgs.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本婦人科腫瘍学会 - 会員・医療関係の皆様へ: 追加: 「再生医療等安全性確保法に基づきウイルスベクターを製造する施設における作業者の健康管理等について」（2026/11/27）の記載が追加されました。</title>
@@ -146,7 +181,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/jgagrjp/1675dd55a2e07df599d66bc212a1736ae72b332e</id>
     <updated>2026-11-27T22:33:00Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jgagrjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026.11.27「JGAニュース11月号の新着記事をお知らせします」&lt;/li&gt;&lt;li&gt;変更: 「2026.11.10トピックスJGAニュース10月号全体版PDFを発刊しました」「2026.10.29JGAニュース10月号の新着記事をお知らせします」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jga.gr.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jgagrjp/diff_1675dd5.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026.11.27「JGAニュース11月号の新着記事をお知らせします」&lt;/li&gt;&lt;li&gt;変更: 「2026.11.10トピックスJGAニュース10月号全体版PDFを発刊しました」「2026.10.29JGAニュース10月号の新着記事をお知らせします」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jga.gr.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jgagrjp/diff_1675dd5.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128133510/https://www.jga.gr.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本作業療法士協会: 変更: 「【神奈川】MTDLP実践者になってみた ver.2.0 ― 第7回神奈川県臨床作業療法大会 プレ企画（11/27オンライン）」の記載が消えました。</title>
@@ -672,40 +707,5 @@
     <updated>2026-11-26T22:33:06Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/primarycare-japan/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ケアにおけるナラティブ／患者と医療の二つの物語」（2026.11.27）の新着情報が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: メニュー項目の「学会概要・会員数・定款」が「学会概要・会員数」および「定款・会員規則」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「『第9回 ワクチン虎の穴セミナー』 開催日・プログラムのお知らせ！」（2026.08.17）および「2026年度認定医試験合否通知を発送しました」（2026.08.27）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.primarycare-japan.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/primarycare-japan/diff_c315b1a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127061614/https://www.primarycare-japan.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PMDA - 緊急安全性情報（イエローレター）・安全性速報（ブルーレター）: 追加: アカデミアの皆様からのお問い合わせ（/0006.html）へのリンクが追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmdaescrsc0001/0e5cc369a098829745ccff16b053a130081e1a75</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmdaescrsc0001/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: アカデミアの皆様からのお問い合わせ（&lt;code&gt;/0006.html&lt;/code&gt;）へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/esc-rsc/0001.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmdaescrsc0001/diff_0e5cc36.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127060158/https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/esc-rsc/0001.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PMDA - 安全対策業務 - 医薬品に関する情報: 変更：「検定・検査に関する業務」から「検定・」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda-safety-test/4c5268e70500a5b30a5599536362742a159fe8fc</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda-safety-test/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「検定・検査に関する業務」から「検定・」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「検定・検査に関する情報を知りたい」ほか 6 件の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：「申請電子データを活用した解析」が追加されました。&lt;/li&gt;&lt;li&gt;追加：「くすりについて調べたい」「PMDAおくすりサーチ」が追加されました。&lt;/li&gt;&lt;li&gt;追加：「アカデミアの皆様からのお問い合わせ」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/drugs/0001.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-safety-test/diff_4c5268e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127061431/https://www.pmda.go.jp/safety/info-services/drugs/0001.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PMDA - 使用上の注意の改訂指示通知（医療機器）: 変更: 「検定・検査に関する業務」「検定・検査に関する情報を知りたい」「検定・検査合格情報」「検定・検査の手続き等」「【生物学的製剤】 検定・検査について知りたい」ほか5件の記載…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda-safety-devices/b3ccbf85b66e49defecaa8749b1faedd26a59653</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda-safety-devices/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「検定・検査に関する業務」「検定・検査に関する情報を知りたい」「検定・検査合格情報」「検定・検査の手続き等」「【生物学的製剤】 検定・検査について知りたい」ほか5件の記載が消えました。&lt;/li&gt;&lt;li&gt;追加: 「検査に関する業務」「検査に関する情報を知りたい」「検査合格情報」「アカデミアの皆様からのお問い合わせ」「検査の手続き等」ほか5件の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/devices/0035.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-safety-devices/diff_b3ccbf8.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/safety/info-services/devices/0035.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>関係学会等からの医薬品の適正使用に関するお知らせ: 変更: 「検定・検査に関する業務」が「検査に関する業務」に変更されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda-properly-use-alert-0001/d17e46f7620a0d709258a56b93473e556a4f0836</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda-properly-use-alert-0001/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「検定・検査に関する業務」が「検査に関する業務」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「申請電子データを活用した解析」および「PMDAおくすりサーチ」のリンクが追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アカデミアの皆様からのお問い合わせ」のリンクが追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「検定・検査」に関する各種文言（「検定・検査に関する情報を知りたい」「検定・検査合格情報」「検定・検査の手続き等」「【生物学的製剤】 検定・検査について知りたい」など）が、すべて「検定」の文字を除いた「検査」に関する表現に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0001.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-properly-use-alert-0001/diff_d17e46f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0001.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>自主点検通知（体外診断用医薬品）: 変更: 「検定・検査に関する業務」などの文言から「検定・」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda-ivd-0008/4c1e935444be1ad019e92991bdbf934304157729</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda-ivd-0008/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「検定・検査に関する業務」などの文言から「検定・」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加: 「アカデミアの皆様からのお問い合わせ」のリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/ivd/0008.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-ivd-0008/diff_4c1e935.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/safety/info-services/ivd/0008.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
