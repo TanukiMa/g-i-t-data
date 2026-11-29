@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 大学病院医療情報ネットワークセンター(UMIN)</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/uminacjp.xml</id>
-  <updated>2026-11-28T22:32:52Z</updated>
+  <updated>2026-11-29T22:32:53Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/uminacjp.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 京都大学の臨床研究「身体活動と痛みの感じ方の関連」（UMIN ID: R000073009）が掲載されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/3ade3e54a53b056074a43cacb438a2f5b3c3553f</id>
+    <updated>2026-11-29T22:32:53Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 京都大学の臨床研究「身体活動と痛みの感じ方の関連」（UMIN ID: R000073009）が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 東北大学の臨床研究「抗アミロイド抗体療法と自覚の研究」（UMIN ID: R000073012）が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「線維筋痛症の病態解明に関する探索的臨床研究」（丸石製薬株式会社）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「IMU歩行研究」（東京農工大学）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_3ade3e5.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 株式会社マクロミルによる臨床研究情報「食品成分の心理に及ぼす影響に関するヒト試験－プラセボ対照ダブルブラインド　クロスオーバー試験－」（R000068471）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/9ac1cdb6d0b570d7e7e36680d2e0887a677f0b02</id>
@@ -350,12 +357,5 @@
     <updated>2026-10-24T07:36:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「学校法人産業医科大学 医学部リハビリテーション医学講座 教授公募」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「学校法人産業医科大学 産業保健学部基礎看護学講座 講師公募」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「国立保健医療科学院 保健医療情報政策研究センター 部長等公募」「国立保健医療科学院 建築・施設管理研究部 研究員等公募」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_aa9e4fc.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261024125800/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 変更: PLAZAのPHP機能に関するお知らせが「【重要】PLAZAのPHP機能提供再開のお知らせ」（2026.10.22更新）に変更され、PHPを8.1系から8.4系へバージョ…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/a8bd208a8b45f4dacd8360ac75cd07543f8ed838</id>
-    <updated>2026-10-22T22:34:33Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: PLAZAのPHP機能に関するお知らせが「【重要】PLAZAのPHP機能提供再開のお知らせ」（2026.10.22更新）に変更され、PHPを8.1系から8.4系へバージョンアップの上で提供が再開された旨が記載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「群馬大学 重粒子線医学推進機構　重粒子線医学研究センター　医学部門 助教公募」「長崎大学病院 内分泌・代謝内科 教授公募」「国立大学法人東海国立大学機構　名古屋大学 大学院医学系研究科総合医学専攻病態内科学講座（糖尿病・内分泌内科学分野） 教授公募」の公募情報が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「国立保健医療科学院 建築・施設管理研究部 室長等公募」「国立保健医療科学院 医療・福祉サービス研究部 主任研究員等公募」「国立保健医療科学院 医療・福祉サービス研究部 部長等公募」ほか3件の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 研修助成として「公益信託時実利彦記念脳研究助成基金 2027年度 時実利彦記念神経科学優秀博士研究賞」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「船井情報科学振興財団 船井研究奨励賞」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 臨床試験情報として「浜理薬品栄養科学株式会社」の「被験品の摂取が健常者の自覚的運動強度や運動に対する意欲に及ぼす影響」ほか8件が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「Duke University Health Systems」の「PhOG」ほか11件の臨床試験情報の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_a8bd208.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261023023000/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
