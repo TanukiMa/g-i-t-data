@@ -912,6 +912,11 @@ sites:
     name: "日本泌尿器科学会"
     slug: "urol"
     tags: ["学会", "外科系"]
+    paused: true   # replaced by urol-top (https://www.urol.or.jp/top.html) (2026-11-29)
+  - url: https://www.urol.or.jp/top.html
+    name: "日本泌尿器科学会"
+    slug: "urol-top"
+    tags: ["学会", "外科系"]
   - url: https://www.dermatol.or.jp/
     name: "日本皮膚科学会"
     slug: "dermatol"
