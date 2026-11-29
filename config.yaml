@@ -245,6 +245,7 @@ sites:
     name: "医療機関等向け総合ポータルサイト"
     slug: "hpdxcsm"
     tags: ["公的機関", "医療DX・医療情報"]
+    paused: true   # Salesforce portal drawn by JavaScript: the stored page is only 「ロード中...」 (2026-11-29)
   - url: https://www.medis.or.jp/4_hyojyun/medis-master/
     name: "MEDISの標準マスター個別ページ"
     slug: "medismaster"
@@ -653,6 +654,14 @@ sites:
     name: "日本骨粗鬆症学会"
     slug: "josteo"
     tags: ["学会", "内科系"]
+    paused: true   # replaced by josteo-news: the news list is loaded by JavaScript from /data/cms/news.json (2026-11-29)
+  - url: http://www.josteo.com/data/cms/news.json
+    display_url: http://www.josteo.com/news/
+    name: "日本骨粗鬆症学会 - お知らせ"
+    slug: "josteo-news"
+    tags: ["学会", "内科系"]
+    default_ignore: false
+    editors: [json_prettify]
   - url: https://jsbmr.umin.jp/
     name: "日本骨代謝学会"
     slug: "jsbmr"
@@ -661,6 +670,15 @@ sites:
     name: "日本災害医学会"
     slug: "jadm"
     tags: ["学会", "救急・麻酔・集中治療"]
+    paused: true   # replaced by jadm-news: the news list (also /contents/news/?p=1) is drawn by JavaScript from /sys/bridge.get.php (2026-11-29)
+  - url: https://jadm.or.jp/sys/bridge.get.php?dk=info&mode=s
+    display_url: https://jadm.or.jp/contents/news/
+    name: "日本災害医学会 - 新着情報"
+    slug: "jadm-news"
+    tags: ["学会", "救急・麻酔・集中治療"]
+    default_ignore: false
+    editors: [json_prettify]
+    json_records: {id: itemId, label: title}
   - url: https://jsbac.org/
     name: "日本細菌学会"
     slug: "jsbac"
@@ -791,6 +809,15 @@ sites:
     name: "日本整形外科学会"
     slug: "joa"
     tags: ["学会", "外科系", "運動器・リハ"]
+    paused: true   # replaced by joa-news: the news list is loaded by JavaScript, the stored page has only the Vue template (2026-11-29)
+  - url: https://jointsapi.joa.or.jp/api/v1/hp_informations?page=1
+    display_url: https://www.joa.or.jp/
+    name: "日本整形外科学会 - お知らせ"
+    slug: "joa-news"
+    tags: ["学会", "外科系", "運動器・リハ"]
+    default_ignore: false
+    editors: [json_prettify]
+    json_records: {id: id, label: title}
   - url: http://www.jsrm.or.jp/
     name: "日本生殖医学会"
     slug: "jsrm-2"
@@ -1082,6 +1109,11 @@ sites:
   - url: https://minds.jcqhc.or.jp/
     name: "Mindsガイドラインライブラリ"
     slug: "mindsjcqhc"
+    tags: ["公的機関", "ガイドライン"]
+    paused: true   # replaced by minds-news (https://minds.jcqhc.or.jp/news/): the stored page was summary-c00854.html, not the top page (2026-11-29)
+  - url: https://minds.jcqhc.or.jp/news/
+    name: "Mindsガイドラインライブラリ - お知らせ"
+    slug: "minds-news"
     tags: ["公的機関", "ガイドライン"]
   - url: https://jcqhc.or.jp/
     name: "日本医療機能評価機構"
