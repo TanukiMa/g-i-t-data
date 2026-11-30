@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 日本医療研究開発機構(AMED)</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/amedgojp.xml</id>
-  <updated>2026-11-30T03:33:12Z</updated>
+  <updated>2026-11-30T07:33:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/amedgojp.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/amedgojp/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>日本医療研究開発機構(AMED): 追加：「事業の評価・運営体制」</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/amedgojp/54a1517fcc0e1a4a3761cdef7f61cd0111bb7878</id>
+    <updated>2026-11-30T07:33:15Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/amedgojp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：「事業の評価・運営体制」&lt;/li&gt;&lt;li&gt;追加：「統合プロジェクト（PJ）／SCARDA」&lt;/li&gt;&lt;li&gt;追加：「情報分析」&lt;/li&gt;&lt;li&gt;追加：「実用化サポートメニュー」&lt;/li&gt;&lt;li&gt;追加：「制度・事務手続きの提案『提案箱』（A‐POST内）」&lt;/li&gt;&lt;li&gt;変更：「ワクチン開発・国際連携」「国際事業」「情報公開」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.amed.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/amedgojp/diff_54a1517.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>日本医療研究開発機構(AMED): 追加: 「令和8年11月30日 「医療分野の研究開発関連の調整費の配分（令和8年度第3回）について」（/news/release_20261130.html）」の記載が追加されま…</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/amedgojp/b400d31d79a4d27aeb95bbe58425e5cd6b6288f6</id>

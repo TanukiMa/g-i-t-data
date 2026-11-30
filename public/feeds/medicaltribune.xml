@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-11-30T03:33:14Z</updated>
+  <updated>2026-11-30T07:33:16Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 追加: 「先生は大丈夫？ eGFRをめぐる10の誤解」</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/c1b73ebf73c551ead7dce69b781fdf500e14bbb1</id>
+    <updated>2026-11-30T07:33:16Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「先生は大丈夫？ eGFRをめぐる10の誤解」&lt;/li&gt;&lt;li&gt;追加: 「インフルエンザワクチンの有効率、想定を下回ることも多い」 (2026-11-30)&lt;/li&gt;&lt;li&gt;追加: 「11月30日を「亜鉛の日」に制定、積極的な測定を啓発」 (2026-11-30)&lt;/li&gt;&lt;li&gt;変更: 「新世代SCLでアレルギー性結膜炎悪化せず」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「ボルノレキサント、日本人での長期忍容性良好」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_c1b73eb.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/3d03f25d09e0edda505b310f1b54c5e8f60fbad3</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-13T07:33:10Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「スティッフパーソン症候群にCAR-T単回投与が奏効」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ダロルタミド併用で前立腺がんの転移・死亡リスク58％減」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「小児にも使用可、国内初の補体阻害薬ペグセタコプラン登場」「安定冠動脈疾患へのPCI追加、25年でも死亡・MI減らず」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_3631d07.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261113034436/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/03889f9976d91f735a9ff8a5a11ae9eb4a671074</id>
-    <updated>2026-11-13T03:34:00Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_03889f9.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261113034436/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
