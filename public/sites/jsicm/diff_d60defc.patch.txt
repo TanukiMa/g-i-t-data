@@ -1,0 +1,32 @@
+diff --git a/sites/jsicm/org/jsicm/index.html b/sites/jsicm/org/jsicm/index.html
+index d81f1d61e..47bd8278b 100644
+--- a/sites/jsicm/org/jsicm/index.html
++++ b/sites/jsicm/org/jsicm/index.html
+@@ -2772,13 +2772,12 @@
+ 						</div>
+ 						<div>
+ 							<div>
+-								<a href="/seminar/icu-ce/" rel="noopener noreferrer">
+-									<img alt="集中治療CEセミナー（基礎編）" src="img/seminor/seminor04.webp">
++								<a href="/seminar/tcc/" rel="noopener noreferrer">
++									<img alt="遠隔集中治療セミナー" src="img/seminor/seminor04.webp">
+ 								</a>
+ 								<div>
+ 									<div>
+ 										<span>
+-											2026.1.15～ 2026.2.15
+ 										</span>
+ 										<span>
+ 											<i>
+@@ -2787,9 +2786,9 @@
+ 										</span>
+ 									</div>
+ 									<div>
+-										<a href="/seminar/icu-ce/#s2-intermediate" rel="noopener noreferrer">
++										<a href="/seminar/tcc/" rel="noopener noreferrer">
+ 											<h4>
+-												集中治療CEセミナー（中級編）
++												遠隔集中治療セミナー
+ 											</h4>
+ 											<i>
+ 											</i>

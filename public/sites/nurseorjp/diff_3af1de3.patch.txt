@@ -1,0 +1,70 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index 305ed8ca6..646b39af4 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -317,18 +317,6 @@
+ 							</a>
+ 						</div>
+ 					</li>
+-					<li>
+-						<div>
+-							<a href="https://www.nurse.or.jp/nursing/hokenshi/" rel="noopener noreferrer">
+-								<img alt="地域全体における健康・療養支援体制の構築に係る調査_202610_pc" src="/assets/hokensi_chosa_202610_pc.png">
+-							</a>
+-						</div>
+-						<div>
+-							<a href="https://www.nurse.or.jp/nursing/hokenshi/" rel="noopener noreferrer">
+-								<img alt="地域全体における健康・療養支援体制の構築に係る調査_202610_sp" src="/assets/hokensi_chosa_202610_sp.png">
+-							</a>
+-						</div>
+-					</li>
+ 					<li>
+ 						<div>
+ 							<a href="/nursing/cheer/column3/12_9.html" rel="noopener noreferrer">
+@@ -477,6 +465,24 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/11/30
++					</span>
++					<span>
++						調査ご協力のお願い
++					</span>
++					<div>
++						<a href="/nursing/hokenshi/index.html" rel="noopener noreferrer">
++							「地域全体における健康・療養支援体制の構築に係る調査」は終了しました。
++						</a>
++						<div>
++							<p>
++								ご協力ありがとうございました。
++							</p>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/11/27
+@@ -617,21 +623,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/11/16
+-					</span>
+-					<span>
+-						調査ご協力のお願い
+-					</span>
+-					<div>
+-						<a href="/nursing/hokenshi/index.html" rel="noopener noreferrer">
+-							「地域全体における健康・療養支援体制の構築に係る調査」の調査期間を11月27日（金）まで延長しました。
+-						</a>
+-						<div>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>

@@ -1,0 +1,38 @@
+diff --git a/sites/urol-top/jp/or/urol/top-html.html b/sites/urol-top/jp/or/urol/top-html.html
+index 548628f09..c704069cd 100644
+--- a/sites/urol-top/jp/or/urol/top-html.html
++++ b/sites/urol-top/jp/or/urol/top-html.html
+@@ -82,6 +82,16 @@
+ 						</div>
+ 						<div>
+ 							<dl>
++								<dt>
++									2026.11.30
++								</dt>
++								<dd>
++									「
++									<a href="info/medical-society.html" rel="noopener noreferrer">
++										医学会・医学会連合・医師会からの通達
++									</a>
++									」を更新しました。
++								</dd>
+ 								<dt>
+ 									2026.11.27
+ 								</dt>
+@@ -188,16 +198,6 @@
+ 									</a>
+ 									」を更新しました。
+ 								</dd>
+-								<dt>
+-									2026.11.17
+-								</dt>
+-								<dd>
+-									「
+-									<a href="society/cryopreservation/" rel="noopener noreferrer">
+-										妊孕性温存を目的とした精子の凍結保存について
+-									</a>
+-									」を更新しました。
+-								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="wn-log.html" rel="noopener noreferrer">

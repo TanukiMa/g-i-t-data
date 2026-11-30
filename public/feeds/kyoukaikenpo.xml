@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 協会けんぽ</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/kyoukaikenpo.xml</id>
-  <updated>2026-11-26T03:34:31Z</updated>
+  <updated>2026-11-30T03:33:14Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/kyoukaikenpo.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>協会けんぽ: 変更：「コミュニケーションサイト」のバナーリンクの記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/986fb818595da3b9df54778b0d5298a9d7fdaed8</id>
+    <updated>2026-11-30T03:33:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「コミュニケーションサイト」のバナーリンクの記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_986fb81.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>協会けんぽ: 追加：新着情報に「令和08年11月26日 健康保険の任意継続被保険者の12月分の保険料の納付期限は12月10日です」（/news/r08_nov/7175.html）が追加されま…</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/4b11edc693a75bdade3ee7e045440fc011262888</id>

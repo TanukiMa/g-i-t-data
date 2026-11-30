@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-11-29T22:32:52Z</updated>
+  <updated>2026-11-30T03:33:14Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/3d03f25d09e0edda505b310f1b54c5e8f60fbad3</id>
+    <updated>2026-11-30T03:33:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_3d03f25.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「表皮水疱症への遺伝子治療、実臨床でも創面積縮小」（2026-11-30）の新着ニュースが追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/5c3eb2dfa4caf56bc26a72b2195bef187a353a52</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-13T03:34:00Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_03889f9.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261113034436/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 「三重作動薬で膝OA合併肥満例の疼痛軽減」が掲載されました（2026-11-13）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/9e926c4bbfde19b74182a1a3fdca379ac6dace11</id>
-    <updated>2026-11-12T22:33:22Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「三重作動薬で膝OA合併肥満例の疼痛軽減」が掲載されました（2026-11-13）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「高用量EPAで肝転移切除後の大腸がん患者の生存率が改善？」が掲載されました（2026-11-13）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アトピーへのデュピルマブ、効果不十分は4％」が掲載されました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「新しい不眠症治療薬、睡眠麻痺や鮮明な悪夢の副作用も」が掲載されました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「妊娠糖尿病の体重増加目標をBMI別に新策定」が掲載されました（2026-11-12）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「小児にも使用可、国内初の補体阻害薬ペグセタコプラン登場」が掲載されました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「安定冠動脈疾患への侵襲戦略、11年後も死亡減らず」「日本人大腸がんに『過去の腸内細菌』の痕跡」「胸水細胞診陰性でも貯留持続、エプコリタマブが奏効した1例」ほか4件の記載が消えました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_9e926c4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261113034436/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
