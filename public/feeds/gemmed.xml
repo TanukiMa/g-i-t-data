@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t gemmed</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/gemmed.xml</id>
-  <updated>2026-11-30T22:32:39Z</updated>
+  <updated>2026-12-01T03:32:50Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/gemmed.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>gemmed: 追加: 「有床診療所、統計上も「6万5000床」を割ってしまう、施設数は4966施設、ベッド数は6万4757床に減少—医療施設動態調査（2026年9月末）」の記載が追加されました…</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/ca8af96fa7cb151100807d2403ea8361c10ee600</id>
+    <updated>2026-12-01T03:32:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「有床診療所、統計上も「6万5000床」を割ってしまう、施設数は4966施設、ベッド数は6万4757床に減少—医療施設動態調査（2026年9月末）」の記載が追加されました（2026.12.1.）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「訪問介護、「戸建て利用者」では高い介護報酬、「集合住宅居住者」では低く、かつ逓減制の介護報酬へ—社保審・介護給付費分科会（1）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「産科医療機関の経営状況（平均損益率）、病院ではマイナス（赤字）で悪化、クリニックではプラス（黒字）で改善の傾向—出産検討会」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_ca8af96.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>gemmed: 追加：介護サービス利用料「2割」対象者の拡大論議は依然賛否両論、2027年度からの介護保険料は高所得者でより高額に—社保審・介護保険部会（2026.12.1.）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/00383c3775a84beb17978e2d31e728a9655a735b</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-09T22:33:00Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：中山間地等では「介護事業所の人員配置基準柔軟化」と「介護報酬の上乗せ評価」で介護保険サービス確保を図っては—社保審・介護給付費分科会（2026.11.10.）&lt;/li&gt;&lt;li&gt;変更：「再発等の「卵巣がん」治療薬の適応判断を補助する新検査を保険適用、悪性腫瘍組織検査の対象を拡大—厚労省」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「抗菌剤の「ファンギゾン」と「アムビゾーム」取り違えで患者死亡事故発生、両剤は同量で置き換えられない―PMDA」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_ba56b86.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261109114946/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gemmed: 追加：「中山間地等では訪問・通所介護等を「介護保険給付と別の事業」として実施し、高いサービス単価設定等可能に—社保審・介護保険部会」（2026.11.9.）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/c1907f1cf2163d83dd40b19498f07b17b044b5e7</id>
-    <updated>2026-11-09T07:34:03Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「中山間地等では訪問・通所介護等を「介護保険給付と別の事業」として実施し、高いサービス単価設定等可能に—社保審・介護保険部会」（2026.11.9.）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「マンジャロ皮下注等の痩身目的使用で「ケトーシス・ケトアシドーシス→救急搬送」事例が散発、適正使用を再要請！―PMDA」（2026.11.6.）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「医療機関等もAI性能の高度化を踏まえたサイバーセキュリティ対策の強化を、サイバー攻撃受けた際は厚労省に報告を」（2026.11.4.）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_c1907f1.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261109114946/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

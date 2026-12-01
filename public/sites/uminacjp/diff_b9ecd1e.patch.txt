@@ -1,0 +1,36 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index a81ebb6db..d492c3eb1 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -106,6 +106,31 @@
+ 								</div>
+ 							</div>
+ 						</div>
++						<div>
++							<div>
++								<h4>
++									上位ネットワーク保守作業における通信断発生のお知らせ
++									<span>
++										(2026.12.1掲載)
++									</span>
++								</h4>
++								<div>
++									<dl>
++										<dt>
++											対象日時
++										</dt>
++										<dd>
++											2026年12月18日(金) 22:00~12月19日(土) 00:00
++										</dd>
++									</dl>
++								</div>
++								<div>
++									<p>
++										東京大学の上位ネットワーク保守作業に伴い、60分程度の通信断が発生いたします。対象日時内はデータ登録や申請などをお控えいただきますようお願いいたします。
++									</p>
++								</div>
++							</div>
++						</div>
+ 					</div>
+ 				</div>
+ 			</div>

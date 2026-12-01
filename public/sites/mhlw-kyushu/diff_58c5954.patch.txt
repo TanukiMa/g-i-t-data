@@ -1,0 +1,184 @@
+diff --git a/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html b/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
+index 005e4afc8..2a781c5fb 100644
+--- a/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
++++ b/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
+@@ -798,11 +798,6 @@
+ 										保険医療機関等電子申請・届出等システムについて
+ 									</a>
+ 								</li>
+-								<li>
+-									<a href="/kyushu/shinsei/shido_kansa/daketuritu/index.html" rel="noopener noreferrer">
+-										妥結率等に係る報告について
+-									</a>
+-								</li>
+ 								<li>
+ 									<a href="/kyushu/gyomu/gyomu/hoken_kikan/tsuchi/hokeniryoukikan.html" rel="noopener noreferrer">
+ 										保険医療機関・保険薬局の方へ（集団指導（eラーニング）を含む）
+@@ -858,45 +853,45 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/kyushu/somu/keikensya-saiyo.html" rel="noopener noreferrer">
++										<a href="/kyushu/gyomu/gyomu/hoken_kikan/juri_kyushu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月20日
++													2026年12月1日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															採用情報
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													2026年度国家公務員経験者採用試験（係長級（事務））「府省合同B区分」に係る官庁訪問について
++													九州8県の「保険医療機関等の施設基準等の届出受理状況（直近届出分）」を掲載しています。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kyushu/gyomu/gyomu/hoken_kikan/juri_kyushu.html" rel="noopener noreferrer">
++										<a href="/kyushu/somu/keikensya-saiyo.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月16日
++													2026年11月20日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															採用情報
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													九州8県の「保険医療機関等の施設基準等の届出受理状況（直近届出分）」を掲載しています。
++													2026年度国家公務員経験者採用試験（係長級（事務））「府省合同B区分」に係る官庁訪問について
+ 												</span>
+ 											</div>
+ 										</a>
+@@ -991,29 +986,29 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/kyushu/photo/r081130_00001.html" rel="noopener noreferrer">
++										<a href="/kyushu/gyomu/gyomu/hoken_kikan/juri_kyushu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月30日
++													2026年12月1日
+ 												</time>
+ 												<em>
+ 													<span>
+-														その他
++														医療機関等
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度年金委員・健康保険委員功労者厚生労働大臣表彰の伝達を行いました。
++													九州8県の「保険医療機関等の施設基準等の届出受理状況（直近届出分）」を掲載しています。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kyushu/photo/r081117_00001.html" rel="noopener noreferrer">
++										<a href="/kyushu/gyomu/gyomu/hoken_kikan/juri_fukuoka.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月26日
++													2026年12月1日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -1023,64 +1018,64 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度九州・沖縄地区薬物中毒対策連絡会議・再乱用防止対策講習会を開催しました。
++													指導監査課　保険医療機関・保険薬局及び指定訪問看護事業所の「施設基準の受理状況」について修正しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kyushu/iryo_shido/08tsuuchi_00001.html" rel="noopener noreferrer">
++										<a href="/kyushu/photo/r081130_00001.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月24日
++													2026年11月30日
+ 												</time>
+ 												<em>
+ 													<span>
+-														通知・通達
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「保険医療機関等に関する通知について(令和8年度) 」を更新しました。
++													令和8年度年金委員・健康保険委員功労者厚生労働大臣表彰の伝達を行いました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kyushu/iji/iryouanzen/r08workshop.html" rel="noopener noreferrer">
++										<a href="/kyushu/photo/r081117_00001.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月20日
++													2026年11月26日
+ 												</time>
+ 												<em>
+ 													<span>
+-														開催案内
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度 九州・沖縄地区 医療安全に関するワークショップの研修資料を掲載しました。
++													令和8年度九州・沖縄地区薬物中毒対策連絡会議・再乱用防止対策講習会を開催しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kyushu/gyomu/gyomu/hoken_kikan/index_00004.html" rel="noopener noreferrer">
++										<a href="/kyushu/iryo_shido/08tsuuchi_00001.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月20日
++													2026年11月24日
+ 												</time>
+ 												<em>
+ 													<span>
+-														医療機関等
++														通知・通達
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「施設基準等の管内届出状況（届出項目別）」及び「はり、きゅうあん摩マッサージ指圧の受領委任取扱い施術所一覧 表」について更新しました。
++													「保険医療機関等に関する通知について(令和8年度) 」を更新しました。
+ 												</span>
+ 											</div>
+ 										</a>

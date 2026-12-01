@@ -1,0 +1,436 @@
+diff --git a/sites/physiology/jp/physiology/index.html b/sites/physiology/jp/physiology/index.html
+index 7250b72c7..7174371ad 100644
+--- a/sites/physiology/jp/physiology/index.html
++++ b/sites/physiology/jp/physiology/index.html
+@@ -435,12 +435,12 @@
+ 						<div>
+ 							<ul>
+ 								<li>
+-									<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/mainnews/guidance/34973/" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-11-30
++														2026-12-01
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -451,19 +451,19 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
++													【日本生理学会】（重要）年会費改定および納入方法の一部変更について
+ 												</em>
+ 											</p>
+ 										</div>
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://www.physiology.jp/mainnews/guidance/34943/" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-11-12
++														2026-11-30
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -474,19 +474,19 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													【日本生理学会・要申込】2027年「日本生理学雑誌」紙媒体送付希望のお申し込みについて
++													【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
+ 												</em>
+ 											</p>
+ 										</div>
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://www.physiology.jp/ctrl-seiri/wp-content/uploads/2026/11/nisseishi_88_4.pdf" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/mainnews/guidance/34943/" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-11-10
++														2026-11-12
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -497,24 +497,19 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													日本生理学雑誌 第88巻4号を発刊しました。
++													【日本生理学会・要申込】2027年「日本生理学雑誌」紙媒体送付希望のお申し込みについて
+ 												</em>
+-												<span>
+-													<span>
+-														<img alt="外部リンク" src="/ctrl-seiri/wp-content/themes/physiology-2026/images/main/icon__PDF.svg">
+-													</span>
+-												</span>
+ 											</p>
+ 										</div>
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://www.physiology.jp/mainnews/guidance/34833/" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/ctrl-seiri/wp-content/uploads/2026/11/nisseishi_88_4.pdf" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-10-06
++														2026-11-10
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -525,19 +520,24 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													第31回　久野寧記念賞・候補論文の募集について
++													日本生理学雑誌 第88巻4号を発刊しました。
+ 												</em>
++												<span>
++													<span>
++														<img alt="外部リンク" src="/ctrl-seiri/wp-content/themes/physiology-2026/images/main/icon__PDF.svg">
++													</span>
++												</span>
+ 											</p>
+ 										</div>
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://www.physiology.jp/mainnews/guidance/34758/" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/mainnews/guidance/34833/" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-09-09
++														2026-10-06
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -548,19 +548,19 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													【日本生理学会】年会費の口座引落「新規登録・口座変更」受付終了のお知らせ
++													第31回　久野寧記念賞・候補論文の募集について
+ 												</em>
+ 											</p>
+ 										</div>
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://www.physiology.jp/mainnews/guidance/34393/" rel="noopener noreferrer">
++									<a href="https://www.physiology.jp/mainnews/guidance/34758/" rel="noopener noreferrer">
+ 										<div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026-08-01
++														2026-09-09
+ 													</time>
+ 												</p>
+ 												<div>
+@@ -571,7 +571,7 @@
+ 											</div>
+ 											<p>
+ 												<em>
+-													令和8年熊本地震で被災された皆様へ
++													【日本生理学会】年会費の口座引落「新規登録・口座変更」受付終了のお知らせ
+ 												</em>
+ 											</p>
+ 										</div>
+@@ -652,12 +652,12 @@
+ 								</h2>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34973/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+ 														<time>
+-															2026-11-30
++															2026-12-01
+ 														</time>
+ 													</p>
+ 													<div>
+@@ -668,37 +668,37 @@
+ 												</div>
+ 												<p>
+ 													<em>
+-														【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
++														【日本生理学会】（重要）年会費改定および納入方法の一部変更について
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+ 														<time>
+-															2026-11-26
++															2026-11-30
+ 														</time>
+ 													</p>
+ 													<div>
+ 														<p>
+-															セミナー情報
++															お知らせ
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
++														【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -708,20 +708,20 @@
+ 													</p>
+ 													<div>
+ 														<p>
+-															お知らせ
++															セミナー情報
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
++														2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/job-offer/34956/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -731,20 +731,20 @@
+ 													</p>
+ 													<div>
+ 														<p>
+-															求人
++															お知らせ
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														松山大学薬学部（薬理学研究室）　特別任用助教の公募について
++														「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/job-offer/34952/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/job-offer/34956/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -760,14 +760,14 @@
+ 												</div>
+ 												<p>
+ 													<em>
+-														東京女子医科大学 医学部 生理学講座（主任教授：宮田麻理子）助教の募集
++														松山大学薬学部（薬理学研究室）　特別任用助教の公募について
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/job-offer/34950/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/job-offer/34952/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -783,7 +783,7 @@
+ 												</div>
+ 												<p>
+ 													<em>
+-														広島大学医学部医学科医系薬理学　教授の公募
++														東京女子医科大学 医学部 生理学講座（主任教授：宮田麻理子）助教の募集
+ 													</em>
+ 												</p>
+ 											</div>
+@@ -807,12 +807,12 @@
+ 									</h2>
+ 									<ul>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/guidance/34973/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-30
++																2026-12-01
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -823,19 +823,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
++															【日本生理学会】（重要）年会費改定および納入方法の一部変更について
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-26
++																2026-11-30
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -846,19 +846,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
++															【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/guidance/34946/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-18
++																2026-11-26
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -869,19 +869,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															【締切迫る・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
++															「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/guidance/34943/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/guidance/34946/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-12
++																2026-11-18
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -892,19 +892,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															【日本生理学会・要申込】2027年「日本生理学雑誌」紙媒体送付希望のお申し込みについて
++															【締切迫る・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/ctrl-seiri/wp-content/uploads/2026/11/nisseishi_88_4.pdf" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/guidance/34943/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-10
++																2026-11-12
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -915,24 +915,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															日本生理学雑誌 第88巻4号を発刊しました。
++															【日本生理学会・要申込】2027年「日本生理学雑誌」紙媒体送付希望のお申し込みについて
+ 														</em>
+-														<span>
+-															<span>
+-																<img alt="外部リンク" src="/ctrl-seiri/wp-content/themes/physiology-2026/images/main/icon__PDF.svg">
+-															</span>
+-														</span>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/guidance/34901/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/ctrl-seiri/wp-content/uploads/2026/11/nisseishi_88_4.pdf" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-10-19
++																2026-11-10
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -943,8 +938,13 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															自然科学研究機構Open Mix Lab（OML）公募研究プログラム
++															日本生理学雑誌 第88巻4号を発刊しました。
+ 														</em>
++														<span>
++															<span>
++																<img alt="外部リンク" src="/ctrl-seiri/wp-content/themes/physiology-2026/images/main/icon__PDF.svg">
++															</span>
++														</span>
+ 													</p>
+ 												</div>
+ 											</a>

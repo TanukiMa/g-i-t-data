@@ -1,0 +1,43 @@
+diff --git a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+index faf997da5..73f7ff93b 100644
+--- a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
++++ b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+@@ -548,6 +548,18 @@
+ 					重要
+ 				</h2>
+ 				<ul>
++					<li>
++						<article>
++							<time>
++								令和08年11月30日
++							</time>
++							<h3>
++								<a href="/news/r08_nov/7221.html" rel="noopener noreferrer">
++									協会けんぽ等を装った不審なメール・電話にご注意ください
++								</a>
++							</h3>
++						</article>
++					</li>
+ 					<li>
+ 						<article>
+ 							<time>
+@@ -1237,6 +1249,9 @@
+ 									</a>
+ 								</h3>
+ 								<ul>
++									<li>
++										重要
++									</li>
+ 									<li>
+ 										注意喚起
+ 									</li>
+@@ -1291,6 +1306,9 @@
+ 									</a>
+ 								</h3>
+ 								<ul>
++									<li>
++										重要
++									</li>
+ 									<li>
+ 										注意喚起
+ 									</li>
