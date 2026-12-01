@@ -1,0 +1,463 @@
+diff --git a/sites/jsicm/org/jsicm/index.html b/sites/jsicm/org/jsicm/index.html
+index 47bd8278b..e4b0e4960 100644
+--- a/sites/jsicm/org/jsicm/index.html
++++ b/sites/jsicm/org/jsicm/index.html
+@@ -1426,11 +1426,11 @@
+ 							<div>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261116-2.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261201.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月16日
++												2026年12月1日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1438,50 +1438,50 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												サーバーメンテナンスのお知らせ
++												Society of Critical Care Medicine主催 オンライン講演会のご案内
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261116.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261130-2.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月16日
++												2026年12月1日
+ 											</div>
+ 											<div>
+-												学会より
++												行政/団体
+ 											</div>
+ 										</div>
+ 										<div>
+ 											<div>
+-												本学会メールの障害について（Microsoft 365障害の復旧のお知らせ）
++												厚生労働省：「臓器のあっせん業の許可等について」の一部改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261113.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261130.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月13日
++												2026年12月1日
+ 											</div>
+ 											<div>
+-												学会より
++												行政/団体
+ 											</div>
+ 										</div>
+ 										<div>
+ 											<div>
+-												本学会メールの障害について（Microsoft 365大規模障害）
++												厚生労働省：「「臓器のあっせん業の許可等について」に係る質疑応答集」の一部改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261110.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261116-2.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月10日
++												2026年11月16日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1489,16 +1489,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												2027年会費納入のお願い
++												サーバーメンテナンスのお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261102.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261116.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月2日
++												2026年11月16日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1506,18 +1506,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												<span>
+-													【重要】本学会メールアドレス（＠jsicm.org）の障害について（11月2日現在）
+-												</span>
++												本学会メールの障害について（Microsoft 365障害の復旧のお知らせ）
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261013.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261113.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年10月27日
++												2026年11月13日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1525,16 +1523,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												【重要】学会メールの送受信障害について（現在復旧作業中）
++												本学会メールの障害について（Microsoft 365大規模障害）
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/commitee/ccu/#t6" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261110.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年10月26日
++												2026年11月10日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1542,18 +1540,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												循環器集中治療委員会
+-												<br>
+-												PCAS・ECPRセミナー開催報告を掲載しました
++												2027年会費納入のお願い
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261026.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261102.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年10月26日
++												2026年11月2日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1561,16 +1557,18 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												【緊急メンテナンス終了いたしました】学会HP/セミナー管理システム/学術集会HP（支部本部）
++												<span>
++													【重要】本学会メールアドレス（＠jsicm.org）の障害について（11月2日現在）
++												</span>
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/meeting/jsicm54/" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261013.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年10月23日
++												2026年10月27日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1578,16 +1576,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												第54回学術集会の演題募集を締切ました。
++												【重要】学会メールの送受信障害について（現在復旧作業中）
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261022.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/commitee/ccu/#t6" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年10月22日
++												2026年10月26日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1595,7 +1593,9 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												【セミナー管理システム】緊急メンテナンス終了いたしました
++												循環器集中治療委員会
++												<br>
++												PCAS・ECPRセミナー開催報告を掲載しました
+ 											</div>
+ 										</div>
+ 									</li>
+@@ -1605,6 +1605,23 @@
+ 							</div>
+ 							<div>
+ 								<ul>
++									<li>
++										<a href="https://www.jsicm.org/news/news261201.html" rel="noopener noreferrer">
++										</a>
++										<div>
++											<div>
++												2026年12月1日
++											</div>
++											<div>
++												学会より
++											</div>
++										</div>
++										<div>
++											<div>
++												Society of Critical Care Medicine主催 オンライン講演会のご案内
++											</div>
++										</div>
++									</li>
+ 									<li>
+ 										<a href="https://www.jsicm.org/news/news261116-2.html" rel="noopener noreferrer">
+ 										</a>
+@@ -1762,23 +1779,6 @@
+ 											</div>
+ 										</div>
+ 									</li>
+-									<li>
+-										<a href="https://www.jsicm.org/news/news261022.html" rel="noopener noreferrer">
+-										</a>
+-										<div>
+-											<div>
+-												2026年10月22日
+-											</div>
+-											<div>
+-												学会より
+-											</div>
+-										</div>
+-										<div>
+-											<div>
+-												【セミナー管理システム】緊急メンテナンス終了いたしました
+-											</div>
+-										</div>
+-									</li>
+ 								</ul>
+ 								<span>
+ 								</span>
+@@ -2144,11 +2144,11 @@
+ 							<div>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news251010_3.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261130-2.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2025年10月10日
++												2026年12月1日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2156,16 +2156,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：臓器の移植に関する法律施行規則の改正について
++												厚生労働省：「臓器のあっせん業の許可等について」の一部改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news251010_2.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261130.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2025年10月10日
++												2026年12月1日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2173,12 +2173,12 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：「臓器の移植に関する法律」の運用に関する指針（ガイドライ ン）改正について
++												厚生労働省：「「臓器のあっせん業の許可等について」に係る質疑応答集」の一部改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news251010_1.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news251010_3.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+@@ -2190,16 +2190,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：「臓器のあっせん業の許可等について」の全部改正について
++												厚生労働省：臓器の移植に関する法律施行規則の改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news250110.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news251010_2.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2025年1月10日
++												2025年10月10日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2207,16 +2207,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												日本臨床神経生理学会：「Critical Care EEG の 測定記録・判読指針案」に対するパブリックコメントのお願い
++												厚生労働省：「臓器の移植に関する法律」の運用に関する指針（ガイドライ ン）改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.amed.go.jp/koubo/14/03/1403B_00099.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news251010_1.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2024年12月26日
++												2025年10月10日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2224,16 +2224,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												日本医療研究開発機構(AMED)：令和7年度 「移植医療技術開発研究事業」に係る公募について
++												厚生労働省：「臓器のあっせん業の許可等について」の全部改正について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news240118.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news250110.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2024年1月18日
++												2025年1月10日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2241,16 +2241,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：令和６年度臓器提供施設連携体制構築事業の公募について
++												日本臨床神経生理学会：「Critical Care EEG の 測定記録・判読指針案」に対するパブリックコメントのお願い
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news231214-01.html" rel="noopener noreferrer">
++										<a href="https://www.amed.go.jp/koubo/14/03/1403B_00099.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2023年12月12日
++												2024年12月26日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2258,16 +2258,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：臓器の移植に関する法律施行規則の一部を改正する省令の施行について
++												日本医療研究開発機構(AMED)：令和7年度 「移植医療技術開発研究事業」に係る公募について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news231006-01.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news240118.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2023年10月6日
++												2024年1月18日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2275,16 +2275,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												アンデキサネット アルファの周術期投与に関する注意喚起について
++												厚生労働省：令和６年度臓器提供施設連携体制構築事業の公募について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news230517-1.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news231214-01.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2023年5月17日
++												2023年12月12日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2292,16 +2292,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												厚生労働省：「臓器移植における新型コロナウイルス感染症への対応について」の廃止について
++												厚生労働省：臓器の移植に関する法律施行規則の一部を改正する省令の施行について
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news230426.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news231006-01.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2023年4月26日
++												2023年10月6日
+ 											</div>
+ 											<div>
+ 												行政/団体
+@@ -2309,7 +2309,7 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												日本医学会連合 COVID-19 expert opinion 第4版 公開のお知らせ
++												アンデキサネット アルファの周術期投与に関する注意喚起について
+ 											</div>
+ 										</div>
+ 									</li>
