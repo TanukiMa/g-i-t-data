@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-01T22:32:55Z</updated>
+  <updated>2026-12-02T03:33:06Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/e9bd611027cc51790e9bf669ac225c991391e935</id>
+    <updated>2026-12-02T03:33:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_e9bd611.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本HL7協会: 追加: 「https://www.hl7.jp/HL7AOC2027/」へのリンクバナーが追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hl7jp/727e6e85da3b88dc8c98ec2f211bcde7e21c3e6d</id>
+    <updated>2026-12-02T03:33:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hl7jp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「https://www.hl7.jp/HL7AOC2027/」へのリンクバナーが追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「http://www.regonline.com/builder/site/Default.aspx?eventid=707718」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hl7.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hl7jp/diff_727e6e8.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 久留米大学 感染医学講座 ウイルス・寄生虫学部門 教授公募ほか教員・研究職公募情報の掲載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/e43d5703b5132b30b381b44551a338f5a7af8e5c</id>
@@ -20,7 +34,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-kihonmasta-01/3dfa103767ca0893594275e1eb83c7edca78cafc</id>
     <updated>2026-12-01T07:33:22Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-kihonmasta-01/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 最終更新日および対象年月が「2026年11月2日」から「2026年12月1日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 請求支払点数表基本マスタのファイルが「s_ALL20261102.zip」から「s_ALL20261201.zip」に更新され、件数が「11,837件」から「11,841件」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「改定分ファイル(CSV:3KB)」（s_20261201.csv、5件）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「改定分内容(PDF:74KB)」（r08kaitei_20261201_s.pdf）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_01.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-01/diff_3dfa103.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 最終更新日および対象年月が「2026年11月2日」から「2026年12月1日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 請求支払点数表基本マスタのファイルが「s_ALL20261102.zip」から「s_ALL20261201.zip」に更新され、件数が「11,837件」から「11,841件」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「改定分ファイル(CSV:3KB)」（s_20261201.csv、5件）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「改定分内容(PDF:74KB)」（r08kaitei_20261201_s.pdf）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_01.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-01/diff_3dfa103.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_01.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 変更: 「共通算定モジュールの請求支援機能に係る品質検証等の支援業務一式（協力レセコンベンダーの募集）についてを掲載しました」の記載が消えました。</title>
@@ -343,19 +357,5 @@
     <updated>2026-11-18T03:33:15Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt; 「令和8年11月16日支払機構の代表番号へのお電話がつながらない状況は復旧しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt; 令和8年11月18日：「令和8年度診療報酬改定関係を更新しました」（リンク先: &lt;code&gt;/shinryohoshu/kankeitsuuchi/kankeitsuuchi_r08.html&lt;/code&gt;）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_558951b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261117055141/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 「弘前大学 大学院医学研究科脳神経内科学講座 教授公募」「弘前大学 大学院医学研究科神経精神医学講座 教授公募」の記載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/a776d1a7ac20d06969c2372852e365965c1e6b8b</id>
-    <updated>2026-11-17T22:35:21Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「弘前大学 大学院医学研究科脳神経内科学講座 教授公募」「弘前大学 大学院医学研究科神経精神医学講座 教授公募」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「聖路加国際大学聖路加国際病院放射線腫瘍科：全乳房超寡分割照射の観察研究」ほか 14 件の臨床研究情報が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「株式会社マクロミル：食品成分の心理に及ぼす影響に関するヒト試験－プラセボ対照ダブルブラインド　クロスオーバー試験－」ほか 14 件の臨床研究情報が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_a776d1a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261116235745/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>令和6年 基本マスターに関する変更情報: 変更：「令和2年　基本マスターに関する変更情報」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-r06kaiteijoho/1819fc017b0b32b108e25cd9da70e903374958eb</id>
-    <updated>2026-11-17T22:35:19Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「令和2年　基本マスターに関する変更情報」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：「平成30年　基本マスターに関する変更情報」へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/diff_1819fc0.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261115024316/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
