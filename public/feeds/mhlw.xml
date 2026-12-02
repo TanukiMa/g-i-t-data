@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 厚生労働省</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/mhlw.xml</id>
-  <updated>2026-12-02T07:33:20Z</updated>
+  <updated>2026-12-02T22:32:49Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/mhlw.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>厚生労働省: 追加: 「電離放射線障害防止に関する参考資料」の記載（その他）が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw/503f9dd9309fe3841cb4c02debdb70a2e69c0cbd</id>
+    <updated>2026-12-02T22:32:49Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「電離放射線障害防止に関する参考資料」の記載（その他）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第278回社会保障審議会介護給付費分科会（Web会議）を開催します」および「審議会等」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_503f9dd.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>厚生労働省: 追加: 「第14回自殺総合対策の推進に関する有識者会議を開催します」の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw/aeaa25fcd1e72010fbb0e2cd7772ad9f5a575153</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-06T22:33:07Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加: 大臣会見等「令和８年１１月６日付大臣会見概要」&lt;/li&gt;&lt;li&gt;追加: 報道発表「令和９年度全国安全週間（第100回）のスローガンを募集します」&lt;/li&gt;&lt;li&gt;変更: 「病院報告（令和８(2026)年8月分概数）」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「「第３回　薬剤師のキャリアパスに関する懇談会」の開催について」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_71ea1e7.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261106193413/https://www.mhlw.go.jp/index.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>厚生労働省: 追加: 「第13回自殺総合対策の推進に関する有識者会議を開催します」</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw/58d1d51be762a5f39ad165465e13a0ccaed3993d</id>
-    <updated>2026-11-06T07:35:56Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第13回自殺総合対策の推進に関する有識者会議を開催します」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「病院報告（令和８(2026)年8月分概数）」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「「第３回　薬剤師のキャリアパスに関する懇談会」の開催について」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和８年度　卓越した技能者を決定しました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「令和８年版死因究明等推進白書」を公表します&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: ロシア連邦政府等から提供された抑留者に関する資料を日本側の資料と照合し、抑留中に死亡した者の個人を特定しました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「第15回健康寿命をのばそう！アワード」（生活習慣病予防分野）の最終審査・表彰式を行います。」ほか 10 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_58d1d51.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261106193413/https://www.mhlw.go.jp/index.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
