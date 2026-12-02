@@ -1,0 +1,67 @@
+diff --git a/sites/neurology-jp/org/neurology-jp/index-html.html b/sites/neurology-jp/org/neurology-jp/index-html.html
+index d055ee2d8..d7f97129d 100644
+--- a/sites/neurology-jp/org/neurology-jp/index-html.html
++++ b/sites/neurology-jp/org/neurology-jp/index-html.html
+@@ -358,6 +358,14 @@
+ 											脳神経内科の紹介動画をリニューアルしました
+ 										</a>
+ 									</dd>
++									<dt>
++										2026年12月02日
++									</dt>
++									<dd>
++										<a href="news/news_20261202_01.html" rel="noopener noreferrer">
++											「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
++										</a>
++									</dd>
+ 									<dt>
+ 										2026年12月01日
+ 									</dt>
+@@ -1271,6 +1279,14 @@
+ 							</h3>
+ 							<div>
+ 								<dl>
++									<dt>
++										2026年12月02日
++									</dt>
++									<dd>
++										<a href="kanren/annai-hoka/index.html" rel="noopener noreferrer">
++											他学会セミナー等のお知らせ
++										</a>
++									</dd>
+ 									<dt>
+ 										2026年11月30日
+ 									</dt>
+@@ -1303,6 +1319,8 @@
+ 											他学会セミナー等のお知らせ
+ 										</a>
+ 									</dd>
++								</dl>
++								<dl>
+ 									<dt>
+ 										2026年10月09日
+ 									</dt>
+@@ -1311,8 +1329,6 @@
+ 											助成金・研究テーマ募集
+ 										</a>
+ 									</dd>
+-								</dl>
+-								<dl>
+ 									<dt>
+ 										2026年10月09日
+ 									</dt>
+@@ -1345,14 +1361,6 @@
+ 											他学会セミナー等のお知らせ
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年09月14日
+-									</dt>
+-									<dd>
+-										<a href="kanren/annai-hoka/index.html" rel="noopener noreferrer">
+-											他学会セミナー等のお知らせ
+-										</a>
+-									</dd>
+ 								</dl>
+ 							</div>
+ 						</div>

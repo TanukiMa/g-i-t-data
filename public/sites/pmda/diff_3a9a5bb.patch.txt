@@ -1,0 +1,195 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 85849283e..3a08e1719 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2370,6 +2370,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
++												<p>
++													2026年12月2日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Q&A）について」の一部改正について」等の事務連絡（2件）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
++												<p>
++													2026年12月2日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「製薬企業からの適正使用等に関するお知らせ」に「柴苓湯による間質性肺炎の早期発見・重症化予防について」を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2664,38 +2696,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月25日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/safety/info-services/ctp/0006.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月25日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2910,53 +2910,56 @@
+ 												</p>
+ 											</a>
+ 										</li>
++									</ul>
++									<div>
++										<div>
++											<a href="/0017.html" rel="noopener noreferrer">
++												一覧を見る
++											</a>
++										</div>
++										<div>
++											<a href="/rss_021.xml" rel="noopener noreferrer">
++												<img alt="RSS" src="/files/000253237.svg">
++											</a>
++										</div>
++									</div>
++								</div>
++							</div>
++							<div>
++								<div>
++									<ul>
+ 										<li>
+-											<a href="/review-services/drug-reviews/review-information/p-drugs/0040.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年11月17日
++													2026年12月2日
+ 												</p>
+ 												<p>
+ 													医薬品
+ 												</p>
+ 												<p>
+-													新医薬品の承認品目一覧（2026年11月16日承認分まで）を掲載しました
++													New
++												</p>
++												<p>
++													「「「医薬品におけるニトロソアミン類の混入リスクに関する自主点検について」に関する質疑応答集（Q&A）について」の一部改正について」等の事務連絡（2件）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/drug-reviews/review-information/cd/0001.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年11月17日
++													2026年12月2日
+ 												</p>
+ 												<p>
+-													体外診
++													医薬品
+ 												</p>
+ 												<p>
+-													医療機器
++													New
+ 												</p>
+ 												<p>
+-													医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年11月12日版）を掲載しました
++													「製薬企業からの適正使用等に関するお知らせ」に「柴苓湯による間質性肺炎の早期発見・重症化予防について」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+-									</ul>
+-									<div>
+-										<div>
+-											<a href="/0017.html" rel="noopener noreferrer">
+-												一覧を見る
+-											</a>
+-										</div>
+-										<div>
+-											<a href="/rss_021.xml" rel="noopener noreferrer">
+-												<img alt="RSS" src="/files/000253237.svg">
+-											</a>
+-										</div>
+-									</div>
+-								</div>
+-							</div>
+-							<div>
+-								<div>
+-									<ul>
+ 										<li>
+ 											<a href="/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2997,9 +3000,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました
+ 												</p>
+@@ -3013,9 +3013,6 @@
+ 												<p>
+ 													再生
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年7月分の情報を追加しました
+ 												</p>
+@@ -3029,9 +3026,6 @@
+ 												<p>
+ 													医療機器
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました
+ 												</p>
