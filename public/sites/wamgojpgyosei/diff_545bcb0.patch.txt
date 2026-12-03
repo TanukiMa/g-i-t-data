@@ -1,0 +1,72 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index 37a52750b..f9d1eb8a1 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2808,36 +2808,36 @@
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					医療
++																					障害者福祉
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23094&amp;ct=070010030" rel="noopener noreferrer">
+-																					第160回 先進医療会議（令和8年12月3日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23118&amp;ct=070010040" rel="noopener noreferrer">
++																					第72回 障害福祉報酬改定検討チーム（令和8年12月4日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					医療
++																					福祉全般
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23113&amp;ct=070010030" rel="noopener noreferrer">
+-																					第223回 社会保障審議会 医療保険部会の開催について（令和8年12月3日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23107&amp;ct=070010010" rel="noopener noreferrer">
++																					第16回 精神保健医療福祉の今後の施策推進に関する検討会（令和8年12月7日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					障害者福祉
++																					高齢・介護
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23118&amp;ct=070010040" rel="noopener noreferrer">
+-																					第72回 障害福祉報酬改定検討チーム（令和8年12月4日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23120&amp;ct=070010020" rel="noopener noreferrer">
++																					第140回 社会保障審議会 介護保険部会（令和8年12月7日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2848,8 +2848,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23107&amp;ct=070010010" rel="noopener noreferrer">
+-																					第16回 精神保健医療福祉の今後の施策推進に関する検討会（令和8年12月7日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23125&amp;ct=070010010" rel="noopener noreferrer">
++																					第73回 青少年インターネット環境の整備等に関する検討会（令和8年12月7日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2860,8 +2860,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23125&amp;ct=070010010" rel="noopener noreferrer">
+-																					第73回 青少年インターネット環境の整備等に関する検討会（令和8年12月7日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23121&amp;ct=070010070" rel="noopener noreferrer">
++																					第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
