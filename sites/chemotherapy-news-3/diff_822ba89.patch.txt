@@ -1,0 +1,19 @@
+diff --git a/sites/chemotherapy-news-3/jp/or/chemotherapy/modules-newslist-index-php-content-id-3.html b/sites/chemotherapy-news-3/jp/or/chemotherapy/modules-newslist-index-php-content-id-3.html
+index ac798430a..0a2179786 100644
+--- a/sites/chemotherapy-news-3/jp/or/chemotherapy/modules-newslist-index-php-content-id-3.html
++++ b/sites/chemotherapy-news-3/jp/or/chemotherapy/modules-newslist-index-php-content-id-3.html
+@@ -816,6 +816,14 @@
+ 					重要なお知らせ一覧
+ 				</h1>
+ 				<div>
++					<div>
++						2026年11月30日
++					</div>
++					<div>
++						<a href="https://www.chemotherapy.or.jp/modules/important/index.php?content_id=46" rel="noopener noreferrer">
++							サーバー障害による西日本合同学会（高知）ホームページの閲覧・参加登録等の不具合について（第1報）
++						</a>
++					</div>
+ 					<div>
+ 						2026年9月2日
+ 					</div>

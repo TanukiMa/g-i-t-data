@@ -1,0 +1,374 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 661ad3efe..057cf6599 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1500,13 +1500,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="花茶や緑茶を飲む高齢者は抑うつリスク低い" src="https://asset.mtweb.jp/media/2026/12/02114427/AdobeStock_436572402-scaled.jpeg">
++																<img alt="英国の若年女性、HPV16／18型感染が86％減" src="https://asset.mtweb.jp/media/2026/12/03174310/ChatGPT-Image-20261203_HPV1618.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623819" rel="noopener noreferrer">
+-																			花茶や緑茶を飲む高齢者は抑うつリスク低い
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624152" rel="noopener noreferrer">
++																			英国の若年女性、HPV16／18型感染が86％減
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1549,13 +1549,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="喘息リリーバー：SABA単独からICS含有療法へ" src="https://asset.mtweb.jp/media/2026/06/10094604/com_dr_kurahara_thum_w440h275.jpg">
++																<img alt="【熊本地震】問われる「医療を止めない」備え" src="https://asset.mtweb.jp/media/2026/11/03154228/com_insight2026rinsyou_kasaokaPH_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
+-																			喘息リリーバー：SABA単独からICS含有療法へ
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
++																			【熊本地震】問われる「医療を止めない」備え
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1598,13 +1598,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="バラシクロビルで眼部帯状疱疹の合併症減らず" src="https://asset.mtweb.jp/media/2026/11/30175730/ChatGPT-Image-20261130_HZO-x-VACV.jpg">
++																<img alt="【血液学の進歩】広がる選択肢、問われる次の一手" src="https://asset.mtweb.jp/media/2026/12/01142512/com_insight2026_rinsyo_takaori_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623551" rel="noopener noreferrer">
+-																			バラシクロビルで眼部帯状疱疹の合併症減らず
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623578" rel="noopener noreferrer">
++																			【血液学の進歩】広がる選択肢、問われる次の一手
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1647,20 +1647,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="https://asset.mtweb.jp/media/2026/11/27111150/com_644-cut_thum_w440h275.png">
++																<img alt="花茶や緑茶を飲む高齢者は抑うつリスク低い" src="https://asset.mtweb.jp/media/2026/12/02114427/AdobeStock_436572402-scaled.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
+-																			集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623819" rel="noopener noreferrer">
++																			花茶や緑茶を飲む高齢者は抑うつリスク低い
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-03
++																			2026-12-04
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1696,20 +1696,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="日本人の非肥満HFpEF、発症の鍵は高血圧にあり" src="https://asset.mtweb.jp/media/2026/11/24143840/52786_face01.png">
++																<img alt="喘息リリーバー：SABA単独からICS含有療法へ" src="https://asset.mtweb.jp/media/2026/06/10094604/com_dr_kurahara_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
+-																			日本人の非肥満HFpEF、発症の鍵は高血圧にあり
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
++																			喘息リリーバー：SABA単独からICS含有療法へ
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-03
++																			2026-12-04
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1745,20 +1745,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																<img alt="バラシクロビルで眼部帯状疱疹の合併症減らず" src="https://asset.mtweb.jp/media/2026/11/30175730/ChatGPT-Image-20261130_HZO-x-VACV.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
+-																			〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623551" rel="noopener noreferrer">
++																			バラシクロビルで眼部帯状疱疹の合併症減らず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-03
++																			2026-12-04
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1794,13 +1794,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="柴苓湯による間質性肺炎、報告やまず" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
++																<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="https://asset.mtweb.jp/media/2026/11/27111150/com_644-cut_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624047" rel="noopener noreferrer">
+-																			柴苓湯による間質性肺炎、報告やまず
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
++																			集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1860,19 +1860,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
+-																					<img alt="喘息リリーバー：SABA単独からICS含有療法へ" src="/assets/images/rensai/doceye/thumbnails/com_dr_kurahara_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
++																					<img alt="【熊本地震】問われる「医療を止めない」備え" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-04
+ 																						</time>
+ 																						<h2>
+-																							喘息リリーバー：SABA単独からICS含有療法へ
++																							【熊本地震】問われる「医療を止めない」備え
+ 																						</h2>
+ 																						<p>
+-																							米国胸部学会がガイドラインを発表
++																							10年前の教訓と真夏の災害対応
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1891,10 +1891,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									1
+ 																								</span>
+ 																								<span>
+-																									2件「いいね！」されています
++																									1件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1911,19 +1911,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
+-																					<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="/assets/images/rensai/thumbnails/com_houkai_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623578" rel="noopener noreferrer">
++																					<img alt="【血液学の進歩】広がる選択肢、問われる次の一手" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623578" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-03
++																							2026-12-04
+ 																						</time>
+ 																						<h2>
+-																							集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
++																							【血液学の進歩】広がる選択肢、問われる次の一手
+ 																						</h2>
+ 																						<p>
+-																							村上和巳×溝口博重
++																							治療革新の2026年を振り返る
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1932,20 +1932,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									1
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									24
++																									3
+ 																								</span>
+ 																								<span>
+-																									24件「いいね！」されています
++																									3件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1962,19 +1962,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
+-																					<img alt="日本人の非肥満HFpEF、発症の鍵は高血圧にあり" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
++																					<img alt="喘息リリーバー：SABA単独からICS含有療法へ" src="/assets/images/rensai/doceye/thumbnails/com_dr_kurahara_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623081" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-03
++																							2026-12-04
+ 																						</time>
+ 																						<h2>
+-																							日本人の非肥満HFpEF、発症の鍵は高血圧にあり
++																							喘息リリーバー：SABA単独からICS含有療法へ
+ 																						</h2>
+ 																						<p>
+-																							コホート研究とマウスモデルで迫る病態機序
++																							米国胸部学会がガイドラインを発表
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1993,10 +1993,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									32
++																									5
+ 																								</span>
+ 																								<span>
+-																									32件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2013,18 +2013,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
++																					<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="/assets/images/rensai/thumbnails/com_houkai_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）
++																							集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
+ 																						</h2>
+ 																						<p>
++																							村上和巳×溝口博重
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2033,20 +2034,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									2
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									16
++																									25
+ 																								</span>
+ 																								<span>
+-																									16件「いいね！」されています
++																									25件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2063,19 +2064,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
+-																					<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="/assets/images/rensai/doceye/thumbnails/柚木一馬（麻酔科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
++																					<img alt="日本人の非肥満HFpEF、発症の鍵は高血圧にあり" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							ICU退室後のフォローは誰が、いつ担うのか
++																							日本人の非肥満HFpEF、発症の鍵は高血圧にあり
+ 																						</h2>
+ 																						<p>
+-																							成人対象のスウェーデン合意文書
++																							コホート研究とマウスモデルで迫る病態機序
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2084,20 +2085,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									2
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									20
++																									33
+ 																								</span>
+ 																								<span>
+-																									20件「いいね！」されています
++																									33件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

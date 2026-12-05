@@ -1,0 +1,115 @@
+diff --git a/sites/hpgiorg/org/hgpi/index.html b/sites/hpgiorg/org/hgpi/index.html
+index 5157c6169..784372a7a 100644
+--- a/sites/hpgiorg/org/hgpi/index.html
++++ b/sites/hpgiorg/org/hgpi/index.html
+@@ -293,6 +293,24 @@
+ 			<h1>
+ 				最近の活動
+ 			</h1>
++			<div>
++				<a href="https://hgpi.org/lecture/lecture-media-403.html" rel="noopener noreferrer">
++					<img alt="【登壇告知】「Global Health Career Night｜現場の先輩達から聞くそれぞれの道」（東京・青山、2026年12月14日）" src="https://hgpi.org/wp-content/uploads/HGPI_202601214_Eyechatch_Global-Health-Career-Night.png">
++				</a>
++				<div>
++					記事・講演・報道
++				</div>
++				<div>
++					<div>
++						2026-12-04
++					</div>
++					<div>
++						<a href="https://hgpi.org/lecture/lecture-media-403.html" rel="noopener noreferrer">
++							【登壇告知】「Global Health Career Night｜現場の先輩達から聞くそれぞれの道」（東京・青山、2026年12月14日）
++						</a>
++					</div>
++				</div>
++			</div>
+ 			<div>
+ 				<a href="https://hgpi.org/research/copd-20261203.html" rel="noopener noreferrer">
+ 					<img alt="【調査報告】気流制限者数からみる慢性閉塞性肺疾患（COPD）の将来負担推計（2026年12月3日）" src="https://hgpi.org/wp-content/uploads/HGPI_202612_Cumulative-Smoking-History.jpg">
+@@ -349,7 +367,7 @@
+ 			</div>
+ 			<div>
+ 				<a href="https://hgpi.org/events/gh-20261211.html" rel="noopener noreferrer">
+-					<img alt="【申込受付中】UHCシンポジウム「UHCにおける市場形成・戦略的購入・財政的保護～ヘルスイノベーションを手の届く価格で～」（2026年12月11日）" src="https://hgpi.org/wp-content/uploads/HGPI_20261211_UHC-Symposium_3.png">
++					<img alt="【申込受付中】（ハイブリッド開催）UHCシンポジウム「UHCにおける市場形成・戦略的購入・財政的保護～ヘルスイノベーションを手の届く価格で～」（2026年12月11日）" src="https://hgpi.org/wp-content/uploads/HGPI_20261211_UHC-Symposium_3.png">
+ 				</a>
+ 				<div>
+ 					イベント
+@@ -360,7 +378,7 @@
+ 					</div>
+ 					<div>
+ 						<a href="https://hgpi.org/events/gh-20261211.html" rel="noopener noreferrer">
+-							【申込受付中】UHCシンポジウム「UHCにおける市場形成・戦略的購入・財政的保護～ヘルスイノベーションを手の届く価格で～」（2026年12月11日）
++							【申込受付中】（ハイブリッド開催）UHCシンポジウム「UHCにおける市場形成・戦略的購入・財政的保護～ヘルスイノベーションを手の届く価格で～」（2026年12月11日）
+ 						</a>
+ 					</div>
+ 				</div>
+@@ -383,6 +401,24 @@
+ 					</div>
+ 				</div>
+ 			</div>
++			<div>
++				<a href="https://hgpi.org/lecture/lecture-media-401.html" rel="noopener noreferrer">
++					<img alt="【登壇報告】日本頭痛学会・頭痛のための世界患者アドボカシー連合「GPACH-Summit / HMSJ in Asia 2026」（大阪府大阪市、2026年11月7日）" src="https://hgpi.org/wp-content/uploads/HGPI_20261107_GPACH_Summit_Watanabe_4x3-scaled.jpg">
++				</a>
++				<div>
++					記事・講演・報道
++				</div>
++				<div>
++					<div>
++						2026-12-04
++					</div>
++					<div>
++						<a href="https://hgpi.org/lecture/lecture-media-401.html" rel="noopener noreferrer">
++							【登壇報告】日本頭痛学会・頭痛のための世界患者アドボカシー連合「GPACH-Summit / HMSJ in Asia 2026」（大阪府大阪市、2026年11月7日）
++						</a>
++					</div>
++				</div>
++			</div>
+ 			<div>
+ 				<a href="https://hgpi.org/lecture/lecture-media-400.html" rel="noopener noreferrer">
+ 					<img alt="【登壇報告】ペイシェント・エンゲージメント・オープン・フォーラム「PEOF+ Asia Pacific」（フィリピン・マニラ、2026年11月17日～19日）" src="https://hgpi.org/wp-content/uploads/HGPI_20261117_eyecatch-PEOF_4-3.jpg">
+@@ -473,42 +509,6 @@
+ 					</div>
+ 				</div>
+ 			</div>
+-			<div>
+-				<a href="https://hgpi.org/research/ai-20261126.html" rel="noopener noreferrer">
+-					<img alt="【政策提言】「AI診断支援を『承認』から『現場』へ～医療機関の導入を後押しする『AI診断支援導入バウチャー』の創設を～」（2026年11月26日）" src="https://hgpi.org/wp-content/uploads/HGPI_20261124_AIVoucherRecommendation.jpg">
+-				</a>
+-				<div>
+-					調査・提言
+-				</div>
+-				<div>
+-					<div>
+-						2026-11-26
+-					</div>
+-					<div>
+-						<a href="https://hgpi.org/research/ai-20261126.html" rel="noopener noreferrer">
+-							【政策提言】「AI診断支援を『承認』から『現場』へ～医療機関の導入を後押しする『AI診断支援導入バウチャー』の創設を～」（2026年11月26日）
+-						</a>
+-					</div>
+-				</div>
+-			</div>
+-			<div>
+-				<a href="https://hgpi.org/events/ngh-20261112.html" rel="noopener noreferrer">
+-					<img alt="【開催報告】ラウンドテーブル会合「持続可能な保健医療サービスの構築に向けたオンライン診療の在り方」（2026年11月12日）" src="https://hgpi.org/wp-content/uploads/HGPI_0470_20261112_RT-scaled.jpeg">
+-				</a>
+-				<div>
+-					イベント
+-				</div>
+-				<div>
+-					<div>
+-						2026-11-25
+-					</div>
+-					<div>
+-						<a href="https://hgpi.org/events/ngh-20261112.html" rel="noopener noreferrer">
+-							【開催報告】ラウンドテーブル会合「持続可能な保健医療サービスの構築に向けたオンライン診療の在り方」（2026年11月12日）
+-						</a>
+-					</div>
+-				</div>
+-			</div>
+ 		</div>
+ 		<div>
+ 		</div>

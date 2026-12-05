@@ -1,0 +1,37 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index 2565db7d5..4678a1e00 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -286,6 +286,13 @@
+ 						</h2>
+ 					</div>
+ 					<ul>
++						<li>
++							<span>
++								<a href="/about/saiyou/shokuin/seminar_event.html" rel="noopener noreferrer">
++									冬のオープンカンパニー・企業説明会のお知らせ
++								</a>
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								<a href="/oshirase/oshirase_r071205.html" rel="noopener noreferrer">
+@@ -501,18 +508,6 @@
+ 								</a>
+ 							</span>
+ 						</li>
+-						<li>
+-							<span>
+-								<span>
+-									令和8年11月18日
+-								</span>
+-							</span>
+-							<span>
+-								<a href="/shinryohoshu/kankeitsuuchi/kankeitsuuchi_r08.html" rel="noopener noreferrer">
+-									令和8年度診療報酬改定関係を更新しました
+-								</a>
+-							</span>
+-						</li>
+ 					</ul>
+ 				</div>
+ 			</div>

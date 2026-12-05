@@ -1,0 +1,90 @@
+diff --git a/sites/jsmo/jp/or/jsmo/index.html b/sites/jsmo/jp/or/jsmo/index.html
+index bd2a80256..9e1a9475d 100644
+--- a/sites/jsmo/jp/or/jsmo/index.html
++++ b/sites/jsmo/jp/or/jsmo/index.html
+@@ -1077,6 +1077,19 @@
+ 	  専門医制度に関して
+ 				<div>
+ 					<ul>
++						<li>
++							<span>
++								2026.12.01
++							</span>
++							<span>
++								重要なお知らせ
++							</span>
++							<span>
++								<a href="https://www.jsmo.or.jp/post-13047/" rel="noopener noreferrer">
++									会員マイページへの不正ログインに関するお願い
++								</a>
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								2026.11.30
+@@ -1086,7 +1099,7 @@
+ 							</span>
+ 							<span>
+ 								<a href="https://www.jsmo.or.jp/post-13042/" rel="noopener noreferrer">
+-									会員マイページ・お問い合わせフォーム システムメンテナンスのお知らせ
++									会員マイページ・お問い合わせフォーム システムメンテナンスのお知らせ（更新）
+ 								</a>
+ 							</span>
+ 						</li>
+@@ -1129,23 +1142,20 @@
+ 								</a>
+ 							</span>
+ 						</li>
++					</ul>
++				</div>
++				<div>
++					<ul>
+ 						<li>
+ 							<span>
+-								2026.11.25
+-							</span>
+-							<span>
+-								他団体からのお知らせ
++								2026.12.01
+ 							</span>
+ 							<span>
+-								<a href="https://seminar-jsht.umin.jp/5seminar/summary/index.html" rel="noopener noreferrer">
+-									【日本遺伝性腫瘍学会】第5回遺伝性腫瘍アドバンストセミナーのご案内［2027年2月26日（金）開催］
++								<a href="https://www.jsmo.or.jp/post-13047/" rel="noopener noreferrer">
++									会員マイページへの不正ログインに関するお願い
+ 								</a>
+ 							</span>
+ 						</li>
+-					</ul>
+-				</div>
+-				<div>
+-					<ul>
+ 						<li>
+ 							<span>
+ 								2026.08.14
+@@ -1186,16 +1196,6 @@
+ 								</a>
+ 							</span>
+ 						</li>
+-						<li>
+-							<span>
+-								2025.11.17
+-							</span>
+-							<span>
+-								<a href="https://www.sciencedirect.com/journal/annals-of-oncology/vol/36/suppl/S3" rel="noopener noreferrer">
+-									JSMO2025 英文抄録のANNONC（Supplement）オンライン掲載のお知らせ
+-								</a>
+-							</span>
+-						</li>
+ 					</ul>
+ 				</div>
+ 				<div>
+@@ -1206,7 +1206,7 @@
+ 							</span>
+ 							<span>
+ 								<a href="https://www.jsmo.or.jp/post-13042/" rel="noopener noreferrer">
+-									会員マイページ・お問い合わせフォーム システムメンテナンスのお知らせ
++									会員マイページ・お問い合わせフォーム システムメンテナンスのお知らせ（更新）
+ 								</a>
+ 							</span>
+ 						</li>

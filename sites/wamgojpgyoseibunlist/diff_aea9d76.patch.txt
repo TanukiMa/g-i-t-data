@@ -1,0 +1,40 @@
+diff --git a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+index f7ee43eb3..c032e769a 100644
+--- a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
++++ b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+@@ -1968,6 +1968,17 @@
+ 											</tr>
+ 										</thead>
+ 										<tbody>
++											<tr>
++												<td>
++													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
++													<a href="detail-list?bun=010010050" rel="noopener noreferrer" title="医療保険部会">
++														医療保険部会
++													</a>
++												</td>
++												<td>
++													2026/12/04
++												</td>
++											</tr>
+ 											<tr>
+ 												<td>
+ 													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+@@ -2012,17 +2023,6 @@
+ 													2026/11/26
+ 												</td>
+ 											</tr>
+-											<tr>
+-												<td>
+-													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+-													<a href="detail-list?bun=010010050" rel="noopener noreferrer" title="医療保険部会">
+-														医療保険部会
+-													</a>
+-												</td>
+-												<td>
+-													2026/11/26
+-												</td>
+-											</tr>
+ 											<tr>
+ 												<td>
+ 													<a href="detail-list?bun=010010220" rel="noopener noreferrer" title="生活保護基準部会">

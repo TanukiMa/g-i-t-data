@@ -1,0 +1,60 @@
+diff --git a/sites/hpdx-kihonmasta-01/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-01-html.html b/sites/hpdx-kihonmasta-01/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-01-html.html
+index f1125e86b..9880b5541 100644
+--- a/sites/hpdx-kihonmasta-01/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-01-html.html
++++ b/sites/hpdx-kihonmasta-01/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-01-html.html
+@@ -155,7 +155,7 @@
+ 					</div>
+ 					<div>
+ 						<p>
+-							最終更新日：2026年11月2日
++							最終更新日：2026年12月1日
+ 						</p>
+ 					</div>
+ 					<div>
+@@ -181,16 +181,16 @@
+ 								</tr>
+ 								<tr>
+ 									<td>
+-										2026年11月2日
++										2026年12月1日
+ 									</td>
+ 									<td>
+ 										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
+-										<a href="kihonmasta_01.files/s_ALL20261102.zip" rel="noopener noreferrer">
++										<a href="kihonmasta_01.files/s_ALL20261201.zip" rel="noopener noreferrer">
+ 											全件ファイル(ZIP:577KB)
+ 										</a>
+ 									</td>
+ 									<td>
+-										11,837件
++										11,841件
+ 									</td>
+ 								</tr>
+ 							</tbody>
+@@ -222,6 +222,26 @@
+ 										お知らせ
+ 									</th>
+ 								</tr>
++								<tr>
++									<td>
++										2026年12月1日
++									</td>
++									<td>
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_01.files/s_20261201.csv" rel="noopener noreferrer">
++											改定分ファイル(CSV:3KB)
++										</a>
++									</td>
++									<td>
++										5件
++									</td>
++									<td>
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_01.files/r08kaitei_20261201_s.pdf" rel="noopener noreferrer">
++											改定分内容(PDF:74KB)
++										</a>
++									</td>
++								</tr>
+ 								<tr>
+ 									<td>
+ 										2026年11月2日

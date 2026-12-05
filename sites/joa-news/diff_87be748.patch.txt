@@ -1,0 +1,25 @@
+diff --git a/sites/joa-news/jp/or/joa/jointsapi/api-v1-hp-informations-page-1.json b/sites/joa-news/jp/or/joa/jointsapi/api-v1-hp-informations-page-1.json
+index f81a4be4b..4484bb852 100644
+--- a/sites/joa-news/jp/or/joa/jointsapi/api-v1-hp-informations-page-1.json
++++ b/sites/joa-news/jp/or/joa/jointsapi/api-v1-hp-informations-page-1.json
+@@ -1,6 +1,7 @@
+ {
+ "data": {
+ "informations": [
++{"title": "令和9年度日本整形外科学会記者説明会 運営委託会社の公募について", "id": "0233868F-D525-4DF8-815A-6BE23A2508B8", "begin_date": "2026/12/01", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "日整会", "create_datetime": "2026/11/24", "file_count": 0, "importance": true, "message_kind": 2, "posted_indefinitely": false, "target": "_blank", "url": ""},
+ {"title": "日本整形外科学会100年史Web版公開のお知らせ", "id": "0F04D358-504C-4B80-B69E-17445029088F", "begin_date": "2026/05/15", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2026/05/15", "file_count": 0, "importance": true, "message_kind": 1, "posted_indefinitely": false, "target": "_blank", "url": "https://www.joa.or.jp/joa/files/history100.pdf"},
+ {"title": "「関連専門学会レジストリーの2023年度年次報告書」を追加しました。", "id": "12F6CD92-BB91-4E53-B530-B19A4FEEA2D9", "begin_date": "2026/04/21", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2026/04/21", "file_count": 0, "importance": false, "message_kind": 1, "posted_indefinitely": true, "target": "_blank", "url": "https://www.joa.or.jp/joa/OPLL.html"},
+ {"title": "令和7年度「運動器の健康・骨と関節の日」関連事業／担当者一覧を掲載しました。", "id": "15548471-2441-427B-9721-748B9F5F1E2B", "begin_date": "2025/10/01", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2025/10/01", "file_count": 0, "importance": false, "message_kind": 2, "posted_indefinitely": true, "target": "_blank", "url": ""},
+@@ -19,10 +20,9 @@
+ {"title": "「関連専門学会レジストリーの2024年度年次報告書」を追加しました。", "id": "AC5FCE5A-12FC-407F-B4A3-D1F4F73DD34A", "begin_date": "2026/10/26", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "日整会", "create_datetime": "2026/10/26", "file_count": 0, "importance": false, "message_kind": 1, "posted_indefinitely": true, "target": "_blank", "url": "https://www.joa.or.jp/joa/JSOA-DB.html"},
+ {"title": "「JOANRの2024年度年次報告書」を追加しました。", "id": "C194F37D-22B3-40EC-8DF0-83AFCCE6B0D9", "begin_date": "2026/04/08", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2026/04/08", "file_count": 0, "importance": false, "message_kind": 1, "posted_indefinitely": true, "target": "_blank", "url": "https://www.joa.or.jp/joa/annual_report.html"},
+ {"title": "日本整形外科学会（JOA）の名称等を使用した商品広告に関する注意喚起", "id": "C383437D-2771-42AE-876A-94FF5DF8E849", "begin_date": "2025/07/23", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2025/07/23", "file_count": 0, "importance": true, "message_kind": 2, "posted_indefinitely": true, "target": "_blank", "url": ""},
+-{"title": "自家培養軟骨「ジャック」の適正使用指針改訂および保険収載について（周知依頼）", "id": "CA12E162-B420-4F49-8083-BBA10076B4B7", "begin_date": "2026/01/19", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2026/01/19", "file_count": 0, "importance": false, "message_kind": 2, "posted_indefinitely": true, "target": "_blank", "url": ""},
+-{"title": "【日本医学会連合】臨床医学・歯学の教育及び研究におけるご遺体の取扱いに関する共同声明", "id": "ED940E68-AE5D-46AE-9192-47FAF7753779", "begin_date": "2025/09/10", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2025/09/10", "file_count": 0, "importance": false, "message_kind": 1, "posted_indefinitely": true, "target": "_blank", "url": "https://www.jmsf.or.jp/initiatives/page_956"}
++{"title": "自家培養軟骨「ジャック」の適正使用指針改訂および保険収載について（周知依頼）", "id": "CA12E162-B420-4F49-8083-BBA10076B4B7", "begin_date": "2026/01/19", "category_bg_color": "", "category_id": null, "category_name": "", "contributor_name": "", "create_datetime": "2026/01/19", "file_count": 0, "importance": false, "message_kind": 2, "posted_indefinitely": true, "target": "_blank", "url": ""}
+ ],
+-"pagination": {"current_page": 1, "last_page": 3, "per_page": 20, "total": 53}
++"pagination": {"current_page": 1, "last_page": 3, "per_page": 20, "total": 54}
+ },
+ "message": "get successful",
+ "response": "success"

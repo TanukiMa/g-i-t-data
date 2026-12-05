@@ -1,0 +1,124 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index a9aa52047..5746489e5 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -785,6 +785,12 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015751" rel="noopener noreferrer">
++							国立大学法人広島大学 大学院医系科学研究科　小児歯科学（※公募延長） 講師公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015752" rel="noopener noreferrer">
+@@ -839,12 +845,6 @@
+ 							愛知学院大学 歯学部　高齢者・在宅歯科医療学講座 教授公募
+ 						</a>
+ 					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015742" rel="noopener noreferrer">
+-							国立大学法人旭川医科大学 看護学講座（公衆衛生看護学領域） 助教公募
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="http://www.umin.ac.jp/find/" rel="noopener noreferrer">
+@@ -998,63 +998,63 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						獨協医科大学日光医療センター：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072994" rel="noopener noreferrer">
+-							EX-HMB-HD
++						Postgraduate Institute of Medical Education and Research, Chandigarh, India：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000070031" rel="noopener noreferrer">
++							ccpp
+ 						</a>
+ 					</li>
+ 					<li>
+-						神奈川県立保健福祉大学大学院ヘルスイノベーション研究科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073035" rel="noopener noreferrer">
+-							保育園保護者への免疫習慣啓発効果の検証
++						国立研究開発法人国立精神・神経医療研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073029" rel="noopener noreferrer">
++							CBT-powered LLMの開発・動作確認及びうつ病治療におけるユーザビリティの検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						Ohara General Hospital：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072983" rel="noopener noreferrer">
+-							手術中に使用する呼吸補助器具の挿入後における喉頭蓋の位置と、術前CTで評価した喉頭蓋の形との関係を調べる研究
++						静岡県立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073053" rel="noopener noreferrer">
++							ASMR動画の3群比較試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人公仁会 明石仁十病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073045" rel="noopener noreferrer">
+-							未来の作戦会議研究
++						近畿大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071352" rel="noopener noreferrer">
++							ICU退室後のケア継続に関する多施設共同診療録調査
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073054" rel="noopener noreferrer">
+-							スマートリングを用いた睡眠への個人適合化介入による睡眠状況改善効果に関するランダム化比較試験
++						磐田市立総合病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073069" rel="noopener noreferrer">
++							胆膵がん患者における療養先希望に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						福井大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072397" rel="noopener noreferrer">
+-							睡眠の質と排尿機能の関連に関する研究
++						順天堂大学医学部：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073070" rel="noopener noreferrer">
++							郵送尿検査とAI個別最適化介入を統合した、自治体・職域連携による減塩行動変容プラットフォームの構築と実証（パイロット試験）
+ 						</a>
+ 					</li>
+ 					<li>
+-						国立健康危機管理研究機構：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068317" rel="noopener noreferrer">
+-							Advanced Hybrid Closed Loopにおける 食事ボーラス非施行クロスオーバー試験
++						株式会社ユニアル：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073072" rel="noopener noreferrer">
++							被験食品の摂取が健常者の肌に及ぼす影響: ランダム化プラセボ対照二重盲検並行群間比較試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						岐阜大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073059" rel="noopener noreferrer">
+-							SCS-MDS研究
++						医療法人瑞心会 渡辺病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073048" rel="noopener noreferrer">
++							脳卒中・脊髄損傷に対するブレイン・コンピュータ・インターフェースを用いた最適なフィードバックを探るリハビリテーション研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						群馬県立がんセンター：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073063" rel="noopener noreferrer">
+-							頭頸部癌 栄養・体組成レジストリ
++						獨協医科大学日光医療センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072994" rel="noopener noreferrer">
++							EX-HMB-HD
+ 						</a>
+ 					</li>
+ 					<li>
+-						群馬大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073064" rel="noopener noreferrer">
+-							理学療法標準評価Movement Quality Score（MQS）経時的変化の検討
++						神奈川県立保健福祉大学大学院ヘルスイノベーション研究科：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073035" rel="noopener noreferrer">
++							保育園保護者への免疫習慣啓発効果の検証
+ 						</a>
+ 					</li>
+ 				</ul>
