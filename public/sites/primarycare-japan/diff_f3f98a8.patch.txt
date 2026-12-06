@@ -1,0 +1,179 @@
+diff --git a/sites/primarycare-japan/com/primarycare-japan/index.html b/sites/primarycare-japan/com/primarycare-japan/index.html
+index 247c5a0e1..881364424 100644
+--- a/sites/primarycare-japan/com/primarycare-japan/index.html
++++ b/sites/primarycare-japan/com/primarycare-japan/index.html
+@@ -853,23 +853,38 @@
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1953" rel="noopener noreferrer">
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1972" rel="noopener noreferrer">
+ 								<p>
+-									<img alt="マイページの利用再開および各機能の再開予定について" src="/pics/news/news-thumb-1953.png">
++									<img alt="CKDの重症度は、3つの要素で見る ― 原因・腎機能・蛋白尿（CGA分類）の読み方" src="/pics/news/news-1972-1.png">
+ 								</p>
+ 								<h2>
+-									マイページの利用再開および各機能の再開予定について
++									CKDの重症度は、3つの要素で見る ― 原因・腎機能・蛋白尿（CGA分類）の読み方
+ 								</h2>
+ 								<p>
+-									マイページの利用再開および各機能の再開予定についてPHPの脆弱性への対応に伴い、マイページの利用を…
++									執筆：草島 邦夫（藤田医科大学 医学部 連携地域医療学 客員講師／日本プライマリ・ケア連合学会 高…
+ 								</p>
+ 								<p>
+ 									<time>
+-										2026.11.16
++										2026.12.07
++									</time>
++								</p>
++							</a>
++						</li>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1769" rel="noopener noreferrer">
++								<p>
++									<img alt="予防医療のエビデンス／トラウマインフォームドケア" src="/pics/news/news-thumb-1769.jpg">
++								</p>
++								<h2>
++									予防医療のエビデンス／トラウマインフォームドケア
++								</h2>
++								<p>
++									✓トラウマインフォームドケア(trauma informed care:TIC)は、「トラウマにつ…
++								</p>
++								<p>
++									<time>
++										2026.12.07
+ 									</time>
+-									<span>
+-										オススメ
+-									</span>
+ 								</p>
+ 							</a>
+ 						</li>
+@@ -1089,6 +1104,24 @@
+ 								</p>
+ 							</a>
+ 						</li>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1953" rel="noopener noreferrer">
++								<p>
++									<img alt="マイページの利用再開および各機能の再開予定について" src="/pics/news/news-thumb-1953.png">
++								</p>
++								<h2>
++									マイページの利用再開および各機能の再開予定について
++								</h2>
++								<p>
++									マイページの利用再開および各機能の再開予定についてPHPの脆弱性への対応に伴い、マイページの利用を…
++								</p>
++								<p>
++									<time>
++										2026.11.16
++									</time>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1952" rel="noopener noreferrer">
+ 								<p>
+@@ -2493,42 +2526,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1862" rel="noopener noreferrer">
+-								<p>
+-									<img alt="日本プライマリ・ケア連合学会 近畿ブロック支部長　鈴木富雄先生インタビュー" src="/pics/news/news-thumb-1862.png">
+-								</p>
+-								<h2>
+-									日本プライマリ・ケア連合学会 近畿ブロック支部長　鈴木富雄先生インタビュー
+-								</h2>
+-								<p>
+-									日本プライマリ・ケア連合学会には、北海道から九州まで8つの地域で活動するブロック支部があります。『…
+-								</p>
+-								<p>
+-									<time>
+-										2026.09.04
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1770" rel="noopener noreferrer">
+-								<p>
+-									<img alt="ショートショート　指一本の診断術／頭痛編　診断！後頭神経痛" src="/pics/news/news-thumb-1770.jpg">
+-								</p>
+-								<h2>
+-									ショートショート　指一本の診断術／頭痛編　診断！後頭神経痛
+-								</h2>
+-								<p>
+-									Vol.8 No.3の「プライマリ・ケアでの救急」の近況報告で、腹部に指一本分の圧痛点がある前皮神…
+-								</p>
+-								<p>
+-									<time>
+-										2026.09.03
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -5043,6 +5040,24 @@
+ 				</div>
+ 				<div>
+ 					<ul>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1972" rel="noopener noreferrer">
++								<p>
++									<img alt="CKDの重症度は、3つの要素で見る ― 原因・腎機能・蛋白尿（CGA分類）の読み方" src="/pics/news/news-1972-1.png">
++								</p>
++								<h2>
++									CKDの重症度は、3つの要素で見る ― 原因・腎機能・蛋白尿（CGA分類）の読み方
++								</h2>
++								<p>
++									執筆：草島 邦夫（藤田医科大学 医学部 連携地域医療学 客員講師／日本プライマリ・ケア連合学会 高…
++								</p>
++								<p>
++									<time>
++										2026.12.07
++									</time>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1946" rel="noopener noreferrer">
+ 								<p>
+@@ -6752,24 +6767,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=374" rel="noopener noreferrer">
+-								<p>
+-									<img alt="【申込受付中】プライマリ・ケア看護学ワークショップ＜必須領域編＞　初夏福岡開催" src="/pics/news/news-374-1.jpg">
+-								</p>
+-								<h2>
+-									【申込受付中】プライマリ・ケア看護学ワークショップ＜必須領域編＞　初夏福岡開催
+-								</h2>
+-								<p>
+-									4月に行った対面でのプライマリ・ケア看護学のワークショップに引き続き、初夏にのワークショップを対面…
+-								</p>
+-								<p>
+-									<time>
+-										2023.04.17
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -7063,9 +7060,6 @@
+ 									<time>
+ 										2026.11.16
+ 									</time>
+-									<span>
+-										オススメ
+-									</span>
+ 								</p>
+ 							</a>
+ 						</li>
