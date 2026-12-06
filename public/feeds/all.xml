@@ -2,12 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 更新情報（すべて）</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/all.xml</id>
-  <updated>2026-12-05T22:32:34Z</updated>
+  <updated>2026-12-06T03:32:37Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/bf679f360cb9c27576592f2f775247179c1753a9</id>
+    <updated>2026-12-06T03:32:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_bf679f3.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本消化器内視鏡学会: 変更: 「11月22日（日） 12:00 PM - 12月6日（日） 11:59 AM」および「第38回　東北セミナー【WEB開催】のご案内」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jges/123a17d73585da8efddfd1583c9d4acf5e8bfeaf</id>
+    <updated>2026-12-06T03:32:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jges/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「11月22日（日） 12:00 PM - 12月6日（日） 11:59 AM」および「第38回　東北セミナー【WEB開催】のご案内」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「12月26日（土） - 12月26日（土）終日」および「第8回 内視鏡的全層切除・縫合法研究会」（本学会関連｜その他）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jges.net/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jges/diff_123a17d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本肺癌学会: 追加: 「2026年12月06日 学術集会開催のお礼と事務局の振替休業について」が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/haigan/13477287fef65f0793fff10f0b232e00311d3a9b</id>
+    <updated>2026-12-06T03:32:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/haigan/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年12月06日 学術集会開催のお礼と事務局の振替休業について」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年02月25日 当法人名誉会長（元理事長）光冨徹哉先生の「高松宮妃癌研究所基金学術賞」受賞について」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.haigan.gr.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/haigan/diff_1347728.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 自治医科大学附属さいたま医療センター小児科の臨床研究「小児におけるインフルエンザ不活化ワクチンと経鼻弱毒生ワクチン接種後の免疫応答の比較」が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/aa396bfb498d29896839d826b39afcc27b857486</id>
@@ -132,7 +153,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/primarycare-japan/58e2e74a1cb2fdae947135e5fb7a1a9206d80f4f</id>
     <updated>2026-12-04T22:32:49Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/primarycare-japan/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.primarycare-japan.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/primarycare-japan/diff_58e2e74.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.primarycare-japan.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/primarycare-japan/diff_58e2e74.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.primarycare-japan.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本薬理学会: 追加: 「2026年12月 4日(金) 松山大学薬学部（薬理学研究室）　特別任用助教の公募について」の記載が追加されました。</title>
@@ -686,26 +707,5 @@
     <updated>2026-12-04T03:33:12Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsicm/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年12月3日 「TO JOIN THE INTENSIVE CARE TEAM INTERVIEW」のインタビュー記事を掲載しました。」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年10月27日 【重要】学会メールの送受信障害について（現在復旧作業中）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年10月23日 第54回学術集会の演題募集を締切ました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsicm.org/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsicm/diff_a084a57.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jsicm.org/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本肝臓学会: 変更：「第13回肝臓と糖尿病・代謝研究会　一般演題募集期間延長（12/4（金）正午迄）のご案内」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsh/e1a736a9db5a5c9dada27e5dfadb0484f729b278</id>
-    <updated>2026-12-04T03:33:12Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsh/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「第13回肝臓と糖尿病・代謝研究会　一般演題募集期間延長（12/4（金）正午迄）のご案内」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：2026/10/02付で「第63回日本肝臓学会総会　演題募集のご案内（入会期限：12月18日（金）迄）」が掲載されました。&lt;/li&gt;&lt;li&gt;追加：2026/06/26付で「【重要】Hepatology Research 投稿システム変更のお知らせ（7月2日切替）」が掲載されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsh.or.jp/medical/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsh/diff_e1a736a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jsh.or.jp/medical/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本リハビリテーション医学会: 追加: 2026.12.4【厚生労働省】「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について（周知依頼）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jarm-2/738635299ad4c857470f454adb3538b2d316e147</id>
-    <updated>2026-12-04T03:33:12Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jarm-2/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026.12.4【厚生労働省】「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について（周知依頼）&lt;/li&gt;&lt;li&gt;変更: 「2026.11.9【厚生労働省】医薬品の適応外使用に係る保険診療上の取扱いについて（お知らせ）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jarm.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jarm-2/diff_7386352.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jarm.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本理学療法士協会: 追加：2026年12月04日「[政策活動レポート]【６府省庁が集結！初の府省庁横断的な会議】「第1回リハビリテーションの推進に係る関係府省庁連携会議」が開催されました」</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/japanptorjp/e7f3729fdfa62fa7aa971b4a050ad80d7bca501c</id>
-    <updated>2026-12-04T03:33:12Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/japanptorjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：2026年12月04日「[政策活動レポート]【６府省庁が集結！初の府省庁横断的な会議】「第1回リハビリテーションの推進に係る関係府省庁連携会議」が開催されました」&lt;/li&gt;&lt;li&gt;変更：「2026年11月18日 [政策活動レポート]リハビリテーション専門職団体協議会（リハ3団体）は、令和8年度処遇改善実態調査結果を公表しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.japanpt.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/japanptorjp/diff_e7f3729.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.japanpt.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
