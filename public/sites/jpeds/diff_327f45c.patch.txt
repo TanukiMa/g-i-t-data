@@ -1,0 +1,83 @@
+diff --git a/sites/jpeds/jp/or/jpeds/index.html b/sites/jpeds/jp/or/jpeds/index.html
+index 75178986c..7db6cd083 100644
+--- a/sites/jpeds/jp/or/jpeds/index.html
++++ b/sites/jpeds/jp/or/jpeds/index.html
+@@ -1186,6 +1186,23 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/07
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/event" rel="noopener noreferrer">
++												イベント
++											</a>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/event/91541.html" rel="noopener noreferrer">
++												小児診療初期対応（JPLS）コース募集情報を更新しました
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -1271,23 +1288,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/11/24
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/event" rel="noopener noreferrer">
+-												イベント
+-											</a>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/event/91541.html" rel="noopener noreferrer">
+-												小児診療初期対応（JPLS）コース募集情報を更新しました
+-											</a>
+-										</td>
+-									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2154,24 +2154,24 @@
+ 									<tr>
+ 										<td>
+ 											<time>
+-												2026/11/25
++												2026/12/07
+ 											</time>
+ 										</td>
+ 										<td>
+-											<a href="https://www.jpeds.or.jp/news/post-160472.html" rel="noopener noreferrer">
+-												第21回子どもの食育を考えるフォーラム（web）の開催について
++											<a href="https://www.jpeds.or.jp/news/event/91541.html" rel="noopener noreferrer">
++												小児診療初期対応（JPLS）コース募集情報を更新しました
+ 											</a>
+ 										</td>
+ 									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+-												2026/11/24
++												2026/11/25
+ 											</time>
+ 										</td>
+ 										<td>
+-											<a href="https://www.jpeds.or.jp/news/event/91541.html" rel="noopener noreferrer">
+-												小児診療初期対応（JPLS）コース募集情報を更新しました
++											<a href="https://www.jpeds.or.jp/news/post-160472.html" rel="noopener noreferrer">
++												第21回子どもの食育を考えるフォーラム（web）の開催について
+ 											</a>
+ 										</td>
+ 									</tr>
