@@ -1,0 +1,64 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index bf3b69e9d..b6f177ac1 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2099,12 +2099,12 @@
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					審議会
++																					高齢・介護
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23127&amp;ct=010010050" rel="noopener noreferrer" title="第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）">
+-																					第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23015&amp;ct=020050010" rel="noopener noreferrer" title="介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）">
++																					介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2115,8 +2115,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23124&amp;ct=010010265" rel="noopener noreferrer" title="第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）">
+-																					第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23127&amp;ct=010010050" rel="noopener noreferrer" title="第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）">
++																					第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2129,8 +2129,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23122&amp;ct=010010020" rel="noopener noreferrer" title="第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）">
+-																					第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23124&amp;ct=010010265" rel="noopener noreferrer" title="第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）">
++																					第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2283,8 +2283,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1202100956772/ksvol.1555.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1555（PDF：203KB） ">
+-																					介護保険最新情報Vol.1555（PDF：203KB）
++																				<a href="/gyoseiShiryou/detail?gno=23015&amp;ct=020050010" rel="noopener noreferrer" title="介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）">
++																					介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2295,8 +2295,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1130095558283/ksvol.1554.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1554（PDF：148KB） ">
+-																					介護保険最新情報Vol.1554（PDF：148KB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1202100956772/ksvol.1555.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1555（PDF：203KB） ">
++																					介護保険最新情報Vol.1555（PDF：203KB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
