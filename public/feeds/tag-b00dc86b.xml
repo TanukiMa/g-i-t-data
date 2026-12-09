@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-08T22:32:59Z</updated>
+  <updated>2026-12-09T22:32:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 「群馬大学医学部附属病院 眼科 助教公募」の記載が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/6952f64bb05f7c7b9a932a7cf739deadd09ce8b7</id>
+    <updated>2026-12-09T22:32:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「群馬大学医学部附属病院 眼科 助教公募」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「長崎大学」の臨床研究情報（R000072968）ほか7件が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「名古屋市立大学 医学研究科　先進救急災害医学（准教授、講師または助教） その他公募」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 青森県立保健大学の臨床研究情報（R000072676）ほか13件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_6952f64.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本医療情報学会: 追加: 「医療情報学」第46巻5号を会員専用ページのオンラインジャーナルに掲載しました。（2026年12月9日）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jami/1993637f6416523985183a4be014b89f7040e108</id>
+    <updated>2026-12-09T22:32:54Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jami/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「医療情報学」第46巻5号を会員専用ページのオンラインジャーナルに掲載しました。（2026年12月9日）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jami.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jami/diff_1993637.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: サムコ科学技術振興財団 2027年度 第11回 薄膜技術に関する研究助成</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/b971f70bcc8d22bbbd387466fb56296476b420e1</id>
@@ -343,19 +357,5 @@
     <updated>2026-11-22T22:33:53Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「平成30年　基本マスターに関する変更情報」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加: 「令和2年　基本マスターに関する変更情報」のリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/diff_e76b509.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261123050004/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>傷病名マスター: 変更: 「医科診療行為マスター」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-kihonmasta-07/aa048fc892d9278648f9026da94252c8aa102296</id>
-    <updated>2026-11-22T22:33:53Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-kihonmasta-07/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「医科診療行為マスター」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加: 「令和8年度」のリンクが追加されました（リンク先: &lt;code&gt;/pressrelease/pressrelease_r08/index.html&lt;/code&gt;）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-07/diff_aa048fc.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261123034612/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_07.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 日立総合病院による臨床試験「三次救急病院における高カリウム血症の診療実態調査」が掲載されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/70577c80695e93f0ccf7d99bbccbf0154aa578a5</id>
-    <updated>2026-11-21T22:34:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 日立総合病院による臨床試験「三次救急病院における高カリウム血症の診療実態調査」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 大阪大学による臨床試験「対話型AIロボットの認知症および精神疾患における利用可能性の探索」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「東京都立大学」の「亜急性期脳卒中患者における認知評価の最小可検変化量」ほか9件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_70577c8.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261122055720/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
