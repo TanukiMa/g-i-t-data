@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-10T22:33:04Z</updated>
+  <updated>2026-12-11T03:33:17Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>MEDISの標準マスター個別ページ: 変更: 更新日が「(2025.12.12更新)」から「(2026.12.11更新)」に変更されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medismaster/7b0b2301380b76e87efe6ffac5def1ec4d4ee6b8</id>
+    <updated>2026-12-11T03:33:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medismaster/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 更新日が「(2025.12.12更新)」から「(2026.12.11更新)」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/4_hyojyun/medis-master/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medismaster/diff_7b0b230.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>医療情報システム開発センター(MEDIS-DC): 追加: 「看護実践用語標準マスター(行為編Ver4.1,観察編Ver4.1)を公開しました」（2026.12.11）が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medisdc/468069ecf8eef261de55a8d54be84b703d119de6</id>
+    <updated>2026-12-11T03:33:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medisdc/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「看護実践用語標準マスター(行為編Ver4.1,観察編Ver4.1)を公開しました」（2026.12.11）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medisdc/diff_468069e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: UMIN LibreClinica サービス説明会のご案内</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/43c8311bd16f82c09df105bfe3bb1d00a92d2a8e</id>
@@ -343,19 +357,5 @@
     <updated>2026-11-24T07:33:51Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jami/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年11月24日付で「2026年学術奨励賞（第46回医療情報学連合大会）・YIA（Young Investigator Award）、YPA（Young Practitioner Award）が決定しました。」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jami.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jami/diff_a3f2019.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jami.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 変更: 「第62回中部日本小児科学会」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/3c68c1a1eec86b5d4d3a0c78b1f79772a8ed4c01</id>
-    <updated>2026-11-24T03:37:10Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第62回中部日本小児科学会」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「International Conference on Gynecology and Obstetrics 2027」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_3c68c1a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本HL7協会: 追加: 2026.11.24付けで「第99回HL7セミナー資料を掲載しました。」（https://www.hl7.jp/docs/99hl7web1112.html）が追加されま…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hl7jp/b317acb161378409cebd980e1baad128d724fa72</id>
-    <updated>2026-11-24T03:37:05Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hl7jp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026.11.24付けで「第99回HL7セミナー資料を掲載しました。」（https://www.hl7.jp/docs/99hl7web1112.html）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第93回HL7セミナー資料を掲載しました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hl7.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hl7jp/diff_b317acb.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.hl7.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
