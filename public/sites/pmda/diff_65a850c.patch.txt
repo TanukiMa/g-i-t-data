@@ -1,0 +1,99 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index aff065610..dcab79697 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2221,18 +2221,30 @@
+ 					<div>
+ 						<div>
+ 							<p>
+-								<a href="https://www.pmda.go.jp/about-pmda/news-release/0105.html" rel="noopener noreferrer">
++								<a href="/about-pmda/news-release/0108.pdf" rel="noopener noreferrer">
+ 									<strong>
+-										医療機器WEB申請プラットフォーム（DWAP）復旧対応状況について（2026年12月4日）
++										報告受付サイトの停止について（2026年12月11日）
+ 									</strong>
+ 								</a>
+ 								<span>
+ 									<br>
+-									現在、システム上の脆弱性への対応のため、DWAPの運用を停止し、再公開に向けたシステム改修を進めております。
++									現在、医薬関係者からのオンライン報告（報告受付サイト）のシステム・機能を停止しております。
+ 									<br>
+-									現在の対応状況及び再公開の見込みについて、詳しくは上記リンクをご確認ください。
++									詳しくは上記リンクをご確認ください。
+ 								</span>
+ 							</p>
++							<hr>
++							<strong>
++								医療機器WEB申請プラットフォーム（DWAP）復旧対応状況について（2026年12月4日）
++							</strong>
++							<br>
++							現在、システム上の脆弱性への対応のため、DWAPの運用を停止し、再公開に向けたシステム改修を進めております。
++							<br>
++							現在の対応状況及び再公開の見込みについて、詳しくは下記URLをご確認ください。
++							<br>
++							https://www.pmda.go.jp/about-pmda/news-release/0105.html
++							<p>
++							</p>
+ 						</div>
+ 					</div>
+ 				</div>
+@@ -2636,9 +2648,6 @@
+ 												<p>
+ 													その他
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）
+ 												</p>
+@@ -2652,9 +2661,6 @@
+ 												<p>
+ 													審査
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													医薬品の最適使用推進ガイドラインを掲載しました
+ 												</p>
+@@ -2779,9 +2785,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													医薬品の最適使用推進ガイドラインを掲載しました
+ 												</p>
+@@ -2864,19 +2867,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/review-services/drug-reviews/0003.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月26日
+-												</p>
+-												<p>
+-													全製品
+-												</p>
+-												<p>
+-													先駆的医薬品一覧を更新しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -3296,9 +3286,6 @@
+ 												<p>
+ 													その他
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）
+ 												</p>
