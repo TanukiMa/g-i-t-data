@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 診療報酬・保険</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-9bb7f779.xml</id>
-  <updated>2026-12-11T03:33:17Z</updated>
+  <updated>2026-12-11T22:32:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-9bb7f779.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>協会けんぽ: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/d56eb57d3c3d86384ef582231d34259140c23499</id>
+    <updated>2026-12-11T22:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_d56eb57.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>国民健康保険中央会: 変更：「https://www.kokuho.or.jp/disaster/notice/R8_quake.html」のリンクが消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/4ee433ae576601e5bbf547754851e5b7d92d3582</id>
+    <updated>2026-12-11T22:32:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「https://www.kokuho.or.jp/disaster/notice/R8_quake.html」のリンクが消えました。&lt;/li&gt;&lt;li&gt;追加：「https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00004.html」へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_4ee433a.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>協会けんぽ: 変更: 「令和08年12月02日 健康保険コラムを掲載しました」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/dfe103b7d10fbfb78663cb255dac215ea4689be2</id>
@@ -343,19 +357,5 @@
     <updated>2026-11-30T07:33:16Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「コミュニケーションサイトバナー」のリンクが追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「令和08年11月30日 協会けんぽ等を装った不審なメール・電話にご注意ください（注意喚起）」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「医療費に関する調査・分析」および「電子申請サービス利用時間拡大について」「協会けんぽは、特定の企業・商品を推奨することはございませんので、ご注意ください」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_c3da0f9.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261130050519/https://www.kyoukaikenpo.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>国民健康保険中央会: 追加: 「「医療費速報　令和8年8月診療分」等を掲載しました。」（2026年11月30日）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/6aa1bd0c5292aa61d8fab34061ffa96e98ef36b7</id>
-    <updated>2026-11-30T07:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「「医療費速報　令和8年8月診療分」等を掲載しました。」（2026年11月30日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「神奈川県、長野県、山口県在宅保健師等会会報を掲載いたしました。」ほか 3 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_6aa1bd0.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261130050501/https://www.kokuho.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 変更：「審査の差異の可視化レポート「審査の一般的な取扱い・審査情報提供事例」（2事例）検証前レポートを掲載しました。」（令和8年11月17日 / 医療機関・保険者）の記載が消えま…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/539f4025da66cd486fd645e56f413d0768a8039e</id>
-    <updated>2026-11-30T07:33:15Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「審査の差異の可視化レポート「審査の一般的な取扱い・審査情報提供事例」（2事例）検証前レポートを掲載しました。」（令和8年11月17日 / 医療機関・保険者）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：基本マスター（調剤行為・特定器材）を更新しました（令和8年11月30日 / ベンダー）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「基本マスター（歯科診療行為・医薬品・コメント）、コメント関連テーブル、レセプト電算処理システムマスターファイル仕様説明書及びコメント関連テーブルファイル仕様説明書を更新しました」（令和8年11月12日 / 医療機関・保険者）の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：レセ電通信（医科）を掲載しました（令和8年11月30日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「基盤機構関係功績者79名が厚生労働大臣から表彰を受ける」（令和8年11月11日 / プレスリリース）ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_539f402.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

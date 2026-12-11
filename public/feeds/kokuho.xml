@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 国民健康保険中央会</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/kokuho.xml</id>
-  <updated>2026-12-10T07:33:19Z</updated>
+  <updated>2026-12-11T22:32:55Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/kokuho.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>国民健康保険中央会: 変更：「https://www.kokuho.or.jp/disaster/notice/R8_quake.html」のリンクが消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/4ee433ae576601e5bbf547754851e5b7d92d3582</id>
+    <updated>2026-12-11T22:32:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「https://www.kokuho.or.jp/disaster/notice/R8_quake.html」のリンクが消えました。&lt;/li&gt;&lt;li&gt;追加：「https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00004.html」へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_4ee433a.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>国民健康保険中央会: 追加：2026年12月10日 - 「「療養費、高額療養費等の現金給付分における給付事務の在り方に関する実務者検討チーム」中間とりまとめが公表されました。」（外部サイトへのリンク）…</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/c4923defe9264c3feee53e0dd6d1bf58362105ae</id>
