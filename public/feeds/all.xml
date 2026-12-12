@@ -2,12 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 更新情報（すべて）</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/all.xml</id>
-  <updated>2026-12-11T22:32:56Z</updated>
+  <updated>2026-12-12T03:32:56Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/all.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「医薬品 GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました」（2026年11月27日）の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/6cf393fb2f46dfbaa71c20a1f577a774fffde8ec</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「医薬品 GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました」（2026年11月27日）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_6cf393f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>厚生労働省 - 健康分野のトピックス: 追加: 2026年12月12日掲載「日本からCEPI（セピ）に対する新たな拠出について」（/stf/newpage_78018.html）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-topics-150864/18901ab272a9aa27c40acd1e69d5a63150c1dab6</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-topics-150864/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月12日掲載「日本からCEPI（セピ）に対する新たな拠出について」（/stf/newpage_78018.html）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/topics_150864_135_130.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-topics-150864/diff_18901ab.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>厚生労働省 - 新着情報: 追加: 2026年12月12日（土）に「日本からCEPI（セピ）に対する新たな拠出について」という報道発表が掲載されました（/stf/newpage_78018.html）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-new-info/e58624a263caacbb930b31853e0d9124a40bf550</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-new-info/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月12日（土）に「日本からCEPI（セピ）に対する新たな拠出について」という報道発表が掲載されました（/stf/newpage_78018.html）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/new-info/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-new-info/diff_e58624a.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>厚生労働省: 追加: 報道発表「日本からCEPI（セピ）に対する新たな拠出について」（2026年12月12日）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw/117625bf895779f482d2ef30b80a8442462a3b4b</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 報道発表「日本からCEPI（セピ）に対する新たな拠出について」（2026年12月12日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和８年度リスクコミュニケーション「ゼロから始める！化学物質管理セミナー」の開催について」（2026年12月11日）および「「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定」（2026年12月10日）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw/diff_117625b.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/02a898c9088602c33c3ab536afbc767445cea07b</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_02a898c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本緩和医療学会: 追加：「第170回日本医学会シンポジウム」（開催日時：2027年2月10日(水) 13:00～16:45、申込受付：2027年1月7日(木)～）の案内が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jspm/22a8fe66b46e22be059082457ae4aeef2d3a5722</id>
+    <updated>2026-12-12T03:32:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jspm/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：「第170回日本医学会シンポジウム」（開催日時：2027年2月10日(水) 13:00～16:45、申込受付：2027年1月7日(木)～）の案内が追加されました。&lt;/li&gt;&lt;li&gt;変更：「【看保連】2027年度研究助成の公募開始について」（学会内応募締切：2026年12月4日(金)）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jspm.ne.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jspm/diff_22a8fe6.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本臨床衛生検査技師会: 追加: 「2026.12.12 【承認番号26ｰ009】2026年度日臨技九州支部 生物化学分析部門研修会（WEB開催）【一括型15単位】」が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jamtorjp/a7a2f70a8f40658f6269167aa6ef030cb56d3f90</id>
+    <updated>2026-12-12T03:32:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jamtorjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026.12.12 【承認番号26ｰ009】2026年度日臨技九州支部 生物化学分析部門研修会（WEB開催）【一括型15単位】」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026.11.12 【承認番号26-025】九州支部　病理細胞検査部門研修会【A40,D10】」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jamt.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jamtorjp/diff_a7a2f70.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬事日報: 追加：プレスリリース・タイトルリスト　2026/12/11（2026年12月11日 (金)）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/1cf234791cce45501b38d4d0f42c81604dc1a350</id>
@@ -658,54 +707,5 @@
     <updated>2026-12-11T03:33:16Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jspen/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026.12.11「パブリックコメント募集：「がん患者診療のための栄養治療ガイドライン2027年版－各論編－」」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「第45回（2030年）学術集会会長選挙について」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jspen.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jspen/diff_58e7dea.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jspen.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本ペインクリニック学会: 追加: 2026/12/11付で「各種委員会からのお知らせ」のページを更新いたしました。（安全委員会）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jspc/042af78bdca23036fc08269bb019819ff2788400</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jspc/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026/12/11付で「各種委員会からのお知らせ」のページを更新いたしました。（安全委員会）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「JAPAN PAIN WEEK 2026(12/3～5）」ほか 5 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jspc.gr.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jspc/diff_042af78.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jspc.gr.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本腎臓学会 - 医療従事者のみなさまへ: 追加: 「2026.12.11 医師向けオンライン相談サービス「Kidney Bridge」紹介動画公開のお知らせ」の記載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsnmedic/8b686db781a2c88ef45f483ccf1cca5034c9fb59</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsnmedic/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026.12.11 医師向けオンライン相談サービス「Kidney Bridge」紹介動画公開のお知らせ」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026.10.23 アバコパン製剤の使用に当たっての留意事項」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://jsn.or.jp/medic/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsnmedic/diff_8b686db.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://jsn.or.jp/medic/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本肝臓学会: 追加: 【マイページ緊急メンテナンスのお知らせ】（停止期間：12月11日（金）19:00 ～ 22:00）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsh/1663065ad62117855c4e9841aae0a2e1879b1d76</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsh/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【マイページ緊急メンテナンスのお知らせ】（停止期間：12月11日（金）19:00 ～ 22:00）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【第46回東部会・後期教育講演会の問合せ先】（会期中：12月10日-11日、運営事務局：03-6801-8084、現地学会事務局受付：パシフィコ横浜ノース3階）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【第2期eラーニング緊急メンテナンスのお知らせ】（停止期間：12月11日（金）19:00 ～ 22:00）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「JDDW 2026 特設ページのお知らせ」「エボロクマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの簡略版への切替えについて」「医療事故情報収集等事業第86回報告書の公表について」ほか 6 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsh.or.jp/medical/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsh/diff_1663065.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.jsh.or.jp/medical/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本消化器病学会: 追加: 2026年12月11日「日本医学会特別シンポジウム～第32回日本医学会総会2027関西プレイベント～医学のレジ...」</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsge/1b29b5af020dd7d6d795dc33da3e57774e45d8ba</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsge/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026年12月11日「日本医学会特別シンポジウム～第32回日本医学会総会2027関西プレイベント～医学のレジ...」&lt;/li&gt;&lt;li&gt;追加: 2026年12月11日「再々掲【重要：本日正午締切】第68回大会（JDDW2026 KOBE）の参加証明書の発...」&lt;/li&gt;&lt;li&gt;変更: 「年会費クレジットカード決済のご案内」「J-OSLER-Gシステムメンテナンスのお知らせ」「「大腸癌・婦人科癌治療におけるLynch症候群診断の意義に関する見解書」 パブリックコ...」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsge.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsge/diff_1b29b5a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261211100419/https://www.jsge.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本癌治療学会: 追加：ASCO学術集会およびASCO Breakthrough発表者のためのTravel Grant Awardに関するご案内（2026年12月11日）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsco/b05f00f2a5ca7c247b9480a5a0c19efc2121fed3</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsco/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：ASCO学術集会およびASCO Breakthrough発表者のためのTravel Grant Awardに関するご案内（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「次世代シークエンサー等を用いた遺伝子パネル検査に基づく固形がん診療に関するブリーフィングレポート」に伴う関連資料アップデートのお知らせ（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「お問い合わせフォームの一時閉鎖について」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「【重要】myがんち等のサービス再開のお知らせ」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsco.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsco/diff_b05f00f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261211063926/https://www.jsco.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本臨床神経生理学会: 追加：学術大会・セミナー欄に「第57回 日本臨床神経生理学会 学術大会/第64回 日本臨床神経生理学会 技術講習会のお知らせ」（会期：2026.12.11）が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jscn/1ad43e59ec155115c06e60df016e9f0e444c78d1</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jscn/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：学術大会・セミナー欄に「第57回 日本臨床神経生理学会 学術大会/第64回 日本臨床神経生理学会 技術講習会のお知らせ」（会期：2026.12.11）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://square.umin.ac.jp/JSCN/index.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jscn/diff_1ad43e5.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://square.umin.ac.jp/JSCN/index.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本臨床細胞学会: 追加: 「AFCS in SendaiにRegistrationされる方へのお知らせ」（2026年12月11日）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jscc/a5ca0c3e15ccce89958662e3354bfe27e45152a4</id>
-    <updated>2026-12-11T03:33:16Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jscc/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「AFCS in SendaiにRegistrationされる方へのお知らせ」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第33回日本産婦人科乳腺医学会　開催のご案内」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「【周知依頼】【お知らせ】「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「【周知依頼】【通知の発出】デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息）の一部改正について」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「【周知依頼】【ご連絡】事務連絡「治験エコシステム導入推進を目的とした情報発信協力機関への登録のお願い （追加募集）」の発出について」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第15回日本医学雑編集者会議（JAMJE）総会・第15回シンポジウムの収録動画並びに議事要旨の日本医学会ホームページでの公開につきまして（お知らせ）」（2026年12月11日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「最優秀論文賞の公募について（2026年）」「【周知依頼】再生医療等安全性確保法に基づきウイルスベクターを製造する施設における作業者の健康管理等について」「第32回日本医学会総会　産業医受講申込開始のご案内」「「令和8年度中皮腫の診断精度向上のための講習会」開催のご案内」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://jscc.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jscc/diff_a5ca0c3.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://jscc.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
