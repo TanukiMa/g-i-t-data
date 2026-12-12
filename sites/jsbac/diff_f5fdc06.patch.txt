@@ -1,0 +1,61 @@
+diff --git a/sites/jsbac/org/jsbac/index.html b/sites/jsbac/org/jsbac/index.html
+index 5f9a1822f..0422e71d3 100644
+--- a/sites/jsbac/org/jsbac/index.html
++++ b/sites/jsbac/org/jsbac/index.html
+@@ -299,6 +299,38 @@
+ 							<div>
+ 								<span>
+ 								</span>
++								<time>
++									2026.12.07
++								</time>
++								<span>
++									研究助成
++								</span>
++							</div>
++							<div>
++								<a href="publications_03.html#anker-7" rel="noopener noreferrer">
++									公益財団法人三島海雲記念財団「2027年度 学術研究奨励金」のご案内
++								</a>
++							</div>
++						</div>
++						<div>
++							<div>
++								<span>
++								</span>
++								<time>
++									2026.12.07
++								</time>
++								<span>
++									公募・求人情報
++								</span>
++							</div>
++							<div>
++								<a href="publications_03.html#anker-6" rel="noopener noreferrer">
++									国立遺伝学研究所 遺伝形質研究系細菌運動マシナリー研究室 助教 １名
++								</a>
++							</div>
++						</div>
++						<div>
++							<div>
+ 								<time>
+ 									2026.12.01
+ 								</time>
+@@ -314,8 +346,6 @@
+ 						</div>
+ 						<div>
+ 							<div>
+-								<span>
+-								</span>
+ 								<time>
+ 									2026.12.01
+ 								</time>
+@@ -331,8 +361,6 @@
+ 						</div>
+ 						<div>
+ 							<div>
+-								<span>
+-								</span>
+ 								<time>
+ 									2026.12.01
+ 								</time>

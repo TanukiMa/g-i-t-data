@@ -1,0 +1,60 @@
+diff --git a/sites/jsrm-2/jp/or/jsrm/index.html b/sites/jsrm-2/jp/or/jsrm/index.html
+index fa7f0585d..f1345414e 100644
+--- a/sites/jsrm-2/jp/or/jsrm/index.html
++++ b/sites/jsrm-2/jp/or/jsrm/index.html
+@@ -188,6 +188,17 @@
+ 						</h2>
+ 						<div>
+ 							<dl>
++								<dt>
++									2026年12月1日
++								</dt>
++								<dd>
++									<span>
++										専門医
++									</span>
++									<a href="qualification/specialist_annai.html" rel="noopener noreferrer">
++										2027年度生殖医療専門医研修開始登録申請の受付を開始いたしました（申請受付1月29日まで）
++									</a>
++								</dd>
+ 								<dt>
+ 									2026年11月30日
+ 								</dt>
+@@ -233,28 +244,6 @@
+ 										「生殖医療の必修知識2026」の販売を開始いたしました
+ 									</a>
+ 								</dd>
+-								<dt>
+-									2026年10月1日
+-								</dt>
+-								<dd>
+-									<span>
+-										専門医
+-									</span>
+-									<a href="qualification/specialist_annai.html" rel="noopener noreferrer">
+-										2027年度に研修を開始する専攻医を対象とした研修開始登録申請のご案内
+-									</a>
+-								</dd>
+-								<dt>
+-									2026年10月1日
+-								</dt>
+-								<dd>
+-									<span>
+-										専門医
+-									</span>
+-									<a href="qualification/specialist_shisetsu.html" rel="noopener noreferrer">
+-										2027年4月1日新規認定となる認定研修施設・研修連携施設認定の指定番号のご案内
+-									</a>
+-								</dd>
+ 								<dt>
+ 									2026年6月23日
+ 								</dt>
+@@ -408,7 +397,7 @@
+ 						</p>
+ 						<ul>
+ 							<li>
+-								<a href="https://fa.kyorin.co.jp/jsog/readPDF.php?file=77/8/077081014.pdf" rel="noopener noreferrer">
++								<a href="https://fa.kyorin.co.jp/jsog/readPDF.php?file=78/8/078081051.pdf" rel="noopener noreferrer">
+ 									<img alt="外部サイトへリンク" height="14" src="img/ico_out.gif" width="19">
+ 									ART施設登録基準
+ 								</a>

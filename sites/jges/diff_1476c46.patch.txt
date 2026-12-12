@@ -1,0 +1,76 @@
+diff --git a/sites/jges/net/jges/index.html b/sites/jges/net/jges/index.html
+index fd64819b6..019835095 100644
+--- a/sites/jges/net/jges/index.html
++++ b/sites/jges/net/jges/index.html
+@@ -2026,6 +2026,25 @@
+ 				</div>
+ 			</div>
+ 			<ul>
++				<li>
++					<div>
++						<div>
++							<span>
++								2026年12月08日
++							</span>
++							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
++								官公庁など
++							</a>
++						</div>
++						<div>
++							<a href="/wp-content/uploads/2026/12/4652f613b3cc5493230dcc2cf1dad1c6.pdf" rel="noopener noreferrer">
++								デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息）の一部改正について厚生労働省より周知依頼がございました。
++							</a>
++							<div>
++							</div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<div>
+ 						<div>
+@@ -2179,23 +2198,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<div>
+-						<div>
+-							<span>
+-								2026年11月30日
+-							</span>
+-							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+-								学会
+-							</a>
+-						</div>
+-						<div>
+-							<a href="/journal/japanese/kalib-guide" rel="noopener noreferrer">
+-								学会誌Vol.68 No.11がKaLibで公開されました
+-							</a>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 		</div>
+ 		<div>
+@@ -2233,8 +2235,8 @@
+ 							12月12日（土） - 12月12日（土）終日
+ 						</p>
+ 						<p>
+-							<a href="https://www.jges.net/event/2025-100935" rel="noopener noreferrer">
+-								第70回　日本消化器内視鏡学会東海支部例会
++							<a href="https://www.jges.net/event/2025-100042" rel="noopener noreferrer">
++								第117回　日本消化器内視鏡学会近畿支部例会
+ 							</a>
+ 						</p>
+ 					</div>
+@@ -2248,8 +2250,8 @@
+ 							12月12日（土） - 12月12日（土）終日
+ 						</p>
+ 						<p>
+-							<a href="https://www.jges.net/event/2025-100042" rel="noopener noreferrer">
+-								第117回　日本消化器内視鏡学会近畿支部例会
++							<a href="https://www.jges.net/event/2025-100935" rel="noopener noreferrer">
++								第70回　日本消化器内視鏡学会東海支部例会
+ 							</a>
+ 						</p>
+ 					</div>

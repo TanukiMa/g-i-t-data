@@ -1,0 +1,18 @@
+diff --git a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+index a4123d8cd..b2bd8a792 100644
+--- a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
++++ b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+@@ -189,6 +189,13 @@
+ 							新着情報
+ 						</h2>
+ 						<ul>
++							<li>
++								「
++								<a href="region/program/kantou_178.pdf" rel="noopener noreferrer">
++									第178回日本体力医学会関東地方会
++								</a>
++								」のご案内（2026/12/8）
++							</li>
+ 							<li>
+ 								<a href="https://site2.convention.co.jp/tairyoku81/" rel="noopener noreferrer">
+ 									第81回 日本体力医学会大会（宮崎）

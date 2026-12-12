@@ -1,0 +1,117 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index cd40096ba..2b84f1caa 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2357,7 +2357,7 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月10日
+ 												</p>
+@@ -2368,39 +2368,39 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/trials/0008.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月10日
+ 												</p>
+ 												<p>
+-													審査
++													安全
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													IRB登録情報を更新しました
++													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/review-services/trials/0008.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月9日
++													2026年12月10日
+ 												</p>
+ 												<p>
+-													安全
++													審査
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　新鮮凍結血漿-LR「日赤」480
++													IRB登録情報を更新しました
+ 												</p>
+ 											</a>
+ 										</li>
+@@ -2652,9 +2652,6 @@
+ 												<p>
+ 													採用
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について
+ 												</p>
+@@ -2899,7 +2896,7 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月10日
+ 												</p>
+@@ -2910,14 +2907,14 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月9日
++													2026年12月10日
+ 												</p>
+ 												<p>
+ 													医薬品
+@@ -2926,7 +2923,7 @@
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　新鮮凍結血漿-LR「日赤」480
++													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+@@ -3283,9 +3280,6 @@
+ 												<p>
+ 													採用
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について
+ 												</p>

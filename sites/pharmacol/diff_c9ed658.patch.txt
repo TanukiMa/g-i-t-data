@@ -1,0 +1,33 @@
+diff --git a/sites/pharmacol/jp/or/pharmacol/index.html b/sites/pharmacol/jp/or/pharmacol/index.html
+index 67f457bd2..b7ae09062 100644
+--- a/sites/pharmacol/jp/or/pharmacol/index.html
++++ b/sites/pharmacol/jp/or/pharmacol/index.html
+@@ -748,6 +748,11 @@
+ 							</h2>
+ 						</a>
+ 					</div>
++					<a href="https://pharmacol.or.jp/social-contributions/new-drug-introduction.html" rel="noopener noreferrer">
++						<span>
++							新薬紹介
++						</span>
++					</a>
+ 					<div>
+ 						<div>
+ 							<a href="https://www.aeplan.jp/jps2027/" rel="noopener noreferrer">
+@@ -1102,6 +1107,16 @@
+ 									</p>
+ 								</div>
+ 							</a>
++							<a href="https://pharmacol.or.jp/social-contributions/new-drug-introduction.html" rel="noopener noreferrer">
++								<div>
++									<h3>
++										新薬紹介
++									</h3>
++									<p>
++										日本薬理学雑誌の新薬紹介総説です
++									</p>
++								</div>
++							</a>
+ 							<a href="https://pharmacol.or.jp/social-contributions/pharmacology-glossary.html" rel="noopener noreferrer">
+ 								<div>
+ 									<h3>

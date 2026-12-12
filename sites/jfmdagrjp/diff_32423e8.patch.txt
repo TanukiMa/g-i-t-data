@@ -1,0 +1,92 @@
+diff --git a/sites/jfmdagrjp/jp/gr/jfmda/index.html b/sites/jfmdagrjp/jp/gr/jfmda/index.html
+index fe9696ab8..bef2ded09 100644
+--- a/sites/jfmdagrjp/jp/gr/jfmda/index.html
++++ b/sites/jfmdagrjp/jp/gr/jfmda/index.html
+@@ -56,6 +56,11 @@
+ 				講習会のお知らせ
+ 			</h2>
+ 			<div>
++				<div>
++					<a href="#6" rel="noopener noreferrer">
++						第19回リスクマネジメントセミナー
++					</a>
++				</div>
+ 				<div>
+ 					<a href="#5" rel="noopener noreferrer">
+ 						2026年度 医療機器業セミナー
+@@ -73,6 +78,64 @@
+ 				</div>
+ 			</div>
+ 			<ul>
++				<li>
++					<div>
++						<h3>
++							【WEB配信】第19回リスクマネジメントセミナー開催案内
++							<br>
++							-医機連ホームページ閉鎖中のお申込みについて-
++						</h3>
++						<p>
++							2026年12月7日
++							<br>
++							<br>
++						</p>
++						<p>
++							拝啓　時下益々ご清祥のこととお慶び申し上げます。
++							<br>
++							平素は、当連合会の諸事業運営に関しご協力を賜り、厚く御礼申し上げます。
++							<br>
++							さて「第19回リスクマネジメントセミナー」つきましては、医機連ホームページの閉鎖のために受講のお申込みができない状態になり、ご不便をおかけしておりましたが、このたび、
++							<span>
++								添付資料（PDF）よりお申し込みができるようにリンクを設定
++							</span>
++							しました。
++							<br>
++							本講習会の受講申し込みは、2月23日（火）までとなっておりますが、受講を希望される方は、このリンクからお申込みをいただきますよう、お願い申し上げます。ご不便をおかけしますが、どうぞよろしくお願いいたします。
++						</p>
++						<p>
++							敬具
++							<br>
++							<br>
++						</p>
++						<p>
++							記
++							<br>
++							<br>
++						</p>
++						<div>
++							<ul>
++								<li>
++									<a href="./assets/pdf/2027_risk_02.pdf" rel="noopener noreferrer">
++										【Web配信】第19回リスクマネジメントセミナー申込み（PDF版）
++									</a>
++								</li>
++								<li>
++									<a href="./assets/pdf/2027_risk_01.pdf" rel="noopener noreferrer">
++										【Web配信】第19回リスクマネジメントセミナー開催案内（PDF版）
++									</a>
++								</li>
++							</ul>
++						</div>
++						<p>
++							（一社）日本医療機器産業連合会　技術・流通政策部
++							<br>
++							<br>
++							<br>
++							<br>
++						</p>
++					</div>
++				</li>
+ 				<li>
+ 					<div>
+ 						<h3>
+@@ -197,10 +260,6 @@
+ 						</p>
+ 					</div>
+ 				</li>
+-				<li>
+-					<div>
+-					</div>
+-				</li>
+ 				<li>
+ 					<div>
+ 						<h3>

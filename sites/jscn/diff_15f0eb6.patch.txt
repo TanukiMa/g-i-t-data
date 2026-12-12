@@ -1,0 +1,36 @@
+diff --git a/sites/jscn/jp/ac/umin/square/JSCN-index-html.html b/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
+index 0d2afc512..1f261ecb4 100644
+--- a/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
++++ b/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
+@@ -276,11 +276,6 @@
+ 									学会事務局連絡先
+ 								</a>
+ 							</li>
+-							<li>
+-								<a href="./contact/privacy.html" rel="noopener noreferrer">
+-									個人情報保護について
+-								</a>
+-							</li>
+ 						</ul>
+ 					</li>
+ 				</ul>
+@@ -369,6 +364,19 @@
+ 						</a>
+ 					</h3>
+ 					<ul>
++						<li>
++							2026.12.02
++							<span>
++								学務庶務
++							</span>
++							<p>
++								<a href="files/info/ICCN2030.pdf" rel="noopener noreferrer">
++									ICCN2030のホストが日本（京都）に決定いたしました
++								</a>
++								<br>
++								この決定に伴い、ICCN2030および第60回日本臨床神経生理学会学術大会（会長：松本理器先生）を同時期に開催いたします。
++							</p>
++						</li>
+ 						<li>
+ 							2026.11.09
+ 							<span>

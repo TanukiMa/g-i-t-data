@@ -1,0 +1,401 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 926c6b428..23bab0faa 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1483,7 +1483,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月1日の新着ニュース
++															12月2日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1500,13 +1500,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="https://asset.mtweb.jp/media/2026/06/19144940/com_dr_iwata_thum_w440h275.jpg">
++																<img alt="インフルエンザ5万例超え、全国で猛威" src="https://asset.mtweb.jp/media/2026/07/14185544/com_weeklyreport_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
+-																			AmpCリスクの高い腸内細菌目にはセフェピム一択？
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623673" rel="noopener noreferrer">
++																			インフルエンザ5万例超え、全国で猛威
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1549,13 +1549,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="生成AIで変わる医療、変わらない医療" src="https://asset.mtweb.jp/media/2026/12/01123701/com_insight2026_syakai_thum_w440h275-1.png">
++																<img alt="「OTC類似薬」制度で、PPIやH2ブロッカーは？" src="https://asset.mtweb.jp/media/2026/07/31191642/com_otc_kojima_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+-																			生成AIで変わる医療、変わらない医療
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622500" rel="noopener noreferrer">
++																			「OTC類似薬」制度で、PPIやH2ブロッカーは？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1598,13 +1598,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="青少年の脳振盪、有酸素運動で回復が早まる？" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
++																<img alt="外科の新加算、届出は500床以上に集中" src="https://asset.mtweb.jp/media/2026/11/01160827/70970_face01.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623489" rel="noopener noreferrer">
+-																			青少年の脳振盪、有酸素運動で回復が早まる？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623570" rel="noopener noreferrer">
++																			外科の新加算、届出は500床以上に集中
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1647,20 +1647,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【クマ外傷】重症でも救命の可能性" src="https://asset.mtweb.jp/media/2026/11/27165135/com_insight2026rinsyou_drnakae_thum_w440h275.png">
++																<img alt="〔10pt進呈〕Efzofitimodの第Ⅲ相試験においてプラセボ群でもステロイドを大幅減量できた理由として、倉原優氏が挙げたものは？【MT医療検定 No.153】（12/7まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
+-																			【クマ外傷】重症でも救命の可能性
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623414" rel="noopener noreferrer">
++																			〔10pt進呈〕Efzofitimodの第Ⅲ相試験においてプラセボ群でもステロイドを大幅減量できた理由として、倉原優氏が挙げたものは？【MT医療検定 No.153】（12/7まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-11-30
++																			2026-12-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1696,20 +1696,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ジアゼパム院外点鼻でてんかん重積の6割が停止" src="https://asset.mtweb.jp/media/2026/11/29150142/ChatGPT_20261129_diazepam-nasal-spray.jpg">
++																<img alt="皮膚筋炎患者の約2割に末梢神経障害" src="https://asset.mtweb.jp/media/2026/11/28165600/ChatGPT-Image-20261128_DM-with-PN.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623396" rel="noopener noreferrer">
+-																			ジアゼパム院外点鼻でてんかん重積の6割が停止
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623391" rel="noopener noreferrer">
++																			皮膚筋炎患者の約2割に末梢神経障害
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-11-30
++																			2026-12-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1745,20 +1745,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="先生は大丈夫？ eGFRをめぐる10の誤解" src="https://asset.mtweb.jp/media/2026/11/28133833/ChatGPT-Image-20261128_10myths.jpg">
++																<img alt="心房細動の早期介入時代を支えるPFアブレーション" src="https://asset.mtweb.jp/media/2026/11/30160652/%E9%A1%94%E5%86%99%E7%9C%9F_%E5%89%AF%E5%B3%B6%E4%BA%AC%E5%AD%90.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623383" rel="noopener noreferrer">
+-																			先生は大丈夫？ eGFRをめぐる10の誤解
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623490" rel="noopener noreferrer">
++																			心房細動の早期介入時代を支えるPFアブレーション
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-11-30
++																			2026-12-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1794,20 +1794,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="インフルエンザワクチンの有効率、想定を下回ることも多い" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
++																<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="https://asset.mtweb.jp/media/2026/06/19144940/com_dr_iwata_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623496" rel="noopener noreferrer">
+-																			インフルエンザワクチンの有効率、想定を下回ることも多い
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
++																			AmpCリスクの高い腸内細菌目にはセフェピム一択？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-11-30
++																			2026-12-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1840,7 +1840,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月1日の新着連載
++															12月2日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1860,19 +1860,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
+-																					<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="/assets/images/rensai/doceye/thumbnails/岩田健太郎（感染症）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623673" rel="noopener noreferrer">
++																					<img alt="インフルエンザ5万例超え、全国で猛威" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623673" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							AmpCリスクの高い腸内細菌目にはセフェピム一択？
++																							インフルエンザ5万例超え、全国で猛威
+ 																						</h2>
+ 																						<p>
+-																							リアルワールドデータでの検証
++																							【感染症動向調査第47週：11月16～22日】
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1891,10 +1891,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									10
++																									15
+ 																								</span>
+ 																								<span>
+-																									10件「いいね！」されています
++																									15件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1911,19 +1911,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+-																					<img alt="生成AIで変わる医療、変わらない医療" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622500" rel="noopener noreferrer">
++																					<img alt="「OTC類似薬」制度で、PPIやH2ブロッカーは？" src="/assets/images/thumbnails/com_otc_kojima_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622500" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							生成AIで変わる医療、変わらない医療
++																							「OTC類似薬」制度で、PPIやH2ブロッカーは？
+ 																						</h2>
+ 																						<p>
+-																							「MedGen Japan」で注目、ニヒンメディアCEO・安藤孝太氏に聞く
++																							医療用医薬品の“強み”とは
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1942,10 +1942,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									14
++																									13
+ 																								</span>
+ 																								<span>
+-																									14件「いいね！」されています
++																									13件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1962,19 +1962,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
+-																					<img alt="【クマ外傷】重症でも救命の可能性" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623414" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕Efzofitimodの第Ⅲ相試験においてプラセボ群でもステロイドを大幅減量できた理由として、倉原優氏が挙げたものは？【MT医療検定 No.153】（12/7まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623414" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-30
++																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							【クマ外傷】重症でも救命の可能性
++																							〔10pt進呈〕Efzofitimodの第Ⅲ相試験においてプラセボ群でもステロイドを大幅減量できた理由として、倉原優氏が挙げたものは？【MT医療検定 No.153】（12/7まで）
+ 																						</h2>
+ 																						<p>
+-																							鍵は初期対応と多科連携
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1983,20 +1982,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									0
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									39
++																									13
+ 																								</span>
+ 																								<span>
+-																									39件「いいね！」されています
++																									13件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2013,19 +2012,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
+-																					<img alt="Retatrutideが結ぶ「肥満」と「循環器」" src="/assets/images/rensai/doceye/thumbnails/小島淳（循環器）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
++																					<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="/assets/images/rensai/doceye/thumbnails/岩田健太郎（感染症）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-28
++																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							Retatrutideが結ぶ「肥満」と「循環器」
++																							AmpCリスクの高い腸内細菌目にはセフェピム一択？
+ 																						</h2>
+ 																						<p>
+-																							TRIUMPH-1試験から考える減量の利益と治療の調整
++																							リアルワールドデータでの検証
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2034,20 +2033,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									6
++																									4
+ 																								</span>
+ 																								<span>
+-																									6件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									45
++																									17
+ 																								</span>
+ 																								<span>
+-																									45件「いいね！」されています
++																									17件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2064,19 +2063,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
+-																					<img alt="扁桃切除がIgA腎症の予防策に？" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
++																					<img alt="生成AIで変わる医療、変わらない医療" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-27
++																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							扁桃切除がIgA腎症の予防策に？
++																							生成AIで変わる医療、変わらない医療
+ 																						</h2>
+ 																						<p>
+-																							韓国300万例研究でクローズアップ
++																							「MedGen Japan」で注目、ニヒンメディアCEO・安藤孝太氏に聞く
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2085,20 +2084,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									2
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									42
++																									19
+ 																								</span>
+ 																								<span>
+-																									42件「いいね！」されています
++																									19件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

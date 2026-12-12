@@ -1,0 +1,42 @@
+diff --git a/sites/haigan/jp/gr/haigan/index.html b/sites/haigan/jp/gr/haigan/index.html
+index 2bb72b744..7aece5036 100644
+--- a/sites/haigan/jp/gr/haigan/index.html
++++ b/sites/haigan/jp/gr/haigan/index.html
+@@ -356,6 +356,18 @@
+ 					事務局からのお知らせ
+ 				</h3>
+ 				<ol>
++					<li>
++						<a href="https://www.haigan.gr.jp/news/12045/" rel="noopener noreferrer">
++							<div>
++								<time>
++									2026年12月06日
++								</time>
++							</div>
++							<div>
++								学術集会開催のお礼と事務局の振替休業について
++							</div>
++						</a>
++					</li>
+ 					<li>
+ 						<a href="https://www.haigan.gr.jp/news/11094/" rel="noopener noreferrer">
+ 							<div>
+@@ -404,18 +416,6 @@
+ 							</div>
+ 						</a>
+ 					</li>
+-					<li>
+-						<a href="https://www.haigan.gr.jp/news/9166/" rel="noopener noreferrer">
+-							<div>
+-								<time>
+-									2026年02月25日
+-								</time>
+-							</div>
+-							<div>
+-								当法人名誉会長（元理事長）光冨徹哉先生の「高松宮妃癌研究所基金学術賞」受賞について
+-							</div>
+-						</a>
+-					</li>
+ 				</ol>
+ 				<div>
+ 					<a href="/news/category/secretariat/" rel="noopener noreferrer">
