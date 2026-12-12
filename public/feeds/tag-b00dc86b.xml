@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-11T22:32:56Z</updated>
+  <updated>2026-12-12T22:33:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 川崎医科大学産婦人科学「PCC教育介入試験」（R000073124）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/a114e8ee6d4c5fb2d7aff4c5252341e484bad58e</id>
+    <updated>2026-12-12T22:33:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 川崎医科大学産婦人科学「PCC教育介入試験」（R000073124）&lt;/li&gt;&lt;li&gt;追加: 福岡国際医療福祉大学「内科疾患患者の入院に伴う機能低下の要因」（R000072624）&lt;/li&gt;&lt;li&gt;変更: 「Robotic Cushion疲労軽減研究」ほか5件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_a114e8e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 「福島県立医科大学 看護学部小児・精神看護学部門 教授公募」</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/02f60df3c19d0799ef00643789e04ebe9e74c720</id>
@@ -20,21 +27,21 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/hl7jp/6370eebc492a8cbf79332fbd9219d14ab4b71471</id>
     <updated>2026-12-11T07:33:32Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hl7jp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026.12.11「日本HL7協会の委託先（manaable株式会社）における個人情報漏えいの可能性について」&lt;/li&gt;&lt;li&gt;追加: 2026.12.09「文書を更新しました。」&lt;/li&gt;&lt;li&gt;変更: 「HL7協会組織を改訂しました。」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「事業法人会員一覧を改訂しました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hl7.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hl7jp/diff_6370eeb.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026.12.11「日本HL7協会の委託先（manaable株式会社）における個人情報漏えいの可能性について」&lt;/li&gt;&lt;li&gt;追加: 2026.12.09「文書を更新しました。」&lt;/li&gt;&lt;li&gt;変更: 「HL7協会組織を改訂しました。」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「事業法人会員一覧を改訂しました。」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hl7.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hl7jp/diff_6370eeb.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261212130031/https://www.hl7.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>医療情報標準化推進協議会(HELICS協議会): 追加: 2026/12/1付で「ePath HL7 FHIR記述仕様」（受付番号：20260929-01）の審査委員会を設置しました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/helics/5417039cc0862fd0dc9886422f59fb2fe10ff6c2</id>
     <updated>2026-12-11T07:33:32Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/helics/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026/12/1付で「ePath HL7 FHIR記述仕様」（受付番号：20260929-01）の審査委員会を設置しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「committee.html」へのリンクの記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://square.umin.ac.jp/helics/html/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/helics/diff_5417039.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026/12/1付で「ePath HL7 FHIR記述仕様」（受付番号：20260929-01）の審査委員会を設置しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「committee.html」へのリンクの記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://square.umin.ac.jp/helics/html/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/helics/diff_5417039.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261212125859/https://square.umin.ac.jp/helics/html/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>デジタル庁 - 医療DXに関するダッシュボード: 変更: 更新日が「2026年11月13日」から「2026年12月11日」に変更されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/digitalmeddx/75b9a69c8dc907ad007f108cb8c22b0a0e00470c</id>
     <updated>2026-12-11T07:33:32Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/digitalmeddx/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 更新日が「2026年11月13日」から「2026年12月11日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）」のデータについて、一部訂正しました。詳しくは正誤情報をご確認ください。」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 添付ファイルの更新日が「2026年11月13日更新」から「2026年12月11日更新」に変更されました（ExcelおよびCSVファイル）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.digital.go.jp/resources/govdashboard/healthcare-dx"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/digitalmeddx/diff_75b9a69.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 更新日が「2026年11月13日」から「2026年12月11日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）」のデータについて、一部訂正しました。詳しくは正誤情報をご確認ください。」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 添付ファイルの更新日が「2026年11月13日更新」から「2026年12月11日更新」に変更されました（ExcelおよびCSVファイル）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.digital.go.jp/resources/govdashboard/healthcare-dx"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/digitalmeddx/diff_75b9a69.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261212125516/https://www.digital.go.jp/resources/govdashboard/healthcare-dx"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>デジタル庁 - 健康・医療・介護: 変更: 「2026年9月29日」の記載が消えました。</title>
@@ -55,7 +62,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medisdc/468069ecf8eef261de55a8d54be84b703d119de6</id>
     <updated>2026-12-11T03:33:17Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medisdc/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「看護実践用語標準マスター(行為編Ver4.1,観察編Ver4.1)を公開しました」（2026.12.11）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medisdc/diff_468069e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「看護実践用語標準マスター(行為編Ver4.1,観察編Ver4.1)を公開しました」（2026.12.11）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medisdc/diff_468069e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.medis.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: UMIN LibreClinica サービス説明会のご案内</title>
@@ -350,12 +357,5 @@
     <updated>2026-11-25T22:34:04Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;変更：「令和2年　基本マスターに関する変更情報」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：「平成30年　基本マスターに関する変更情報」へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-r06kaiteijoho/diff_3cf386f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261126124004/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/r06kaiteijoho.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 追加: 「令和8年11月20日からの大雪に伴う災害に関するお知らせ」へのリンクが追加されました（/saigai/saigai_r081125/index.html）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/dd0f88118e31cfd4fe57ba35615885d8dcb3b5d7</id>
-    <updated>2026-11-25T22:34:04Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「令和8年11月20日からの大雪に伴う災害に関するお知らせ」へのリンクが追加されました（&lt;code&gt;/saigai/saigai_r081125/index.html&lt;/code&gt;）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_dd0f881.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261125184507/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
