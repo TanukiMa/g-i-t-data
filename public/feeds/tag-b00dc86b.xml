@@ -2,46 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-14T07:33:27Z</updated>
+  <updated>2026-12-14T22:33:15Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 「大分大学医学部 医学科　医学生物学講座 教授公募」ほか3件の教員・医師公募情報が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/9afb98cb9a8701296a420e9a61c88dfacef471d6</id>
+    <updated>2026-12-14T22:33:15Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「大分大学医学部 医学科　医学生物学講座 教授公募」ほか3件の教員・医師公募情報が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 研究助成として「日本ＡＬＳ協会 2027年度「ALS基金」研究奨励金」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 臨床試験情報として「新潟医療福祉大学」ほか7件の試験情報が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「群馬大学 大学院保健学研究科　応用看護学（母性看護学・助産学） 准教授公募」ほか6件の教員・医師公募情報の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「会議助成：福田記念医療技術振興財団 第３７回(2026年度)　国際交流助成事業（国際会議出席）【後期分】」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「公立陶生病院：間質性肺疾患における脳・筋肉の酸素変化研究」ほか10件の臨床試験情報の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_9afb98c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>医薬品マスター: 変更: 最終更新日が「2026年12月3日」から「2026年12月14日」に変更されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-kihonmasta-04/cca24af4dc6cfd3682dd02f77ec50665e36178d0</id>
     <updated>2026-12-14T07:33:27Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 最終更新日が「2026年12月3日」から「2026年12月14日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 全体版ファイル（ZIP）が「y_ALL20261203.zip」から「y_ALL20261214.zip」に変更され、件数が「19,464件」から「19,466件」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分ファイル（CSV:565bytes、&lt;code&gt;y_20261214.csv&lt;/code&gt;、2件）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分内容（PDF:49KB、&lt;code&gt;r08kaitei_20261214y.pdf&lt;/code&gt;）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/diff_cca24af.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 最終更新日が「2026年12月3日」から「2026年12月14日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 全体版ファイル（ZIP）が「y_ALL20261203.zip」から「y_ALL20261214.zip」に変更され、件数が「19,464件」から「19,466件」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分ファイル（CSV:565bytes、&lt;code&gt;y_20261214.csv&lt;/code&gt;、2件）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分内容（PDF:49KB、&lt;code&gt;r08kaitei_20261214y.pdf&lt;/code&gt;）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/diff_cca24af.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261214133508/https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 変更: 「令和8年12月3日」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/18a3e321f8377c2d166a82368a64773fc38141c8</id>
     <updated>2026-12-14T07:33:27Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「令和8年12月3日」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「基本マスター（医科診療行為・歯科診療行為）を更新しました」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_18a3e32.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「令和8年12月3日」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「基本マスター（医科診療行為・歯科診療行為）を更新しました」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_18a3e32.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261214133500/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>MEDISの標準マスター個別ページ: 変更: 更新日が「(2026.03.31更新)」から「(2026.12.14更新)」に変更されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medismaster/454e4d4acf4f2122de81fd4fcce1d62f8a26856e</id>
     <updated>2026-12-14T03:33:34Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medismaster/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 更新日が「(2026.03.31更新)」から「(2026.12.14更新)」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/4_hyojyun/medis-master/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medismaster/diff_454e4d4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 更新日が「(2026.03.31更新)」から「(2026.12.14更新)」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/4_hyojyun/medis-master/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medismaster/diff_454e4d4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261214124108/https://www.medis.or.jp/4_hyojyun/medis-master/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>医療情報システム開発センター(MEDIS-DC): 追加: 2026.12.14「標準歯式コード仕様Ver.1.2を公開しました」</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medisdc/a2a083c162177838604818be7f531cc9843b3b4f</id>
     <updated>2026-12-14T03:33:33Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medisdc/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026.12.14「標準歯式コード仕様Ver.1.2を公開しました」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026.03.31標準歯式コード仕様Ver1.1を公開しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medisdc/diff_a2a083c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026.12.14「標準歯式コード仕様Ver.1.2を公開しました」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026.03.31標準歯式コード仕様Ver1.1を公開しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medisdc/diff_a2a083c.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261214124054/https://www.medis.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加：公立陶生病院の臨床研究「間質性肺疾患における脳・筋肉の酸素変化研究」（受付番号：R000072831）が掲載されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/d1e037113a0a22cdacded8e9377028bc6f26ab8f</id>
     <updated>2026-12-13T22:32:56Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：公立陶生病院の臨床研究「間質性肺疾患における脳・筋肉の酸素変化研究」（受付番号：R000072831）が掲載されました。&lt;/li&gt;&lt;li&gt;変更：「名古屋学院大学：電気刺激が人工関節置換術後の回復に与える影響」（受付番号：R000073177）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_d1e0371.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：公立陶生病院の臨床研究「間質性肺疾患における脳・筋肉の酸素変化研究」（受付番号：R000072831）が掲載されました。&lt;/li&gt;&lt;li&gt;変更：「名古屋学院大学：電気刺激が人工関節置換術後の回復に与える影響」（受付番号：R000073177）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_d1e0371.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 川崎医科大学産婦人科学「PCC教育介入試験」（R000073124）</title>
@@ -350,12 +357,5 @@
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：国立大学法人旭川医科大学 看護学講座（公衆衛生看護学領域） 助教公募&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年度)　国際交流助成事業（国際会議出席）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回(2026年)　論文等表彰事業&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第３７回（2026年度）国際交流助成事業（研究留学）【後期分】&lt;/li&gt;&lt;li&gt;追加：福田記念医療技術振興財団 第37回(2026年度)　国際交流助成事業（研究者招聘）【後期分】&lt;/li&gt;&lt;li&gt;変更：「国立大学法人筑波大学 医学医療系　顎口腔外科学分野 特任助教公募」「木村看護教育振興財団 看護研究助成」「木村看護教育振興財団 専門看護師奨学金助成」「健康・体力づくり事業財団 令和９年度健康運動指導研究助成」「公益推進協会 大洋基金　ハラスメント研究助成（2027年度）」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_ee5457d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131314/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 追加：外部サイトへのリンク「【第13回RS研究会】「バイオシミラー開発について、RSの視点から考える」」が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/3d1d3d08bb1d6d9550f9751715d1a19589ef2452</id>
-    <updated>2026-11-27T03:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：外部サイトへのリンク「【第13回RS研究会】「バイオシミラー開発について、RSの視点から考える」」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「11/2 認定臨床研究審査委員会等委員対象セミナー（神戸大学）「特定臨床研究実施中の留意点、事例紹介」」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_3d1d3d0.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127061749/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
