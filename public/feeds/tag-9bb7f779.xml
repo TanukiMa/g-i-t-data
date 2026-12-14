@@ -2,12 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 診療報酬・保険</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-9bb7f779.xml</id>
-  <updated>2026-12-14T03:33:34Z</updated>
+  <updated>2026-12-14T07:33:29Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-9bb7f779.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>診療報酬情報提供サービス - ファイルダウンロード: 変更：件数が「19,464件」から「19,466件」に変更されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu-download-menu/07690d42411c06f49e3f5cf47ca0edc903631e92</id>
+    <updated>2026-12-14T07:33:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：件数が「19,464件」から「19,466件」に変更されました。&lt;/li&gt;&lt;li&gt;変更：ファイルサイズが「821KB」から「820KB」に変更されました。&lt;/li&gt;&lt;li&gt;変更：日付が「令和 8年12月 3日」から「令和 8年12月14日」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/diff_07690d4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>診療報酬情報提供サービス: 追加：令和8年度診療報酬改定に係る医薬品マスターの変更と更新（令和8年12月14日）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu/761051e7dab775e1cc10dbb9ab9f8b50834df52a</id>
+    <updated>2026-12-14T07:33:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：令和8年度診療報酬改定に係る医薬品マスターの変更と更新（令和8年12月14日）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu/diff_761051e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 変更: 「令和8年12月3日」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/18a3e321f8377c2d166a82368a64773fc38141c8</id>
+    <updated>2026-12-14T07:33:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「令和8年12月3日」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「基本マスター（医科診療行為・歯科診療行為）を更新しました」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_18a3e32.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬価基準収載品目リスト及び後発医薬品に関する情報について: 変更：「薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月４日適用）」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-topics-20260401-01/05f713e76fd4df4e33dc2fe9cd0f3fb580a1c266</id>
@@ -336,26 +357,5 @@
     <updated>2026-11-30T22:32:41Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-newpage-67729/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：疑義解釈資料の送付について（その15）（令和８年11月30日保険局医療課事務連絡）［242KB］&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/newpage_67729.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-newpage-67729/diff_91bb901.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.mhlw.go.jp/stf/newpage_67729.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>協会けんぽ: 追加: 令和08年11月30日「【復旧】コミュニケーションサイト等にアクセスができない事象の発生について」（/news/r08_nov/7210.html）の記載が加わりました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/2b13c6734beda73706d08b16d082d3448219f960</id>
-    <updated>2026-11-30T22:32:41Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和08年11月30日「【復旧】コミュニケーションサイト等にアクセスができない事象の発生について」（/news/r08_nov/7210.html）の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和8年11月20日からの大雪に伴う災害（福島県）」（令和08年11月25日）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_2b13c67.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.kyoukaikenpo.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>診療報酬情報提供サービス - ファイルダウンロード: 変更：「1,411件」から「1,421件」に数値が変更されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu-download-menu/df4d10d3bd31654e6cd7a51fa61b562b4b3f3e0c</id>
-    <updated>2026-11-30T07:33:17Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「1,411件」から「1,421件」に数値が変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「令和 8年10月 1日」から「令和 8年11月30日」に日付が変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「232件」から「231件」に数値が変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「令和 8年 9月11日」から「令和 8年11月30日」に日付が変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/diff_df4d10d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>診療報酬情報提供サービス: 追加: 令和 8年11月30日付で「令和8年度診療報酬改定に係る特定器材マスターに変更がありましたので更新しました。」の記載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu/3d30a7b55e554496a068f0d752c60f174569d7a5</id>
-    <updated>2026-11-30T07:33:17Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和 8年11月30日付で「令和8年度診療報酬改定に係る特定器材マスターに変更がありましたので更新しました。」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和 8年11月30日付で「令和8年度診療報酬改定に係る調剤行為マスターに変更がありましたので更新しました。」の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu/diff_3d30a7b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

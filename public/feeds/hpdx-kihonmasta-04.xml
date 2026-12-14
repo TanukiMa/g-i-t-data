@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 医薬品マスター</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/hpdx-kihonmasta-04.xml</id>
-  <updated>2026-12-03T07:32:39Z</updated>
+  <updated>2026-12-14T07:33:27Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/hpdx-kihonmasta-04.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>医薬品マスター: 変更: 最終更新日が「2026年12月3日」から「2026年12月14日」に変更されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-kihonmasta-04/cca24af4dc6cfd3682dd02f77ec50665e36178d0</id>
+    <updated>2026-12-14T07:33:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 最終更新日が「2026年12月3日」から「2026年12月14日」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 全体版ファイル（ZIP）が「y_ALL20261203.zip」から「y_ALL20261214.zip」に変更され、件数が「19,464件」から「19,466件」に変更されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分ファイル（CSV:565bytes、&lt;code&gt;y_20261214.csv&lt;/code&gt;、2件）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 改定分内容（PDF:49KB、&lt;code&gt;r08kaitei_20261214y.pdf&lt;/code&gt;）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/seikyushiharai/tensuhyo/kihonmasta/kihonmasta_04.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx-kihonmasta-04/diff_cca24af.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>医薬品マスター: 変更: 「2026年11月12日」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx-kihonmasta-04/061bb96e5deaf28d4f8a5fe334a78aaa2b600da6</id>
