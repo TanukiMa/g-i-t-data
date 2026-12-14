@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-13T22:32:55Z</updated>
+  <updated>2026-12-14T03:33:33Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 追加: 「分娩誘発、高用量オキシトシンで帝王切開減らず」の記載が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/9e50ac36618887acf0456489f7ef49278a8a95a2</id>
+    <updated>2026-12-14T03:33:33Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「分娩誘発、高用量オキシトシンで帝王切開減らず」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「本態性血小板血症、疾患修飾を目指す治療へ」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「指南㉕なぜ、何人採用しても「人が足りない」のか？」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_9e50ac3.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 追加：「革新的新薬のヒントは、診察室にある 医療現場の声を開発につなげる、バイエルの取り組み」（2026-12-14）の記載が追加されました</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/aec18d281d47d081587d3ec8bd037cde4d49f855</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-27T22:33:01Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「Retatrutideが結ぶ「肥満」と「循環器」」ほか新規記事・連載の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「乳癌学会・乳癌検診学会が広告表示に注意喚起」「1型糖尿病のステージ分類を採用へ」「重症AKIの腎代替療法、「持続」か「間欠」か」「五十肩の短期的な症状改善には体外衝撃波療法と麻酔下徒手授動術が有望」「対面とデジタルの融合で情報提供を進化医師一人ひとりの疑問に応える「オンラインMR」」「がんが「転移する力」はいつ備わるのか」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d7e603e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261128131124/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 「ボルノレキサント、日本人での長期忍容性良好」の記載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/a3534c4797afcc8cdbef386265ec10457a31f5f7</id>
-    <updated>2026-11-27T07:33:25Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ボルノレキサント、日本人での長期忍容性良好」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「NT-proBNP測定で心不全を早期発見へ」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_a3534c4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127073524/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

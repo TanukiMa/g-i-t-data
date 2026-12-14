@@ -1,0 +1,56 @@
+diff --git a/sites/jartjp/jp/jart/index.html b/sites/jartjp/jp/jart/index.html
+index 5fc1c3ecb..2d561c9ed 100644
+--- a/sites/jartjp/jp/jart/index.html
++++ b/sites/jartjp/jp/jart/index.html
+@@ -671,18 +671,6 @@
+ 													<div>
+ 														<div>
+ 															<div>
+-																<div>
+-																	<div>
+-																	</div>
+-																	<h2>
+-																		注目のトピックス
+-																	</h2>
+-																	<div>
+-																		<p>
+-																			学術大会をはじめ、現在ご案内中の重要な情報を掲載しています。
+-																		</p>
+-																	</div>
+-																</div>
+ 															</div>
+ 														</div>
+ 													</div>
+@@ -701,19 +689,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<img alt="第42回 日本診療放射線技師学術大会" height="491" src="https://www.jart.jp/hs-fs/hubfs/jart-members/top/academic-conference_42.png?width=715&amp;height=491&amp;name=academic-conference_42.png" width="715">
++																				<img alt="第43回 日本診療放射線技師学術大会" height="1688" src="https://www.jart.jp/hs-fs/hubfs/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E7%94%A8%E3%83%87%E3%83%BC%E3%82%BF/43JCRT_169(261210).jpg?width=3000&amp;height=1688&amp;name=43JCRT_169(261210).jpg" width="3000">
+ 																			</div>
+ 																			<div>
+ 																				<p>
+-																					第42回 日本診療放射線技師学術大会
++																					第43回 日本診療放射線技師学術大会
+ 																				</p>
+ 																				<p>
+-																					第42回 日本診療放射線技師学術大会の開催情報やプログラム、参加登録についてご案内しています。
++																					第43回 日本診療放射線技師学術大会の開催情報やプログラム、参加登録についてご案内しています。
+ 																					<br>
+ 																					最新の研究発表や講演内容をご確認いただき、ぜひご参加ください。
+ 																				</p>
+ 																				<div>
+-																					<a href="https://yamahogi.jp/jcrt42/" rel="noopener noreferrer">
++																					<a href="https://www.jcrt43.com/" rel="noopener noreferrer">
+ 																						詳細はこちらから
+ 																					</a>
+ 																				</div>
+@@ -879,7 +867,7 @@
+ 																					</li>
+ 																				</ul>
+ 																				<div>
+-																					受付前
++																					申込み可
+ 																				</div>
+ 																				<div>
+ 																					2026年度　マネジメント研修会（マネジメントラダーLv3）

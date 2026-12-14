@@ -1,0 +1,44 @@
+diff --git a/sites/jsom/jp/or/jsom/index.html b/sites/jsom/jp/or/jsom/index.html
+index a4845b9d7..f10d2b2f7 100644
+--- a/sites/jsom/jp/or/jsom/index.html
++++ b/sites/jsom/jp/or/jsom/index.html
+@@ -607,6 +607,19 @@
+ 					<div>
+ 						すべて
+ 						<div>
++							<a href="https://www.jsom.or.jp/information/20261214100000.html" rel="noopener noreferrer">
++								<dl>
++									<dt>
++										2026年12月14日
++										<span>
++											お知らせ
++										</span>
++									</dt>
++									<dd>
++										日本東洋医学会公式YouTubeチャンネルを開設しました
++									</dd>
++								</dl>
++							</a>
+ 							<a href="https://www.jsom.or.jp/information/20261208101431.html" rel="noopener noreferrer">
+ 								<dl>
+ 									<dt>
+@@ -668,19 +681,6 @@
+ 									</dd>
+ 								</dl>
+ 							</a>
+-							<a href="https://www.jsom.or.jp/kampo/relation.html" rel="noopener noreferrer">
+-								<dl>
+-									<dt>
+-										2026年08月21日
+-										<span>
+-											お知らせ
+-										</span>
+-									</dt>
+-									<dd>
+-										漢方148処方と病名マスターを更新しました
+-									</dd>
+-								</dl>
+-							</a>
+ 						</div>
+ 						重要
+ 						<div>
