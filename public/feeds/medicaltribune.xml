@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-15T07:33:33Z</updated>
+  <updated>2026-12-15T22:32:57Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 追加: 「SGLT2阻害薬、心不全高リスク糖尿病患者で便益大」</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/4db4c76c6a73cf4168c0dd5c992ce03cc83c1ce0</id>
+    <updated>2026-12-15T22:32:57Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「SGLT2阻害薬、心不全高リスク糖尿病患者で便益大」&lt;/li&gt;&lt;li&gt;追加: 「頭部外傷後の頭蓋内出血、DOAC使用で増加せず」&lt;/li&gt;&lt;li&gt;追加: 「2025年承認新薬の使用実態を探る」&lt;/li&gt;&lt;li&gt;追加: 「インフル8万例超、8道県で警報レベルに【感染症動向調査第49週：11月30日～12月6日】」&lt;/li&gt;&lt;li&gt;追加: 「〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）」&lt;/li&gt;&lt;li&gt;変更: 「肥満合併例の腰椎手術成績は？—術式別に検討」ほか 5 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_4db4c76.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「進展型小細胞肺がん、一次維持療法が新時代へ」の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/b0100cf21ba80b7f6a6ed6d1bf461e4b87f0e579</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-29T07:32:46Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_159f1d3.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261129035519/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/4334a29cbd5a1883b5989fb206f54d0adcbcc20f</id>
-    <updated>2026-11-29T03:32:47Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_4334a29.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
