@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 診療報酬・保険</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-9bb7f779.xml</id>
-  <updated>2026-12-14T07:33:29Z</updated>
+  <updated>2026-12-15T03:33:06Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-9bb7f779.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>国民健康保険中央会: 変更: 「2026年12月3日 中途採用の募集を掲載しております（システム企画・開発、保健師）」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/a9524488ee1eb06bdc7f4a7af4027f9c95b206a8</id>
+    <updated>2026-12-15T03:33:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年12月3日 中途採用の募集を掲載しております（システム企画・開発、保健師）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月15日「中途採用の募集を掲載しております（システム企画・開発、保健師、広報記者）」が掲載されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_a952448.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>診療報酬情報提供サービス - ファイルダウンロード: 変更：件数が「19,464件」から「19,466件」に変更されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu-download-menu/07690d42411c06f49e3f5cf47ca0edc903631e92</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-01T03:32:51Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: プレスリリース「令和8年9月診療分は対前年同月伸び率で確定件数 0.3%増加、確定金額 4.8%増加」（令和8年12月1日）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_f8b1e89.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>厚生労働省 - 令和８年度診療報酬改定について: 追加：疑義解釈資料の送付について（その15）（令和８年11月30日保険局医療課事務連絡）［242KB］</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-newpage-67729/91bb9013f9801e125b92173c2f946b63bb001a7d</id>
-    <updated>2026-11-30T22:32:41Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-newpage-67729/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：疑義解釈資料の送付について（その15）（令和８年11月30日保険局医療課事務連絡）［242KB］&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/newpage_67729.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-newpage-67729/diff_91bb901.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.mhlw.go.jp/stf/newpage_67729.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
