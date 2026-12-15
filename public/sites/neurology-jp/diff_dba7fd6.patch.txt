@@ -1,0 +1,674 @@
+diff --git a/sites/neurology-jp/org/neurology-jp/index-html.html b/sites/neurology-jp/org/neurology-jp/index-html.html
+index d2ca3251a..fcddc792e 100644
+--- a/sites/neurology-jp/org/neurology-jp/index-html.html
++++ b/sites/neurology-jp/org/neurology-jp/index-html.html
+@@ -518,14 +518,6 @@
+ 											【※締切間近※】第28回専門医育成教育セミナー(26.12.13開催）受講者募集《受付期間10/1 10:00～11/11 17:00》
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年10月13日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20261013_01.html" rel="noopener noreferrer">
+-											2027年度 日本神経学会海外派遣プログラム及びリリーライフサイエンス研究助成プログラムの募集について
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年10月06日
+ 									</dt>
+@@ -550,30 +542,6 @@
+ 											2027年度「研究インターンシップ」募集について（12/31〆切）
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年10月01日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20261001_02.html" rel="noopener noreferrer">
+-											2027年度「日本神経学会賞」応募要項
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年09月30日
+-									</dt>
+-									<dd>
+-										<a href="news/pdf/news_20260930_01_01.pdf" rel="noopener noreferrer">
+-											第28回専門医育成教育セミナー（26.12.13開催）受講者募集《受付期間10/1 10:00～11/11 17:00》
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年09月29日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260929_01.html" rel="noopener noreferrer">
+-											2026年度キャリア形成促進委員会ウェブセミナーのご案内
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年09月18日
+ 									</dt>
+@@ -606,38 +574,6 @@
+ 											2026年度　日本神経学会災害対策委員会ウェブセミナーのご案内
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年09月10日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260910_01.html" rel="noopener noreferrer">
+-											【第20回アジアオセアニア神経学会議演題登録に関する緊急のお願い】
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年09月09日
+-									</dt>
+-									<dd>
+-										<a href="kanren/annai-hoka/20261114_01_annai_hoka.html" rel="noopener noreferrer">
+-											（日本認知症学会）定例専門医教育セミナーB（認知症ケア研修コース）のお知らせ（2026年11月14日(土)／茨城）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年09月09日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260909_01.html" rel="noopener noreferrer">
+-											（厚生労働省）感染症危機管理専門家養成プログラム研修生募集について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年09月09日
+-									</dt>
+-									<dd>
+-										<a href="kanren/annai-hoka/20260927_01_annai_hoka.html" rel="noopener noreferrer">
+-											（日本難病医療ネットワーク学会）小児－成人移行医療特別委員会 市民公開講座のご案内（2026年9月27日(日)／WEB配信）
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年09月04日
+ 									</dt>
+@@ -678,22 +614,6 @@
+ 											「特定機能病院に関する事項について」の一部改定について
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年08月28日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260828_01.html" rel="noopener noreferrer">
+-											デュルバルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌、非小細胞肺癌、小細胞肺癌、肝細胞癌、胆道癌、子宮体癌及び胃癌）の一部改正について および セミプリマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（有棘細胞癌）の作成及び最適使用推進ガイドライン（子宮頸癌及び非小細胞肺癌）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月25日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260825_02.html" rel="noopener noreferrer">
+-											【※開催迫る！※】第10回特別教育研修会（脳卒中・てんかん・頭痛・認知症・免疫コース）　プログラム公開のご案内
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年08月25日
+ 									</dt>
+@@ -702,78 +622,6 @@
+ 											日本神経学会【会員専用】「団体保険」加入申込を受付しております　[(株)カイトーHPへ]
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年08月25日
+-									</dt>
+-									<dd>
+-										<a href="kanren/annai-hoka/20261018_01_annai_hoka.html" rel="noopener noreferrer">
+-											日本学術会議主催学術フォーラム「脳の健康（ブレインヘルス）と社会的レジリエンス」のご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月21日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260821_01.html" rel="noopener noreferrer">
+-											2026年度医療事故調査・支援センター主催研修について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月19日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260819_01.html" rel="noopener noreferrer">
+-											スラタデノツレブの最適使用推進ガイドラインについて
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月17日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260817_01.html" rel="noopener noreferrer">
+-											日本神経学会 AI関連課題対策委員会ウェブセミナーのご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月10日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260810_03.html" rel="noopener noreferrer">
+-											再生医療等の適切な提供に係る自己点検について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月10日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260810_02.html" rel="noopener noreferrer">
+-											高齢者におけるポリファーマシー対策の普及啓発資材について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月10日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260810_01.html" rel="noopener noreferrer">
+-											MID-NET利活用ガイドライン等の発出について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260807_01.html" rel="noopener noreferrer">
+-											日本神経学会 臨床遺伝ウェブセミナーのご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年08月05日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260805_01.html" rel="noopener noreferrer">
+-											「ヒトゲノム編集胚等の取扱いの規制に関する法律」の公布について
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年07月30日
+ 									</dt>
+@@ -782,38 +630,6 @@
+ 											令和8年熊本地震に対してのお見舞い
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年07月30日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260730_01.html" rel="noopener noreferrer">
+-											疑義解釈資料の送付について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年07月28日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260727_01.html" rel="noopener noreferrer">
+-											（日本医学会）ゲノム医療施策に関する基本的な計画」に関する意見書　手交および記者会見について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年07月24日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260724_01.html" rel="noopener noreferrer">
+-											医療機関における管理体制の再確認について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年07月23日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260723_02.html" rel="noopener noreferrer">
+-											「ニバドストロセルの最適使用推進ガイドラインについて」および「ナドファラゲン フィラデノベクの最適使用推進ガイドラインについて」について
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年07月23日
+ 									</dt>
+@@ -830,350 +646,6 @@
+ 											（日本脳科学関連学会連合）2026年G-Science共同声明を受けた日本脳科学関連学会連合（脳科連）の声明について
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年07月06日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260706_01.html" rel="noopener noreferrer">
+-											医療事故情報収集等事業第85回報告書および2025年年報の公表について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月29日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260629_02.html" rel="noopener noreferrer">
+-											医療事故の再発防止に向けた警鐘レポートNo.6の公表について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月29日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260629_01.html" rel="noopener noreferrer">
+-											再生医療等の安全性の確保等に関する法律に基づく再生医療等に関連した「遺伝子組換え生物等の使用等の規制による生物の多様性の確保に関する法律」に基づく手続等の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月24日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260624_03.html" rel="noopener noreferrer">
+-											デュルバルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（胃癌）の作成及び最適使用推進ガイドライン（非小細胞肺癌、小細胞肺癌、肝細胞癌、胆道癌、子宮体癌及び膀胱癌）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月24日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260624_02.html" rel="noopener noreferrer">
+-											チスレリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（胃癌）について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月24日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260624_01.html" rel="noopener noreferrer">
+-											セマグルチド（遺伝子組換え）製剤の最適使用推進ガイドライン（代謝機能障害関連脂肪肝炎）の作成と教育研修施設及び最適使用推進ガイドライン（肥満症）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月18日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260618_01.html" rel="noopener noreferrer">
+-											「特定細胞加工物の微生物学的安全性に関する指針」の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月17日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260617_02.html" rel="noopener noreferrer">
+-											2026年度神経疾患に対するイノベーション実用化推進事業　一般募集（7/31〆切）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月17日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260617_01.html" rel="noopener noreferrer">
+-											（修正のお知らせ）「医療法施行規則の一部を改正する省令の施行に伴う留意事項等について」　及び　「病院等における医療の安全を確保するための措置について」　について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月10日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260609_01.html" rel="noopener noreferrer">
+-											「特定機能病院に関する事項について」の一部改定等について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月05日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260605_02.html" rel="noopener noreferrer">
+-											レギュラトリーサイエンス戦略相談に関する実施要綱の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月05日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260605_01.html" rel="noopener noreferrer">
+-											再生医療等の提供に関連した「遺伝子組換え生物等の使用等の規制による生物の多様性の確保に関する法律」に基づく手続等について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月03日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260603_01.html" rel="noopener noreferrer">
+-											2026年度医学生・研修医のためのウェブセミナー　開催のご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年06月01日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260601_01.html" rel="noopener noreferrer">
+-											日本神経学会第10回特別教育研修会の開催について（参加登録受付開始）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月27日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260527_04.html" rel="noopener noreferrer">
+-											バンデフィテムセルの最適使用推進ガイドラインおよびラグネプロセルの最適使用推進ガイドラインについて
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月27日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260527_03.html" rel="noopener noreferrer">
+-											バリシチニブ製剤の最適使用推進ガイドライン（既存治療で効 果不十分なアトピー性皮膚炎）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月27日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260527_02.html" rel="noopener noreferrer">
+-											チルゼパチド製剤の最適使用推進ガイドライン（閉塞性睡眠時無呼吸症候群）における教育研修施設について、チルゼパチド製剤の最適使用推進ガイドライン（閉塞性睡眠時無呼吸症候群）の作成及び最適使用推進ガイドライン（肥満症）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月27日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260527_01.html" rel="noopener noreferrer">
+-											令和7年度治験エコシステム導入推進事業における活動報告書について、PMDA信頼性保証部説明会2026初夏「治験エコシステム×制度改正アップデート」の開催について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月12日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260512_01.html" rel="noopener noreferrer">
+-											「医療機器及び体外診断用医薬品のリスク管理指針について」の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月08日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260507_04.html" rel="noopener noreferrer">
+-											2026年度日本神経学会【会員専用】「団体保険」加入申込を受付しております　[(株)カイトーHPへ]
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260507_03.html" rel="noopener noreferrer">
+-											医療法施行規則の一部を改正する省令の公布等」及び「特定機能病院に関する事項について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260507_02.html" rel="noopener noreferrer">
+-											医薬品等の対面助言に係る日程調整依頼書の提出可能期間の前倒し及び拡大について（事前周知・R8年6月開始）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年05月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260507_01.html" rel="noopener noreferrer">
+-											沢井製薬株式会社の『デュロキセチンカプセル20mg/30mg「サワイ」』からニトロソアミン化合物検出のお知らせ
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月30日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260430_01.html" rel="noopener noreferrer">
+-											臨床研究法における臨床研究の利益相反管理について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月21日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260421_01.html" rel="noopener noreferrer">
+-											（日本小児神経学会）脊髄性筋萎縮症治療薬のゾルゲンスマ髄注適正使用指針を公開しました
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月16日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260416_02.html" rel="noopener noreferrer">
+-											デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息、鼻茸を伴う慢性副鼻腔炎）について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月16日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260416_01.html" rel="noopener noreferrer">
+-											テゼペルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（鼻茸を伴う慢性副鼻腔炎）の作成及び最適使用推進ガイドライン（気管支喘息）の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月08日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260408_01.html" rel="noopener noreferrer">
+-											リソカブタゲン マラルユーセルの最適使用推進ガイドラインの一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260407_01.html" rel="noopener noreferrer">
+-											日本神経学会会員の皆様へ2026年度「研究インターンシップ」募集期間延長のお知らせ（5/7〆切）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月03日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260403_03.html" rel="noopener noreferrer">
+-											「ヒトES細胞の使用に関する指針」及び「ヒトiPS細胞又はヒト組織幹細胞からの生殖細胞の作成を行う研究に関する指針」等の一部改正について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月03日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260403_02.html" rel="noopener noreferrer">
+-											医療法施行規則の一部を改正する省令の施行に伴う留意事項等について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月03日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260403_01.html" rel="noopener noreferrer">
+-											病院等における医療の安全を確保するための措置について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年04月01日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260401_01.html" rel="noopener noreferrer">
+-											医療事故情報収集等事業第84回報告書の公表について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月26日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260326_02.html" rel="noopener noreferrer">
+-											後天性低フィブリノゲン血症における乾燥人フィブリノゲンの使用に当たっての留意事項について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月26日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260326_01.html" rel="noopener noreferrer">
+-											医療法施行規則の一部を改正する省令等の公布等について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月23日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260323_02.html" rel="noopener noreferrer">
+-											「医療事故の再発防止に向けた警鐘レポートNo.5の公表について」のご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月23日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260323_01.html" rel="noopener noreferrer">
+-											「レチファンリマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（肛門管扁平上皮癌）について」のご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月06日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260306_02.html" rel="noopener noreferrer">
+-											（日本薬系学会連合）報告：薬系博士人材養成の現状と展望 の周知について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月06日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260306_01.html" rel="noopener noreferrer">
+-											2026年度（第52回）日本神経学会神経内科専門医試験日程について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年03月05日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260305_01.html" rel="noopener noreferrer">
+-											「アセメタシン」の効能効果等の頭痛における適応外使用の事例の承認に関するご案内
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年02月25日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260225_02.html" rel="noopener noreferrer">
+-											2026年医学生・研修医のための脳神経内科サマーキャンプin Izumoについて
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年02月18日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260218_01.html" rel="noopener noreferrer">
+-											最適使用推進ガイドラインの取扱いに関する質疑応答集（Q&A）について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年02月13日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260212_02.html" rel="noopener noreferrer">
+-											「献血グロベニン®-I静注用2500mg/5000mg」の代替期間終了及び「グロベニン®-I 10%静注」の代替使用に関するご案内
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2026年02月12日
+ 									</dt>
+@@ -1190,54 +662,6 @@
+ 											2026年度「国内フェローシップ」募集について（随時募集）
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2026年02月03日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260203_01.html" rel="noopener noreferrer">
+-											第167回日本医学会シンポジウム・第38回日本医学会公開フォーラムのOnlineライブラリー掲載のお知らせ
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年01月19日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260119_01.html" rel="noopener noreferrer">
+-											年会費銀行引き落とし口座登録について（お願い）
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年01月16日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260116_01.html" rel="noopener noreferrer">
+-											「使用上の注意」改訂指示通知（1月13日発出）について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年01月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260107_04.html" rel="noopener noreferrer">
+-											デュピルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息、アトピー性皮膚炎、慢性閉塞性肺疾患）の一部改正について、アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（胸腺癌）について
+-										</a>
+-									</dd>
+-									<dt>
+-										2026年01月07日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20260107_02.html" rel="noopener noreferrer">
+-											医療事故情報収集等事業第83回報告書の公表について
+-										</a>
+-									</dd>
+-									<dt>
+-										2025年12月26日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20251226_01.html" rel="noopener noreferrer">
+-											2025年度 日本神経学会 産官学イノベーションスクール開催案内（2026/2/26開催）
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2025年11月19日
+ 									</dt>
+@@ -1246,22 +670,6 @@
+ 											抗補体製剤使用時の髄膜炎菌感染症対応に関する情報提供
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2025年11月05日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20251105_01.html" rel="noopener noreferrer">
+-											勤務医への感謝状贈呈について
+-										</a>
+-									</dd>
+-									<dt>
+-										2025年10月15日
+-									</dt>
+-									<dd>
+-										<a href="guidelinem/als_tuiho2025.html" rel="noopener noreferrer">
+-											筋萎縮性側索硬化症（ALS）診療ガイドライン2023追補版2025について
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2025年10月06日
+ 									</dt>
+@@ -1278,14 +686,6 @@
+ 											「Protcas GWプロテクションシステムの実施医教育プログラム」について
+ 										</a>
+ 									</dd>
+-									<dt>
+-										2024年10月08日
+-									</dt>
+-									<dd>
+-										<a href="news/news_20241008_01.html" rel="noopener noreferrer">
+-											日本医学会連合TEAM事業『加齢性難聴の啓発に基づく健康寿命延伸事業』について
+-										</a>
+-									</dd>
+ 									<dt>
+ 										2024年07月30日
+ 									</dt>
