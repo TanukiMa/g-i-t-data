@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 厚生労働省 - 近畿厚生局</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/mhlw-kinki.xml</id>
-  <updated>2026-12-15T03:33:06Z</updated>
+  <updated>2026-12-16T22:32:52Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/mhlw-kinki.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-kinki/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>厚生労働省 - 近畿厚生局: 変更：「申請・届出」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-kinki/a840b0a01c129f27a269a8451ba5b2ef38baea3d</id>
+    <updated>2026-12-16T22:32:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlw-kinki/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「申請・届出」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「基本診療料の届出様式（令和8年度診療報酬改定）を更新しました」（2026年12月7日）の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「「外来／在宅／リハビリテーション データ提出加算及び充実管理加算に係る取扱いについて」のページを更新しました。」（2026年12月3日）の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：2026年12月17日付で保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」に関する案内が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://kouseikyoku.mhlw.go.jp/kinki/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlw-kinki/diff_a840b0a.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>厚生労働省 - 近畿厚生局: 追加: 「保険医療機関等に関する通知（令和8年度）を更新しました。」（2026年12月15日）の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlw-kinki/8cb6d0fea18eb2d9b01a602094ecffb7c17b3676</id>

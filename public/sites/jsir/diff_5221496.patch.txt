@@ -1,0 +1,38 @@
+diff --git a/sites/jsir/jp/or/jsir/index.html b/sites/jsir/jp/or/jsir/index.html
+index 04b71118e..f78258fe1 100644
+--- a/sites/jsir/jp/or/jsir/index.html
++++ b/sites/jsir/jp/or/jsir/index.html
+@@ -406,6 +406,16 @@
+ 								<h2>
+ 									<img alt="" src="/lib/2017/images/top/ttl_news.png">
+ 								</h2>
++								<dl>
++									<dt>
++										2026.12.16
++									</dt>
++									<dd>
++										<a href="https://www.jsir.or.jp/member/member-nl/" rel="noopener noreferrer">
++											『IVR学会ニュースレター』No.31 発行のご案内
++										</a>
++									</dd>
++								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.11.20
+@@ -466,16 +476,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.07.08
+-									</dt>
+-									<dd>
+-										<a href="https://www.jsir.or.jp/kaiin/seminarindex/student/" rel="noopener noreferrer">
+-											医学生・研修医セミナーのお申込を開始いたしました
+-										</a>
+-									</dd>
+-								</dl>
+ 								<a href="https://www.jsir.or.jp/oldinfo2018/" rel="noopener noreferrer">
+ 									過去のお知らせはこちら
+ 								</a>
