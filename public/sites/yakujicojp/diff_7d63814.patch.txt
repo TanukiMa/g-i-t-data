@@ -1,0 +1,587 @@
+diff --git a/sites/yakujicojp/jp/co/yakuji/index.html b/sites/yakujicojp/jp/co/yakuji/index.html
+index 23dd04f58..85d0d3591 100644
+--- a/sites/yakujicojp/jp/co/yakuji/index.html
++++ b/sites/yakujicojp/jp/co/yakuji/index.html
+@@ -397,20 +397,26 @@
+ 				<div>
+ 					<div>
+ 						<h2>
+-							<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
+-								【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で
++							<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
++								【エーザイ】新CEOに内藤景介COO‐39年ぶり、晴夫氏の長男
+ 							</a>
+ 						</h2>
+ 					</div>
+ 					<div>
+-						2026年12月17日 (木) 08:31
++						2026年12月18日 (金) 06:33
+ 					</div>
+ 					<div>
++						<div>
++							<img alt="内藤景介氏（右）" height="423" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_01-02.jpg" width="540">
++							<p>
++								内藤景介氏（右）
++							</p>
++						</div>
+ 						<p>
+-							医薬品医療機器総合機構（PMDA）は、海外で臨床開発が先行した抗悪性腫瘍剤について、日本人患者における忍容性評価の実施に関する考え方をまとめた。海外の臨床試験データなどから日本人患者の安全性・忍容性を合理的に予測できる場合には、独立した臨床試験を実施しないことも可能とした。安全性情報が限られる場合や民族差が懸念される場合は、原則として日本人患者での忍容性評価を求める。患者の安全性確保と国際共同治験への円滑な参加の両立を図る。
++							エーザイは16日、1988年4月に社長に就任して以来、約38年にわたり経営を担ってきた内藤晴夫CEOの後任に長男でCOOの内藤景介氏が決定したと発表した。グローバル企業へ成長させた晴夫氏のカリスマ経営から、景介氏のリーダーシップとそれを支える執行役体制強化によるチーム経営に改める。今後も患者・家族の目線で事業を行うhhc理念を経営の軸にし、重点の癌、認知症領域の成長とオレキシン創薬の主力事業化を目指してグローバル成長に取り組む。
+ 						</p>
+ 						<p>
+-							<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
++							<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
+ 								続きを読む »
+ 							</a>
+ 						</p>
+@@ -432,14 +438,15 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
++									<img alt="内藤景介氏（右）" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_01-02-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
+-									【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で
++								<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
++									【エーザイ】新CEOに内藤景介COO‐39年ぶり、晴夫氏の長男
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -448,15 +455,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
+-									<img alt="塚本氏" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_10-01-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143245.html" rel="noopener noreferrer">
++									<img alt="武田氏" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_02-01-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
+-									【JACDS】地域貢献の必要性強調‐持続可能なサプライチェーンに
++								<a href="https://www.yakuji.co.jp/entry143245.html" rel="noopener noreferrer">
++									【くすり未来塾】MCM薬価も原価方式を‐健康安全保障上の観点で
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -465,14 +472,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143114.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143244.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143114.html" rel="noopener noreferrer">
+-									【キッセイ薬品】膀胱癌再発リスク68％減‐腫瘍溶解性免疫療法の第III相
++								<a href="https://www.yakuji.co.jp/entry143244.html" rel="noopener noreferrer">
++									【厚労省】「正当な理由」確認義務付け‐零売の関係省令を公布
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -481,14 +488,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143108.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143242.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143108.html" rel="noopener noreferrer">
+-									【PMDA】副作用報告サイト停止‐不正アクセスで再開未定
++								<a href="https://www.yakuji.co.jp/entry143242.html" rel="noopener noreferrer">
++									【上野厚労相ら】薬効群の表現法再検討‐一般薬遠隔販売で合意
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -497,14 +504,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143106.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143106.html" rel="noopener noreferrer">
+-									MFN実効性に疑問の声‐薬価引き上げは検証必要
++								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
++									【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月17日 (木)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -513,14 +520,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143111.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
++									<img alt="塚本氏" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_10-01-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143111.html" rel="noopener noreferrer">
+-									【厚労省検討会議】4件の公知申請が妥当‐膵癌の術後補助療法など
++								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
++									【JACDS】地域貢献の必要性強調‐持続可能なサプライチェーンに
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月17日 (木)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -724,15 +732,15 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/a0bb128e592eb428ac092a63f54fc596-100x100.webp" width="100">
++								<a href="https://www.yakuji.co.jp/entry143226.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_27-02-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
+-									【新製品】『plus eau（プリュスオー）』とろける質感のスタイリングヘアバーム2種が誕生　多…
++								<a href="https://www.yakuji.co.jp/entry143226.html" rel="noopener noreferrer">
++									【新製品】6種の生薬が胸焼けに効果‐「ガストケア」発売　アリナミン製薬
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -741,11 +749,11 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143189.html" rel="noopener noreferrer">
+-									<img alt="Pannoramic MIDI III" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/20261217_1216ka5-1-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/a0bb128e592eb428ac092a63f54fc596-100x100.webp" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143189.html" rel="noopener noreferrer">
+-									【新製品】「Pannoramic」シリーズに蛍光対応モデル3機種を追加‐製品のラインアップ拡充を図…
++								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
++									【新製品】『plus eau（プリュスオー）』とろける質感のスタイリングヘアバーム2種が誕生　多…
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -818,14 +826,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143223.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
+-									私大再編と薬大の使命
++								<a href="https://www.yakuji.co.jp/entry143223.html" rel="noopener noreferrer">
++									一般薬の遠隔販売、慎重な運用を
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -834,14 +842,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
+-									創薬の価値を社会に伝えるために
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
++									私大再編と薬大の使命
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -862,14 +870,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142860.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143225.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142860.html" rel="noopener noreferrer">
+-									地域の健康生活拠点に近づくDgs
++								<a href="https://www.yakuji.co.jp/entry143225.html" rel="noopener noreferrer">
++									中国台頭、日本の製薬産業の勝算
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月11日 (金)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -878,14 +886,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142530.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142860.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142530.html" rel="noopener noreferrer">
+-									伝統医学の価値啓発活動に期待
++								<a href="https://www.yakuji.co.jp/entry142860.html" rel="noopener noreferrer">
++									地域の健康生活拠点に近づくDgs
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月04日 (金)
++									2026年12月11日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1284,14 +1292,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143237.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
+-									薬事日報　2026/12/16
++								<a href="https://www.yakuji.co.jp/entry143237.html" rel="noopener noreferrer">
++									薬事日報　2026/12/18
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1300,14 +1308,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
+-									薬事日報　2026/12/14
++								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
++									薬事日報　2026/12/16
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1468,14 +1476,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143129.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143214.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143129.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト　2026/12/16
++								<a href="https://www.yakuji.co.jp/entry143214.html" rel="noopener noreferrer">
++									プレスリリース・タイトルリスト　2026/12/17
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月17日 (木)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1484,14 +1492,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143060.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143129.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143060.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143129.html" rel="noopener noreferrer">
++									プレスリリース・タイトルリスト　2026/12/16
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1512,14 +1520,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143130.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143215.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143130.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト：新製品　2026/12/16
++								<a href="https://www.yakuji.co.jp/entry143215.html" rel="noopener noreferrer">
++									プレスリリース・タイトルリスト：新製品　2026/12/17
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月17日 (木)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1528,14 +1536,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143062.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143130.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143062.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト：新製品　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143130.html" rel="noopener noreferrer">
++									プレスリリース・タイトルリスト：新製品　2026/12/16
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1556,14 +1564,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143201.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143229.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143201.html" rel="noopener noreferrer">
+-									行政情報リスト　2026/12/16
++								<a href="https://www.yakuji.co.jp/entry143229.html" rel="noopener noreferrer">
++									行政情報リスト　2026/12/17
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月16日 (水)
++									2026年12月17日 (木)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1572,14 +1580,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143083.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143201.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143083.html" rel="noopener noreferrer">
+-									行政情報リスト　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143201.html" rel="noopener noreferrer">
++									行政情報リスト　2026/12/16
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1691,14 +1699,15 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
++									<img alt="内藤景介氏（右）" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_01-02-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143109.html" rel="noopener noreferrer">
+-									【PMDA】抗癌剤の日本人試験求めず‐海外データから予測可能で
++								<a href="https://www.yakuji.co.jp/entry143240.html" rel="noopener noreferrer">
++									【エーザイ】新CEOに内藤景介COO‐39年ぶり、晴夫氏の長男
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1707,15 +1716,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
+-									<img alt="塚本氏" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_10-01-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143245.html" rel="noopener noreferrer">
++									<img alt="武田氏" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_02-01-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143112.html" rel="noopener noreferrer">
+-									【JACDS】地域貢献の必要性強調‐持続可能なサプライチェーンに
++								<a href="https://www.yakuji.co.jp/entry143245.html" rel="noopener noreferrer">
++									【くすり未来塾】MCM薬価も原価方式を‐健康安全保障上の観点で
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1724,15 +1733,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/a0bb128e592eb428ac092a63f54fc596-100x100.webp" width="100">
++								<a href="https://www.yakuji.co.jp/entry143244.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143196.html" rel="noopener noreferrer">
+-									【新製品】『plus eau（プリュスオー）』とろける質感のスタイリングヘアバーム2種が誕生　多…
++								<a href="https://www.yakuji.co.jp/entry143244.html" rel="noopener noreferrer">
++									【厚労省】「正当な理由」確認義務付け‐零売の関係省令を公布
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1741,15 +1749,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143189.html" rel="noopener noreferrer">
+-									<img alt="Pannoramic MIDI III" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/20261217_1216ka5-1-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143242.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143189.html" rel="noopener noreferrer">
+-									【新製品】「Pannoramic」シリーズに蛍光対応モデル3機種を追加‐製品のラインアップ拡充を図…
++								<a href="https://www.yakuji.co.jp/entry143242.html" rel="noopener noreferrer">
++									【上野厚労相ら】薬効群の表現法再検討‐一般薬遠隔販売で合意
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1758,14 +1765,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143188.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143226.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13255_27-02-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143188.html" rel="noopener noreferrer">
+-									【ウィーメックス】「Teladoc HEALTH」発売開始から5周年‐累計接続回数3万3000回を突破
++								<a href="https://www.yakuji.co.jp/entry143226.html" rel="noopener noreferrer">
++									【新製品】6種の生薬が胸焼けに効果‐「ガストケア」発売　アリナミン製薬
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1774,14 +1782,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143187.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143225.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143187.html" rel="noopener noreferrer">
+-									【シスメックス】カザフスタンに現地法人を設立‐中央アジアでの事業基盤を強化
++								<a href="https://www.yakuji.co.jp/entry143225.html" rel="noopener noreferrer">
++									中国台頭、日本の製薬産業の勝算
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1790,14 +1798,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143186.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143223.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143186.html" rel="noopener noreferrer">
+-									【島津製作所】CVCファンド「Shimadzu FIF」、ライノフラックスに追加出資し協業へ
++								<a href="https://www.yakuji.co.jp/entry143223.html" rel="noopener noreferrer">
++									一般薬の遠隔販売、慎重な運用を
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1806,15 +1814,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143141.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/20261217_1216ka1-100x100.png" width="100">
++								<a href="https://www.yakuji.co.jp/entry143237.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143141.html" rel="noopener noreferrer">
+-									【キヤノンS&S】3つの新サービスを提供開始‐「SCS評価制度」の★4取得を支援
++								<a href="https://www.yakuji.co.jp/entry143237.html" rel="noopener noreferrer">
++									薬事日報　2026/12/18
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月17日 (木)
++									2026年12月18日 (金)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1834,7 +1841,7 @@
+ 					</div>
+ 					<div>
+ 						年月別 全記事一覧
+-		 2026年12月  (250)
++		 2026年12月  (261)
+ 	 2026年11月  (337)
+ 	 2026年10月  (380)
+ 	 2026年9月  (341)
