@@ -1,0 +1,109 @@
+diff --git a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+index c052abd72..d2dde462f 100644
+--- a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
++++ b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+@@ -277,6 +277,13 @@
+ 				<div>
+ 					<div>
+ 						<ul>
++							<li>
++								<div>
++									<a href="/news/detail?id=1813&amp;is_top=yes" rel="noopener noreferrer">
++										【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
++									</a>
++								</div>
++							</li>
+ 							<li>
+ 								<div>
+ 									<a href="/news/detail?id=1749&amp;is_top=yes" rel="noopener noreferrer">
+@@ -518,7 +525,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.16
++														2026.12.17
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -527,8 +534,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1810&amp;is_top=yes" rel="noopener noreferrer">
+-														令和８年熊本地震の義援金募集に関するご報告
++													<a href="/news/detail?id=1812&amp;is_top=yes" rel="noopener noreferrer">
++														【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -546,8 +553,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1809&amp;is_top=yes" rel="noopener noreferrer">
+-														2027年加入版 「薬剤師賠償責任保険・サイバー保険等」日本薬剤師会取扱い各種保険の募集を開始します。
++													<a href="/news/detail?id=1810&amp;is_top=yes" rel="noopener noreferrer">
++														令和８年熊本地震の義援金募集に関するご報告
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -556,7 +563,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.11
++														2026.12.16
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -565,8 +572,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1803&amp;is_top=yes" rel="noopener noreferrer">
+-														「三師会　厚生労働大臣に要望書を提出」について「活動報告」に掲載しました
++													<a href="/news/detail?id=1809&amp;is_top=yes" rel="noopener noreferrer">
++														2027年加入版 「薬剤師賠償責任保険・サイバー保険等」日本薬剤師会取扱い各種保険の募集を開始します。
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -575,7 +582,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.10
++														2026.12.11
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -584,8 +591,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1798&amp;is_top=yes" rel="noopener noreferrer">
+-														【重要】日本薬剤師会研修プラットフォームは今回の不正アクセスの対象外です
++													<a href="/news/detail?id=1803&amp;is_top=yes" rel="noopener noreferrer">
++														「三師会　厚生労働大臣に要望書を提出」について「活動報告」に掲載しました
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -594,7 +601,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.04
++														2026.12.10
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -603,8 +610,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1788&amp;is_top=yes" rel="noopener noreferrer">
+-														【健検】日本健康マスター検定 第29回試験開催のお知らせ
++													<a href="/news/detail?id=1798&amp;is_top=yes" rel="noopener noreferrer">
++														【重要】日本薬剤師会研修プラットフォームは今回の不正アクセスの対象外です
+ 													</a>
+ 												</div>
+ 											</div>
