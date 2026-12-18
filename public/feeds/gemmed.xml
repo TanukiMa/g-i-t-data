@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t gemmed</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/gemmed.xml</id>
-  <updated>2026-12-18T03:33:05Z</updated>
+  <updated>2026-12-18T07:35:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/gemmed.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>gemmed: 変更: 「2027年度薬価中間年改定の骨格固まる、2025年度改定を踏襲するとともに医薬品安定供給・革新的新薬の評価を組み合わせ―中医協（2）」の記載が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/e932e7d5b43cbfb0665229546f1abfc68a28b1b6</id>
+    <updated>2026-12-18T07:35:43Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「2027年度薬価中間年改定の骨格固まる、2025年度改定を踏襲するとともに医薬品安定供給・革新的新薬の評価を組み合わせ―中医協（2）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「標準的な出産への新保険給付（分娩費）、医療機関等に求められる「責務」や「人員配置・体制・設備」などの基準論議開始—中医協（1）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「病院経営は依然として厳しく「2027年度の期中（臨時）診療報酬改定」と「機動的な補助金・支援金」が必要不可欠—四病協」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「搾乳された母乳を取り違え「別の児の母乳を授乳してしまう」事故が散発、母乳取り出し時や授乳前の照合徹底を—医療機能評価機構」「Microsoft社の製品に深刻な脆弱性、すぐさまバージョンアップと侵害有無の確認を—国家サイバー統括室」「物価上昇対応のため介護報酬でも【物価対応加算】を新設、処遇改善加算の充実、基準費用額の引き上げも―社保審・介護給付費分科会（1）」ほか 3 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_e932e7d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>gemmed: 追加: 「2026年11月までに累計4016件の医療事故が報告され、うち89.6％で院内調査完了—日本医療安全調査機構」（2026.12.18）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/fc2d8f19c801124e8bc815827ab33e7de9fd66fb</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-28T22:32:51Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_529ea7d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gemmed: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/78191b3fb649d9ff11d937d0a44d4fdb415c36f8</id>
-    <updated>2026-11-27T22:33:00Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_78191b3.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
