@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医療DX・医療情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-b00dc86b.xml</id>
-  <updated>2026-12-17T22:33:18Z</updated>
+  <updated>2026-12-18T03:33:08Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-b00dc86b.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>大学病院医療情報ネットワークセンター(UMIN): 変更: 「メールサービスに関するサービス一時停止のお知らせ」が「【完了】メールサービスに関するサービス一時停止のお知らせ」に変更され、停止時間が「2026年12月18日（金）12…</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/a670a16b9696e1ba6787fcf28153cf946d2de49c</id>
+    <updated>2026-12-18T03:33:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「メールサービスに関するサービス一時停止のお知らせ」が「【完了】メールサービスに関するサービス一時停止のお知らせ」に変更され、停止時間が「2026年12月18日（金）12:00～14:00」から「2026年12月18日（金）12:00～12:15」に変更されたほか、メンテナンス完了と再開の旨が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「1/29 臨床研究推進セミナー（神戸大学）「医学研究のための個人情報保護法入門 2027 ～倫理指針改正で変わったこと・変わらないこと～」」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和9年度「オンライン臨床試験特論コース」　全18回」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_a670a16.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 追加: 調達情報として「審査システムに係るファイル・帳票出力領域の設計・開発及び運用保守業務一式についてを掲載しました（令和8年12月18日、医療機関・保険者）」が掲載されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/6bdf568aec15aac06a84732b290aab116e28d215</id>
+    <updated>2026-12-18T03:33:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 調達情報として「審査システムに係るファイル・帳票出力領域の設計・開発及び運用保守業務一式についてを掲載しました（令和8年12月18日、医療機関・保険者）」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「「審査の差異の可視化レポート」の「審査の一般的な取扱い事例」のフォローアップ検証(医科4事例)及び再フォローアップ検証(医科1事例)のレポートを掲載しました」が掲載されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_6bdf568.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 「メールサービスに関するサービス一時停止のお知らせ」（2026年12月18日12:00～14:00）が掲載されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/c92b6e08aee06e1de33c669261472364f519e426</id>
@@ -343,19 +357,5 @@
     <updated>2026-12-02T03:33:06Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_e9bd611.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本HL7協会: 追加: 「https://www.hl7.jp/HL7AOC2027/」へのリンクバナーが追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hl7jp/727e6e85da3b88dc8c98ec2f211bcde7e21c3e6d</id>
-    <updated>2026-12-02T03:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hl7jp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「https://www.hl7.jp/HL7AOC2027/」へのリンクバナーが追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「http://www.regonline.com/builder/site/Default.aspx?eventid=707718」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hl7.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hl7jp/diff_727e6e8.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 久留米大学 感染医学講座 ウイルス・寄生虫学部門 教授公募ほか教員・研究職公募情報の掲載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/e43d5703b5132b30b381b44551a338f5a7af8e5c</id>
-    <updated>2026-12-01T22:32:55Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 久留米大学 感染医学講座 ウイルス・寄生虫学部門 教授公募ほか教員・研究職公募情報の掲載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 循環器病研究振興財団 循環器疾患看護研究助成（2027年度）および日本腎臓財団 J-DOPPS CLIP 2026の助成金情報が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「名古屋大学 大学院医学系研究科 総合保健学専攻 予防・リハビリテーション科学 作業療法科学 助教公募」「東京大学大学院 医学系研究科 社会連携講座 ナーシングデータサイエンス講座 特任研究員または特任助教（1名） 特任研究員公募」ほか1件の公募情報の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「リカケンホールディングス株式会社 2027年度 リカケンホールディングス 若手研究者支援助成」「木村看護教育振興財団 海外看護研修助成」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 福井医療大学による新規複合トレーニングの効果検証や京都大学による薬局利用者に対する個別化服薬支援モデルの構築と評価_Aなどの臨床試験情報（UMIN-CTR）が多数追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「山口大学呼吸器・感染症内科：呼吸器疾患における包括的レジストリー研究 多面的データの収集・解析による病態解明」「東京科学大学：集中治療領域でせん妄患者をケアする看護師の困難感軽減に向けたプログラム開発および実施可能性の検討」ほか多数の臨床試験情報の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_e43d570.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
