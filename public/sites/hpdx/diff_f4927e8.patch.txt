@@ -1,0 +1,51 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index cec87fc44..570dcdc7d 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -106,19 +106,11 @@
+ 					<div>
+ 						<div>
+ 							<ul>
+-								<li>
+-									<img alt="" height="346" src="index.images/mvimg_20261217_1.png" width="500">
+-								</li>
+ 								<li>
+ 									<a href="/yoshiki/index.html" rel="noopener noreferrer">
+ 										<img alt="" height="333" src="index.images/mvimg_20261202.png" width="500">
+ 									</a>
+ 								</li>
+-								<li>
+-									<a href="/oshirase/oshirase_r071205.html" rel="noopener noreferrer">
+-										<img alt="" height="333" src="index.images/mvimg_20261201.png" width="500">
+-									</a>
+-								</li>
+ 								<li>
+ 									<a href="/saigai/index.html" rel="noopener noreferrer">
+ 										<img alt="災害に関するお知らせ" height="346" src="index.images/mvimg_saigai_all.png" width="500">
+@@ -174,11 +166,9 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="" rel="noopener noreferrer">
++								<a href="https://search.ssk-apps.com/search-management-staff/" rel="noopener noreferrer">
+ 									<img alt="" src="/images/fixed_info_icon2.png" width="90">
+ 									<span>
+-										【メンテナンス中】
+-										<br>
+ 										医療機関等照会連絡先
+ 										<br>
+ 										（問い合わせ先）検索
+@@ -305,13 +295,6 @@
+ 								</a>
+ 							</span>
+ 						</li>
+-						<li>
+-							<span>
+-								<a href="/oshirase/oshirase_r071205.html" rel="noopener noreferrer">
+-									物流増加に伴う送付物の遅延について（令和8年12月1日）
+-								</a>
+-							</span>
+-						</li>
+ 						<li>
+ 							<span>
+ 								<a href="/seikyushiharai/titansys/index.html" rel="noopener noreferrer">

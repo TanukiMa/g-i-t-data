@@ -1,0 +1,16 @@
+diff --git a/sites/jslm-2/org/jslm/index.html b/sites/jslm-2/org/jslm/index.html
+index f9f973ded..e2192f048 100644
+--- a/sites/jslm-2/org/jslm/index.html
++++ b/sites/jslm-2/org/jslm/index.html
+@@ -2718,6 +2718,11 @@
+ 									<img alt="シスメックス株式会社" height="60" src="banner/20210831.gif" width="200">
+ 								</a>
+ 							</li>
++							<li>
++								<a href="https://www.yodosha.co.jp/rnote/kensatips//" rel="noopener noreferrer">
++									<img alt="" height="60" src="banner/book03.png" width="200">
++								</a>
++							</li>
+ 						</ul>
+ 					</div>
+ 				</div>
