@@ -1,0 +1,77 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index d267e8a29..d78464068 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -192,6 +192,19 @@
+ 			</h2>
+ 			<div>
+ 				<ul>
++					<li>
++						<p>
++							2026年11月30日
++						</p>
++						<p>
++							統計情報
++						</p>
++						<p>
++							<a href="https://www.kokuho.or.jp/statistics/iryouhi/2026-0729-0946-11.html" rel="noopener noreferrer">
++								「医療費速報　令和8年8月診療分」等を掲載しました。
++							</a>
++						</p>
++					</li>
+ 					<li>
+ 						<p>
+ 							2026年11月30日
+@@ -409,19 +422,6 @@
+ 							</a>
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年9月9日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								神奈川県、長野県、山口県在宅保健師等会会報を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年9月9日
+@@ -439,32 +439,6 @@
+ 							ご応募、ぜひお待ちしております！
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年09月04日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								兵庫県在宅保健師等会会報を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年9月1日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/sukoyaka.html" rel="noopener noreferrer">
+-								すこやかリレー令和8年9月1日号「糖尿病予防対策の実施」を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年8月31日

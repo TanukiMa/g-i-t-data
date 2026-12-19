@@ -1,0 +1,422 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 52cb0aaf0..5c21dd452 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1483,7 +1483,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月3日の新着ニュース
++															12月4日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1500,20 +1500,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="柴苓湯による間質性肺炎、報告やまず" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
++																<img alt="バラシクロビルで眼部帯状疱疹の合併症減らず" src="https://asset.mtweb.jp/media/2026/11/30175730/ChatGPT-Image-20261130_HZO-x-VACV.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624047" rel="noopener noreferrer">
+-																			柴苓湯による間質性肺炎、報告やまず
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623551" rel="noopener noreferrer">
++																			バラシクロビルで眼部帯状疱疹の合併症減らず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-03
++																			2026-12-04
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1549,20 +1549,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="FRAXは2型糖尿病の骨折リスクを過小評価" src="https://asset.mtweb.jp/media/2026/12/01150419/ChatGPT-Image-20261201_T2DMxFRAX.jpg">
++																<img alt="更年期のVMS治療に、ホルモン補充療法以外の新選択肢" src="https://asset.mtweb.jp/media/2026/07/09115820/%E4%BB%8A%E9%87%8E%E8%89%AF%EF%BC%88%E7%94%A3%E5%A9%A6%E4%BA%BA%E7%A7%91%EF%BC%89.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623692" rel="noopener noreferrer">
+-																			FRAXは2型糖尿病の骨折リスクを過小評価
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
++																			更年期のVMS治療に、ホルモン補充療法以外の新選択肢
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-03
++																			2026-12-04
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1598,13 +1598,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="https://asset.mtweb.jp/media/2026/06/30102904/com_dr_KazumaYunoki_thum_w440h275.jpg">
++																<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="https://asset.mtweb.jp/media/2026/11/27111150/com_644-cut_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
+-																			ICU退室後のフォローは誰が、いつ担うのか
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
++																			集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1647,13 +1647,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【MASLD】新たな時代を迎えた診断と治療" src="https://asset.mtweb.jp/media/2026/11/03153931/com_insight2026rinsyou_kawaguchiPH_thum_w440h275.png">
++																<img alt="日本人の非肥満HFpEF、発症の鍵は高血圧にあり" src="https://asset.mtweb.jp/media/2026/11/24143840/52786_face01.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623343" rel="noopener noreferrer">
+-																			【MASLD】新たな時代を迎えた診断と治療
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
++																			日本人の非肥満HFpEF、発症の鍵は高血圧にあり
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1696,13 +1696,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="認知症発症の引き金としてVZV感染が浮上" src="https://asset.mtweb.jp/media/2026/06/19183756/com_drwatanabe_thum_w440h275_old.jpg">
++																<img alt="〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622787" rel="noopener noreferrer">
+-																			認知症発症の引き金としてVZV感染が浮上
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
++																			〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1745,20 +1745,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="治療抵抗性高血圧に最も有効な降圧薬は？" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
++																<img alt="柴苓湯による間質性肺炎、報告やまず" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623404" rel="noopener noreferrer">
+-																			治療抵抗性高血圧に最も有効な降圧薬は？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624047" rel="noopener noreferrer">
++																			柴苓湯による間質性肺炎、報告やまず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-02
++																			2026-12-03
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1794,20 +1794,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="片頭痛へのCGRP関連薬、漢方でサポート" src="https://asset.mtweb.jp/media/2026/11/12165521/com_jsnt44_thum_w440h275.png">
++																<img alt="FRAXは2型糖尿病の骨折リスクを過小評価" src="https://asset.mtweb.jp/media/2026/12/01150419/ChatGPT-Image-20261201_T2DMxFRAX.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623602" rel="noopener noreferrer">
+-																			片頭痛へのCGRP関連薬、漢方でサポート
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623692" rel="noopener noreferrer">
++																			FRAXは2型糖尿病の骨折リスクを過小評価
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-02
++																			2026-12-03
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1840,7 +1840,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月3日の新着連載
++															12月4日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1860,19 +1860,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
+-																					<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="/assets/images/rensai/doceye/thumbnails/柚木一馬（麻酔科）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
++																					<img alt="更年期のVMS治療に、ホルモン補充療法以外の新選択肢" src="/assets/images/rensai/doceye/thumbnails/今野良（産婦人科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-03
++																							2026-12-04
+ 																						</time>
+ 																						<h2>
+-																							ICU退室後のフォローは誰が、いつ担うのか
++																							更年期のVMS治療に、ホルモン補充療法以外の新選択肢
+ 																						</h2>
+ 																						<p>
+-																							成人対象のスウェーデン合意文書
++																							NK3受容体拮抗薬felizonetantに期待
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1881,10 +1881,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									1
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+@@ -1911,19 +1911,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623343" rel="noopener noreferrer">
+-																					<img alt="【MASLD】新たな時代を迎えた診断と治療" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
++																					<img alt="集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む" src="/assets/images/rensai/thumbnails/com_houkai_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623343" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623149" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							【MASLD】新たな時代を迎えた診断と治療
++																							集約化と在宅化、旗を振るのは誰かー「地域医療構想策定ガイドライン」を読む
+ 																						</h2>
+ 																						<p>
+-																							新薬登場で重要性を増す全身管理と連携
++																							村上和巳×溝口博重
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1932,20 +1932,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									2
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									6
++																									13
+ 																								</span>
+ 																								<span>
+-																									6件「いいね！」されています
++																									13件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1962,28 +1962,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622787" rel="noopener noreferrer">
+-																					<img alt="認知症発症の引き金としてVZV感染が浮上" src="/assets/images/rensai/thumbnails/com_drwatanabe_thum_w440h275_new.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
++																					<img alt="日本人の非肥満HFpEF、発症の鍵は高血圧にあり" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622787" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622632" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							認知症発症の引き金としてVZV感染が浮上
++																							日本人の非肥満HFpEF、発症の鍵は高血圧にあり
+ 																						</h2>
+ 																						<p>
+-																						</p>
+-																						<p>
+-																							帯状疱疹ワクチンに高まる認知症予防への期待
+-																						</p>
+-																						<p>
+-																							公益財団法人宮城県結核予防会 理事長／
+-																							<br>
+-																							元・東北文化学園大学 特任教授／元・東北大学加齢医学研究所 教授　渡辺 彰
+-																						</p>
+-																						<p>
++																							コホート研究とマウスモデルで迫る病態機序
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1992,20 +1983,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									2
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									20
++																									16
+ 																								</span>
+ 																								<span>
+-																									20件「いいね！」されています
++																									16件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2022,19 +2013,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623404" rel="noopener noreferrer">
+-																					<img alt="治療抵抗性高血圧に最も有効な降圧薬は？" src="/assets/images/rensai/thumbnails/com_ranking_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623404" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=623417" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-02
++																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							治療抵抗性高血圧に最も有効な降圧薬は？
++																							〔10pt進呈〕輸血単位数の減少が示されたメタ解析結果について、柚木一馬氏が一般化に慎重であるべきとした点は？【MT医療検定 No.154】（12/9まで）
+ 																						</h2>
+ 																						<p>
+-																							30試験・18剤のネットワークメタ解析
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2043,20 +2033,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									0
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									39
++																									10
+ 																								</span>
+ 																								<span>
+-																									39件「いいね！」されています
++																									10件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2073,19 +2063,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622911" rel="noopener noreferrer">
+-																					<img alt="MASLD治療、ペマフィブラートが新たな一手に？" src="/assets/images/rensai/doceye/thumbnails/米田正人（消化器内科）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
++																					<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="/assets/images/rensai/doceye/thumbnails/柚木一馬（麻酔科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622911" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-02
++																							2026-12-03
+ 																						</time>
+ 																						<h2>
+-																							MASLD治療、ペマフィブラートが新たな一手に？
++																							ICU退室後のフォローは誰が、いつ担うのか
+ 																						</h2>
+ 																						<p>
+-																							高TG血症合併の日本人360例RCT
++																							成人対象のスウェーデン合意文書
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2094,20 +2084,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									4
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									39
++																									12
+ 																								</span>
+ 																								<span>
+-																									39件「いいね！」されています
++																									12件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

@@ -1,0 +1,126 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 91192a6a6..8dfba2edf 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2368,6 +2368,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
++												<p>
++													2026年12月14日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「セルトラリン製剤におけるニトロソアミン化合物検出のお知らせ」を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/procurement-plan/0001.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2496,22 +2512,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月10日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
+-												</p>
+-											</a>
+-										</li>
+ 										<li>
+ 											<a href="/review-services/trials/0008.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2616,9 +2616,6 @@
+ 												<p>
+ 													安全
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
+ 												</p>
+@@ -2632,9 +2629,6 @@
+ 												<p>
+ 													安全
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「医薬品に関する評価中のリスク等の情報について」を掲載しました
+ 												</p>
+@@ -2880,9 +2874,9 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月10日
++													2026年12月14日
+ 												</p>
+ 												<p>
+ 													医薬品
+@@ -2891,12 +2885,12 @@
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件
++													「セルトラリン製剤におけるニトロソアミン化合物検出のお知らせ」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月10日
+ 												</p>
+@@ -2907,7 +2901,7 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「ニトロソアミン化合物検出のお知らせ（ゾーミッグ錠2.5mg、ゾーミッグRM錠2.5mg、リザトリプタンOD錠10mg「VTRS」）」を掲載しました
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件
+ 												</p>
+ 											</a>
+ 										</li>
+@@ -2919,9 +2913,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
+ 												</p>
+@@ -2935,9 +2926,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「医薬品に関する評価中のリスク等の情報について」を掲載しました
+ 												</p>

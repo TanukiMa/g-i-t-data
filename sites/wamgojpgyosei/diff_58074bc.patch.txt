@@ -1,0 +1,42 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index 026c9752e..c2242cd4b 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2805,18 +2805,6 @@
+ 															<div>
+ 																<table>
+ 																	<tbody>
+-																		<tr>
+-																			<td>
+-																				<div>
+-																					福祉全般
+-																				</div>
+-																			</td>
+-																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23121&amp;ct=070010070" rel="noopener noreferrer">
+-																					第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催予定）
+-																				</a>
+-																			</td>
+-																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+@@ -2865,6 +2853,18 @@
+ 																				</a>
+ 																			</td>
+ 																		</tr>
++																		<tr>
++																			<td>
++																				<div>
++																					障害者福祉
++																				</div>
++																			</td>
++																			<td>
++																				<a href="/gyoseiShiryou/detail?gno=23109&amp;ct=070010040" rel="noopener noreferrer">
++																					第90回 障害者政策委員会（令和8年12月11日開催予定）
++																				</a>
++																			</td>
++																		</tr>
+ 																	</tbody>
+ 																</table>
+ 															</div>

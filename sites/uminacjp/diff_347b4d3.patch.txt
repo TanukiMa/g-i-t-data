@@ -1,0 +1,148 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index ea642c34a..04b489bfb 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -785,6 +785,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015757" rel="noopener noreferrer">
++							宮崎大学 医学部外科学講座消化管・小児外科学分野 教授公募
++						</a>
++					</li>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015756" rel="noopener noreferrer">
++							琉球大学 大学院医学研究科　先進医療創成科学講座 教授公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015755" rel="noopener noreferrer">
+@@ -833,18 +845,6 @@
+ 							名古屋市立大学 医学研究科　先進救急災害医学（准教授、講師または助教） その他公募
+ 						</a>
+ 					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015746" rel="noopener noreferrer">
+-							京都府立医科大学 大学院医学研究科呼吸器内科学（医学部医学科内科学教室呼吸器内科学部門） 教授公募
+-						</a>
+-					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015745" rel="noopener noreferrer">
+-							東京女子医科大学 臨床医学系 教授公募
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="http://www.umin.ac.jp/find/" rel="noopener noreferrer">
+@@ -998,63 +998,75 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						立命館大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068421" rel="noopener noreferrer">
+-							HPD試験
++						独立行政法人国立病院機構（京都医療センター臨床研究センター）呼吸器内科：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072826" rel="noopener noreferrer">
++							肺NTM症空間Omics解析
++						</a>
++					</li>
++					<li>
++						北海道大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073055" rel="noopener noreferrer">
++							遠隔でのロコトレの効果
++						</a>
++					</li>
++					<li>
++						福島県立医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073081" rel="noopener noreferrer">
++							呼吸法の違いによる胸壁の動きと胸部MRIの画質
+ 						</a>
+ 					</li>
+ 					<li>
+-						株式会社トランスジェニック：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073091" rel="noopener noreferrer">
+-							試験食品の継続摂取による腹部脂肪低減作用と生活習慣・血中代謝物の関連性に関する研究
++						順天堂大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072838" rel="noopener noreferrer">
++							大規模言語モデルなど機械学習に基づく自動採点機を用いた小論文評価法に関する検証
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人社団保健会東京湾岸リハビリテーション病院（東京湾岸リハビリテーション研究・教育センター）：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073095" rel="noopener noreferrer">
+-							脳卒中患者のふくらはぎの筋肉・アキレス腱の特性と歩行能力との関連
++						社会医療法人 製鉄記念八幡病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072898" rel="noopener noreferrer">
++							心房細動カテーテル治療の成績に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						関西医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000064880" rel="noopener noreferrer">
+-							起立時の心拍変動(HRV)とサルコペニアの関連性に関する研究
++						日本体育大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073098" rel="noopener noreferrer">
++							精神的ストレスを伴う長時間座位のEMS研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						自治医科大学附属さいたま医療センター小児科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072874" rel="noopener noreferrer">
+-							小児におけるインフルエンザ不活化ワクチンと経鼻弱毒生ワクチン接種後の免疫応答の比較
++						大垣市民病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073099" rel="noopener noreferrer">
++							急性期病棟のリハビリ・栄養・口腔ケア一体的体制の前後比較研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						富山大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073051" rel="noopener noreferrer">
+-							KEI-ART
++						群馬パース大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073101" rel="noopener noreferrer">
++							留学生を対象とした3Dプリント技術学習プログラムの検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						中部大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073080" rel="noopener noreferrer">
+-							静的ストレッチングが運動時血圧応答に及ぼす即時的影響
++						サントリーグローバルイノベーションセンター株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073027" rel="noopener noreferrer">
++							食品摂取と筋力トレーニングの併用が上腕周囲径に及ぼす影響の検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						昭和医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072668" rel="noopener noreferrer">
+-							PIONEER
++						日本臨床内科医会 インフルエンザ研究班：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073105" rel="noopener noreferrer">
++							インフルエンザワクチンおよびCOVID-19 ワクチンに関する前向き観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						株式会社アイメックＲＤ：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072960" rel="noopener noreferrer">
+-							運動介入と研究食品の長期摂取による筋肉量増加の効果検討
++						日本福祉大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073110" rel="noopener noreferrer">
++							BDMS-GC回復期研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本産業皮膚衛生協会株式会社河合産業皮膚医学研究所 ：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073066" rel="noopener noreferrer">
+-							ドレッシング材の皮膚粘着力試験
++						順天堂大学医学部附属順天堂東京江東高齢者医療センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073111" rel="noopener noreferrer">
++							遠隔SPPB測定研究
+ 						</a>
+ 					</li>
+ 				</ul>

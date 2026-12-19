@@ -1,0 +1,108 @@
+diff --git a/sites/jsmm/org/jsmm/main-html.html b/sites/jsmm/org/jsmm/main-html.html
+index 74ef9b482..8fb162faa 100644
+--- a/sites/jsmm/org/jsmm/main-html.html
++++ b/sites/jsmm/org/jsmm/main-html.html
+@@ -193,15 +193,30 @@
+ 									</tr>
+ 									<tr>
+ 										<td>
+-											2026年12月02日に掲載した内容
++											2026年12月07日に掲載した内容
+ 										</td>
+ 									</tr>
+ 									<tr>
+ 										<td>
+ 											<ul>
+ 												<li>
+-													<a href="annai.html" rel="noopener noreferrer">
+-														学会総会案内を更新しました。
++													<a href="syo.html" rel="noopener noreferrer">
++														学会賞、学術賞、次世代研究者賞、特別功労賞、優秀論文賞受賞者を更新しました。
++													</a>
++												</li>
++												<li>
++													<a href="saisoku1.html" rel="noopener noreferrer">
++														日本医真菌学会細則を更新しました。
++													</a>
++												</li>
++												<li>
++													<a href="branch.html#plan" rel="noopener noreferrer">
++														支部・関連学会 開催予定を更新しました。
++													</a>
++												</li>
++												<li>
++													<a href="josei.html" rel="noopener noreferrer">
++														日本医真菌学会・研究助成金、若手研究者奨学金 採択結果を更新しました。
+ 													</a>
+ 												</li>
+ 											</ul>
+@@ -212,8 +227,6 @@
+ 											<br>
+ 										</td>
+ 									</tr>
+-									<tr>
+-									</tr>
+ 									<tr>
+ 										<td>
+ 											2026年12月02日に掲載した内容
+@@ -223,8 +236,8 @@
+ 										<td>
+ 											<ul>
+ 												<li>
+-													<a href="yakuin.html" rel="noopener noreferrer">
+-														役員構成を更新しました。
++													<a href="annai.html" rel="noopener noreferrer">
++														学会総会案内を更新しました。
+ 													</a>
+ 												</li>
+ 											</ul>
+@@ -239,19 +252,15 @@
+ 									</tr>
+ 									<tr>
+ 										<td>
+-											2026年11月30日に掲載した内容
++											2026年12月02日に掲載した内容
+ 										</td>
+ 									</tr>
+ 									<tr>
+ 										<td>
+ 											<ul>
+ 												<li>
+-													<a href="https://www.jstage.jst.go.jp/browse/mmj/67/4/_contents/-char/en" rel="noopener noreferrer">
+-														Medical Mycology Journal 67巻4号掲載
+-													</a>
+-													<br>
+-													<a href="https://www.jstage.jst.go.jp/browse/ishinkin/67/4/_contents/-char/ja" rel="noopener noreferrer">
+-														日本医真菌学会雑誌 67巻4号掲載
++													<a href="yakuin.html" rel="noopener noreferrer">
++														役員構成を更新しました。
+ 													</a>
+ 												</li>
+ 											</ul>
+@@ -262,17 +271,23 @@
+ 											<br>
+ 										</td>
+ 									</tr>
++									<tr>
++									</tr>
+ 									<tr>
+ 										<td>
+-											2026年11月01日に掲載した内容
++											2026年11月30日に掲載した内容
+ 										</td>
+ 									</tr>
+ 									<tr>
+ 										<td>
+ 											<ul>
+ 												<li>
+-													<a href="branch.html" rel="noopener noreferrer">
+-														支部・関連学会 開催予定を更新しました。
++													<a href="https://www.jstage.jst.go.jp/browse/mmj/67/4/_contents/-char/en" rel="noopener noreferrer">
++														Medical Mycology Journal 67巻4号掲載
++													</a>
++													<br>
++													<a href="https://www.jstage.jst.go.jp/browse/ishinkin/67/4/_contents/-char/ja" rel="noopener noreferrer">
++														日本医真菌学会雑誌 67巻4号掲載
+ 													</a>
+ 												</li>
+ 											</ul>

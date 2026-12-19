@@ -1,0 +1,44 @@
+diff --git a/sites/jsts/jp/gr/jsts/index.html b/sites/jsts/jp/gr/jsts/index.html
+index 1c9f4ea6e..c9a4a0494 100644
+--- a/sites/jsts/jp/gr/jsts/index.html
++++ b/sites/jsts/jp/gr/jsts/index.html
+@@ -452,6 +452,13 @@
+ 													</a>
+ 												</p>
+ 											</li>
++											<li>
++												<p>
++													<a href="award/index.html" rel="noopener noreferrer">
++														日本脳卒中学会学会賞 受賞者一覧
++													</a>
++												</p>
++											</li>
+ 										</ul>
+ 									</li>
+ 									<li>
+@@ -972,6 +979,13 @@
+ 												</a>
+ 											</p>
+ 										</li>
++										<li>
++											<p>
++												<a href="award/index.html" rel="noopener noreferrer">
++													日本脳卒中学会学会賞 受賞者一覧
++												</a>
++											</p>
++										</li>
+ 									</ul>
+ 								</li>
+ 								<li>
+@@ -1888,6 +1902,11 @@
+ 													国際関係
+ 												</a>
+ 											</li>
++											<li>
++												<a href="award/index.html" rel="noopener noreferrer">
++													日本脳卒中学会学会賞 受賞者一覧
++												</a>
++											</li>
+ 										</ul>
+ 									</div>
+ 								</div>

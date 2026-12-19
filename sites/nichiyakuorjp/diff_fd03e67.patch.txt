@@ -1,0 +1,188 @@
+diff --git a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+index 3fdbee7b3..53fe5e193 100644
+--- a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
++++ b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+@@ -518,7 +518,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.10
++														2026.12.11
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -527,8 +527,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1798&amp;is_top=yes" rel="noopener noreferrer">
+-														【重要】日本薬剤師会研修プラットフォームは今回の不正アクセスの対象外です
++													<a href="/news/detail?id=1803&amp;is_top=yes" rel="noopener noreferrer">
++														「三師会　厚生労働大臣に要望書を提出」について「活動報告」に掲載しました
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -537,7 +537,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.04
++														2026.12.10
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -546,8 +546,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1788&amp;is_top=yes" rel="noopener noreferrer">
+-														【健検】日本健康マスター検定 第29回試験開催のお知らせ
++													<a href="/news/detail?id=1798&amp;is_top=yes" rel="noopener noreferrer">
++														【重要】日本薬剤師会研修プラットフォームは今回の不正アクセスの対象外です
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -556,7 +556,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.03
++														2026.12.04
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -565,8 +565,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1791&amp;is_top=yes" rel="noopener noreferrer">
+-														「「ニューレジリエンスフォーラム」が高市内閣総理大臣に要望書を提出」について「活動報告」に掲載しました
++													<a href="/news/detail?id=1788&amp;is_top=yes" rel="noopener noreferrer">
++														【健検】日本健康マスター検定 第29回試験開催のお知らせ
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -575,7 +575,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.11.24
++														2026.12.03
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -584,8 +584,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1774&amp;is_top=yes" rel="noopener noreferrer">
+-														薬剤師職能振興研究助成事業の募集について
++													<a href="/news/detail?id=1791&amp;is_top=yes" rel="noopener noreferrer">
++														「「ニューレジリエンスフォーラム」が高市内閣総理大臣に要望書を提出」について「活動報告」に掲載しました
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -603,8 +603,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1773&amp;is_top=yes" rel="noopener noreferrer">
+-														【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
++													<a href="/news/detail?id=1774&amp;is_top=yes" rel="noopener noreferrer">
++														薬剤師職能振興研究助成事業の募集について
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -621,7 +621,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.01
++														2026.12.11
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -630,8 +630,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/member/news/detail?id=1783" rel="noopener noreferrer">
+-														日薬ニュース第328号
++													<a href="/member/news/detail?id=1802" rel="noopener noreferrer">
++														セルフメディケーション税制対象品目リスト（1月分）を掲載しました。
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -649,8 +649,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/member/news/detail?id=1780" rel="noopener noreferrer">
+-														日薬メールナビアーカイブサービスのIDとパスワードの変更
++													<a href="/member/news/detail?id=1783" rel="noopener noreferrer">
++														日薬ニュース第328号
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -659,7 +659,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.11.19
++														2026.12.01
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -668,8 +668,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/member/news/detail?id=1768" rel="noopener noreferrer">
+-														セルフメディケーション税制対象品目リスト（1月先行分）を掲載しました。
++													<a href="/member/news/detail?id=1780" rel="noopener noreferrer">
++														日薬メールナビアーカイブサービスのIDとパスワードの変更
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -678,7 +678,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.11.13
++														2026.11.19
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -687,8 +687,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/member/news/detail?id=1759" rel="noopener noreferrer">
+-														新医薬品の薬価収載について
++													<a href="/member/news/detail?id=1768" rel="noopener noreferrer">
++														セルフメディケーション税制対象品目リスト（1月先行分）を掲載しました。
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -697,17 +697,17 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.11.12
++														2026.11.13
+ 													</time>
+ 												</p>
+ 												<p>
+ 													<span>
+-														薬剤師向け
++														会員向け
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1764&amp;is_top=yes" rel="noopener noreferrer">
+-														日薬ニュース号外271号（会員向けHPにリンク）
++													<a href="/member/news/detail?id=1759" rel="noopener noreferrer">
++														新医薬品の薬価収載について
+ 													</a>
+ 												</div>
+ 											</div>

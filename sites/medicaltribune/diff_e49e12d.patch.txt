@@ -1,0 +1,396 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index d876241f4..1f1ba98ce 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月9日の新着ニュース
++															12月10日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達" src="https://asset.mtweb.jp/media/2026/12/08145032/com_haigan67_thum_w440h275.png">
++																<img alt="バロキサビルの感受性低下は「耐性」にあらず" src="https://asset.mtweb.jp/media/2026/06/19183756/com_drwatanabe_thum_w440h275_old.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624665" rel="noopener noreferrer">
+-																			進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
++																			バロキサビルの感受性低下は「耐性」にあらず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-09
++																			2026-12-10
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,13 +1513,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="実臨床でのチルゼパチド、2年後の体重減少は約10％" src="https://asset.mtweb.jp/media/2026/12/07115143/Tirzepatide_RWD_TOP.jpg">
++																<img alt="世界の高血圧、約3分の2が未治療・管理不良" src="https://asset.mtweb.jp/media/2026/12/08180938/ChatGPT-Image-20261207_Hypertention.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624395" rel="noopener noreferrer">
+-																			実臨床でのチルゼパチド、2年後の体重減少は約10％
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624756" rel="noopener noreferrer">
++																			世界の高血圧、約3分の2が未治療・管理不良
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="10代の頻繁な塩味スナック摂取で炎症性腸疾患リスク増か" src="https://asset.mtweb.jp/media/2026/12/09141341/000551_ft-1.jpeg">
++																<img alt="進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達" src="https://asset.mtweb.jp/media/2026/12/08145032/com_haigan67_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624871" rel="noopener noreferrer">
+-																			10代の頻繁な塩味スナック摂取で炎症性腸疾患リスク増か
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624665" rel="noopener noreferrer">
++																			進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="デノスマブ投与5～7カ月後の抜歯で顎骨壊死リスク減" src="https://asset.mtweb.jp/media/2026/12/07150942/Denosumab-x-MRONJ_TOP.jpg">
++																<img alt="実臨床でのチルゼパチド、2年後の体重減少は約10％" src="https://asset.mtweb.jp/media/2026/12/07115143/Tirzepatide_RWD_TOP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624455" rel="noopener noreferrer">
+-																			デノスマブ投与5～7カ月後の抜歯で顎骨壊死リスク減
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624395" rel="noopener noreferrer">
++																			実臨床でのチルゼパチド、2年後の体重減少は約10％
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,13 +1660,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="性病の原因菌MG、耐性はどこまで進んだのか" src="https://asset.mtweb.jp/media/2026/12/02172511/deye_380_kobori-1.jpg">
++																<img alt="10代の頻繁な塩味スナック摂取で炎症性腸疾患リスク増か" src="https://asset.mtweb.jp/media/2026/12/09141341/000551_ft-1.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
+-																			性病の原因菌MG、耐性はどこまで進んだのか
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624871" rel="noopener noreferrer">
++																			10代の頻繁な塩味スナック摂取で炎症性腸疾患リスク増か
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1709,13 +1709,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="多発性骨髄腫、患者が食べる楽しみの支援を" src="https://asset.mtweb.jp/media/2026/12/04172300/71042_photo02.jpg">
++																<img alt="デノスマブ投与5～7カ月後の抜歯で顎骨壊死リスク減" src="https://asset.mtweb.jp/media/2026/12/07150942/Denosumab-x-MRONJ_TOP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624237" rel="noopener noreferrer">
+-																			多発性骨髄腫、患者が食べる楽しみの支援を
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624455" rel="noopener noreferrer">
++																			デノスマブ投与5～7カ月後の抜歯で顎骨壊死リスク減
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【ESC 2026】チームでつかんだNEJM同時掲載の快挙" src="https://asset.mtweb.jp/media/2026/11/03154129/com_insight2026rinsyou_nakazawaPH_thum_w440h275.png">
++																<img alt="性病の原因菌MG、耐性はどこまで進んだのか" src="https://asset.mtweb.jp/media/2026/12/02172511/deye_380_kobori-1.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
+-																			【ESC 2026】チームでつかんだNEJM同時掲載の快挙
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
++																			性病の原因菌MG、耐性はどこまで進んだのか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-08
++																			2026-12-09
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月9日の新着連載
++															12月10日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,32 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
+-																					<img alt="性病の原因菌MG、耐性はどこまで進んだのか" src="/assets/images/rensai/doceye/thumbnails/小堀善友（泌尿器）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
++																					<img alt="バロキサビルの感受性低下は「耐性」にあらず" src="/assets/images/rensai/thumbnails/com_drwatanabe_thum_w440h275_new.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-09
++																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							性病の原因菌MG、耐性はどこまで進んだのか
++																							バロキサビルの感受性低下は「耐性」にあらず
+ 																						</h2>
+ 																						<p>
+-																							世界の耐性率で考える尿道炎治療の転換点
++																						</p>
++																						<p>
++																							PA/I
++																							<sub>
++																								38
++																							</sub>
++																							変異の臨床的影響と投与推奨レベル引き上げの動き
++																						</p>
++																						<p>
++																							公益財団法人宮城県結核予防会 理事長／
++																							<br>
++																							元・東北文化学園大学 特任教授／元・東北大学加齢医学研究所 教授　渡辺 彰
++																						</p>
++																						<p>
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1855,10 +1868,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									15
++																									5
+ 																								</span>
+ 																								<span>
+-																									15件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1888,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
+-																					<img alt="【ESC 2026】チームでつかんだNEJM同時掲載の快挙" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
++																					<img alt="性病の原因菌MG、耐性はどこまで進んだのか" src="/assets/images/rensai/doceye/thumbnails/小堀善友（泌尿器）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-08
++																							2026-12-09
+ 																						</time>
+ 																						<h2>
+-																							【ESC 2026】チームでつかんだNEJM同時掲載の快挙
++																							性病の原因菌MG、耐性はどこまで進んだのか
+ 																						</h2>
+ 																						<p>
+-																							PREMIUM試験の舞台裏
++																							世界の耐性率で考える尿道炎治療の転換点
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1906,10 +1919,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									40
++																									21
+ 																								</span>
+ 																								<span>
+-																									40件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1926,19 +1939,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
+-																					<img alt="インフルエンザ8,000例増、6万例に迫る" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
++																					<img alt="【ESC 2026】チームでつかんだNEJM同時掲載の快挙" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-08
+ 																						</time>
+ 																						<h2>
+-																							インフルエンザ8,000例増、6万例に迫る
++																							【ESC 2026】チームでつかんだNEJM同時掲載の快挙
+ 																						</h2>
+ 																						<p>
+-																							【感染症動向調査第48週：11月23～29日】
++																							PREMIUM試験の舞台裏
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1947,20 +1960,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									1
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									33
++																									42
+ 																								</span>
+ 																								<span>
+-																									33件「いいね！」されています
++																									42件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1977,18 +1990,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624165" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
++																					<img alt="インフルエンザ8,000例増、6万例に迫る" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624165" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-08
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）
++																							インフルエンザ8,000例増、6万例に迫る
+ 																						</h2>
+ 																						<p>
++																							【感染症動向調査第48週：11月23～29日】
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1997,20 +2011,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									2
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									18
++																									35
+ 																								</span>
+ 																								<span>
+-																									18件「いいね！」されています
++																									35件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2027,19 +2041,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624413" rel="noopener noreferrer">
+-																					<img alt="日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩" src="/assets/images/rensai/doceye/thumbnails/岩田健太郎（感染症）.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624165" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624413" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624165" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-08
+ 																						</time>
+ 																						<h2>
+-																							日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩
++																							〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）
+ 																						</h2>
+ 																						<p>
+-																							速報・CEFMEC研究
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2048,20 +2061,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									0
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									31
++																									19
+ 																								</span>
+ 																								<span>
+-																									31件「いいね！」されています
++																									19件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

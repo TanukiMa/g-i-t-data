@@ -1,0 +1,52 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index d78464068..19649c7e8 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -192,6 +192,23 @@
+ 			</h2>
+ 			<div>
+ 				<ul>
++					<li>
++						<p>
++							2026年12月1日
++						</p>
++						<p>
++							採用情報
++						</p>
++						<p>
++							<a href="recruit/mid-career.html" rel="noopener noreferrer">
++								中途採用情報を更新しました。
++							</a>
++							<br>
++							中途採用の募集を掲載しております
++							<br>
++							ご応募、ぜひお待ちしております！
++						</p>
++					</li>
+ 					<li>
+ 						<p>
+ 							2026年11月30日
+@@ -422,23 +439,6 @@
+ 							</a>
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年9月9日
+-						</p>
+-						<p>
+-							採用情報
+-						</p>
+-						<p>
+-							<a href="recruit/mid-career.html" rel="noopener noreferrer">
+-								中途採用情報を更新しました
+-							</a>
+-							<br>
+-							中途採用の募集を掲載しております
+-							<br>
+-							ご応募、ぜひお待ちしております！
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年8月31日

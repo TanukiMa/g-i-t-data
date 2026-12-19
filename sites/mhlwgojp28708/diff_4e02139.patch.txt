@@ -1,0 +1,44 @@
+diff --git a/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html b/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
+index 4042bc7fb..98fd0b3d2 100644
+--- a/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
++++ b/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
+@@ -1563,7 +1563,18 @@
+ 											</ol>
+ 										</td>
+ 										<td>
+-											－
++											<ul>
++												<li>
++													<a href="/stf/newpage_78205.html" rel="noopener noreferrer">
++														議事録
++													</a>
++													<span>
++														<time>
++															12月18日
++														</time>
++													</span>
++												</li>
++											</ul>
+ 										</td>
+ 										<td>
+ 											<ul>
+@@ -1604,7 +1615,18 @@
+ 											</ol>
+ 										</td>
+ 										<td>
+-											－
++											<ul>
++												<li>
++													<a href="/stf/newpage_78190.html" rel="noopener noreferrer">
++														議事録
++													</a>
++													<span>
++														<time>
++															12月18日
++														</time>
++													</span>
++												</li>
++											</ul>
+ 										</td>
+ 										<td>
+ 											<ul>

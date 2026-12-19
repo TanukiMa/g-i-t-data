@@ -1,0 +1,16 @@
+diff --git a/sites/josteo-news/com/josteo/data-cms-news-json.json b/sites/josteo-news/com/josteo/data-cms-news-json.json
+index aa4ac2300..ce278a029 100644
+--- a/sites/josteo-news/com/josteo/data-cms-news-json.json
++++ b/sites/josteo-news/com/josteo/data-cms-news-json.json
+@@ -1,4 +1,11 @@
+ [
++	{
++		"disp_date": "2026年12月11日（金）",
++		"link": "",
++		"link_target": "_self",
++		"title": "年末年始の休暇お知らせ",
++		"url": "/news/20261211.html"
++	},
+ 	{
+ 		"disp_date": "2026年12月1日（火）",
+ 		"link": "",

@@ -1,0 +1,46 @@
+diff --git a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+index 94f1cde48..e44d2d1a6 100644
+--- a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
++++ b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+@@ -1236,6 +1236,20 @@
+ 				</div>
+ 				<div>
+ 					<ul>
++						<li>
++							<article>
++								<div>
++									<time>
++										令和08年12月03日
++									</time>
++								</div>
++								<h3>
++									<a href="/news/r08_dec/7278.html" rel="noopener noreferrer">
++										情報提供サービスを一時停止させていただきます
++									</a>
++								</h3>
++							</article>
++						</li>
+ 						<li>
+ 							<article>
+ 								<div>
+@@ -1272,20 +1286,6 @@
+ 								</h3>
+ 							</article>
+ 						</li>
+-						<li>
+-							<article>
+-								<div>
+-									<time>
+-										令和08年12月02日
+-									</time>
+-								</div>
+-								<h3>
+-									<a href="/disclosure/committee/r08/document_3556.html" rel="noopener noreferrer">
+-										第145回全国健康保険協会運営委員会の資料を掲載しました
+-									</a>
+-								</h3>
+-							</article>
+-						</li>
+ 					</ul>
+ 					<a href="/news" rel="noopener noreferrer">
+ 						お知らせ一覧を見る

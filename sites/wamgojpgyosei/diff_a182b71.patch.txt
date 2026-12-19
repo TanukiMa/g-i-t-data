@@ -1,0 +1,97 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index f9d1eb8a1..257c602ab 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2048,6 +2048,18 @@
+ 															<div>
+ 																<table>
+ 																	<tbody>
++																		<tr>
++																			<td>
++																				<div>
++																					審議会
++																				</div>
++																			</td>
++																			<td>
++																				<a href="/gyoseiShiryou/detail?gno=23127&amp;ct=010010050" rel="noopener noreferrer" title="第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）">
++																					第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）
++																				</a>
++																			</td>
++																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+@@ -2108,18 +2120,6 @@
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+-																		<tr>
+-																			<td>
+-																				<div>
+-																					医療
+-																				</div>
+-																			</td>
+-																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23112&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月1日更新）">
+-																					麻しん最新情報（令和8年12月1日更新）
+-																				</a>
+-																			</td>
+-																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+@@ -2164,8 +2164,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23124&amp;ct=010010265" rel="noopener noreferrer" title="第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）">
+-																					第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23127&amp;ct=010010050" rel="noopener noreferrer" title="第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）">
++																					第223回 社会保障審議会 医療保険部会（令和8年12月3日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2176,8 +2176,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23122&amp;ct=010010020" rel="noopener noreferrer" title="第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）">
+-																					第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23124&amp;ct=010010265" rel="noopener noreferrer" title="第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）">
++																					第51回 匿名医療情報等の提供に関する専門委員会（令和8年12月7日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2188,8 +2188,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23123&amp;ct=010010265" rel="noopener noreferrer" title="第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）">
+-																					第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23122&amp;ct=010010020" rel="noopener noreferrer" title="第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）">
++																					第278回 社会保障審議会 介護給付費分科会（令和8年12月3日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2200,8 +2200,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23108&amp;ct=010010090" rel="noopener noreferrer" title="第161回 社会保障審議会 障害者部会（令和8年11月30日開催） ">
+-																					第161回 社会保障審議会 障害者部会（令和8年11月30日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23123&amp;ct=010010265" rel="noopener noreferrer" title="第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）">
++																					第50回 匿名医療情報等の提供に関する専門委員会（令和8年12月2日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2212,8 +2212,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23096&amp;ct=010010020" rel="noopener noreferrer" title="第277回 社会保障審議会 介護給付費分科会（令和8年11月26日開催）">
+-																					第277回 社会保障審議会 介護給付費分科会（令和8年11月26日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23108&amp;ct=010010090" rel="noopener noreferrer" title="第161回 社会保障審議会 障害者部会（令和8年11月30日開催） ">
++																					第161回 社会保障審議会 障害者部会（令和8年11月30日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>

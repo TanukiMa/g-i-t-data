@@ -1,0 +1,22 @@
+diff --git a/sites/jfmdagrjp/jp/gr/jfmda/index.html b/sites/jfmdagrjp/jp/gr/jfmda/index.html
+index c7194c9c7..59f9b9ed2 100644
+--- a/sites/jfmdagrjp/jp/gr/jfmda/index.html
++++ b/sites/jfmdagrjp/jp/gr/jfmda/index.html
+@@ -261,9 +261,15 @@
+ 				<br>
+ 				〒103-0001　東京都中央区日本橋小伝馬町15-18　フジノビル6階
+ 				<br>
+-				Tel. 03-5225-6234
++				Tel.
++				<a href="tel:03-5225-6234" rel="noopener noreferrer">
++					03-5225-6234
++				</a>
+ 				<br>
+-				Fax. 03-3260-9092
++				Fax.
++				<a href="tel:03-3260-9092" rel="noopener noreferrer">
++					03-3260-9092
++				</a>
+ 				<br>
+ 			</p>
+ 			<small>

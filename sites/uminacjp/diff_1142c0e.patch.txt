@@ -1,0 +1,298 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index ce01b92ca..7198f0dd7 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -50,31 +50,26 @@
+ 						<div>
+ 							<div>
+ 								<h4>
+-									【完了】メールサービスに関するサービス一時停止のお知らせ
++									上位ネットワーク保守作業における通信断発生のお知らせ
+ 									<span>
+-										(2026.12.17掲載)
++										(2026.12.1掲載)
+ 									</span>
+ 								</h4>
+ 								<div>
+ 									<dl>
+ 										<dt>
+-											サービス停止日時
+-										</dt>
+-										<dd>
+-											2026年12月18日（金）12:00～12:15（24時間表記）
+-										</dd>
+-										<dt>
+-											対象サービス
++											対象日時
+ 										</dt>
+ 										<dd>
+-											メールサービス（umin.ac.jp）の送受信
++											2026年12月18日(金) 22:00~12月19日(土) 00:00
+ 										</dd>
+ 									</dl>
+ 								</div>
+-								<p>
+-									停止しておりましたサービスにつきまして、メンテナンスが完了し再開いたしましたことご報告いたします。
+-ご利用の皆様にはご迷惑をおかけいたしましたこと深くお詫び申し上げます。
+-								</p>
++								<div>
++									<p>
++										東京大学の上位ネットワーク保守作業に伴い、60分程度の通信断が発生いたします。対象日時内はデータ登録や申請などをお控えいただきますようお願いいたします。
++									</p>
++								</div>
+ 							</div>
+ 						</div>
+ 						<div>
+@@ -136,31 +131,6 @@
+ 								</div>
+ 							</div>
+ 						</div>
+-						<div>
+-							<div>
+-								<h4>
+-									上位ネットワーク保守作業における通信断発生のお知らせ
+-									<span>
+-										(2026.12.1掲載)
+-									</span>
+-								</h4>
+-								<div>
+-									<dl>
+-										<dt>
+-											対象日時
+-										</dt>
+-										<dd>
+-											2026年12月18日(金) 22:00~12月19日(土) 00:00
+-										</dd>
+-									</dl>
+-								</div>
+-								<div>
+-									<p>
+-										東京大学の上位ネットワーク保守作業に伴い、60分程度の通信断が発生いたします。対象日時内はデータ登録や申請などをお控えいただきますようお願いいたします。
+-									</p>
+-								</div>
+-							</div>
+-						</div>
+ 					</div>
+ 				</div>
+ 			</div>
+@@ -815,6 +785,12 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015788" rel="noopener noreferrer">
++							秋田大学 秋田大学大学院医学系研究科保健学専攻看護学講座 助教公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015789" rel="noopener noreferrer">
+@@ -869,12 +845,6 @@
+ 							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 准教授公募
+ 						</a>
+ 					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015779" rel="noopener noreferrer">
+-							鹿児島大学病院 口腔顎顔面外科 非常勤医師公募
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="http://www.umin.ac.jp/find/" rel="noopener noreferrer">
+@@ -902,6 +872,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						研究助成：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017851" rel="noopener noreferrer">
++							公益信託時実利彦記念脳研究助成基金 2027年度　時実利彦記念賞
++						</a>
++					</li>
++					<li>
++						研究助成：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018040" rel="noopener noreferrer">
++							安心ネットづくり促進協議会 2026年度研究支援事業　研究支援（助成）
++						</a>
++					</li>
+ 					<li>
+ 						研究助成：
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018337" rel="noopener noreferrer">
+@@ -938,18 +920,6 @@
+ 							本庄国際奨学財団 日本人国内大学院生奨学金
+ 						</a>
+ 					</li>
+-					<li>
+-						研究助成：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017806" rel="noopener noreferrer">
+-							Ｊミルク内 乳の学術連合「牛乳乳製品健康科学会議」 2027年度「牛乳乳製品健康科学」学術研究
+-						</a>
+-					</li>
+-					<li>
+-						研究助成：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018450" rel="noopener noreferrer">
+-							フォーデイズ自立支援協会 学術研究又は技術開発に携わる研究者に対する助成事業
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="https://center9.umin.ac.jp/personal/list" rel="noopener noreferrer">
+@@ -1028,81 +998,117 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						東京大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072992" rel="noopener noreferrer">
+-							AIアプリで食事を振り返り、食事の質の変化を調べる研究
++						Indena S.p.A.：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068700" rel="noopener noreferrer">
++							被験食品の摂取が健常者の排尿に及ぼす影響
++						</a>
++					</li>
++					<li>
++						東京都立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073150" rel="noopener noreferrer">
++							職場におけるラジオ体操と気分に関する研究
++						</a>
++					</li>
++					<li>
++						順天堂大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073132" rel="noopener noreferrer">
++							女性アスリートにおけるE4/DRSPとEE/DRSPのcBAT・SHBGへの影響
++						</a>
++					</li>
++					<li>
++						株式会社ファンケル：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073276" rel="noopener noreferrer">
++							「女性のライフステージにおける肌と健康調査-横断研究-」で得られた保存血清を用いた腸内細菌関連代謝物と肌状態との関連解析
++						</a>
++					</li>
++					<li>
++						済生会松阪市民病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073194" rel="noopener noreferrer">
++							肺癌術後再発予測因子としてのctDNAに関する前向き観察研究
++						</a>
++					</li>
++					<li>
++						株式会社マクロミルケアネット：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073267" rel="noopener noreferrer">
++							試験品の継続摂取によるむくみ軽減作用に関するプラセボ対照ランダム化二重盲検クロスオーバー試験
++						</a>
++					</li>
++					<li>
++						第一三共ヘルスケア株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072660" rel="noopener noreferrer">
++							一次性頭痛患者における主観的症状記録とウェアラブルデバイスの生体データを用いた頭痛症状の探索的観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073251" rel="noopener noreferrer">
+-							TILDE試験
++						株式会社ザ・ファージ：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073277" rel="noopener noreferrer">
++							Free Styleリブレ2を用いた2型糖尿病診断における血糖変動を検討する前向き観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						キッコーマン株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073261" rel="noopener noreferrer">
+-							試験食品の摂取が健常者の脳の疲労感に及ぼす影響
++						宮崎大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073266" rel="noopener noreferrer">
++							暗所視視野支援眼鏡の視機能への影響の検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						茨城県立医療大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073250" rel="noopener noreferrer">
+-							MRIにおいてPROPELLER法専用の新規撮像基準線を探索する
++						Faculty of Sports and Exercise Science, Universiti Malaya, Kuala Lumpur, Malaysia：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000073283" rel="noopener noreferrer">
++							Nasal and Mouth-Rinse Caffeine Cycling Study
+ 						</a>
+ 					</li>
+ 					<li>
+-						大阪けいさつ病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073265" rel="noopener noreferrer">
+-							胃切除術におけるネオベール ナノ（NJ）補強の縫合不全観察研究
++						日本体育大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073207" rel="noopener noreferrer">
++							女性アスリートの月経周期に伴う塩分摂取量と体液貯留に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						札幌医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073268" rel="noopener noreferrer">
+-							尿沈渣尿分析システムの細菌解析アルゴリズム構築および性能評価に関する研究
++						ウィルファーム株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073273" rel="noopener noreferrer">
++							被験品の摂取が健常者のGLP-1の分泌に及ぼす影響
+ 						</a>
+ 					</li>
+ 					<li>
+-						札幌医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073270" rel="noopener noreferrer">
+-							日本の淋菌分離株に対する薬剤感受性試験
++						特定非営利活動法人 婦人科悪性腫瘍研究機構（JGOG）：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073284" rel="noopener noreferrer">
++							JGOG3045s
+ 						</a>
+ 					</li>
+ 					<li>
+-						札幌医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073272" rel="noopener noreferrer">
+-							単純性尿路感染症を対象としたU70Rの多施設臨床性能試験
++						CPCC株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072619" rel="noopener noreferrer">
++							研究食品摂取による抗老化および美肌確認
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟医療福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073271" rel="noopener noreferrer">
+-							経皮的耳介迷走神経刺激が脳律動および手指の二点識別覚機能に及ぼす影響
++						愛知医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073292" rel="noopener noreferrer">
++							皮膚神経線維測定研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						一般社団法人日本作業療法士協会：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073275" rel="noopener noreferrer">
+-							認知機能の低下がある方の「大切にしている作業の継続」に関する縦断調査
++						大阪大学大学院基礎工学研究科 システム創成専攻 ：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073289" rel="noopener noreferrer">
++							PROMOTE-HFNC
+ 						</a>
+ 					</li>
+ 					<li>
+-						神戸大学Nursing：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073279" rel="noopener noreferrer">
+-							発達障害児支援における養育者・支援者協働型研修を通じた地域・職域連携基盤の形成とその効果検証
++						独立行政法人地域医療機能推進機構 神戸中央病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069990" rel="noopener noreferrer">
++							PPM-TKA
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人はなみずき：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073280" rel="noopener noreferrer">
+-							足関節 EMTT 研究
++						Payame Noor University：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000073296" rel="noopener noreferrer">
++							DECEL-COD Trial
+ 						</a>
+ 					</li>
+ 					<li>
+-						群馬医療福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073281" rel="noopener noreferrer">
+-							さつまいも飲料の血糖研究
++						大阪大学変革的ヒト検体解析学（日本財団）寄附講座：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073222" rel="noopener noreferrer">
++							成人のパルボウイルスB19とリウマチ・血液疾患の研究
+ 						</a>
+ 					</li>
+ 				</ul>

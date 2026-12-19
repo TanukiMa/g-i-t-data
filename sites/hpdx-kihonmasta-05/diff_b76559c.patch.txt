@@ -1,0 +1,62 @@
+diff --git a/sites/hpdx-kihonmasta-05/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-05-html.html b/sites/hpdx-kihonmasta-05/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-05-html.html
+index 749606f07..7d07aa3be 100644
+--- a/sites/hpdx-kihonmasta-05/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-05-html.html
++++ b/sites/hpdx-kihonmasta-05/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-05-html.html
+@@ -155,7 +155,7 @@
+ 					</div>
+ 					<div>
+ 						<p>
+-							最終更新日：2026年10月1日
++							最終更新日：2026年11月30日
+ 						</p>
+ 					</div>
+ 					<div>
+@@ -182,18 +182,18 @@
+ 								<tr>
+ 									<td>
+ 										<p>
+-											2026年10月1日
++											2026年11月30日
+ 										</p>
+ 									</td>
+ 									<td>
+ 										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="kihonmasta_05.images/spacer.gif" width="1">
+ 										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
+-										<a href="kihonmasta_05.files/t_ALL20261001.zip" rel="noopener noreferrer">
++										<a href="kihonmasta_05.files/t_ALL20261130.zip" rel="noopener noreferrer">
+ 											全件分ファイル(ZIP:55KB)
+ 										</a>
+ 									</td>
+ 									<td>
+-										1,411件
++										1,421件
+ 									</td>
+ 								</tr>
+ 							</tbody>
+@@ -225,6 +225,26 @@
+ 										お知らせ
+ 									</th>
+ 								</tr>
++								<tr>
++									<td>
++										2026年11月30日
++									</td>
++									<td>
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_05.files/t_20261130.csv" rel="noopener noreferrer">
++											改定分ファイル(CSV:4KB)
++										</a>
++									</td>
++									<td>
++										19件
++									</td>
++									<td>
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_05.files/r08kaitei_20261130_t.pdf" rel="noopener noreferrer">
++											改定分内容(PDF:83KB)
++										</a>
++									</td>
++								</tr>
+ 								<tr>
+ 									<td>
+ 										2026年10月1日

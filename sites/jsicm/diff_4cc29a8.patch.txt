@@ -1,0 +1,93 @@
+diff --git a/sites/jsicm/org/jsicm/index.html b/sites/jsicm/org/jsicm/index.html
+index bfe9d15a0..c09edd5b7 100644
+--- a/sites/jsicm/org/jsicm/index.html
++++ b/sites/jsicm/org/jsicm/index.html
+@@ -1425,6 +1425,23 @@
+ 						<div>
+ 							<div>
+ 								<ul>
++									<li>
++										<a href="https://www.jsicm.org/news/news261207.html" rel="noopener noreferrer">
++										</a>
++										<div>
++											<div>
++												2026年12月10日
++											</div>
++											<div>
++												学会より
++											</div>
++										</div>
++										<div>
++											<div>
++												年末年始事務局休業期間のお知らせ
++											</div>
++										</div>
++									</li>
+ 									<li>
+ 										<a href="https://www.jsicm.org/certification/interview/" rel="noopener noreferrer">
+ 										</a>
+@@ -1578,12 +1595,18 @@
+ 											</div>
+ 										</div>
+ 									</li>
++								</ul>
++								<span>
++								</span>
++							</div>
++							<div>
++								<ul>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news261102.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261207.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年11月2日
++												2026年12月10日
+ 											</div>
+ 											<div>
+ 												学会より
+@@ -1591,18 +1614,10 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												<span>
+-													【重要】本学会メールアドレス（＠jsicm.org）の障害について（11月2日現在）
+-												</span>
++												年末年始事務局休業期間のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+-								</ul>
+-								<span>
+-								</span>
+-							</div>
+-							<div>
+-								<ul>
+ 									<li>
+ 										<a href="https://www.jsicm.org/certification/interview/" rel="noopener noreferrer">
+ 										</a>
+@@ -1760,23 +1775,6 @@
+ 											</div>
+ 										</div>
+ 									</li>
+-									<li>
+-										<a href="https://www.jsicm.org/news/news261026.html" rel="noopener noreferrer">
+-										</a>
+-										<div>
+-											<div>
+-												2026年10月26日
+-											</div>
+-											<div>
+-												学会より
+-											</div>
+-										</div>
+-										<div>
+-											<div>
+-												【緊急メンテナンス終了いたしました】学会HP/セミナー管理システム/学術集会HP（支部本部）
+-											</div>
+-										</div>
+-									</li>
+ 								</ul>
+ 								<span>
+ 								</span>

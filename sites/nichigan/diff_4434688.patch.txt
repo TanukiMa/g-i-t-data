@@ -1,0 +1,368 @@
+diff --git a/sites/nichigan/jp/or/nichigan/index.html b/sites/nichigan/jp/or/nichigan/index.html
+index df457a877..8ff296fe8 100644
+--- a/sites/nichigan/jp/or/nichigan/index.html
++++ b/sites/nichigan/jp/or/nichigan/index.html
+@@ -1545,42 +1545,46 @@
+ 																<ul>
+ 																	<li>
+ 																		<div>
+-																			2026/12/08
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+ 																				会員の皆さまへ
+ 																			</span>
++																			<span>
++																				専門医制度
++																			</span>
++																			<span>
++																				医学生・研修医の皆さまへ
++																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=995&amp;dispmid=917" rel="noopener noreferrer">
+-																				北澤克明記念緑内障学研究助成金（北澤賞）
+-																				<br>
+-																				第七回　事業年度（2026年10月1日～2027年9月30日）応募開始のお知らせ
++																			<a href="/news/detail.html?itemid=996&amp;dispmid=1050" rel="noopener noreferrer">
++																				令和9年度　第39回日本眼科学会専門医認定試験・第6回日本専門医機構眼科専門医認定試験について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/24
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				医学生・研修医の皆さまへ
++																				会員の皆さまへ
+ 																			</span>
+ 																			<span>
+ 																				専門医制度
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=993&amp;dispmid=1050" rel="noopener noreferrer">
+-																				令和9年度（2027年度）眼科専攻医の第二次登録開始について
++																			<a href="/news/detail.html?itemid=997&amp;dispmid=1050" rel="noopener noreferrer">
++																				APAO2029京都開催に伴う国内における生涯教育事業の単位認定について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/20
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1588,14 +1592,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=994&amp;dispmid=1050" rel="noopener noreferrer">
+-																				Japanese Journal of Ophthalmology（JJO）掲載論文ダウンロード数 月間TOP 5
++																			<a href="/news/detail.html?itemid=998&amp;dispmid=1050" rel="noopener noreferrer">
++																				令和8年度学術奨励賞受賞者の決定について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/12
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1603,14 +1607,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=986&amp;dispmid=1050" rel="noopener noreferrer">
+-																				本学会理事長をかたる不審なメールにご注意ください
++																			<a href="/news/detail.html?itemid=999&amp;dispmid=1050" rel="noopener noreferrer">
++																				令和11年度日本眼科学会代議員会指名講演演者募集のお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/11
++																			2026/12/08
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1618,25 +1622,28 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=890&amp;dispmid=1050" rel="noopener noreferrer">
+-																				令和8年度JOS International Young Investigator Awardの決定について
++																			<a href="/news/detail.html?itemid=1000&amp;dispmid=1050" rel="noopener noreferrer">
++																				北澤克明記念緑内障学研究助成金（北澤賞）
++																				<br>
++																				第七回　事業年度（2026年10月1日～2027年9月30日）応募開始のお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/10
++																			2026/11/24
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				会員の皆さまへ
++																				医学生・研修医の皆さまへ
++																			</span>
++																			<span>
++																				専門医制度
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=991&amp;dispmid=1050" rel="noopener noreferrer">
+-																				公益信託　須田記念緑内障治療研究奨励基金
+-																				<br>
+-																				2026年度　募集要項
++																			<a href="/news/detail.html?itemid=993&amp;dispmid=1050" rel="noopener noreferrer">
++																				令和9年度（2027年度）眼科専攻医の第二次登録開始について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1759,39 +1766,46 @@
+ 																<ul>
+ 																	<li>
+ 																		<div>
+-																			2026/12/08
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+ 																				会員の皆さまへ
+ 																			</span>
++																			<span>
++																				専門医制度
++																			</span>
++																			<span>
++																				医学生・研修医の皆さまへ
++																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=995&amp;dispmid=917" rel="noopener noreferrer">
+-																				北澤克明記念緑内障学研究助成金（北澤賞）
+-																				<br>
+-																				第七回　事業年度（2026年10月1日～2027年9月30日）応募開始のお知らせ
++																			<a href="/member/news/detail.html？itemid=999&amp;dispmid=917" rel="noopener noreferrer">
++																				令和9年度　第39回日本眼科学会専門医認定試験・第6回日本専門医機構眼科専門医認定試験について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/20
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+ 																				会員の皆さまへ
+ 																			</span>
++																			<span>
++																				専門医制度
++																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=994&amp;dispmid=917" rel="noopener noreferrer">
+-																				Japanese Journal of Ophthalmology（JJO）掲載論文ダウンロード数 月間TOP 5
++																			<a href="/member/news/detail.html？itemid=996&amp;dispmid=917" rel="noopener noreferrer">
++																				APAO2029京都開催に伴う国内における生涯教育事業の単位認定について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/12
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1799,14 +1813,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=986&amp;dispmid=917" rel="noopener noreferrer">
+-																				本学会理事長をかたる不審なメールにご注意ください
++																			<a href="/member/news/detail.html？itemid=997&amp;dispmid=917" rel="noopener noreferrer">
++																				令和8年度学術奨励賞受賞者の決定について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/11
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1814,14 +1828,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=890&amp;dispmid=917" rel="noopener noreferrer">
+-																				令和8年度JOS International Young Investigator Awardの決定について
++																			<a href="/member/news/detail.html？itemid=998&amp;dispmid=917" rel="noopener noreferrer">
++																				令和11年度日本眼科学会代議員会指名講演演者募集のお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/10
++																			2026/12/08
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1829,16 +1843,16 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=991&amp;dispmid=917" rel="noopener noreferrer">
+-																				公益信託　須田記念緑内障治療研究奨励基金
++																			<a href="/member/news/detail.html?itemid=995&amp;dispmid=917" rel="noopener noreferrer">
++																				北澤克明記念緑内障学研究助成金（北澤賞）
+ 																				<br>
+-																				2026年度　募集要項
++																				第七回　事業年度（2026年10月1日～2027年9月30日）応募開始のお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/10
++																			2026/11/20
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1846,10 +1860,8 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/member/news/detail.html?itemid=990&amp;dispmid=917" rel="noopener noreferrer">
+-																				公益信託　須田記念緑内障治療研究奨励基金
+-																				<br>
+-																				令和7年度（第39期）助成対象者のご報告
++																			<a href="/member/news/detail.html?itemid=994&amp;dispmid=917" rel="noopener noreferrer">
++																				Japanese Journal of Ophthalmology（JJO）掲載論文ダウンロード数 月間TOP 5
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1872,25 +1884,28 @@
+ 																<ul>
+ 																	<li>
+ 																		<div>
+-																			2026/11/24
++																			2026/12/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				医学生・研修医の皆さまへ
++																				会員の皆さまへ
+ 																			</span>
+ 																			<span>
+ 																				専門医制度
+ 																			</span>
++																			<span>
++																				医学生・研修医の皆さまへ
++																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/intern/news/detail.html?itemid=993&amp;dispmid=919" rel="noopener noreferrer">
+-																				令和9年度（2027年度）眼科専攻医の第二次登録開始について
++																			<a href="/intern/news/detail.html?itemid=994&amp;dispmid=919" rel="noopener noreferrer">
++																				令和9年度　第39回日本眼科学会専門医認定試験・第6回日本専門医機構眼科専門医認定試験について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/11/10
++																			2026/11/24
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1901,14 +1916,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/intern/news/detail.html?itemid=977&amp;dispmid=919" rel="noopener noreferrer">
+-																				眼科専門医認定試験の実施日についてのご案内
++																			<a href="/intern/news/detail.html?itemid=993&amp;dispmid=919" rel="noopener noreferrer">
++																				令和9年度（2027年度）眼科専攻医の第二次登録開始について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/10/26
++																			2026/11/10
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1919,14 +1934,14 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/intern/news/detail.html?itemid=985&amp;dispmid=919" rel="noopener noreferrer">
+-																				令和9年度（2027年度）眼科専攻医の第一次登録開始について
++																			<a href="/intern/news/detail.html?itemid=977&amp;dispmid=919" rel="noopener noreferrer">
++																				眼科専門医認定試験の実施日についてのご案内
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/08/26
++																			2026/10/26
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1937,31 +1952,26 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/intern/news/detail.html?itemid=973&amp;dispmid=919" rel="noopener noreferrer">
+-																				眼科研修医ガイドライン(令和８年度版)の公開のご案内
++																			<a href="/intern/news/detail.html?itemid=985&amp;dispmid=919" rel="noopener noreferrer">
++																				令和9年度（2027年度）眼科専攻医の第一次登録開始について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026/07/10
++																			2026/08/26
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				会員の皆さまへ
++																				医学生・研修医の皆さまへ
+ 																			</span>
+ 																			<span>
+ 																				専門医制度
+ 																			</span>
+-																			<span>
+-																				医学生・研修医の皆さまへ
+-																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/intern/news/detail.html?itemid=963&amp;dispmid=919" rel="noopener noreferrer">
+-																				第38回日本眼科学会専門医認定試験合格者・
+-																				<br>
+-																				第5回日本専門医機構眼科専門医認定試験（一次審査）合格者
++																			<a href="/intern/news/detail.html?itemid=973&amp;dispmid=919" rel="noopener noreferrer">
++																				眼科研修医ガイドライン(令和８年度版)の公開のご案内
+ 																			</a>
+ 																		</div>
+ 																	</li>

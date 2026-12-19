@@ -1,0 +1,13 @@
+diff --git a/sites/jpats/org/jpats/index.html b/sites/jpats/org/jpats/index.html
+index 9b614c6a0..7173c489a 100644
+--- a/sites/jpats/org/jpats/index.html
++++ b/sites/jpats/org/jpats/index.html
+@@ -650,7 +650,7 @@
+ 					</a>
+ 				</li>
+ 				<li>
+-					<a href="https://gtcsc-journal.com/" rel="noopener noreferrer">
++					<a href="journal/gtcc/" rel="noopener noreferrer">
+ 						<span>
+ 							General Thoracic and Cardiovascular Surgery Cases
+ 						</span>

@@ -1,0 +1,258 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 3ea9f4c71..cb901a9ff 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2221,21 +2221,31 @@
+ 					<div>
+ 						<div>
+ 							<p>
+-								<a href="/about-pmda/news-release/0109.pdf" rel="noopener noreferrer">
++								<a href="/review-services/drug-reviews/about-reviews/p-drugs/0030.html" rel="noopener noreferrer">
+ 									<strong>
+-										副作用等報告の受付システム等の再開について(2026年12月17日)
++										年末年始における申請電子データシステム（ゲートウェイシステム）の停止について（12月18日）
+ 									</strong>
+ 								</a>
+ 								<span>
+ 									<br>
+-									2026年12月10日から停止していた、医薬関係者及び製造販売業者からの副作用等報告のオンライン報告の受付を再開しました。
++									サイバーセキュリティ上の予防的措置として、年末年始にゲートウェイシステムを一時停止いたします。
+ 									<br>
+-									利用者の皆様には、ご不便、ご迷惑をおかけしましたことをお詫び申し上げます。
+-									<br>
+-									詳細は、リンク先のお知らせ をご覧ください。
++									詳細はリンク先をご確認ください。
+ 								</span>
+ 							</p>
+ 							<hr>
++							<strong>
++								副作用等報告の受付システム等の再開について(2026年12月17日)
++							</strong>
++							<br>
++							2026年12月10日から停止していた、医薬関係者及び製造販売業者からの副作用等報告のオンライン報告の受付を再開しました。
++							<br>
++							利用者の皆様には、ご不便、ご迷惑をおかけしましたことをお詫び申し上げます。
++							<br>
++							詳細は、下記URLをご覧ください。
++							<br>
++							https://www.pmda.go.jp/about-pmda/news-release/0109.pdf
++							<hr>
+ 							<strong>
+ 								医療機器WEB申請プラットフォーム（DWAP）復旧対応状況について（2026年12月4日）
+ 							</strong>
+@@ -2370,6 +2380,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/drug-reviews/about-reviews/p-drugs/0030.html" rel="noopener noreferrer">
++												<p>
++													2026年12月18日
++												</p>
++												<p>
++													審査
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/recruit/0429.html" rel="noopener noreferrer">
++												<p>
++													2026年12月18日
++												</p>
++												<p>
++													採用
++												</p>
++												<p>
++													Update
++												</p>
++												<p>
++													事務補助員（医薬翻訳事務）の募集について（採用時期を更新しました）
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/trials/0007.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2602,9 +2644,6 @@
+ 												<p>
+ 													薬局方
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													日局におけるPDG調和文書への対応状況（試験法等）を更新しました
+ 												</p>
+@@ -2618,9 +2657,6 @@
+ 												<p>
+ 													薬局方
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました
+ 												</p>
+@@ -2634,9 +2670,6 @@
+ 												<p>
+ 													その他
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													報告受付サイトの停止について[391KB]（2026年12月11日）
+ 												</p>
+@@ -2650,40 +2683,11 @@
+ 												<p>
+ 													基準
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月10日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他1件
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/review-services/trials/0008.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月10日
+-												</p>
+-												<p>
+-													審査
+-												</p>
+-												<p>
+-													IRB登録情報を更新しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2702,6 +2706,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/drug-reviews/about-reviews/p-drugs/0030.html" rel="noopener noreferrer">
++												<p>
++													2026年12月18日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/trials/0007.html" rel="noopener noreferrer">
+ 												<p>
+@@ -3048,9 +3068,6 @@
+ 												<p>
+ 													薬局方
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													日局におけるPDG調和文書への対応状況（試験法等）を更新しました
+ 												</p>
+@@ -3064,9 +3081,6 @@
+ 												<p>
+ 													薬局方
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													日局におけるPDG調和文書への対応状況（医薬品各条）を更新しました
+ 												</p>
+@@ -3080,9 +3094,6 @@
+ 												<p>
+ 													基準
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													海外で臨床開発が先行した抗悪性腫瘍剤にかかる日本人患者の忍容性評価の考え方について（Early Consideration）（日本語・英訳版）を掲載しました
+ 												</p>
+@@ -3140,6 +3151,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/recruit/0429.html" rel="noopener noreferrer">
++												<p>
++													2026年12月18日
++												</p>
++												<p>
++													採用
++												</p>
++												<p>
++													Update
++												</p>
++												<p>
++													事務補助員（医薬翻訳事務）の募集について（採用時期を更新しました）
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/about-pmda/news-release/0109.pdf" rel="noopener noreferrer">
+ 												<p>
+@@ -3212,9 +3239,6 @@
+ 												<p>
+ 													その他
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													報告受付サイトの停止について[391KB]（2026年12月11日）
+ 												</p>
+@@ -3298,19 +3322,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/procurements/public-bidding/general-competition/1714.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月3日
+-												</p>
+-												<p>
+-													調達
+-												</p>
+-												<p>
+-													一般競争入札公告（生産性の向上（業務効率化・合理化）を推進するチームマネジメントに関するワークショップ型研修）
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>

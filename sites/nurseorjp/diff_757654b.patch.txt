@@ -1,0 +1,51 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index cab1954f9..7d9e47e18 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -465,6 +465,24 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/12/10
++					</span>
++					<span>
++						ニュースリリース
++					</span>
++					<div>
++						<a href="/home/about/newsrelease/" rel="noopener noreferrer">
++							2025年度「ナースセンター登録データに基づく看護職の求職・求人・就職に関する分析」 結果
++						</a>
++						<div>
++							<p>
++								求人採用率・就職者数は増加　訪問看護ステーションの求人倍率が5倍に
++							</p>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/07
+@@ -602,21 +620,6 @@
+ 						</a>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/11/20
+-					</span>
+-					<span>
+-						掲載のお知らせ
+-					</span>
+-					<div>
+-						<a href="/nursing/anzen/jikocho.html#movie" rel="noopener noreferrer">
+-							「医療事故調査制度」に関する動画を掲載しました。
+-						</a>
+-						<div>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>

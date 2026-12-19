@@ -1,0 +1,38 @@
+diff --git a/sites/urol-top/jp/or/urol/top-html.html b/sites/urol-top/jp/or/urol/top-html.html
+index f6f82b87e..677812e45 100644
+--- a/sites/urol-top/jp/or/urol/top-html.html
++++ b/sites/urol-top/jp/or/urol/top-html.html
+@@ -82,6 +82,16 @@
+ 						</div>
+ 						<div>
+ 							<dl>
++								<dt>
++									2026.12.7
++								</dt>
++								<dd>
++									専門研修プログラム一覧「
++									<a href="specialist/system/prog_kanto.html" rel="noopener noreferrer">
++										関東・甲信越
++									</a>
++									」を更新しました。
++								</dd>
+ 								<dt>
+ 									2026.12.3
+ 								</dt>
+@@ -188,16 +198,6 @@
+ 									</a>
+ 									」を更新しました。
+ 								</dd>
+-								<dt>
+-									2026.11.24
+-								</dt>
+-								<dd>
+-									役員・代議員・各種委員会名簿の「
+-									<a href="society/list/hoken.html" rel="noopener noreferrer">
+-										保険委員会委員
+-									</a>
+-									」を更新しました。
+-								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="wn-log.html" rel="noopener noreferrer">

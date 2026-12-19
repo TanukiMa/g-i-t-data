@@ -1,0 +1,13 @@
+diff --git a/sites/primarycare-japan/com/primarycare-japan/index.html b/sites/primarycare-japan/com/primarycare-japan/index.html
+index f610a8b5b..247c5a0e1 100644
+--- a/sites/primarycare-japan/com/primarycare-japan/index.html
++++ b/sites/primarycare-japan/com/primarycare-japan/index.html
+@@ -369,7 +369,7 @@
+ 					</li>
+ 				</ul>
+ 				<p>
+-					<a href="./assoc/etc/inquiry/" rel="noopener noreferrer">
++					<a href="./contact.php" rel="noopener noreferrer">
+ 						学会事務局へお問い合わせ
+ 					</a>
+ 				</p>

@@ -1,0 +1,240 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 6f9163172..52cb0aaf0 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1500,13 +1500,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="https://asset.mtweb.jp/media/2026/06/30102904/com_dr_KazumaYunoki_thum_w440h275.jpg">
++																<img alt="柴苓湯による間質性肺炎、報告やまず" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
+-																			ICU退室後のフォローは誰が、いつ担うのか
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624047" rel="noopener noreferrer">
++																			柴苓湯による間質性肺炎、報告やまず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1549,13 +1549,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【MASLD】新たな時代を迎えた診断と治療" src="https://asset.mtweb.jp/media/2026/11/27180527/com_insight2026rinsyou_kawaguchiPH_thum_w440h275.jpg">
++																<img alt="FRAXは2型糖尿病の骨折リスクを過小評価" src="https://asset.mtweb.jp/media/2026/12/01150419/ChatGPT-Image-20261201_T2DMxFRAX.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623343" rel="noopener noreferrer">
+-																			【MASLD】新たな時代を迎えた診断と治療
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623692" rel="noopener noreferrer">
++																			FRAXは2型糖尿病の骨折リスクを過小評価
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1598,13 +1598,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="認知症発症の引き金としてVZV感染が浮上" src="https://asset.mtweb.jp/media/2026/06/19183756/com_drwatanabe_thum_w440h275_old.jpg">
++																<img alt="ICU退室後のフォローは誰が、いつ担うのか" src="https://asset.mtweb.jp/media/2026/06/30102904/com_dr_KazumaYunoki_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622787" rel="noopener noreferrer">
+-																			認知症発症の引き金としてVZV感染が浮上
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622915" rel="noopener noreferrer">
++																			ICU退室後のフォローは誰が、いつ担うのか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1647,20 +1647,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="治療抵抗性高血圧に最も有効な降圧薬は？" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
++																<img alt="【MASLD】新たな時代を迎えた診断と治療" src="https://asset.mtweb.jp/media/2026/11/03153931/com_insight2026rinsyou_kawaguchiPH_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623404" rel="noopener noreferrer">
+-																			治療抵抗性高血圧に最も有効な降圧薬は？
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623343" rel="noopener noreferrer">
++																			【MASLD】新たな時代を迎えた診断と治療
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-02
++																			2026-12-03
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1696,20 +1696,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="片頭痛へのCGRP関連薬、漢方でサポート" src="https://asset.mtweb.jp/media/2026/11/12165521/com_jsnt44_thum_w440h275.png">
++																<img alt="認知症発症の引き金としてVZV感染が浮上" src="https://asset.mtweb.jp/media/2026/06/19183756/com_drwatanabe_thum_w440h275_old.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623602" rel="noopener noreferrer">
+-																			片頭痛へのCGRP関連薬、漢方でサポート
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622787" rel="noopener noreferrer">
++																			認知症発症の引き金としてVZV感染が浮上
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-02
++																			2026-12-03
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1745,13 +1745,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="青少年がん患者、不安障害リスク1.74倍" src="https://asset.mtweb.jp/media/2026/11/28151723/ChatGPT_20261128_cancer-diagnosis.jpg">
++																<img alt="治療抵抗性高血圧に最も有効な降圧薬は？" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623387" rel="noopener noreferrer">
+-																			青少年がん患者、不安障害リスク1.74倍
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623404" rel="noopener noreferrer">
++																			治療抵抗性高血圧に最も有効な降圧薬は？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1794,13 +1794,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="MASLD治療、ペマフィブラートが新たな一手に？" src="https://asset.mtweb.jp/media/2026/06/08091842/com_dr_MasatoYoneda_thum_w440h275.jpg">
++																<img alt="片頭痛へのCGRP関連薬、漢方でサポート" src="https://asset.mtweb.jp/media/2026/11/12165521/com_jsnt44_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622911" rel="noopener noreferrer">
+-																			MASLD治療、ペマフィブラートが新たな一手に？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623602" rel="noopener noreferrer">
++																			片頭痛へのCGRP関連薬、漢方でサポート
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1881,20 +1881,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									2
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									6
+ 																								</span>
+ 																								<span>
+-																									3件「いいね！」されています
++																									6件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1932,20 +1932,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									1
++																									3
+ 																								</span>
+ 																								<span>
+-																									1件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									6
+ 																								</span>
+ 																								<span>
+-																									3件「いいね！」されています
++																									6件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1992,20 +1992,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									3
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									16
++																									20
+ 																								</span>
+ 																								<span>
+-																									16件「いいね！」されています
++																									20件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2053,10 +2053,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									39
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									39件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2104,10 +2104,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									39
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									39件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

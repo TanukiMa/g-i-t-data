@@ -1,0 +1,104 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 1031d756d..75b7aca46 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2365,6 +2365,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++												<p>
++													2026年12月9日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													クラスI回収 該当回収品目　新鮮凍結血漿-LR「日赤」480
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition/1715.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2637,22 +2653,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月2日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、新鮮凍結血漿-LR「日赤」240、他1件
+-												</p>
+-											</a>
+-										</li>
+ 										<li>
+ 											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2889,9 +2889,9 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月7日
++													2026年12月9日
+ 												</p>
+ 												<p>
+ 													医薬品
+@@ -2900,12 +2900,12 @@
+ 													New
+ 												</p>
+ 												<p>
+-													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
++													クラスI回収 該当回収品目　新鮮凍結血漿-LR「日赤」480
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/risk-communications/0001.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月7日
+ 												</p>
+@@ -2916,14 +2916,14 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「医薬品に関する評価中のリスク等の情報について」を掲載しました
++													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/risk-communications/0001.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月2日
++													2026年12月7日
+ 												</p>
+ 												<p>
+ 													医薬品
+@@ -2932,7 +2932,7 @@
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、新鮮凍結血漿-LR「日赤」240、他1件
++													「医薬品に関する評価中のリスク等の情報について」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>

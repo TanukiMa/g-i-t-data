@@ -1,0 +1,397 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index bd19609d0..44fa236f0 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月7日の新着ニュース
++															12月8日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="大学病院は地域医療を支え続けられるか" src="https://asset.mtweb.jp/media/2026/12/04155817/com_insight2026syakai-yoshimura_thum_w440h275.png">
++																<img alt="日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩" src="https://asset.mtweb.jp/media/2026/06/19144940/com_dr_iwata_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
+-																			大学病院は地域医療を支え続けられるか
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624413" rel="noopener noreferrer">
++																			日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-07
++																			2026-12-08
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,20 +1513,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="更年期症状、ホルモン療法に代わる新たな一手" src="https://asset.mtweb.jp/media/2026/07/09115820/%E4%BB%8A%E9%87%8E%E8%89%AF%EF%BC%88%E7%94%A3%E5%A9%A6%E4%BA%BA%E7%A7%91%EF%BC%89.jpg">
++																<img alt="化膿性汗腺炎の疼痛管理、患者ニーズと乖離" src="https://asset.mtweb.jp/media/2026/12/04130110/ChatGPT2020261204_Gaps-in-HS.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
+-																			更年期症状、ホルモン療法に代わる新たな一手
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624226" rel="noopener noreferrer">
++																			化膿性汗腺炎の疼痛管理、患者ニーズと乖離
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-07
++																			2026-12-08
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="COPDの多次元的診断基準で死亡高リスク例を同定" src="https://asset.mtweb.jp/media/2026/12/02190353/ChatGPT-Image-20261201_Muitidimensional-COPD.jpg">
++																<img alt="入院患者の低Na血症、女性は症状多いが短期予後良好" src="https://asset.mtweb.jp/media/2026/12/07140239/ChatGPT-Image-20261207_Hyponatremia.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624005" rel="noopener noreferrer">
+-																			COPDの多次元的診断基準で死亡高リスク例を同定
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624433" rel="noopener noreferrer">
++																			入院患者の低Na血症、女性は症状多いが短期予後良好
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="血漿p-tau217高値で認知機能障害リスク上昇" src="https://asset.mtweb.jp/media/2026/11/29155452/ChatGPT-Image-20261129_p-tau217.jpg">
++																<img alt="小児院外心停止、人工呼吸併用例で良好転帰1.7倍" src="https://asset.mtweb.jp/media/2026/12/04185255/ChatGPT-Image-20261204_Bystander-CPR.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623400" rel="noopener noreferrer">
+-																			血漿p-tau217高値で認知機能障害リスク上昇
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624300" rel="noopener noreferrer">
++																			小児院外心停止、人工呼吸併用例で良好転帰1.7倍
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,20 +1660,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="家庭血圧発祥の研究「大迫研究」が40周年" src="https://asset.mtweb.jp/media/2026/11/07091611/70959_TOP.jpg">
++																<img alt="大学病院は地域医療を支え続けられるか" src="https://asset.mtweb.jp/media/2026/12/04155817/com_insight2026syakai-yoshimura_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
+-																			家庭血圧発祥の研究「大迫研究」が40周年
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
++																			大学病院は地域医療を支え続けられるか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-05
++																			2026-12-07
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1709,20 +1709,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="日本人医師のスタチン処方は不十分か" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
++																<img alt="GLP-1受容体作動薬による減量で乳腺濃度が上昇か" src="https://asset.mtweb.jp/media/2026/12/07154903/000690_ft.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
+-																			日本人医師のスタチン処方は不十分か
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624471" rel="noopener noreferrer">
++																			GLP-1受容体作動薬による減量で乳腺濃度が上昇か
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-04
++																			2026-12-07
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="英国の若年女性、HPV16／18型感染が86％減" src="https://asset.mtweb.jp/media/2026/12/03174310/ChatGPT-Image-20261203_HPV1618.jpg">
++																<img alt="更年期症状、ホルモン療法に代わる新たな一手" src="https://asset.mtweb.jp/media/2026/07/09115820/%E4%BB%8A%E9%87%8E%E8%89%AF%EF%BC%88%E7%94%A3%E5%A9%A6%E4%BA%BA%E7%A7%91%EF%BC%89.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624152" rel="noopener noreferrer">
+-																			英国の若年女性、HPV16／18型感染が86％減
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
++																			更年期症状、ホルモン療法に代わる新たな一手
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-04
++																			2026-12-07
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月7日の新着連載
++															12月8日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
+-																					<img alt="大学病院は地域医療を支え続けられるか" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624413" rel="noopener noreferrer">
++																					<img alt="日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩" src="/assets/images/rensai/doceye/thumbnails/岩田健太郎（感染症）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624413" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-07
++																							2026-12-08
+ 																						</time>
+ 																						<h2>
+-																							大学病院は地域医療を支え続けられるか
++																							日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩
+ 																						</h2>
+ 																						<p>
+-																							医局の公共性、教育・研究機能の再生が鍵
++																							速報・CEFMEC研究
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1845,20 +1845,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									1
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									5
+ 																								</span>
+ 																								<span>
+-																									0件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
+-																					<img alt="更年期症状、ホルモン療法に代わる新たな一手" src="/assets/images/rensai/doceye/thumbnails/今野良（産婦人科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
++																					<img alt="大学病院は地域医療を支え続けられるか" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624245" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-07
+ 																						</time>
+ 																						<h2>
+-																							更年期症状、ホルモン療法に代わる新たな一手
++																							大学病院は地域医療を支え続けられるか
+ 																						</h2>
+ 																						<p>
+-																							NK3受容体拮抗薬fezolinetantに期待
++																							医局の公共性、教育・研究機能の再生が鍵
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1926,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
+-																					<img alt="家庭血圧発祥の研究「大迫研究」が40周年" src="/assets/images/rensai/thumbnails/com_oped_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
++																					<img alt="更年期症状、ホルモン療法に代わる新たな一手" src="/assets/images/rensai/doceye/thumbnails/今野良（産婦人科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623839" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-05
++																							2026-12-07
+ 																						</time>
+ 																						<h2>
+-																							家庭血圧発祥の研究「大迫研究」が40周年
++																							更年期症状、ホルモン療法に代わる新たな一手
+ 																						</h2>
+ 																						<p>
+-																							岩手県花巻市大迫町で記念フェスティバル開催
++																							NK3受容体拮抗薬fezolinetantに期待
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1957,10 +1957,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									31
++																									26
+ 																								</span>
+ 																								<span>
+-																									31件「いいね！」されています
++																									26件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1977,19 +1977,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
+-																					<img alt="日本人医師のスタチン処方は不十分か" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
++																					<img alt="家庭血圧発祥の研究「大迫研究」が40周年" src="/assets/images/rensai/thumbnails/com_oped_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-04
++																							2026-12-05
+ 																						</time>
+ 																						<h2>
+-																							日本人医師のスタチン処方は不十分か
++																							家庭血圧発祥の研究「大迫研究」が40周年
+ 																						</h2>
+ 																						<p>
+-																							再発予防例への実態調査から
++																							岩手県花巻市大迫町で記念フェスティバル開催
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1998,20 +1998,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									4
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									40
++																									37
+ 																								</span>
+ 																								<span>
+-																									40件「いいね！」されています
++																									37件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2028,19 +2028,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
+-																					<img alt="【熊本地震】問われる「医療を止めない」備え" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
++																					<img alt="日本人医師のスタチン処方は不十分か" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-04
+ 																						</time>
+ 																						<h2>
+-																							【熊本地震】問われる「医療を止めない」備え
++																							日本人医師のスタチン処方は不十分か
+ 																						</h2>
+ 																						<p>
+-																							10年前の教訓と真夏の災害対応
++																							再発予防例への実態調査から
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2049,20 +2049,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									3
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									44
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									44件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

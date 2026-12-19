@@ -1,0 +1,124 @@
+diff --git a/sites/jgagrjp/jp/gr/jga/index.html b/sites/jgagrjp/jp/gr/jga/index.html
+index 23bc7a483..3d791cc68 100644
+--- a/sites/jgagrjp/jp/gr/jga/index.html
++++ b/sites/jgagrjp/jp/gr/jga/index.html
+@@ -1140,6 +1140,19 @@
+ 							<div>
+ 								<nav>
+ 									<ul>
++										<li>
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/223.html" rel="noopener noreferrer">
++												<time>
++													2026.12.04
++												</time>
++												<span>
++													トピックス
++												</span>
++												<span>
++													JGAニュース11月号全体版PDFを発刊しました
++												</span>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261202_006041.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1179,25 +1192,25 @@
+ 												</span>
+ 											</a>
+ 										</li>
++									</ul>
++								</nav>
++							</div>
++							<div>
++								<nav>
++									<ul>
+ 										<li>
+-											<a href="https://www.jga.gr.jp/news/261127_006037.html" rel="noopener noreferrer">
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/223.html" rel="noopener noreferrer">
+ 												<time>
+-													2026.11.27
++													2026.12.04
+ 												</time>
+ 												<span>
+-													更新
++													トピックス
+ 												</span>
+ 												<span>
+-													JGAニュース11月号の新着記事をお知らせします
++													JGAニュース11月号全体版PDFを発刊しました
+ 												</span>
+ 											</a>
+ 										</li>
+-									</ul>
+-								</nav>
+-							</div>
+-							<div>
+-								<nav>
+-									<ul>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261202_006041.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1237,25 +1250,25 @@
+ 												</span>
+ 											</a>
+ 										</li>
++									</ul>
++								</nav>
++							</div>
++							<div>
++								<nav>
++									<ul>
+ 										<li>
+-											<a href="https://www.jga.gr.jp/news/261127_006037.html" rel="noopener noreferrer">
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/223.html" rel="noopener noreferrer">
+ 												<time>
+-													2026.11.27
++													2026.12.04
+ 												</time>
+ 												<span>
+-													更新
++													トピックス
+ 												</span>
+ 												<span>
+-													JGAニュース11月号の新着記事をお知らせします
++													JGAニュース11月号全体版PDFを発刊しました
+ 												</span>
+ 											</a>
+ 										</li>
+-									</ul>
+-								</nav>
+-							</div>
+-							<div>
+-								<nav>
+-									<ul>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261202_006041.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1295,19 +1308,6 @@
+ 												</span>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="https://www.jga.gr.jp/news/261127_006037.html" rel="noopener noreferrer">
+-												<time>
+-													2026.11.27
+-												</time>
+-												<span>
+-													更新
+-												</span>
+-												<span>
+-													JGAニュース11月号の新着記事をお知らせします
+-												</span>
+-											</a>
+-										</li>
+ 									</ul>
+ 								</nav>
+ 							</div>
+@@ -1335,6 +1335,7 @@
+ 					</div>
+ 					<div>
+ 						<a href="https://www.jga.gr.jp/information/jga-news/2026/223.html" rel="noopener noreferrer">
++							<img alt="2026年11月（No.223）" src="https://www.jga.gr.jp/assets_c/2026/12/5ed4b9a32cc9da21e335fd4d71c5559620adf7ec-thumb-406xauto-17534.jpg">
+ 							<p>
+ 								2026年11月（No.223）
+ 							</p>

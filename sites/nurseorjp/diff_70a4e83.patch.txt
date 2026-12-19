@@ -1,0 +1,81 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index 98abb1db1..f1c20b5e4 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -465,6 +465,34 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/12/15
++					</span>
++					<span>
++						掲載のお知らせ
++					</span>
++					<div>
++						<a href="/news/baiseki_20261215.html" rel="noopener noreferrer">
++							2027年度「看護職賠償責任保険制度」加入手続きの受け付けを開始しました。
++						</a>
++					</div>
++				</li>
++				<li>
++					<span>
++						2026/12/15
++					</span>
++					<span>
++						掲載のお知らせ
++					</span>
++					<div>
++						<a href="/aim/simin/sales/index.html" rel="noopener noreferrer">
++							2027年度「看護の日」グッズについて掲載しました。
++						</a>
++						<div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/14
+@@ -550,19 +578,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/12/01
+-					</span>
+-					<span>
+-						募集のお知らせ
+-					</span>
+-					<div>
+-						<a href="/news/baiseki_20261015.html" rel="noopener noreferrer">
+-							2026年度第2回「看護職賠償責任保険制度」研修会（Web）の申し込みを受付中です。
+-						</a>
+-					</div>
+-				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/01
+@@ -614,21 +629,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/11/27
+-					</span>
+-					<span>
+-						意見募集のお知らせ
+-					</span>
+-					<div>
+-						<a href="/nursing/qualification/index.html#opinion" rel="noopener noreferrer">
+-							認定看護師教育の見直しに伴う「認定看護師教育基準カリキュラム案」についての意見募集を開始しました。
+-						</a>
+-						<div>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>

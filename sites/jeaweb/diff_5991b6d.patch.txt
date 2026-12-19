@@ -1,0 +1,44 @@
+diff --git a/sites/jeaweb/jp/jeaweb/index.html b/sites/jeaweb/jp/jeaweb/index.html
+index 9cd127ad9..8cf98af50 100644
+--- a/sites/jeaweb/jp/jeaweb/index.html
++++ b/sites/jeaweb/jp/jeaweb/index.html
+@@ -346,6 +346,19 @@
+ 							関連団体からのお知らせ
+ 						</h2>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026年12月02日
++									</time>
++									<span>
++										セミナー
++									</span>
++									<a href="https://jeaweb.jp/jeanews/network/individual.html?entry_id=2906" rel="noopener noreferrer">
++										2026年度 公開講演会のご案内（次世代がん医療加速化研究事業・革新的がん医療実用化研究事業　合同開催 ）
++									</a>
++								</h3>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -398,19 +411,6 @@
+ 									</a>
+ 								</h3>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026年11月11日
+-									</time>
+-									<span>
+-										セミナー
+-									</span>
+-									<a href="https://jeaweb.jp/jeanews/network/individual.html?entry_id=2894" rel="noopener noreferrer">
+-										【聖路加国際大学】公衆衛生学セミナーのお知らせ
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 						<div>
+ 							<a href="https://jeaweb.jp/jeanews/network/index.html" rel="noopener noreferrer">

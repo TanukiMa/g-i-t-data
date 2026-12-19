@@ -1,0 +1,63 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index 106e51f80..3b3100877 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -106,6 +106,9 @@
+ 					<div>
+ 						<div>
+ 							<ul>
++								<li>
++									<img alt="" height="346" src="index.images/mvimg_20261217_1.png" width="500">
++								</li>
+ 								<li>
+ 									<a href="/yoshiki/index.html" rel="noopener noreferrer">
+ 										<img alt="" height="333" src="index.images/mvimg_20261202.png" width="500">
+@@ -171,9 +174,11 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="https://search.ssk-apps.com/search-management-staff/" rel="noopener noreferrer">
++								<a href="" rel="noopener noreferrer">
+ 									<img alt="" src="/images/fixed_info_icon2.png" width="90">
+ 									<span>
++										【メンテナンス中】
++										<br>
+ 										医療機関等照会連絡先
+ 										<br>
+ 										（問い合わせ先）検索
+@@ -377,13 +382,6 @@
+ 								</a>
+ 							</span>
+ 						</li>
+-						<li>
+-							<span>
+-								<a href="/datahealth/tokuteikenshin/tokuteikenshin_02.html#cmszuiji04" rel="noopener noreferrer">
+-									厚生労働省が誤って示した40歳未満の者の健診結果データに係る保険者間引継ぎに関するシステム改修仕様書により発生した 本人同意のない健診結果の閲覧事例に関する公表文
+-								</a>
+-							</span>
+-						</li>
+ 					</ul>
+ 				</div>
+ 			</div>
+@@ -410,21 +408,6 @@
+ 								</a>
+ 							</span>
+ 						</li>
+-						<li>
+-							<span>
+-								<span>
+-									令和8年12月17日
+-								</span>
+-								<span>
+-									医療機関・保険者
+-								</span>
+-							</span>
+-							<span>
+-								<a href="/shinryohoshu/saikaisyou_torikumi/kashikarepo/index.html" rel="noopener noreferrer">
+-									審査の差異の可視化レポート「審査の一般的な取扱い・審査情報提供事例」（1事例）検証前レポートを掲載しました。
+-								</a>
+-							</span>
+-						</li>
+ 						<li>
+ 							<span>
+ 								<span>

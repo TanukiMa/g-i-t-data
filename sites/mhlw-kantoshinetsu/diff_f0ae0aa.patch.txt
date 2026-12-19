@@ -1,0 +1,146 @@
+diff --git a/sites/mhlw-kantoshinetsu/jp/go/mhlw/kouseikyoku/kantoshinetsu.html b/sites/mhlw-kantoshinetsu/jp/go/mhlw/kouseikyoku/kantoshinetsu.html
+index 841eedc1f..2d2c05389 100644
+--- a/sites/mhlw-kantoshinetsu/jp/go/mhlw/kouseikyoku/kantoshinetsu.html
++++ b/sites/mhlw-kantoshinetsu/jp/go/mhlw/kouseikyoku/kantoshinetsu.html
+@@ -828,6 +828,9 @@
+ 									厚生労働省や地方厚生局職員を装った不審な電話やメール等にご注意ください
+ 								</a>
+ 								<br>
++								<a href="/kantoshinetsu/kikaku/20271217_mail_oshirase_shidoukansa.html" rel="noopener noreferrer">
++									関東信越厚生局になりすました不審メールにご注意ください
++								</a>
+ 							</ul>
+ 						</div>
+ 					</div>
+@@ -899,110 +902,111 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/kantoshinetsu/iryo_shido/r8kaitei-keikasochi.html" rel="noopener noreferrer">
++										<a href="/kantoshinetsu/kikaku/20271217_mail_oshirase_shidoukansa.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月7日
++													2026年12月17日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて更新しました。
++													関東信越厚生局になりすました不審メールにご注意ください
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kantoshinetsu/gyomu/gyomu/hoken_kikan/fuseiseikyu.html" rel="noopener noreferrer">
++										<a href="/kantoshinetsu/iryo_shido/r8kaitei-keikasochi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月25日
++													2026年12月7日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															行政処分等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険診療等において不正請求等が行われた場合の取扱いについて更新しました。
++													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kantoshinetsu/20270112toukyou_jimusyoiten_oshirase.html" rel="noopener noreferrer">
++										<a href="/kantoshinetsu/gyomu/gyomu/hoken_kikan/fuseiseikyu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月16日
++													2026年11月25日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															その他
++															行政処分等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													東京事務所移転のお知らせ
++													保険診療等において不正請求等が行われた場合の取扱いについて更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kantoshinetsu/iji/saiseiiryou_0003.html" rel="noopener noreferrer">
++										<a href="/kantoshinetsu/20270112toukyou_jimusyoiten_oshirase.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年10月28日
++													2026年11月16日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															行政処分等
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													再生医療等の安全性の確保等に関する法律に基づく改善命令の解除について
++													東京事務所移転のお知らせ
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kantoshinetsu/iryo_shido/daketuritu.html" rel="noopener noreferrer">
++										<a href="/kantoshinetsu/iji/saiseiiryou_0003.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年9月30日
++													2026年10月28日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+-															その他
++															<img alt="重要" src="/common/img/icn_important.svg">
++															行政処分等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													妥結率等に係る報告について更新しました。
++													再生医療等の安全性の確保等に関する法律に基づく改善命令の解除について
+ 												</span>
+ 											</div>
+ 										</a>

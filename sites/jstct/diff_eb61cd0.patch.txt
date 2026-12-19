@@ -1,0 +1,83 @@
+diff --git a/sites/jstct/jp/or/jstct/index.html b/sites/jstct/jp/or/jstct/index.html
+index fcda19f41..11a496d84 100644
+--- a/sites/jstct/jp/or/jstct/index.html
++++ b/sites/jstct/jp/or/jstct/index.html
+@@ -718,15 +718,15 @@
+ 			<div>
+ 				<div>
+ 					<div>
+-						情報提供
++						会員向け
+ 					</div>
+ 				</div>
+ 				<div>
+-					2026年12月2日
++					2026年12月8日
+ 				</div>
+ 				<div>
+-					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=851" rel="noopener noreferrer">
+-						造血幹細胞移植支援システムの改修による仕様変更について
++					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=852" rel="noopener noreferrer">
++						造血幹細胞移植支援システム「医療機関支援機能」ユーザ向け操作マニュアル更新（ver.2.7）のお知らせ
+ 					</a>
+ 				</div>
+ 			</div>
+@@ -737,11 +737,11 @@
+ 					</div>
+ 				</div>
+ 				<div>
+-					2026年11月30日
++					2026年12月2日
+ 				</div>
+ 				<div>
+-					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=850" rel="noopener noreferrer">
+-						【12月3日18時～】造血幹細胞移植支援システムのメンテナンスに伴うサービス停止について
++					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=851" rel="noopener noreferrer">
++						造血幹細胞移植支援システムの改修による仕様変更について
+ 					</a>
+ 				</div>
+ 			</div>
+@@ -811,21 +811,6 @@
+ 					</a>
+ 				</div>
+ 			</div>
+-			<div>
+-				<div>
+-					<div>
+-						ガイドライン
+-					</div>
+-				</div>
+-				<div>
+-					2026年10月22日
+-				</div>
+-				<div>
+-					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=841" rel="noopener noreferrer">
+-						パブリックコメントの募集について（ ガイドライン）【会員専用】
+-					</a>
+-				</div>
+-			</div>
+ 			<div>
+ 				<div>
+ 					<div>
+@@ -946,6 +931,21 @@
+ 					</a>
+ 				</div>
+ 			</div>
++			<div>
++				<div>
++					<div>
++						認定医
++					</div>
++				</div>
++				<div>
++					2026年9月3日
++				</div>
++				<div>
++					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=830" rel="noopener noreferrer">
++						2026年度 認定医認定申請の受付について
++					</a>
++				</div>
++			</div>
+ 		</div>
+ 		<div>
+ 			<a href="/modules/newslist/" rel="noopener noreferrer">

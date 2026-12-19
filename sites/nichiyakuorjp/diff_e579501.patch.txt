@@ -1,0 +1,104 @@
+diff --git a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+index d2dde462f..cf8bddcd8 100644
+--- a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
++++ b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+@@ -280,7 +280,7 @@
+ 							<li>
+ 								<div>
+ 									<a href="/news/detail?id=1813&amp;is_top=yes" rel="noopener noreferrer">
+-										【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
++										【システムメンテナンス終了のお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
+ 									</a>
+ 								</div>
+ 							</li>
+@@ -525,7 +525,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.17
++														2026.12.18
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -534,8 +534,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1812&amp;is_top=yes" rel="noopener noreferrer">
+-														【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
++													<a href="/news/detail?id=1815&amp;is_top=yes" rel="noopener noreferrer">
++														【システムメンテナンス終了のお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -544,7 +544,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.16
++														2026.12.17
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -553,8 +553,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1810&amp;is_top=yes" rel="noopener noreferrer">
+-														令和８年熊本地震の義援金募集に関するご報告
++													<a href="/news/detail?id=1812&amp;is_top=yes" rel="noopener noreferrer">
++														【システムメンテナンスのお知らせ】生涯学習支援システムJPALS、健康サポート薬局e-ラーニング研修システム
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -572,8 +572,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1809&amp;is_top=yes" rel="noopener noreferrer">
+-														2027年加入版 「薬剤師賠償責任保険・サイバー保険等」日本薬剤師会取扱い各種保険の募集を開始します。
++													<a href="/news/detail?id=1810&amp;is_top=yes" rel="noopener noreferrer">
++														令和８年熊本地震の義援金募集に関するご報告
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -582,7 +582,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.11
++														2026.12.16
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -591,8 +591,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1803&amp;is_top=yes" rel="noopener noreferrer">
+-														「三師会　厚生労働大臣に要望書を提出」について「活動報告」に掲載しました
++													<a href="/news/detail?id=1809&amp;is_top=yes" rel="noopener noreferrer">
++														2027年加入版 「薬剤師賠償責任保険・サイバー保険等」日本薬剤師会取扱い各種保険の募集を開始します。
+ 													</a>
+ 												</div>
+ 											</div>
+@@ -601,7 +601,7 @@
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026.12.10
++														2026.12.11
+ 													</time>
+ 												</p>
+ 												<p>
+@@ -610,8 +610,8 @@
+ 													</span>
+ 												</p>
+ 												<div>
+-													<a href="/news/detail?id=1798&amp;is_top=yes" rel="noopener noreferrer">
+-														【重要】日本薬剤師会研修プラットフォームは今回の不正アクセスの対象外です
++													<a href="/news/detail?id=1803&amp;is_top=yes" rel="noopener noreferrer">
++														「三師会　厚生労働大臣に要望書を提出」について「活動報告」に掲載しました
+ 													</a>
+ 												</div>
+ 											</div>

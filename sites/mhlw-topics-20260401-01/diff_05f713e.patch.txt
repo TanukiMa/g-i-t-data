@@ -1,0 +1,138 @@
+diff --git a/sites/mhlw-topics-20260401-01/jp/go/mhlw/topics-2026-04-tp20260401-01-html.html b/sites/mhlw-topics-20260401-01/jp/go/mhlw/topics-2026-04-tp20260401-01-html.html
+index fdaed6ac6..6a6c8c766 100644
+--- a/sites/mhlw-topics-20260401-01/jp/go/mhlw/topics-2026-04-tp20260401-01-html.html
++++ b/sites/mhlw-topics-20260401-01/jp/go/mhlw/topics-2026-04-tp20260401-01-html.html
+@@ -180,10 +180,10 @@
+ 							医療保険が適用される医薬品について
+ 						</a>
+ 						>
+-薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月４日適用）
++薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月15日適用）
+ 					</p>
+ 					<h1>
+-						薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月４日適用）
++						薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月15日適用）
+ 					</h1>
+ 					<div>
+ 						<div>
+@@ -319,17 +319,17 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/topics/2026/04/xls/tp20261204-01_01.xlsx" rel="noopener noreferrer">
++										<a href="/topics/2026/04/xls/tp20261215-01_01.xlsx" rel="noopener noreferrer">
+ 											Excel
+ 										</a>
+-										[666KB]　※12月４日収載品目を反映
++										[721KB]　※12月15日収載品目を反映
+ 									</li>
+ 									<br>
+ 									<li>
+-										<a href="/topics/2026/04/dl/tp20261204-01_01.pdf" rel="noopener noreferrer">
++										<a href="/topics/2026/04/dl/tp20261215-01_01.pdf" rel="noopener noreferrer">
+ 											PDF
+ 										</a>
+-										[925KB]　※12月４日収載品目を反映
++										[925KB]　※12月15日収載品目を反映
+ 									</li>
+ 								</ul>
+ 								<div>
+@@ -341,17 +341,17 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/topics/2026/04/xls/tp20261204-01_02.xlsx" rel="noopener noreferrer">
++										<a href="/topics/2026/04/xls/tp20261215-01_02.xlsx" rel="noopener noreferrer">
+ 											Excel
+ 										</a>
+-										[384KB]　※12月４日収載品目を反映
++										[383KB]　※12月15日収載品目を反映
+ 									</li>
+ 									<br>
+ 									<li>
+-										<a href="/topics/2026/04/dl/tp20261204-01_02.pdf" rel="noopener noreferrer">
++										<a href="/topics/2026/04/dl/tp20261215-01_02.pdf" rel="noopener noreferrer">
+ 											PDF
+ 										</a>
+-										[613KB]　※12月４日収載品目を反映
++										[613KB]　※12月15日収載品目を反映
+ 									</li>
+ 								</ul>
+ 								<div>
+@@ -429,17 +429,17 @@
+ 								</p>
+ 								<ul>
+ 									<li>
+-										<a href="/topics/2026/04/xls/tp20261204-01_05.xlsx" rel="noopener noreferrer">
++										<a href="/topics/2026/04/xls/tp20261215-01_05.xlsx" rel="noopener noreferrer">
+ 											Excel
+ 										</a>
+-										[683KB]　※12月４日収載品目を反映
++										[733KB]　※12月15日収載品目を反映
+ 									</li>
+ 									<br>
+ 									<li>
+-										<a href="/topics/2026/04/dl/tp20261204-01_05.pdf" rel="noopener noreferrer">
++										<a href="/topics/2026/04/dl/tp20261215-01_05.pdf" rel="noopener noreferrer">
+ 											PDF
+ 										</a>
+-										[970KB]　※12月４日収載品目を反映
++										[970KB]　※12月15日収載品目を反映
+ 									</li>
+ 								</ul>
+ 								<p>
+@@ -739,6 +739,31 @@
+ 												[65KB]
+ 											</td>
+ 										</tr>
++										<tr>
++											<td>
++												令和8年12月15日以降
++											</td>
++											<td>
++												<a href="/topics/2026/04/xls/tp20261215-01_05.xlsx" rel="noopener noreferrer">
++													Excel
++												</a>
++												[733KB]
++												<a href="/topics/2026/04/dl/tp20261215-01_05.pdf" rel="noopener noreferrer">
++													PDF
++												</a>
++												[970KB]
++											</td>
++											<td>
++												<a href="/topics/2026/04/xls/tp20261215-01_06.xlsx" rel="noopener noreferrer">
++													Excel
++												</a>
++												[34KB]
++												<a href="/topics/2026/04/dl/tp20261215-01_06.pdf" rel="noopener noreferrer">
++													PDF
++												</a>
++												[72KB]
++											</td>
++										</tr>
+ 									</tbody>
+ 								</table>
+ 								<br>
+@@ -824,6 +849,13 @@
+ 										[676KB]
+ （令和8年11月13日～令和8年12月3日の期間における算出にはこちら。）
+ 									</li>
++									<li>
++										<a href="/topics/2026/04/xls/tp20261204-01_05.xlsx" rel="noopener noreferrer">
++											Excel
++										</a>
++										[683KB]
++（令和8年12月4日～令和8年12月14日の期間における算出にはこちら。）
++									</li>
+ 								</ul>
+ 								<p>
+ 									【後発医薬品と同様に変更調剤が認められる基礎的医薬品等の一覧について】
+@@ -928,7 +960,7 @@
+ 							医療保険が適用される医薬品について
+ 						</a>
+ 						>
+-薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月４日適用）
++薬価基準収載品目リスト及び後発医薬品に関する情報について（令和８年12月15日適用）
+ 					</p>
+ 				</div>
+ 			</div>

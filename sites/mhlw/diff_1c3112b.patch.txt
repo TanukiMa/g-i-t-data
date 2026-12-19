@@ -1,0 +1,282 @@
+diff --git a/sites/mhlw/jp/go/mhlw/index.html b/sites/mhlw/jp/go/mhlw/index.html
+index 5a885ec13..b4f68f421 100644
+--- a/sites/mhlw/jp/go/mhlw/index.html
++++ b/sites/mhlw/jp/go/mhlw/index.html
+@@ -1300,9 +1300,9 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="https://worldskills.jp/nationalskills/" rel="noopener noreferrer">
++									<a href="https://www.mhlw.go.jp/acp-jinseikaigi/archive/" rel="noopener noreferrer">
+ 										<span>
+-											次代を担う青年技能者が「技」の日本一を競います
++											北海道函館市で「人生会議」はじめてみませんか？
+ 										</span>
+ 									</a>
+ 								</li>
+@@ -1362,9 +1362,9 @@
+ 									</a>
+ 								</div>
+ 								<div>
+-									<a href="https://worldskills.jp/nationalskills/" rel="noopener noreferrer">
++									<a href="https://www.mhlw.go.jp/acp-jinseikaigi/archive/" rel="noopener noreferrer">
+ 										<figure>
+-											<img alt="次代を担う青年技能者が「技」の日本一を競います" src="/content/001771655.jpg">
++											<img alt="北海道函館市で「人生会議」はじめてみませんか？" src="/content/001776916.png">
+ 										</figure>
+ 									</a>
+ 								</div>
+@@ -1445,45 +1445,45 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/stf/newpage_77887.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77880.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月7日
++																2026年12月8日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	報道発表
++																	審議会等
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて
++																2026年11月13日　第42回労働政策審議会労働政策基本部会議事録
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77883.html" rel="noopener noreferrer">
++													<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月7日
++																2026年12月8日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	報道発表
++																	統計情報
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																上野厚生労働大臣　閣議後記者会見のお知らせ
++																毎月勤労統計調査ー2026（令和8）年10月分結果速報
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77146.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77887.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+@@ -1496,45 +1496,45 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																「第46回全国障害者技能競技大会（アビリンピック）」が閉幕しました
++																認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/kaiken/daijin/0000194708_01000.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77883.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	大臣会見等
++																	報道発表
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																令和８年１２月４日付大臣会見概要
++																上野厚生労働大臣　閣議後記者会見のお知らせ
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77836.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77146.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	審議会等
++																	報道発表
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																第６回ゲノム編集技術等を用いたヒト受精胚等の取扱い等に関する合同会議（第14回ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会、第27回ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会）の開催について
++																「第46回全国障害者技能競技大会（アビリンピック）」が閉幕しました
+ 															</span>
+ 														</div>
+ 													</a>
+@@ -1695,10 +1695,10 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/stf/newpage_77836.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77880.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月7日
++																2026年12月8日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1708,13 +1708,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第６回ゲノム編集技術等を用いたヒト受精胚等の取扱い等に関する合同会議（第14回ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会、第27回ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会）の開催について
++																2026年11月13日　第42回労働政策審議会労働政策基本部会議事録
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77824.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77836.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+@@ -1727,13 +1727,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第224回社会保障審議会医療保険部会（ペーパーレス）の開催について
++																第６回ゲノム編集技術等を用いたヒト受精胚等の取扱い等に関する合同会議（第14回ゲノム編集技術等を用いたヒト受精胚等の臨床利用のあり方に関する専門委員会、第27回ヒト受精胚を用いる遺伝性・先天性疾患研究に関する専門委員会）の開催について
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77697.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77824.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+@@ -1746,13 +1746,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第２回「令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会」開催案内
++																第224回社会保障審議会医療保険部会（ペーパーレス）の開催について
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77411.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77697.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+@@ -1765,13 +1765,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について
++																第２回「令和８年度管理栄養士国家試験出題基準（ガイドライン）改定検討会」開催案内
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77567.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77411.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月7日
+@@ -1784,7 +1784,7 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第24回年金広報検討会
++																第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について
+ 															</span>
+ 														</div>
+ 													</a>
+@@ -1975,47 +1975,47 @@
+ 												</p>
+ 											</div>
+ 										</a>
+-										<a href="/stf/photo_report/2026/ph1120-01.html" rel="noopener noreferrer">
++										<a href="/stf/photo_report/2026/ph1124-01.html" rel="noopener noreferrer">
+ 											<div>
+-												<img alt="" src="/content/001772466.jpg">
++												<img alt="" src="/content/001776357.jpg">
+ 											</div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026年11月20日
++														2026年11月24日
+ 													</time>
+ 													<span>
+-														全国社会福祉大会
++														感染症危機管理対応のための厚生労働省対策本部訓練
+ 													</span>
+ 												</p>
+ 											</div>
+ 										</a>
+-										<a href="/stf/photo_report/2026/ph1117-01.html" rel="noopener noreferrer">
++										<a href="/stf/photo_report/2026/ph1120-01.html" rel="noopener noreferrer">
+ 											<div>
+-												<img alt="" src="/content/001775995.jpg">
++												<img alt="" src="/content/001772466.jpg">
+ 											</div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026年11月17日
++														2026年11月20日
+ 													</time>
+ 													<span>
+-														令和8年秋の褒章伝達式
++														全国社会福祉大会
+ 													</span>
+ 												</p>
+ 											</div>
+ 										</a>
+-										<a href="/stf/photo_report/2026/ph1116-01.html" rel="noopener noreferrer">
++										<a href="/stf/photo_report/2026/ph1117-01.html" rel="noopener noreferrer">
+ 											<div>
+-												<img alt="" src="/content/001771999.jpg">
++												<img alt="" src="/content/001775995.jpg">
+ 											</div>
+ 											<div>
+ 												<p>
+ 													<time>
+-														2026年11月16日
++														2026年11月17日
+ 													</time>
+ 													<span>
+-														日本の創薬研究・がん医療現場の視察
++														令和8年秋の褒章伝達式
+ 													</span>
+ 												</p>
+ 											</div>

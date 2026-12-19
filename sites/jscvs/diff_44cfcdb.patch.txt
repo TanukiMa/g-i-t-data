@@ -1,0 +1,50 @@
+diff --git a/sites/jscvs/jp/or/jscvs/index.html b/sites/jscvs/jp/or/jscvs/index.html
+index 916293b23..799831bcd 100644
+--- a/sites/jscvs/jp/or/jscvs/index.html
++++ b/sites/jscvs/jp/or/jscvs/index.html
+@@ -139,6 +139,22 @@
+ 						お知らせ
+ 					</h3>
+ 					<div>
++						<a href="https://jscvs.or.jp/info/20261214-2/" rel="noopener noreferrer">
++							<time>
++								2026.12.14
++							</time>
++							<h3>
++								「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
++							</h3>
++						</a>
++						<a href="https://jscvs.or.jp/info/20261214-1/" rel="noopener noreferrer">
++							<time>
++								2026.12.14
++							</time>
++							<h3>
++								第170回日本医学会シンポジウム「日本医学会特別シンポジウム～第32 回日本医学会総会2027関西プレイベント～医学のレジリエンス〜みらいへの挑戦と貢献〜⼈⽣ 100 年時代をどう⽣きるか」開催のお知らせ
++							</h3>
++						</a>
+ 						<a href="https://jscvs.or.jp/info/20261202/" rel="noopener noreferrer">
+ 							<time>
+ 								2026.12.02
+@@ -171,22 +187,6 @@
+ 								「指定医の指定について」の一部改正について　及び　「小児慢性特定疾病指定医の指定について」の一部改正について
+ 							</h3>
+ 						</a>
+-						<a href="https://jscvs.or.jp/info/20261113-3/" rel="noopener noreferrer">
+-							<time>
+-								2026.11.13
+-							</time>
+-							<h3>
+-								「「臓器のあっせん業の許可等について」に係る質疑応答集」の一部改正について
+-							</h3>
+-						</a>
+-						<a href="https://jscvs.or.jp/info/20261113-2/" rel="noopener noreferrer">
+-							<time>
+-								2026.11.13
+-							</time>
+-							<h3>
+-								「臓器のあっせん業の許可等について」の一部改正について
+-							</h3>
+-						</a>
+ 					</div>
+ 					<a href="https://jscvs.or.jp/info" rel="noopener noreferrer">
+ 						<img src="https://jscvs.or.jp/wp-content/themes/amnk/images/tdot-icon.svg">

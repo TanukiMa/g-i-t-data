@@ -1,0 +1,13 @@
+diff --git a/sites/jspccs/jp/jspccs/index.html b/sites/jspccs/jp/jspccs/index.html
+index 542c32ad3..f3468204e 100644
+--- a/sites/jspccs/jp/jspccs/index.html
++++ b/sites/jspccs/jp/jspccs/index.html
+@@ -110,7 +110,7 @@
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="/report/seminar/seminar-education/" rel="noopener noreferrer">
++							<a href="https://conference.wdc-jp.com/jspccs/seminar/2026/index.html" rel="noopener noreferrer">
+ 								<img alt="第18回教育セミナー" width="849">
+ 							</a>
+ 						</div>
