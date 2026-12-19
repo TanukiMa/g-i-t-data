@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 報道・情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-449baab5.xml</id>
-  <updated>2026-12-18T22:32:54Z</updated>
+  <updated>2026-12-19T03:34:06Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-449baab5.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d22d03de0f0cfcc620819afdb73a0b031a224135</id>
+    <updated>2026-12-19T03:34:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d22d03d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬事日報: 追加: 「プレスリリース・タイトルリスト　2026/12/18」（2026年12月18日 (金)）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/288cb481a918f81614543d0a7a84dcb3ef42d0b4</id>
@@ -20,7 +27,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/f9b31624da6beccf261376b0f64a3d373b53392e</id>
     <updated>2026-12-18T22:32:53Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「指南㉕なぜ、何人採用しても『人が足りない』のか？」 (2026-12-19)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「重症インフルへのタミフルで死亡増、有害性の懸念」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「継続できない痤瘡治療、患者はSNSで何を見ているか」「人助けはストレスを伴っても心の充実につながる？」ほか1件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f9b3162.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「指南㉕なぜ、何人採用しても『人が足りない』のか？」 (2026-12-19)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「重症インフルへのタミフルで死亡増、有害性の懸念」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「継続できない痤瘡治療、患者はSNSで何を見ているか」「人助けはストレスを伴っても心の充実につながる？」ほか1件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f9b3162.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261219030907/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>gemmed: 追加: 市立旭川病院の定義副傷病名付与率向上に関するコラムを掲載しました</title>
@@ -41,7 +48,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/df5d08bdbf61d4cf8fa45f0d009e61ffa13ef78a</id>
     <updated>2026-12-18T07:35:44Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ファリシマブ、投与間隔延長しても視力改善が維持」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「腰痛診療に「機能的レジリエンス」の新視点」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「心不全も高血圧も、絶対リスクでこそ見える治療像」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「LP（a）低下もCVイベント抑制せず」はなぜ？」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「CKD、正常アルブミン尿でも高値は予後不良」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「インフル8万例超、8道県で警報レベルに」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_df5d08b.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ファリシマブ、投与間隔延長しても視力改善が維持」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「腰痛診療に「機能的レジリエンス」の新視点」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「心不全も高血圧も、絶対リスクでこそ見える治療像」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「LP（a）低下もCVイベント抑制せず」はなぜ？」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「CKD、正常アルブミン尿でも高値は予後不良」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「インフル8万例超、8道県で警報レベルに」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_df5d08b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261219030907/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>gemmed: 変更: 「2027年度薬価中間年改定の骨格固まる、2025年度改定を踏襲するとともに医薬品安定供給・革新的新薬の評価を組み合わせ―中医協（2）」の記載が追加されました。</title>
@@ -62,7 +69,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/e8bac7b1e813acad16a833ac0348620be9ab05bb</id>
     <updated>2026-12-18T03:33:07Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「マンモグラフィが冠動脈疾患の早期発見の手がかりに」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「高齢者の肺炎球菌ワクチン定期接種が変わった！」「莢膜多糖体型から結合型ワクチンへ」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「群発頭痛と診断する前に、器質的病変の除外を」「妊娠高血圧と児の運動発達遅延、在胎週数が媒介」「〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_e8bac7b.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「マンモグラフィが冠動脈疾患の早期発見の手がかりに」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「高齢者の肺炎球菌ワクチン定期接種が変わった！」「莢膜多糖体型から結合型ワクチンへ」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「群発頭痛と診断する前に、器質的病変の除外を」「妊娠高血圧と児の運動発達遅延、在胎週数が媒介」「〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_e8bac7b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261219030907/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>gemmed: 追加: 「2026年11月までに累計4016件の医療事故が報告され、うち89.6％で院内調査完了—日本医療安全調査機構」（2026.12.18）</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-13T03:32:39Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_3dc2201.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/c3e2a8f1a1f451dec17694d64e5770a7d7b7e993</id>
-    <updated>2026-12-12T22:33:00Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_c3e2a8f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
