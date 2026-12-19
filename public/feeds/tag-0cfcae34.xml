@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: PMDA</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-0cfcae34.xml</id>
-  <updated>2026-12-19T07:33:48Z</updated>
+  <updated>2026-12-19T22:36:54Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-0cfcae34.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「生物由来製品等の一覧を更新しました（2026年12月4日）」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/434109f79c7e26170222bde196cd666b13e2e953</id>
+    <updated>2026-12-19T22:36:54Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「生物由来製品等の一覧を更新しました（2026年12月4日）」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：現在、該当する情報はありません。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_434109f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/a7312d5497d59f30befba9e7c20cecad58f6cfec</id>
@@ -34,7 +41,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda-drug-reviews-0028/b899b5422b3d849d282ae36a87f84fd4f8784557</id>
     <updated>2026-12-18T07:35:45Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda-drug-reviews-0028/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「膀胱癌[484KB]」（2026年（令和8年）12月18日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について[539KB]」（2026年（令和8年）12月18日、医薬薬審発1218第1号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ペムブロリズマブ（遺伝子組換え）製剤及びペムブロリズマブ（遺伝子組換え）・ベラヒアルロニダーゼ アルファ（遺伝子組換え）製剤の最適使用推進ガイドライン（尿路上皮癌）の一部改正について[546KB]」（2026年（令和8年）12月18日、医薬薬審発1218第2号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて[775KB]」（2026年（令和8年）12月18日、医薬薬審発1218第3号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「尿路上皮癌[414KB]」「腎細胞癌[565KB]」「尿路上皮癌[312KB]」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-drug-reviews-0028/diff_b899b54.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「膀胱癌[484KB]」（2026年（令和8年）12月18日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について[539KB]」（2026年（令和8年）12月18日、医薬薬審発1218第1号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「ペムブロリズマブ（遺伝子組換え）製剤及びペムブロリズマブ（遺伝子組換え）・ベラヒアルロニダーゼ アルファ（遺伝子組換え）製剤の最適使用推進ガイドライン（尿路上皮癌）の一部改正について[546KB]」（2026年（令和8年）12月18日、医薬薬審発1218第2号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて[775KB]」（2026年（令和8年）12月18日、医薬薬審発1218第3号）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「尿路上皮癌[414KB]」「腎細胞癌[565KB]」「尿路上皮癌[312KB]」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda-drug-reviews-0028/diff_b899b54.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0028.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>独立行政法人 医薬品医療機器総合機構(PMDA): 追加: 2026年12月18日 - 医薬品の最適使用推進ガイドラインを掲載しました</title>
@@ -350,12 +357,5 @@
     <updated>2026-11-27T03:33:06Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「一般競争入札公告（共用LAN システム SKYSEA クライアントライセンス保守調達）」が掲載されました（2026年11月27日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託」が掲載されました（2026年11月27日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「契約締結状況について」が掲載されました（2026年11月27日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）」が掲載されました（2026年11月27日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました」が掲載されました（2026年11月27日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「薬・ワクチンのガイド（必須版）のWebアンケート調査を開始しました」ほか4件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_e979404.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127055958/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PMDA - 緊急安全性情報（イエローレター）・安全性速報（ブルーレター）: 追加: アカデミアの皆様からのお問い合わせ（/0006.html）へのリンクが追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmdaescrsc0001/0e5cc369a098829745ccff16b053a130081e1a75</id>
-    <updated>2026-11-26T22:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmdaescrsc0001/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: アカデミアの皆様からのお問い合わせ（&lt;code&gt;/0006.html&lt;/code&gt;）へのリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/esc-rsc/0001.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmdaescrsc0001/diff_0e5cc36.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261127060158/https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/esc-rsc/0001.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
