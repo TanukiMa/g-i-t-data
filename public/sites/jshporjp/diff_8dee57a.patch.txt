@@ -1,0 +1,14 @@
+diff --git a/sites/jshporjp/jp/or/jshp/index.html b/sites/jshporjp/jp/or/jshp/index.html
+index 864606040..f6fe2c3cd 100644
+--- a/sites/jshporjp/jp/or/jshp/index.html
++++ b/sites/jshporjp/jp/or/jshp/index.html
+@@ -412,6 +412,9 @@
+ 									<img height="250" src="img/slide-20.jpg" width="500">
+ 								</a>
+ 							</div>
++							<div>
++								<img height="250" src="img/slide-22.jpg" width="500">
++							</div>
+ 							<div>
+ 								<a href="content/2025/0925-2.html" rel="noopener noreferrer">
+ 									<img height="250" src="img/slide-21.jpg" width="500">

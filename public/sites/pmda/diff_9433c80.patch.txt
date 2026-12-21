@@ -1,0 +1,109 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 497f0cd00..33712841c 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2221,31 +2221,19 @@
+ 					<div>
+ 						<div>
+ 							<p>
+-								<a href="/review-services/drug-reviews/about-reviews/p-drugs/0030.html" rel="noopener noreferrer">
++								<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
+ 									<strong>
+-										年末年始における申請電子データシステム（ゲートウェイシステム）の停止について（12月18日）
++										年末年始における業務システムの停止について（2026年12月21日）
+ 									</strong>
+ 								</a>
+ 								<span>
+ 									<br>
+-									サイバーセキュリティ上の予防的措置として、年末年始にゲートウェイシステムを一時停止いたします。
++									サイバーセキュリティ上の予防的措置として、年末年始の期間中は、一部の業務システムを一時停止いたします。
+ 									<br>
+-									詳細はリンク先をご確認ください。
++									停止する業務システム、停止期間等の詳細は上記リンクをご確認ください。
+ 								</span>
+ 							</p>
+ 							<hr>
+-							<strong>
+-								副作用等報告の受付システム等の再開について(2026年12月17日)
+-							</strong>
+-							<br>
+-							2026年12月10日から停止していた、医薬関係者及び製造販売業者からの副作用等報告のオンライン報告の受付を再開しました。
+-							<br>
+-							利用者の皆様には、ご不便、ご迷惑をおかけしましたことをお詫び申し上げます。
+-							<br>
+-							詳細は、下記URLをご覧ください。
+-							<br>
+-							https://www.pmda.go.jp/about-pmda/news-release/0109.pdf
+-							<hr>
+ 							<strong>
+ 								医療機器WEB申請プラットフォーム（DWAP）復旧対応状況について（2026年12月4日）
+ 							</strong>
+@@ -2415,6 +2403,22 @@
+ 												</p>
+ 											</a>
+ 										</li>
++										<li>
++											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++												<p>
++													2026年12月21日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始における業務システムの停止について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/drug-reviews/review-information/ctp/0018.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2690,22 +2694,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/rs-std-jp/research/0008.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月16日
+-												</p>
+-												<p>
+-													その他
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													研究支援委員会の委員名簿を更新しました。
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -3227,6 +3215,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++												<p>
++													2026年12月21日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始における業務システムの停止について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/about-pmda/news-release/0109.html" rel="noopener noreferrer">
+ 												<p>
