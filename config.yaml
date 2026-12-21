@@ -447,6 +447,18 @@ sites:
     name: "厚生労働省 - 医療情報のデジタル化と利活用"
     slug: "mhlw-iryou-johoka"
     tags: ["行政", "医療DX・医療情報", "厚生労働省"]
+  - url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/denkarukyouyuu.html
+    name: "厚生労働省 - 電子カルテ情報共有サービス"
+    slug: "mhlw-iryou-johoka-denkarukyouyuu"
+    tags: ["行政", "医療DX・医療情報", "厚生労働省"]
+  - url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/denkaru_systemvendor.html
+    name: "厚生労働省 - 電子カルテ情報共有サービス（システムベンダ向け）"
+    slug: "mhlw-iryou-johoka-denkaru-systemvendor"
+    tags: ["行政", "医療DX・医療情報", "厚生労働省"]
+  - url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/johoka/denkaru_iryoujuuji.html
+    name: "厚生労働省 - 電子カルテ情報共有サービス（医療機関等向け）"
+    slug: "mhlw-iryou-johoka-denkaru-iryoujuuji"
+    tags: ["行政", "医療DX・医療情報", "厚生労働省"]
   - url: https://www.jsir.or.jp/about/guide_line/
     name: "IVR学会 ガイドライン"
     slug: "jsir-guideline"
