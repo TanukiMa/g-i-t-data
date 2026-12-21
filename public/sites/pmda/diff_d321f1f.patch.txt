@@ -1,0 +1,138 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index ddabf44e7..497f0cd00 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2380,6 +2380,41 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/symposia/0214.html" rel="noopener noreferrer">
++												<p>
++													2026年12月22日
++												</p>
++												<p>
++													審査
++												</p>
++												<p>
++													イベント
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「PMDA信頼性保証部説明会2027早春」を開催します
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/relief-services/0011.html" rel="noopener noreferrer">
++												<p>
++													2026年12月22日
++												</p>
++												<p>
++													審査
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「治験エコシステムに関する情報発信協力機関の一覧」を更新しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/drug-reviews/review-information/ctp/0018.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2671,56 +2706,53 @@
+ 												</p>
+ 											</a>
+ 										</li>
++									</ul>
++									<div>
++										<div>
++											<a href="/0017.html" rel="noopener noreferrer">
++												一覧を見る
++											</a>
++										</div>
++										<div>
++											<a href="/rss_015.xml" rel="noopener noreferrer">
++												<img alt="RSS" src="/files/000253237.svg">
++											</a>
++										</div>
++									</div>
++								</div>
++							</div>
++							<div>
++								<div>
++									<ul>
+ 										<li>
+-											<a href="/safety/mid-net/0010.html" rel="noopener noreferrer">
++											<a href="/review-services/symposia/0214.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月15日
++													2026年12月22日
+ 												</p>
+ 												<p>
+-													安全
++													イベント
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													［MID-NET］MID-NETの利活用状況を更新しました
++													「PMDA信頼性保証部説明会2027早春」を開催します
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/0371.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月14日
+-												</p>
++											<a href="/relief-services/0011.html" rel="noopener noreferrer">
+ 												<p>
+-													安全
++													2026年12月22日
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「セルトラリン製剤におけるニトロソアミン化合物検出のお知らせ」を掲載しました
++													「治験エコシステムに関する情報発信協力機関の一覧」を更新しました
+ 												</p>
+ 											</a>
+ 										</li>
+-									</ul>
+-									<div>
+-										<div>
+-											<a href="/0017.html" rel="noopener noreferrer">
+-												一覧を見る
+-											</a>
+-										</div>
+-										<div>
+-											<a href="/rss_015.xml" rel="noopener noreferrer">
+-												<img alt="RSS" src="/files/000253237.svg">
+-											</a>
+-										</div>
+-									</div>
+-								</div>
+-							</div>
+-							<div>
+-								<div>
+-									<ul>
+ 										<li>
+ 											<a href="/review-services/drug-reviews/review-information/ctp/0018.html" rel="noopener noreferrer">
+ 												<p>
+@@ -3001,9 +3033,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													「セルトラリン製剤におけるニトロソアミン化合物検出のお知らせ」を掲載しました
+ 												</p>
