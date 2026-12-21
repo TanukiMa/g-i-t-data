@@ -2,18 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 独立行政法人 医薬品医療機器総合機構(PMDA)</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/pmda.xml</id>
-  <updated>2026-12-20T22:40:51Z</updated>
+  <updated>2026-12-21T03:34:44Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/pmda.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 追加: 「2026年度 新再生医療等製品の承認品目一覧（2026年11月30日承認分まで）」を掲載しました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/2b4e364f8dc24aac5182d4dde3894020af391431</id>
+    <updated>2026-12-21T03:34:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年度 新再生医療等製品の承認品目一覧（2026年11月30日承認分まで）」を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「製薬企業からの適正使用等に関するお知らせ」に「子宮収縮薬及び子宮頸管熟化薬の適正使用に関するお願い」等を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「年末年始のお知らせ」を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「調達予定案件一覧」「GMP適合性調査結果の一覧を更新しました」「事務補助員（医薬品・医療機器の審査等に関する事務補助（事務系））の募集について」ほか1件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_2b4e364.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>独立行政法人 医薬品医療機器総合機構(PMDA): 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/7a1480c832a1a3d5aefb268405f38c0745c07dbc</id>
     <updated>2026-12-20T22:40:51Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_7a1480c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_7a1480c.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「生物由来製品等の一覧を更新しました（2026年12月4日）」の記載が消えました。</title>
@@ -350,12 +357,5 @@
     <updated>2026-11-26T03:34:32Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年11月26日 審査 先駆的医薬品一覧を更新しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年11月19日 基準 「DNAシークエンサーを使用したコンパニオン診断薬等の同等性評価に関する留意事項（Early Consideration）」について 、及び「治験実施施設で選択された検査で患者組入れが行われ、有効性及び安全性が検証された医薬品のコンパニオン診断薬等の開発にかかる留意事項（Early Consideration）」について（日本語・英訳版）を掲載しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年11月11日 医薬品 報告いただいた患者副作用報告に関する情報（2026年度）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年11月26日全製品「先駆的医薬品一覧を更新しました」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_93f3dfe.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 追加: 「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました（2026年11月25日）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/51ab45c38a3576201d41915e6db9efa0b6a929fb</id>
-    <updated>2026-11-25T22:34:05Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年7月分の情報を追加しました（2026年11月25日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「不具合が疑われる症例報告に関する情報（医療機器）」に2026年7月分の情報を追加しました（2026年11月25日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「IRB登録情報を更新しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「新医薬品の承認品目一覧（2026年11月16日承認分まで）を掲載しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_51ab45c.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

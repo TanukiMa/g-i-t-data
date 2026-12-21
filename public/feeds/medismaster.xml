@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t MEDISの標準マスター個別ページ</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medismaster.xml</id>
-  <updated>2026-12-14T03:33:34Z</updated>
+  <updated>2026-12-21T03:34:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medismaster.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medismaster/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>MEDISの標準マスター個別ページ: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medismaster/5bf27fd69316a8540043254c5e64b0adf971bfdd</id>
+    <updated>2026-12-21T03:34:43Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medismaster/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.medis.or.jp/4_hyojyun/medis-master/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medismaster/diff_5bf27fd.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>MEDISの標準マスター個別ページ: 変更: 更新日が「(2026.03.31更新)」から「(2026.12.14更新)」に変更されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medismaster/454e4d4acf4f2122de81fd4fcce1d62f8a26856e</id>

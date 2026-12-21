@@ -1,0 +1,23 @@
+diff --git a/sites/jarm-2/jp/or/jarm/index.html b/sites/jarm-2/jp/or/jarm/index.html
+index 326091955..1489a6bca 100644
+--- a/sites/jarm-2/jp/or/jarm/index.html
++++ b/sites/jarm-2/jp/or/jarm/index.html
+@@ -445,18 +445,11 @@
+ 					</a>
+ 				</div>
+ 				<ul>
+-					<li>
+-						<a href="https://site.convention.co.jp/jarma10/" rel="noopener noreferrer">
+-							<img alt="第10回日本リハビリテーション医学会秋季学術集会" src="https://www.jarm.or.jp/img/toppage/bnr_jarma10.png">
+-						</a>
+-					</li>
+ 					<li>
+ 						<a href="https://www.congre.co.jp/64jarm2027/index.html" rel="noopener noreferrer">
+ 							<img alt="第64回日本リハビリテーション医学会学術集会" src="https://www.jarm.or.jp/img/toppage/bnr_64jarm.png">
+ 						</a>
+ 					</li>
+-				</ul>
+-				<ul>
+ 					<li>
+ 						<a href="https://www.congre.co.jp/jarma11/" rel="noopener noreferrer">
+ 							<img alt="第11回日本リハビリテーション医学会秋季学術集会" src="https://www.jarm.or.jp/img/toppage/bnr_jarma11.png">

@@ -1,0 +1,38 @@
+diff --git a/sites/jspho/org/jspho/index.html b/sites/jspho/org/jspho/index.html
+index 1ae606e43..09d830f57 100644
+--- a/sites/jspho/org/jspho/index.html
++++ b/sites/jspho/org/jspho/index.html
+@@ -440,6 +440,33 @@
+ 							<img alt="お知らせ" src="common/img/home/hl_txt_news.png">
+ 						</h1>
+ 						<div>
++							<div>
++								<div>
++									2026.12.21
++								</div>
++								<div>
++									日本医学会からのお知らせ
++									<br>
++									令和8年12月16日付メールにて
++									<br>
++									厚生労働省医政局研究開発政策課治験推進室より周知依頼
++									<br>
++									・
++									<a href="files/oshirase/20261221.pdf" rel="noopener noreferrer">
++										7（関係団体宛）jRCT暫定対応事務連絡_20261216
++									</a>
++									<br>
++									厚生労働省のホームページ「臨床研究法について」もご参照ください。
++									<br>
++									<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html" rel="noopener noreferrer">
++										https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000163417.html
++									</a>
++									<br>
++									【お問合せ先】
++									<br>
++									厚生労働省医政局研究開発政策課治験推進室
++								</div>
++							</div>
+ 							<div>
+ 								<div>
+ 									2026.12.15
