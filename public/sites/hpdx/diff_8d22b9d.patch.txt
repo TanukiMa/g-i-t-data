@@ -1,0 +1,30 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index 2736dee97..106a813e0 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -116,6 +116,11 @@
+ 										<img alt="災害に関するお知らせ" height="346" src="index.images/mvimg_saigai_all.png" width="500">
+ 									</a>
+ 								</li>
++								<li>
++									<a href="/about/saiyou/shokuin/saiyou02/index.html" rel="noopener noreferrer">
++										<img alt="令和8年度社会人採用を開始しました" height="346" src="index.images/mving_28.png" width="500">
++									</a>
++								</li>
+ 								<li>
+ 									<a href="/about/s_kaikaku/dxkikou_oshirase_1.html" rel="noopener noreferrer">
+ 										<img alt="支払基金の改組に伴うお知らせ" height="346" src="index.images/mvimg_kaisogo.png" width="500">
+@@ -281,6 +286,13 @@
+ 						</h2>
+ 					</div>
+ 					<ul>
++						<li>
++							<span>
++								<a href="/about/saiyou/shokuin/saiyou02/index.html" rel="noopener noreferrer">
++									令和9年度社会人採用を開始しました。
++								</a>
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								<a href="/about/chotatsu/nyusatsu/ekimu.html" rel="noopener noreferrer">
