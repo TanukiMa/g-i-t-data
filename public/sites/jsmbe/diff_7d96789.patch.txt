@@ -1,0 +1,30 @@
+diff --git a/sites/jsmbe/org/jsmbe/index.html b/sites/jsmbe/org/jsmbe/index.html
+index 8532155cd..27bded502 100644
+--- a/sites/jsmbe/org/jsmbe/index.html
++++ b/sites/jsmbe/org/jsmbe/index.html
+@@ -51,6 +51,12 @@
+ 										活動
+ 									</a>
+ 								</li>
++								<li>
++									<a href="https://megijutu.jp/index.html" rel="noopener noreferrer">
++										ME技術教育委員会
++										<img alt="（外部サイト）" height="14" src="/assets/img/icon/ic_external-link_blue.svg" width="17">
++									</a>
++								</li>
+ 							</ul>
+ 						</li>
+ 						<li>
+@@ -219,6 +225,12 @@
+ 									活動
+ 								</a>
+ 							</li>
++							<li>
++								<a href="https://megijutu.jp/index.html" rel="noopener noreferrer">
++									ME技術教育委員会
++									<img alt="（外部サイト）" height="14" src="/assets/img/icon/ic_external-link.svg" width="17">
++								</a>
++							</li>
+ 						</ul>
+ 					</div>
+ 					<div>

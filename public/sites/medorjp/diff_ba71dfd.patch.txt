@@ -1,0 +1,16 @@
+diff --git a/sites/medorjp/jp/or/med/index.html b/sites/medorjp/jp/or/med/index.html
+index e583fafe1..ab05030a5 100644
+--- a/sites/medorjp/jp/or/med/index.html
++++ b/sites/medorjp/jp/or/med/index.html
+@@ -270,6 +270,11 @@
+ 			</dl>
+ 		</div>
+ 		<div>
++			<figure>
++				<a href="https://member-sys.info/20261218-2/" rel="noopener noreferrer">
++					<img alt="MAMIS年末年始のシステム停止のご案内" src="/n_images/main_banner88.jpg">
++				</a>
++			</figure>
+ 			<figure>
+ 				<a href="/doctor/region/001757.html" rel="noopener noreferrer">
+ 					<img alt="令和８年医師の届出に関するお知らせ" src="/n_images/main_banner51e.jpg">

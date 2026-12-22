@@ -2,18 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 放射線・画像・検査</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-aec86b6d.xml</id>
-  <updated>2026-12-22T03:36:57Z</updated>
+  <updated>2026-12-22T07:38:46Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-aec86b6d.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>日本磁気共鳴医学会: 変更：「第54回日本磁気共鳴医学会大会」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jsmrm/569a89ff5cd5adab3dc92668ba6ae126fb947e8b</id>
+    <updated>2026-12-22T07:38:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jsmrm/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「第54回日本磁気共鳴医学会大会」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：第55回日本磁気共鳴医学会大会（https://www.jsmrm2027.jp/）へのリンクと画像が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jsmrm.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jsmrm/diff_569a89f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>日本臨床検査医学会: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/jslm-2/87c1d4edd7fec6a4cc16b719f99c4fef3317da35</id>
+    <updated>2026-12-22T07:38:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jslm-2/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jslm.org/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jslm-2/diff_87c1d4e.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>日本病理学会: 追加: 「第22回日本病理学会カンファレンス 2026 開催報告」（2026.12.22）が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/pathology/4e364e13e20e9b2f256ed1a48daf820b4afcbce2</id>
     <updated>2026-12-22T03:36:57Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pathology/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第22回日本病理学会カンファレンス 2026 開催報告」（2026.12.22）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pathology.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pathology/diff_4e364e1.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第22回日本病理学会カンファレンス 2026 開催報告」（2026.12.22）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pathology.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pathology/diff_4e364e1.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261222044127/https://www.pathology.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本臨床細胞学会: 追加: 「事務局冬期休暇のお知らせ」および日時（2026年12月22日）の掲載（https://jscc.or.jp/news/2026122201/）</title>
@@ -41,7 +55,7 @@
     <id>tag:giiit.goudge.org,2026:g-i-t-data/pathology/153f3cfbeac8378c5d6a0701d6043b1020ae5b91</id>
     <updated>2026-12-21T03:34:43Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pathology/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026.12.21」（募集期間延長）第73回(令和9年/2027年)日本病理学会秋期特別総会 学術研究賞、症例研究賞について(公募のお知らせ) が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pathology.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pathology/diff_153f3cf.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026.12.21」（募集期間延長）第73回(令和9年/2027年)日本病理学会秋期特別総会 学術研究賞、症例研究賞について(公募のお知らせ) が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pathology.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pathology/diff_153f3cf.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261222044127/https://www.pathology.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>日本臨床検査医学会: 追加: 「https://www.yodosha.co.jp/rnote/kensatips//」へのバナーリンク（banner/book03.png）が追加されました。</title>
@@ -336,19 +350,5 @@
     <updated>2026-11-20T07:35:42Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jscc/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「令和8年度中皮腫の診断精度向上のための講習会」開催のご案内（2026年11月20日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【周知依頼】【通知の発出】エプチネズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（片頭痛発作の発症抑制）について、ドナネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について、レカネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について、ペムブロリズマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について（2026年11月20日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「日本産婦人科乳腺医学会主催講習会のご案内」「【Minds】第28回 診療ガイドライン作成に関する意見交換会　参加登録のご案内」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://jscc.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jscc/diff_4bb17f5.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261120111359/https://jscc.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本放射線腫瘍学会: 追加：日本放射線腫瘍学会第40回学術大会（2027年10月28日（木）〜10月30日（土）、会場：国立京都国際会館）のバナーおよびリンクが追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/jastro/c9d65a4c23827e02852f4c553566e13c187acaa2</id>
-    <updated>2026-11-20T07:35:41Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/jastro/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：日本放射線腫瘍学会第40回学術大会（2027年10月28日（木）〜10月30日（土）、会場：国立京都国際会館）のバナーおよびリンクが追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.jastro.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/jastro/diff_c9d65a4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261120110857/https://www.jastro.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本病理学会: 追加: 「日本病理学会・国立がん研究センター 病理診断コンサルテーションシステム　一時停止のお知らせ（11/30）」が追加されました（2026.11.20）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pathology/ffe42a4427fcda57ae8b6885656294ec0147ddb0</id>
-    <updated>2026-11-20T03:33:22Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pathology/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「日本病理学会・国立がん研究センター 病理診断コンサルテーションシステム　一時停止のお知らせ（11/30）」が追加されました（2026.11.20）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「【周知依頼】第24回日本腎病理協会研究会（2027/2/13-14）」が追加されました（2026.11.20）。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pathology.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pathology/diff_ffe42a4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261120043207/https://www.pathology.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
