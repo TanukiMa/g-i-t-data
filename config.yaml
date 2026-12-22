@@ -378,6 +378,10 @@ sites:
     name: "厚生労働省 - 医療分野のトピックス"
     slug: "mhlw-topics-150873"
     tags: ["行政", "厚生労働省"]
+  - url: https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html
+    name: "厚生労働省 - 疾病、傷害及び死因の統計分類（ICD-11準拠）"
+    slug: "mhlw-toukei-sippei"
+    tags: ["行政", "マスター", "医療DX・医療情報", "厚生労働省"]
   - url: https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/
     name: "診療報酬情報提供サービス - ファイルダウンロード"
     slug: "shinryohoshu-download-menu"
