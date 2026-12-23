@@ -1,0 +1,65 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index 0df8da8b3..32a8043fb 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1874,6 +1874,19 @@
+ 				</div>
+ 				<div>
+ 					<dl>
++						<dt>
++							2026/12/23
++						</dt>
++						<dd>
++							<a href="/seminar/other/" rel="noopener noreferrer">
++								教育研修
++							</a>
++							<p>
++								<a href="/seminar/other/pdf/261223_4.pdf" rel="noopener noreferrer">
++									WEBセミナー 生成AIで変わる医療現場　― 実践から実装・定着へ ― 開催についてのご案内
++								</a>
++							</p>
++						</dd>
+ 						<dt>
+ 							2026/12/23
+ 						</dt>
+@@ -2294,6 +2307,29 @@
+ 							</ul>
+ 						</div>
+ 					</a>
++					<a href="https://www.ajha.or.jp/seminar/other/pdf/261223_4.pdf" rel="noopener noreferrer">
++						<div>
++							<h4>
++								WEBセミナー 生成AIで変わる医療現場
++								<br>
++								― 実践から実装・定着へ ―
++							</h4>
++						</div>
++						<div>
++							<p>
++								2027.2.19(金)
++							</p>
++						</div>
++						<div>
++							<ul>
++								<li>
++									定 員：100 名
++									<br>
++									申込期限：2027.2.5(金)
++								</li>
++							</ul>
++						</div>
++					</a>
+ 					<a href="https://www.ajha.or.jp/seminar/msw/pdf/261214_3.pdf" rel="noopener noreferrer">
+ 						<div>
+ 							<span>
+@@ -2323,7 +2359,9 @@
+ 					<a href="https://www.ajha.or.jp/seminar/other/pdf/261223_3.pdf" rel="noopener noreferrer">
+ 						<div>
+ 							<h4>
+-								2026年度 第2回 医療機関のためのサイバーセキュリティ研修〜その時、病院で何が起きたのか 被害病院と警視庁が明かす"攻撃の現実"と"守り方"〜
++								2026年度 第2回 医療機関のためのサイバーセキュリティ研修
++								<br>
++								〜その時、病院で何が起きたのか 被害病院と警視庁が明かす"攻撃の現実"と"守り方"〜
+ 							</h4>
+ 						</div>
+ 						<div>
