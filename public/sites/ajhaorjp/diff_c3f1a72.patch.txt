@@ -1,0 +1,63 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index 6d9d176db..0df8da8b3 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1875,7 +1875,20 @@
+ 				<div>
+ 					<dl>
+ 						<dt>
+-							2026/12/22
++							2026/12/23
++						</dt>
++						<dd>
++							<a href="/seminar/other/" rel="noopener noreferrer">
++								教育研修
++							</a>
++							<p>
++								<a href="/seminar/other/pdf/261223_3.pdf" rel="noopener noreferrer">
++									2026年度 第2回 医療機関のためのサイバーセキュリティ研修 開催についてのご案内
++								</a>
++							</p>
++						</dd>
++						<dt>
++							2026/12/23
+ 						</dt>
+ 						<dd>
+ 							<a href="/topics/admininfo/" rel="noopener noreferrer">
+@@ -1883,7 +1896,7 @@
+ 							</a>
+ 							<p>
+ 								<a href="/topics/admininfo/" rel="noopener noreferrer">
+-									医療行政情報を5件更新しました
++									医療行政情報を2件更新しました
+ 								</a>
+ 							</p>
+ 						</dd>
+@@ -2307,6 +2320,27 @@
+ 							</ul>
+ 						</div>
+ 					</a>
++					<a href="https://www.ajha.or.jp/seminar/other/pdf/261223_3.pdf" rel="noopener noreferrer">
++						<div>
++							<h4>
++								2026年度 第2回 医療機関のためのサイバーセキュリティ研修〜その時、病院で何が起きたのか 被害病院と警視庁が明かす"攻撃の現実"と"守り方"〜
++							</h4>
++						</div>
++						<div>
++							<p>
++								2027.3.4(木)
++							</p>
++						</div>
++						<div>
++							<ul>
++								<li>
++									定 員：100 名
++									<br>
++									申込期限：2027.2.19(金)
++								</li>
++							</ul>
++						</div>
++					</a>
+ 					<a href="https://www.ajha.or.jp/seminar/hyouka/pdf/260911_1.pdf" rel="noopener noreferrer">
+ 						<div>
+ 							<span>
