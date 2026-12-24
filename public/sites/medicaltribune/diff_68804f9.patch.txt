@@ -1,0 +1,409 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 2a0a25ecf..4656b5a9f 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1472,7 +1472,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月24日の新着ニュース
++															12月25日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1489,20 +1489,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="抗VEGF薬3剤、有効性や投与回数に差は？" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
++																<img alt="年表で振り返る2026年" src="https://asset.mtweb.jp/media/2026/12/11131936/com_insight2026rinsyou_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627076" rel="noopener noreferrer">
+-																			抗VEGF薬3剤、有効性や投与回数に差は？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625708" rel="noopener noreferrer">
++																			年表で振り返る2026年
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-24
++																			2026-12-25
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1538,13 +1538,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="GLP-1関連薬、重度の食欲減退などに注意！" src="https://asset.mtweb.jp/media/2026/06/02185852/25_Tenbunkaitei.jpg">
++																<img alt="PM2.5への長期曝露で血圧は上がるか" src="https://asset.mtweb.jp/media/2026/06/19141047/com_dr_kojima_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627256" rel="noopener noreferrer">
+-																			GLP-1関連薬、重度の食欲減退などに注意！
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626570" rel="noopener noreferrer">
++																			PM2.5への長期曝露で血圧は上がるか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1587,13 +1587,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="直腸がん術後の性機能、女性はロボット支援で良好" src="https://asset.mtweb.jp/media/2026/12/23100646/ChatGPT-Image-20261221_sexual-function.jpg">
++																<img alt="診察前の「患者向けAI要約」で外来はどう変わる？" src="https://asset.mtweb.jp/media/2026/09/16123947/com_digitalhealth26_thum_w440h275-1.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627060" rel="noopener noreferrer">
+-																			直腸がん術後の性機能、女性はロボット支援で良好
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625408" rel="noopener noreferrer">
++																			診察前の「患者向けAI要約」で外来はどう変わる？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1636,20 +1636,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高K血症の急性期治療、併用療法で早期の是正効果示す" src="https://asset.mtweb.jp/media/2026/12/21155126/ChatGPT-Image-20261221_Hyperkalemia.jpg">
++																<img alt="更年期の片頭痛で何を見極めるか" src="https://asset.mtweb.jp/media/2026/12/17092925/com_jhs54_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626655" rel="noopener noreferrer">
+-																			高K血症の急性期治療、併用療法で早期の是正効果示す
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626863" rel="noopener noreferrer">
++																			更年期の片頭痛で何を見極めるか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-23
++																			2026-12-24
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1685,20 +1685,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高齢乾癬、MTXとTNFαで心血管リスク低い" src="https://asset.mtweb.jp/media/2026/12/19112013/ChatGPT-Image-20261218_PsA.jpg">
++																<img alt="〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626487" rel="noopener noreferrer">
+-																			高齢乾癬、MTXとTNFαで心血管リスク低い
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626524" rel="noopener noreferrer">
++																			〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-23
++																			2026-12-24
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1734,20 +1734,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="居眠り事故の10～15秒前にマイクロスリープ急増" src="https://asset.mtweb.jp/media/2026/12/21172402/ChatGPT-Image-20261221_truck-collisions.jpg">
++																<img alt="抗VEGF薬3剤、有効性や投与回数に差は？" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626678" rel="noopener noreferrer">
+-																			居眠り事故の10～15秒前にマイクロスリープ急増
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627076" rel="noopener noreferrer">
++																			抗VEGF薬3剤、有効性や投与回数に差は？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-23
++																			2026-12-24
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1783,20 +1783,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="エドルミズ、投与初期の重篤な不整脈に注意！" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
++																<img alt="GLP-1関連薬、重度の食欲減退などに注意！" src="https://asset.mtweb.jp/media/2026/06/02185852/25_Tenbunkaitei.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627058" rel="noopener noreferrer">
+-																			エドルミズ、投与初期の重篤な不整脈に注意！
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627256" rel="noopener noreferrer">
++																			GLP-1関連薬、重度の食欲減退などに注意！
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-23
++																			2026-12-24
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1829,7 +1829,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月24日の新着連載
++															12月25日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1849,19 +1849,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626221" rel="noopener noreferrer">
+-																					<img alt="空気椅子は頼りになる「降圧薬」" src="/assets/images/rensai/doceye/thumbnails/山田悟（糖尿病）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626570" rel="noopener noreferrer">
++																					<img alt="PM2.5への長期曝露で血圧は上がるか" src="/assets/images/rensai/doceye/thumbnails/小島淳（循環器）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626221" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626570" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-22
++																							2026-12-24
+ 																						</time>
+ 																						<h2>
+-																							空気椅子は頼りになる「降圧薬」
++																							PM2.5への長期曝露で血圧は上がるか
+ 																						</h2>
+ 																						<p>
+-																							週1回でもOK！
++																							韓国の3研究、約24万人の統合解析
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1880,10 +1880,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									52
++																									14
+ 																								</span>
+ 																								<span>
+-																									52件「いいね！」されています
++																									14件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1900,18 +1900,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626518" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕平成28年熊本地震と比べ、令和8年熊本地震では避難者数が大幅に減少したが、笠岡俊志氏が注意を促した点は？【MT医療検定 No.159】（12/28まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625408" rel="noopener noreferrer">
++																					<img alt="診察前の「患者向けAI要約」で外来はどう変わる？" src="/assets/images/rensai/thumbnails/com_digitalhealth26_thum_w440h275.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626518" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625408" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-22
++																							2026-12-24
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕平成28年熊本地震と比べ、令和8年熊本地震では避難者数が大幅に減少したが、笠岡俊志氏が注意を促した点は？【MT医療検定 No.159】（12/28まで）
++																							診察前の「患者向けAI要約」で外来はどう変わる？
+ 																						</h2>
+ 																						<p>
++																							紹介状の「意外」な活用法
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1920,20 +1921,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									1
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									21
++																									13
+ 																								</span>
+ 																								<span>
+-																									21件「いいね！」されています
++																									13件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1950,19 +1951,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626875" rel="noopener noreferrer">
+-																					<img alt="インフルいまだ全国で猛威、年末も注意を" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626524" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626875" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626524" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-22
++																							2026-12-24
+ 																						</time>
+ 																						<h2>
+-																							インフルいまだ全国で猛威、年末も注意を
++																							〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）
+ 																						</h2>
+ 																						<p>
+-																							【感染症動向調査第50週：12月7～13日】
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1971,20 +1971,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									0
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									28
++																									10
+ 																								</span>
+ 																								<span>
+-																									28件「いいね！」されています
++																									10件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2001,19 +2001,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
+-																					<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="/assets/images/rensai/doceye/thumbnails/小林拓（消化器）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626221" rel="noopener noreferrer">
++																					<img alt="空気椅子は頼りになる「降圧薬」" src="/assets/images/rensai/doceye/thumbnails/山田悟（糖尿病）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626221" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-21
++																							2026-12-22
+ 																						</time>
+ 																						<h2>
+-																							潰瘍性大腸炎、どこまで寛解を目指すべきか？
++																							空気椅子は頼りになる「降圧薬」
+ 																						</h2>
+ 																						<p>
+-																							VERDICT試験が示したこと、示せなかったこと
++																							週1回でもOK！
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2032,10 +2032,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									34
++																									53
+ 																								</span>
+ 																								<span>
+-																									34件「いいね！」されています
++																									53件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2052,19 +2052,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+-																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626518" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕平成28年熊本地震と比べ、令和8年熊本地震では避難者数が大幅に減少したが、笠岡俊志氏が注意を促した点は？【MT医療検定 No.159】（12/28まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626518" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-19
++																							2026-12-22
+ 																						</time>
+ 																						<h2>
+-																							指南㉕なぜ、何人採用しても「人が足りない」のか？
++																							〔10pt進呈〕平成28年熊本地震と比べ、令和8年熊本地震では避難者数が大幅に減少したが、笠岡俊志氏が注意を促した点は？【MT医療検定 No.159】（12/28まで）
+ 																						</h2>
+ 																						<p>
+-																							基礎から始める組織マネジメント♯07 採用戦略
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2073,20 +2072,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									8
++																									0
+ 																								</span>
+ 																								<span>
+-																									8件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									44
++																									21
+ 																								</span>
+ 																								<span>
+-																									44件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
