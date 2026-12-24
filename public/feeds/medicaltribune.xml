@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-23T22:38:20Z</updated>
+  <updated>2026-12-24T03:36:32Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/dd46688242b5203f7d9bcc4be65c4d59e5c938a5</id>
+    <updated>2026-12-24T03:36:32Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_dd46688.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 変更：「MT-MEET誘導バナー」のリンクが消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/ca9e9fe8bc50578dcc6f9b09fd9e89b55ffc7f41</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-07T07:32:57Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「大学病院は地域医療を支え続けられるか」が掲載されました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「更年期症状、ホルモン療法に代わる新たな一手」が掲載されました&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【熊本地震】問われる「医療を止めない」備え」「【血液学の進歩】広がる選択肢、問われる次の一手」ほか 2 件の記載が消えました&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_90401b3.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261209004035/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 「眼科診療パキコロイド誘導バナー」の画像およびリンク（https://medical-tribune.co.jp/special/2026/mt/seminar/?blo…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/5a231a10c69dd651ab5bf1fd7bdaa0d0cea501c1</id>
-    <updated>2026-12-07T03:33:09Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「眼科診療パキコロイド誘導バナー」の画像およびリンク（https://medical-tribune.co.jp/special/2026/mt/seminar/?blogid=20&amp;amp;amp;entryid=623580）が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「COPDの多次元的診断基準で死亡高リスク例を同定」および関連画像が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「MT-MEET誘導バナー」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔重要〕「Medical Tribuneウェブ会員利用規約」改定のお知らせ」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026-12-04」「花茶や緑茶を飲む高齢者は抑うつリスク低い」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_5a231a1.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

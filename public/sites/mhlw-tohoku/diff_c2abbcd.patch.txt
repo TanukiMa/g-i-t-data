@@ -1,0 +1,157 @@
+diff --git a/sites/mhlw-tohoku/jp/go/mhlw/kouseikyoku/tohoku.html b/sites/mhlw-tohoku/jp/go/mhlw/kouseikyoku/tohoku.html
+index f51076699..479a47dd6 100644
+--- a/sites/mhlw-tohoku/jp/go/mhlw/kouseikyoku/tohoku.html
++++ b/sites/mhlw-tohoku/jp/go/mhlw/kouseikyoku/tohoku.html
+@@ -718,19 +718,25 @@
+ 							</h2>
+ 							<ul>
+ 								<div>
+-									<a href="https://kouseikyoku.mhlw.go.jp/tohoku/tohoku/fushin.html" rel="noopener noreferrer">
+-										【注意！】東北厚生局（厚生労働省）職員を装った不審な電話等にご注意ください（注意喚起用ポスター参照）。
++									<a href="	https://kouseikyoku.mhlw.go.jp/tohoku/tohoku/fushinmail.html" rel="noopener noreferrer">
++										地方厚生局になりすました不審メールにご注意ください
+ 									</a>
+-								</div>
+-								<p>
+-									<span>
+-										<a href="https://kouseikyoku.mhlw.go.jp/tohoku/shinsei/shido_kansa/shitei_kijun/uketsuke.html" rel="noopener noreferrer">
+-											【保険医療機関・保険薬局等の皆様へ】
+-											<br>
+-											令和8年11月2日より窓口・電話の受付時間を変更します。
++									<br>
++									<div>
++										<a href="https://kouseikyoku.mhlw.go.jp/tohoku/tohoku/fushin.html" rel="noopener noreferrer">
++											【注意！】東北厚生局（厚生労働省）職員を装った不審な電話等にご注意ください（注意喚起用ポスター参照）。
+ 										</a>
+-									</span>
+-								</p>
++									</div>
++									<p>
++										<span>
++											<a href="https://kouseikyoku.mhlw.go.jp/tohoku/shinsei/shido_kansa/shitei_kijun/uketsuke.html" rel="noopener noreferrer">
++												【保険医療機関・保険薬局等の皆様へ】
++												<br>
++												令和8年11月2日より窓口・電話の受付時間を変更します。
++											</a>
++										</span>
++									</p>
++								</div>
+ 							</ul>
+ 						</div>
+ 					</div>
+@@ -819,73 +825,73 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/tohoku/newpage_00907.html" rel="noopener noreferrer">
++										<a href="/tohoku/tohoku/fushinmail.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月10日
++													2026年12月24日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて（令和9年1月経過措置）
++													厚生局になりすました不審メールにご注意ください
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tohoku/shinsei/shido_kansa/shitei_kijun/uketsuke.html" rel="noopener noreferrer">
++										<a href="/tohoku/newpage_00907.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年10月5日
++													2026年12月10日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													窓口及び電話でのご相談等に係る受付時間の変更について
++													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて（令和9年1月経過措置）
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tohoku/shinsei/shido_kansa/sonota/syoshinn2-3.html" rel="noopener noreferrer">
++										<a href="/tohoku/shinsei/shido_kansa/shitei_kijun/uketsuke.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年10月1日
++													2026年10月5日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													初診料及び外来診療料の注2、注3掲げる報告について
++													窓口及び電話でのご相談等に係る受付時間の変更について
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tohoku/shinsei/shido_kansa/sonota/26-daketsu.html" rel="noopener noreferrer">
++										<a href="/tohoku/shinsei/shido_kansa/sonota/syoshinn2-3.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年10月1日
+@@ -901,16 +907,16 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													妥結率等の報告について
++													初診料及び外来診療料の注2、注3掲げる報告について
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tohoku/newpage_00903.html" rel="noopener noreferrer">
++										<a href="/tohoku/shinsei/shido_kansa/sonota/26-daketsu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年9月24日
++													2026年10月1日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -923,7 +929,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて（令和8年10月経過措置）
++													妥結率等の報告について
+ 												</span>
+ 											</div>
+ 										</a>
