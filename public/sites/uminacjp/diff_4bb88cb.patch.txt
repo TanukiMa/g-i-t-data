@@ -1,0 +1,28 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index c16cb569f..41e44e29a 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -693,6 +693,11 @@
+ 						GENERAL（医学・医療系リンク集）
+ 					</h5>
+ 					<ul>
++						<li>
++							<a href="https://www.jsco.or.jp/news/detail.html?itemid=1201&amp;dispmid=767&amp;TabModule1220=0" rel="noopener noreferrer">
++								妊娠期がんシンポジウム2027
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://trac.umin.jp/hospital/seeds2027/index.html" rel="noopener noreferrer">
+ 								東京大学 先端医療シーズ開発フォーラム2027
+@@ -723,11 +728,6 @@
+ 								UMIN LibreClinica サービス説明会のご案内
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://jbbs42.umin.jp/" rel="noopener noreferrer">
+-								第42回日本生体磁気学会大会
+-							</a>
+-						</li>
+ 					</ul>
+ 					<h5>
+ 						Drug、Clinical Trial、Epidemiology、Statistics（医薬品、臨床試験、疫学、統計リンク集）

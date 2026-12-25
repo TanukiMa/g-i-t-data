@@ -1,0 +1,42 @@
+diff --git a/sites/ajhcorjp/jp/or/ajhc/index.html b/sites/ajhcorjp/jp/or/ajhc/index.html
+index a6f40b3aa..aab9d4d2e 100644
+--- a/sites/ajhcorjp/jp/or/ajhc/index.html
++++ b/sites/ajhcorjp/jp/or/ajhc/index.html
+@@ -63,13 +63,15 @@
+ 					</div>
+ 					<div>
+ 						<figure>
+-							<a href="siryo/20261201report.pdf" rel="noopener noreferrer">
+-								<img alt="" src="images/20261201report.jpg">
++							<a href="siryo/20261225yobo.pdf" rel="noopener noreferrer">
++								<img alt="" src="images/20261225.jpg">
+ 							</a>
+ 						</figure>
+ 						<div>
+ 							<h4>
+-								「【緊急調査】2026年度診療報酬改定後の病院経営状況 －調査結果報告書－」について（12/1発表）
++								<a href="siryo/20261225yobo.pdf" rel="noopener noreferrer">
++									四病院団体協議会：令和9年度介護報酬改定に伴う病院の職員等の処遇改善に関する緊急要望書（12/25提出）
++								</a>
+ 							</h4>
+ 						</div>
+ 					</div>
+@@ -114,6 +116,18 @@
+ 							</div>
+ 						</figure>
+ 					</div>
++					<div>
++						<figure>
++							<a href="siryo/20261201report.pdf" rel="noopener noreferrer">
++								<img alt="" src="images/20261201report.jpg">
++							</a>
++						</figure>
++						<div>
++							<h4>
++								「【緊急調査】2026年度診療報酬改定後の病院経営状況 －調査結果報告書－」について（12/1発表）
++							</h4>
++						</div>
++					</div>
+ 					<div>
+ 						<figure>
+ 							<a href="nyukai.html" rel="noopener noreferrer">

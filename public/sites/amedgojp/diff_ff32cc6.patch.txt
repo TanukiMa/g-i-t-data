@@ -1,0 +1,178 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index 7124d16d8..a9de3eba9 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -55,7 +55,7 @@
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="/aboutus/gaiyo.html#anc-3" rel="noopener noreferrer">
++								<a href="/aboutus/gaiyo.html#anc-4" rel="noopener noreferrer">
+ 									アクセス
+ 								</a>
+ 							</li>
+@@ -641,7 +641,7 @@
+ 										</li>
+ 										<li>
+ 											<a href="/news/topics/pickup.html" rel="noopener noreferrer">
+-												<img alt="広報ウェブマガジン「AMED Pickup」で「若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装」を公開しました！" src="/content/000171419.png">
++												<img alt="AMED Pickupの最新号を公開しました。" src="/content/000171419.png">
+ 											</a>
+ 										</li>
+ 									</ul>
+@@ -697,22 +697,22 @@
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月24日
++												令和8年12月25日
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													トピックス
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270209.html" rel="noopener noreferrer">
+-											（令和9年2月9日開催）AMED PPIガイドブック改訂に向けたウェビナー（研究者向け）「患者・市民参画（PPI...
++										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
++											（情報更新）「公募カレンダー」最新情報を掲載しました
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月23日
++												令和8年12月25日
+ 											</span>
+ 											<div>
+ 												<span>
+@@ -720,29 +720,29 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/topics/20250630-2.html" rel="noopener noreferrer">
+-											（情報更新）情報提供：PMDA 広報誌『PMDA Updates』2026 No.4が発行されました
++										<a href="/news/topics/pickup.html" rel="noopener noreferrer">
++											広報ウェブマガジン「AMED Pickup」で「日本人類遺伝学会第71回大会AMED企画セッション「AMEDが支...
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月23日
++												令和8年12月25日
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/20270207_RS.html" rel="noopener noreferrer">
+-											患者・市民参画シンポジウム「ALS臨床試験の近未来展望」開催のお知らせ
++										<a href="/news/event/20261207_shinko-kiki_report.html" rel="noopener noreferrer">
++											（令和8年12月7日開催）「開発途上国・新興国向け 医療機器事業化戦略セミナー」を開催しました
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月23日
++												令和8年12月24日
+ 											</span>
+ 											<div>
+ 												<span>
+@@ -750,8 +750,8 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270112taiwa.html" rel="noopener noreferrer">
+-											（令和9年1月12日開催）対話シリーズ「一緒に考えよう、これからのPPI」（第2回）開催について（AMED研究班...
++										<a href="/news/event/20270209.html" rel="noopener noreferrer">
++											（令和9年2月9日開催）AMED PPIガイドブック改訂に向けたウェビナー（研究者向け）「患者・市民参画（PPI...
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -761,12 +761,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													トピックス
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/souyakukibansympo20270323.html" rel="noopener noreferrer">
+-											（令和9年3月23日開催）「創薬基盤推進研究事業 公開シンポジウム」開催のお知らせ
++										<a href="/news/topics/20250630-2.html" rel="noopener noreferrer">
++											（情報更新）情報提供：PMDA 広報誌『PMDA Updates』2026 No.4が発行されました
+ 										</a>
+ 									</li>
+ 								</ul>
+@@ -902,51 +902,51 @@
+ 						</h2>
+ 						<ul>
+ 							<li>
+-								<a href="https://amed-gov.note.jp/n/n6c9cb090010e" rel="noopener noreferrer">
++								<a href="https://amed-gov.note.jp/n/n6c0793b6a5bd" rel="noopener noreferrer">
+ 									<div>
+-										<img alt="若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装" src="/content/000170210.png">
++										<img alt="日本人類遺伝学会第71回大会AMED企画セッション「AMEDが支援するゲノム・オミックスデータの利活用」" src="/content/000171524.png">
+ 									</div>
+ 									<div>
+ 										<div>
+ 											<strong>
+-												令和8年12月11日
++												令和8年12月25日
+ 											</strong>
+ 											<p>
+-												若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装
++												日本人類遺伝学会第71回大会AMED企画セッション「AMEDが支援するゲノム・オミックスデータの利活用」
+ 											</p>
+ 										</div>
+ 									</div>
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="https://amed-gov.note.jp/n/n2bfd95d07b8c" rel="noopener noreferrer">
++								<a href="https://amed-gov.note.jp/n/n6c9cb090010e" rel="noopener noreferrer">
+ 									<div>
+-										<img alt="中釜理事長の「ふくしま医療機器開発支援センター」サイトビジット－医療機器の着実な社会実装を支える国内有数の拠点へ－」" src="/content/000168775.png">
++										<img alt="若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装" src="/content/000170210.png">
+ 									</div>
+ 									<div>
+ 										<div>
+ 											<strong>
+-												令和8年11月18日
++												令和8年12月11日
+ 											</strong>
+ 											<p>
+-												中釜理事長の「ふくしま医療機器開発支援センター」サイトビジット－医療機器の着実な社会実装を支える国内有数の拠点へ－」
++												若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装
+ 											</p>
+ 										</div>
+ 									</div>
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="https://amed-gov.note.jp/n/n1bf8dc25a4fa" rel="noopener noreferrer">
++								<a href="https://amed-gov.note.jp/n/n2bfd95d07b8c" rel="noopener noreferrer">
+ 									<div>
+-										<img alt="中釜理事長も登壇：第85回日本癌学会学術総会AMED合同シンポジウム「生涯を通じた攻めのがん予防の実現～多様な研究アプローチ～」" src="/content/000168283.png">
++										<img alt="中釜理事長の「ふくしま医療機器開発支援センター」サイトビジット－医療機器の着実な社会実装を支える国内有数の拠点へ－」" src="/content/000168775.png">
+ 									</div>
+ 									<div>
+ 										<div>
+ 											<strong>
+-												令和8年11月6日
++												令和8年11月18日
+ 											</strong>
+ 											<p>
+-												中釜理事長も登壇：第85回日本癌学会学術総会AMED合同シンポジウム「生涯を通じた攻めのがん予防の実現～多様な研究アプローチ～」
++												中釜理事長の「ふくしま医療機器開発支援センター」サイトビジット－医療機器の着実な社会実装を支える国内有数の拠点へ－」
+ 											</p>
+ 										</div>
+ 									</div>

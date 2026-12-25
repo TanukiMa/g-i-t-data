@@ -1,0 +1,105 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 7e319f844..030c52f02 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2235,7 +2235,7 @@
+ 							</p>
+ 							<hr>
+ 							<strong>
+-								年末年始における業務システムの停止について（2026年12月21日）
++								年末年始における業務システムの停止について（2026年12月25日更新）
+ 							</strong>
+ 							<br>
+ 							サイバーセキュリティ上の予防的措置として、年末年始の期間中は、一部の業務システムを一時停止いたします。
+@@ -2378,6 +2378,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++												<p>
++													2026年12月25日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始における業務システムの停止について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition-government/0242.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2685,22 +2701,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/mid-net/0008.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月24日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													［MID-NET］利活用者向け基本情報（MID-NETデータ版）を更新しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -3501,6 +3501,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++												<p>
++													2026年12月25日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始における業務システムの停止について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition-government/0242.html" rel="noopener noreferrer">
+ 												<p>
+@@ -3613,22 +3629,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月21日
+-												</p>
+-												<p>
+-													その他
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													年末年始における業務システムの停止について
+-												</p>
+-											</a>
+-										</li>
+ 										<li>
+ 											<a href="/about-pmda/news-release/0109.html" rel="noopener noreferrer">
+ 												<p>

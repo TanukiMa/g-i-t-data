@@ -1,0 +1,233 @@
+diff --git a/sites/mhlw-kinki/jp/go/mhlw/kouseikyoku/kinki.html b/sites/mhlw-kinki/jp/go/mhlw/kouseikyoku/kinki.html
+index bfd579bbe..e6910e44f 100644
+--- a/sites/mhlw-kinki/jp/go/mhlw/kouseikyoku/kinki.html
++++ b/sites/mhlw-kinki/jp/go/mhlw/kouseikyoku/kinki.html
+@@ -844,10 +844,10 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/kinki/iryo_shido/yakuzaimei_shoryaku.html" rel="noopener noreferrer">
++										<a href="/kinki/gyomu/gyomu/hoken_kikan/kijun_jurijoukyou.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月25日
++													2026年12月17日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -860,35 +860,35 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													「薬剤料等の省略に係る届出について」を公開しました。
++													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」をご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/gyomu/gyomu/hoken_kikan/kijun_jurijoukyou.html" rel="noopener noreferrer">
++										<a href="/kinki/iryo_shido/081231_kijyun_keikasochi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月17日
++													2026年12月11日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」をご確認ください。
++													「令和8年12月31日に経過措置の期限が到来する施設基準に係る届出について」のページを公開しました
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/iryo_shido/081231_kijyun_keikasochi.html" rel="noopener noreferrer">
++										<a href="/kinki/shinsei/shido_kansa/sanso_konyu/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月11日
+@@ -904,16 +904,16 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													「令和8年12月31日に経過措置の期限が到来する施設基準に係る届出について」のページを公開しました
++													令和9年2月15日までに「酸素の購入価格の届出」が必要です。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/shinsei/shido_kansa/sanso_konyu/index.html" rel="noopener noreferrer">
++										<a href="/kinki/shinsei/shido_kansa/shitei_kijun/kihon_r08k.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月11日
++													2026年12月7日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -926,13 +926,13 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和9年2月15日までに「酸素の購入価格の届出」が必要です。
++													基本診療料の届出様式（令和8年度診療報酬改定）を更新しました
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/shinsei/shido_kansa/shitei_kijun/kihon_r08k.html" rel="noopener noreferrer">
++										<a href="/kinki/shinsei/shido_kansa/shitei_kijun/tokukei_r08t.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月7日
+@@ -948,7 +948,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													基本診療料の届出様式（令和8年度診療報酬改定）を更新しました
++													特掲診療料の届出様式（令和8年度診療報酬改定）を更新しました
+ 												</span>
+ 											</div>
+ 										</a>
+@@ -977,58 +977,58 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/kinki/iryo_shido/yakuzaimei_shoryaku.html" rel="noopener noreferrer">
++										<a href="/kinki/newpage_01309.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月25日
++													2026年12月23日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															採用情報
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「薬剤料等の省略に係る届出について」を公開しました。
++													指導医療官の募集について
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/newpage_01309.html" rel="noopener noreferrer">
++										<a href="/kinki/gyomu/bu_ka/kanri/documents/30hokenniryoukikanntounikannsurutuuti_00011.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月23日
++													2026年12月22日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+-															<img alt="重要" src="/common/img/icn_important.svg">
+-															採用情報
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													指導医療官の募集について
++													保険医療機関等に関する通知（令和8年度）を更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/gyomu/bu_ka/kanri/documents/30hokenniryoukikanntounikannsurutuuti_00011.html" rel="noopener noreferrer">
++										<a href="/kinki/nenkinshinsa/kirokuteisei_singi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月22日
++													2026年12月21日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
++															<img alt="重要" src="/common/img/icn_important.svg">
+ 															その他
+ 														</span>
+ 													</span>
+@@ -1036,13 +1036,13 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関等に関する通知（令和8年度）を更新しました。
++													年金審査課のページを更新しました（情報・お知らせ・業務実績）
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/nenkinshinsa/kirokuteisei_singi.html" rel="noopener noreferrer">
++										<a href="/kinki/newpage_01310.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月21日
+@@ -1051,36 +1051,36 @@
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															その他
++															採用情報
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													年金審査課のページを更新しました（情報・お知らせ・業務実績）
++													任期付職員（地域包括ケア推進官）を募集しています。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/kinki/newpage_01310.html" rel="noopener noreferrer">
++										<a href="/kinki/gyomu/gyomu/hoken_kikan/kijun_jurijoukyou.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月21日
++													2026年12月17日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															採用情報
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													任期付職員（地域包括ケア推進官）を募集しています。
++													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」をご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>

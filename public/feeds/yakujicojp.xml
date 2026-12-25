@@ -2,46 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 薬事日報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/yakujicojp.xml</id>
-  <updated>2026-12-25T03:36:09Z</updated>
+  <updated>2026-12-25T07:36:24Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/yakujicojp.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>薬事日報: 追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/ffc404be8f38b938837b73b7b425e0b185736aad</id>
+    <updated>2026-12-25T07:36:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【公正取引委員会】独占禁止法違反の恐れ‐クリエイトエス・ディーに警告」ほか3件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_ffc404b.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>薬事日報: 追加: 【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/057197f72eda7296d8d1fcbaa7f0d5696754100a</id>
     <updated>2026-12-25T03:36:09Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中外製薬】過去最多 年間17件を申請‐情報提供活動の革新進める&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【公正取引委員会】独占禁止法違反の恐れ‐クリエイトエス・ディーに警告&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【臨床研究部会】31年度までに治験数倍増‐薬局が治験機能の一部に&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【厚労省】人工血管基準と医療用接着剤基準の廃止、来年前半までに結論&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【中医協】外国価格1カ国でも引上げ‐中間年改定の骨子案了承」「【27年度介護報酬改定】老健に薬剤管理指導新設‐居宅療養指導「週1回」」ほか 6 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_057197f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中外製薬】過去最多 年間17件を申請‐情報提供活動の革新進める&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【公正取引委員会】独占禁止法違反の恐れ‐クリエイトエス・ディーに警告&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【臨床研究部会】31年度までに治験数倍増‐薬局が治験機能の一部に&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【厚労省】人工血管基準と医療用接着剤基準の廃止、来年前半までに結論&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【中医協】外国価格1カ国でも引上げ‐中間年改定の骨子案了承」「【27年度介護報酬改定】老健に薬剤管理指導新設‐居宅療養指導「週1回」」ほか 6 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_057197f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: 【中医協】外国価格1カ国でも引上げ‐中間年改定の骨子案了承</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/eb352169ef7905f55dabef193ba50690f5c785f3</id>
     <updated>2026-12-24T22:36:08Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中医協】外国価格1カ国でも引上げ‐中間年改定の骨子案了承&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【27年度介護報酬改定】老健に薬剤管理指導新設‐居宅療養指導「週1回」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【27年度予算大臣折衝】薬剤費削減額、4割弱縮小‐賃上げ追加措置実施せず&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中医協総会】電子調剤情報加算を新設‐上位区分に「加算2」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転」「【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える」「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_eb35216.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中医協】外国価格1カ国でも引上げ‐中間年改定の骨子案了承&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【27年度介護報酬改定】老健に薬剤管理指導新設‐居宅療養指導「週1回」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【27年度予算大臣折衝】薬剤費削減額、4割弱縮小‐賃上げ追加措置実施せず&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【中医協総会】電子調剤情報加算を新設‐上位区分に「加算2」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転」「【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える」「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_eb35216.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: 「専門薬剤師とは？種類一覧や認定薬剤師との違い、制度の仕組み・なり方を解説」（2026年12月24日 (木)）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/b5a0f59c8b1e39578c0870c919fd5c660a9ca56f</id>
     <updated>2026-12-24T07:36:10Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「専門薬剤師とは？種類一覧や認定薬剤師との違い、制度の仕組み・なり方を解説」（2026年12月24日 (木)）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「バリデーションとは？医薬品製造での意味や種類・適格性評価・文書化の手順まで解説」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_b5a0f59.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「専門薬剤師とは？種類一覧や認定薬剤師との違い、制度の仕組み・なり方を解説」（2026年12月24日 (木)）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「バリデーションとは？医薬品製造での意味や種類・適格性評価・文書化の手順まで解説」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_b5a0f59.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 変更: 「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 10 件の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/7b59a9d5f7bd18e12830d461cd549a21e7a548b2</id>
     <updated>2026-12-24T03:36:33Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 10 件の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【日立／日立ハイテク／藤田医大】放射線治療後の経過予測AI技術を開発‐治療前のCT画像・臨床…&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【新製品】女性のための飲み会サプリ「ノムクミン」新発売　ベルタ&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_7b59a9d.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 10 件の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【日立／日立ハイテク／藤田医大】放射線治療後の経過予測AI技術を開発‐治療前のCT画像・臨床…&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【新製品】女性のための飲み会サプリ「ノムクミン」新発売　ベルタ&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_7b59a9d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 変更：「【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も」の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/58c0faf36fd215985024821173af5ec7d8db2596</id>
     <updated>2026-12-23T22:38:20Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【厚労省調査】ポリファーマシー認知6％‐用語の難しさ浸透の壁に」ほか2件の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【タニタ】『タニタ健康大賞』、日本プロ野球選手会に贈呈」ほか3件の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ&lt;/li&gt;&lt;li&gt;追加：【医薬品イノベ評価研】薬価に別枠分上乗せ提案‐MFN参照リスク対応で&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_58c0faf.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【厚労省調査】ポリファーマシー認知6％‐用語の難しさ浸透の壁に」ほか2件の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【タニタ】『タニタ健康大賞』、日本プロ野球選手会に贈呈」ほか3件の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ&lt;/li&gt;&lt;li&gt;追加：【医薬品イノベ評価研】薬価に別枠分上乗せ提案‐MFN参照リスク対応で&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_58c0faf.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加：「電子処方箋とは？仕組みや薬局での流れ、メリット・デメリット、導入・補助金を解説」（2026年12月23日 (水)）</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-01T07:33:24Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：「日本女性薬剤師会　研修会　2026/12」（2026年12月01日）&lt;/li&gt;&lt;li&gt;変更：「昭和医科大学薬学部　生涯研修プログラム　2027/02」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【各業界の動向と展望をチェック！】調剤、食品拡大し利便性向上～ドラッグストア～」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_49f35c9.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>薬事日報: 追加: 日薬 岩月進会長が11月25日の定例会見で、財政制度等審議会の薬局集約化・適正化の提言に対し「集約化や効率化になじまない部分がある」と反論しました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/38b25a26fe198ef812d0adfb3b165bb19634f732</id>
-    <updated>2026-12-01T03:32:54Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 日薬 岩月進会長が11月25日の定例会見で、財政制度等審議会の薬局集約化・適正化の提言に対し「集約化や効率化になじまない部分がある」と反論しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【PMDA】製造現場の配置形骸化‐無菌試験不適合事例で&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 第12回DIA医療機器開発シンポジウム「生成AIを組み込んだ医療機器の評価と、承認申請に向けた…」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 医療機関の倒産情報（2026年11月18日）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【新製品】濃密メレンゲテクスチャーの毛穴レス下地に新色登場&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【新製品】「Aplio me X / Women&amp;#x27;s Healthモデル」発売（産婦人科向け超音波診断装置）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「診療所が薬局に購入依頼‐モーラステープ売って」「筋ジス薬、米承認至らず」「AMED事業 小児薬開発」「血糖測定検査薬OTC化」「自民党PT決議案」「アステラス製薬 iPS細胞製品」「DIA医療機器開発シンポジウム」「ミンテルジャパン調査」「再発乳癌治療薬」「BOTANIST春限定」「薬ゼミ国試対策（2件）」「行政情報リスト」「プレスリリース・タイトルリスト（2件）」「日本薬剤師研修センター研修会」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.1-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_38b25a2.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

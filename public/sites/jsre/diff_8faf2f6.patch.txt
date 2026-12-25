@@ -1,0 +1,95 @@
+diff --git a/sites/jsre/org/jsre/index.html b/sites/jsre/org/jsre/index.html
+index 9e8b8ce0d..bebacee6f 100644
+--- a/sites/jsre/org/jsre/index.html
++++ b/sites/jsre/org/jsre/index.html
+@@ -377,6 +377,21 @@
+ 							<div>
+ 								<div>
+ 									<div>
++										<ul>
++											<li>
++												2026年12月25日
++											</li>
++											<li>
++												<a href="/modules/infolist/index.php?content_id=2" rel="noopener noreferrer">
++													学会から
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jsre.org/modules/info/index.php?content_id=369" rel="noopener noreferrer">
++													「メディカルスタッフの気管支鏡検査への関与についてのアンケート調査」結果の公開について
++												</a>
++											</li>
++										</ul>
+ 										<ul>
+ 											<li>
+ 												2026年12月24日
+@@ -497,9 +512,20 @@
+ 												</a>
+ 											</li>
+ 										</ul>
++									</div>
++								</div>
++								<div>
++									<a href="https://www.jsre.org/modules/infolist/index.php?content_id=1" rel="noopener noreferrer">
++										すべてのお知らせ一覧へ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<div>
+ 										<ul>
+ 											<li>
+-												2026年11月10日
++												2026年12月25日
+ 											</li>
+ 											<li>
+ 												<a href="/modules/infolist/index.php?content_id=2" rel="noopener noreferrer">
+@@ -507,22 +533,11 @@
+ 												</a>
+ 											</li>
+ 											<li>
+-												<a href="https://www.jsre.org/modules/info/index.php?content_id=360" rel="noopener noreferrer">
+-													日本呼吸器内視鏡学会とm3.comの連携企画について
++												<a href="https://www.jsre.org/modules/info/index.php?content_id=369" rel="noopener noreferrer">
++													「メディカルスタッフの気管支鏡検査への関与についてのアンケート調査」結果の公開について
+ 												</a>
+ 											</li>
+ 										</ul>
+-									</div>
+-								</div>
+-								<div>
+-									<a href="https://www.jsre.org/modules/infolist/index.php?content_id=1" rel="noopener noreferrer">
+-										すべてのお知らせ一覧へ
+-									</a>
+-								</div>
+-							</div>
+-							<div>
+-								<div>
+-									<div>
+ 										<ul>
+ 											<li>
+ 												2026年12月24日
+@@ -643,21 +658,6 @@
+ 												</a>
+ 											</li>
+ 										</ul>
+-										<ul>
+-											<li>
+-												2026年8月31日
+-											</li>
+-											<li>
+-												<a href="/modules/infolist/index.php?content_id=2" rel="noopener noreferrer">
+-													学会から
+-												</a>
+-											</li>
+-											<li>
+-												<a href="https://www.jsre.org/modules/info/index.php?content_id=354" rel="noopener noreferrer">
+-													「Respiratory Endoscopy」共同演者氏名訂正のお知らせ
+-												</a>
+-											</li>
+-										</ul>
+ 									</div>
+ 								</div>
+ 								<div>
