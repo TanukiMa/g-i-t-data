@@ -2,12 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 報道・情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-449baab5.xml</id>
-  <updated>2026-12-25T07:36:24Z</updated>
+  <updated>2026-12-25T22:36:05Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-449baab5.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>薬事日報: 追加: 「行政情報リスト　2026/12/25」</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/c44286625882eaa578d8b2505af9d1c4579811bf</id>
+    <updated>2026-12-25T22:36:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「行政情報リスト　2026/12/25」&lt;/li&gt;&lt;li&gt;追加: 「プレスリリース・タイトルリスト　2026/12/25」&lt;/li&gt;&lt;li&gt;変更: 「慶應義塾大学薬学部　生涯学習講座　2027/01」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_c442866.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d5922b4e96a8cd30f80db3308367da82d1196d62</id>
+    <updated>2026-12-25T22:36:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gemmed: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/d8b27c4a9ed8596495d15b2ce14f6bb78d98bb27</id>
+    <updated>2026-12-25T22:36:04Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_d8b27c4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬事日報: 追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/ffc404be8f38b938837b73b7b425e0b185736aad</id>
@@ -336,26 +357,5 @@
     <updated>2026-12-19T07:33:47Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_bde9b4e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d22d03de0f0cfcc620819afdb73a0b031a224135</id>
-    <updated>2026-12-19T03:34:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d22d03d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>薬事日報: 追加: 「プレスリリース・タイトルリスト　2026/12/18」（2026年12月18日 (金)）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/288cb481a918f81614543d0a7a84dcb3ef42d0b4</id>
-    <updated>2026-12-18T22:32:54Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「プレスリリース・タイトルリスト　2026/12/18」（2026年12月18日 (金)）&lt;/li&gt;&lt;li&gt;追加: 「プレスリリース・タイトルリスト：新製品　2026/12/18」（2026年12月18日 (金)）&lt;/li&gt;&lt;li&gt;追加: 「行政情報リスト　2026/12/18」（2026年12月18日 (金)）&lt;/li&gt;&lt;li&gt;変更: 「プレスリリース・タイトルリスト　2026/12/16」「プレスリリース・タイトルリスト：新製品　2026/12/16」「行政情報リスト　2026/12/16」ほか3件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_288cb48.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 「指南㉕なぜ、何人採用しても『人が足りない』のか？」 (2026-12-19)</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/f9b31624da6beccf261376b0f64a3d373b53392e</id>
-    <updated>2026-12-18T22:32:53Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「指南㉕なぜ、何人採用しても『人が足りない』のか？」 (2026-12-19)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「重症インフルへのタミフルで死亡増、有害性の懸念」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「継続できない痤瘡治療、患者はSNSで何を見ているか」「人助けはストレスを伴っても心の充実につながる？」ほか1件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f9b3162.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261219030907/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

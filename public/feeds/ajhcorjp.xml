@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 日本医療法人協会</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/ajhcorjp.xml</id>
-  <updated>2026-12-25T07:36:20Z</updated>
+  <updated>2026-12-25T22:36:03Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/ajhcorjp.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhcorjp/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>日本医療法人協会: 変更: 「医薬品医療機器等法上の効能・効果等の変更に伴う留意事項の一部改正について」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhcorjp/75f3f59040fedd307f42deffab250b45a2f6580f</id>
+    <updated>2026-12-25T22:36:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhcorjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「医薬品医療機器等法上の効能・効果等の変更に伴う留意事項の一部改正について」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「疑義解釈資料の送付について（その17）」（siryo/20261225-gizi17.pdf）が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ajhc.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhcorjp/diff_75f3f59.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>日本医療法人協会: 追加: 「令和9年度介護報酬改定に伴う病院の職員等の処遇改善に関する緊急要望書（12/25提出）」が追加されました（siryo/20261225yobo.pdf）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhcorjp/32d973d4e3c63a1074ab3f21d41c2629bd0d2ecb</id>
@@ -350,12 +357,5 @@
     <updated>2026-10-13T03:33:57Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhcorjp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 各災害（地震・大雨等）の関連文章の更新日が「10/5 更新」から「10/13 更新」に変更&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 更新日時が「2026/10/08」から「2026/10/13」に変更&lt;/li&gt;&lt;li&gt;&lt;strong&gt;削除&lt;/strong&gt;: 令和８年度診療報酬改定関連通知の一部訂正について（siryo/20261007t.pdf）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;削除&lt;/strong&gt;: 医薬品医療機器総合機構(PMDA)からの医薬関係者向けお知らせおよび関連通知（siryo/20260916-8.pdf）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 不正アクセスによる漏えい等の事案を踏まえた対応について（siryo/20261009cyber.pdf）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 不正アクセス関連の都道府県向け通知および別添資料（siryo/20261009cyber2.pdf、siryo/20261009cyber-1.pdf、siryo/20261009cyber-2.pdf）の掲載&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://ajhc.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhcorjp/diff_9a812d4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261013034726/https://ajhc.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>日本医療法人協会: 追加: 「令和８年度診療報酬改定関連通知の一部訂正について」（2026/10/08）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhcorjp/aab001f3185603811ff9e36c237f1033ef3d2ef4</id>
-    <updated>2026-10-08T02:15:54Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhcorjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「令和８年度診療報酬改定関連通知の一部訂正について」（2026/10/08）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「医薬品医療機器総合機構(PMDA)より医薬関係者の皆さまへ ～医薬品医療機器等法に関する報告の制度について～」および「医薬品・医療機器等安全性情報報告制度の周知について（医薬局発信文章）」（2026/10/08）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;削除&lt;/strong&gt;: 「第２世代（次期）顔認証付きカードリーダーの販売開始について」（2026/10/07）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;削除&lt;/strong&gt;: 「2026年度診療報酬改定後の病院経営状況に関する緊急調査について ご協力のお願い （※会員向け）」（2026/10/05）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://ajhc.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhcorjp/diff_aab001f.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261008151225/https://ajhc.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-25T07:36:23Z</updated>
+  <updated>2026-12-25T22:36:05Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>メディカルトリビューン: 追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d5922b4e96a8cd30f80db3308367da82d1196d62</id>
+    <updated>2026-12-25T22:36:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「MT-MEET誘導バナー」が掲載されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/598fc78d8365a7d680f1b7dc1c39be0ca7a04b08</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-09T03:33:25Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：「デノスマブ投与5～7カ月後の抜歯で顎骨壊死リスク減」&lt;/li&gt;&lt;li&gt;変更：「生成系AIによる架空文献の引用に注意喚起」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_2175437.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 新着ニュースとして「性病の原因菌MG、耐性はどこまで進んだのか」「多発性骨髄腫、患者が食べる楽しみの支援を」ほか2件が掲載されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/72825118902601c1cbab6c04e5b1e9bbafe91c6f</id>
-    <updated>2026-12-08T22:32:59Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 新着ニュースとして「性病の原因菌MG、耐性はどこまで進んだのか」「多発性骨髄腫、患者が食べる楽しみの支援を」ほか2件が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「メトホルミン、ミトコンドリア病患者への投与に注意」「新予測式でアスピリン初発予防対象が大幅減少」ほか5件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_7282511.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261209004035/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
