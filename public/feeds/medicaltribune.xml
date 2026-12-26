@@ -2,18 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-26T07:35:48Z</updated>
+  <updated>2026-12-26T22:35:58Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>メディカルトリビューン: 追加: 「医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）」（2026-12-27）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/81c3592e4044fd49c2a5ba4307aa950f3a2b71bc</id>
+    <updated>2026-12-26T22:35:58Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）」（2026-12-27）&lt;/li&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―羽生田俊氏（享年78）」&lt;/li&gt;&lt;li&gt;変更: 「災害時に「使える」医療DXの有用性と限界を実証」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_81c3592.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/f0b0d6668d926385b16105007355b277ec9e000b</id>
     <updated>2026-12-26T07:35:48Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f0b0d66.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f0b0d66.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-10T03:33:03Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;変更：「抗CGRP抗体初の点滴静注、治療困難例に有効か」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「性病の原因菌MG、耐性はどこまで進んだのか」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_48df163.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261210041215/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 新着ニュースとして「バロキサビルの感受性低下は「耐性」にあらず」（2026-12-10）および「世界の高血圧、約3分の2が未治療・管理不良」が掲載されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/e49e12de6ca56579495975f92d79d77331d3e603</id>
-    <updated>2026-12-09T22:32:54Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 新着ニュースとして「バロキサビルの感受性低下は「耐性」にあらず」（2026-12-10）および「世界の高血圧、約3分の2が未治療・管理不良」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「多発性骨髄腫、患者が食べる楽しみの支援を」「【ESC 2026】チームでつかんだNEJM同時掲載の快挙」「日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_e49e12d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261210041215/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
