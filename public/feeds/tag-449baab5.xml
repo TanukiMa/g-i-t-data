@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 報道・情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-449baab5.xml</id>
-  <updated>2026-12-26T03:35:47Z</updated>
+  <updated>2026-12-26T07:35:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-449baab5.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
@@ -10,52 +10,59 @@
   </author>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/f0b0d6668d926385b16105007355b277ec9e000b</id>
+    <updated>2026-12-26T07:35:48Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f0b0d66.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/160a7910ca42aed3e389ee0f2c7f2af306063e5a</id>
     <updated>2026-12-26T03:35:47Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_160a791.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_160a791.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: 「行政情報リスト　2026/12/25」</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/c44286625882eaa578d8b2505af9d1c4579811bf</id>
     <updated>2026-12-25T22:36:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「行政情報リスト　2026/12/25」&lt;/li&gt;&lt;li&gt;追加: 「プレスリリース・タイトルリスト　2026/12/25」&lt;/li&gt;&lt;li&gt;変更: 「慶應義塾大学薬学部　生涯学習講座　2027/01」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_c442866.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「行政情報リスト　2026/12/25」&lt;/li&gt;&lt;li&gt;追加: 「プレスリリース・タイトルリスト　2026/12/25」&lt;/li&gt;&lt;li&gt;変更: 「慶應義塾大学薬学部　生涯学習講座　2027/01」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_c442866.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226053534/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d5922b4e96a8cd30f80db3308367da82d1196d62</id>
     <updated>2026-12-25T22:36:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>gemmed: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/d8b27c4a9ed8596495d15b2ce14f6bb78d98bb27</id>
     <updated>2026-12-25T22:36:04Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_d8b27c4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_d8b27c4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226035308/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/ffc404be8f38b938837b73b7b425e0b185736aad</id>
     <updated>2026-12-25T07:36:24Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【公正取引委員会】独占禁止法違反の恐れ‐クリエイトエス・ディーに警告」ほか3件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_ffc404b.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 【2026年最新動向】遺伝子治療とは？仕組みや遺伝子治療薬の承認一覧・費用を解説&lt;/li&gt;&lt;li&gt;変更: 「【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「【公正取引委員会】独占禁止法違反の恐れ‐クリエイトエス・ディーに警告」ほか3件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_ffc404b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226053534/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「MT-MEET誘導バナー」が掲載されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/598fc78d8365a7d680f1b7dc1c39be0ca7a04b08</id>
     <updated>2026-12-25T07:36:23Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「MT-MEET誘導バナー」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「子どもに酒を口にさせると将来の飲酒リスクが高まるかも」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「災害時に「使える」医療DXの有用性と限界を実証」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「内科医のための外科手技④誘導バナー」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「更年期の片頭痛で何を見極めるか」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_598fc78.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「MT-MEET誘導バナー」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「子どもに酒を口にさせると将来の飲酒リスクが高まるかも」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「災害時に「使える」医療DXの有用性と限界を実証」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「内科医のための外科手技④誘導バナー」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「更年期の片頭痛で何を見極めるか」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_598fc78.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>gemmed: 追加: 「標準的な出産への新たな分娩費、診療側は『産科医療機関の経営維持』を、支払側は『周産期医療体制の再構築』を重視―中医協」</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/6d48541591fb3973a87b4aa41a19ab79b9e29645</id>
     <updated>2026-12-25T07:36:21Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「標準的な出産への新たな分娩費、診療側は『産科医療機関の経営維持』を、支払側は『周産期医療体制の再構築』を重視―中医協」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「血管炎等治療薬『タブネオス』の製造販売承認、成分『アバコパン』の希少疾病用医薬品指定を2027年3月末に取り消し！—厚労省」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「がん悪液質治療に用いる『エドルミズ錠』、刺激伝導系障害・肝機能障害患者は禁忌、心・肝機能の定期チェックも―PMDA」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護従事者の賃金『月2万6000円増』を可能とする2027年度介護報酬改定を実施、介護利用料2割負担の対象を拡大―上野厚労相（2）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【GHC】看護業務量を数値化、病棟間の応援件数が1.4倍に―横浜市立みなと赤十字病院」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護サービス利用料『2割』の対象者拡大、『やむなし』との意見多いが、『慎重検討』を求める意見もなおある—社保審・介護保険部会」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_6d48541.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「標準的な出産への新たな分娩費、診療側は『産科医療機関の経営維持』を、支払側は『周産期医療体制の再構築』を重視―中医協」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「血管炎等治療薬『タブネオス』の製造販売承認、成分『アバコパン』の希少疾病用医薬品指定を2027年3月末に取り消し！—厚労省」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「がん悪液質治療に用いる『エドルミズ錠』、刺激伝導系障害・肝機能障害患者は禁忌、心・肝機能の定期チェックも―PMDA」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護従事者の賃金『月2万6000円増』を可能とする2027年度介護報酬改定を実施、介護利用料2割負担の対象を拡大―上野厚労相（2）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【GHC】看護業務量を数値化、病棟間の応援件数が1.4倍に―横浜市立みなと赤十字病院」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護サービス利用料『2割』の対象者拡大、『やむなし』との意見多いが、『慎重検討』を求める意見もなおある—社保審・介護保険部会」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_6d48541.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226035308/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>薬事日報: 追加: 【厚労省】タブネオス承認取り消し‐キッセイに業務改善命令</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-19T22:36:53Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「家庭高血圧の発症確率を予測するウェブツール公開」（2026-12-20）が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「高齢者の肺炎球菌ワクチン定期接種が変わった！」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_a7ad4a2.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gemmed: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/2f5b35b7fa6953f9e82e6303a2962c2e04140f33</id>
-    <updated>2026-12-19T22:36:53Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_2f5b35b.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

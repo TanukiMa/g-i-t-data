@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t メディカルトリビューン</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/medicaltribune.xml</id>
-  <updated>2026-12-26T03:35:47Z</updated>
+  <updated>2026-12-26T07:35:48Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/medicaltribune.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
   <author>
@@ -10,24 +10,31 @@
   </author>
   <entry>
     <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/f0b0d6668d926385b16105007355b277ec9e000b</id>
+    <updated>2026-12-26T07:35:48Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_f0b0d66.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/160a7910ca42aed3e389ee0f2c7f2af306063e5a</id>
     <updated>2026-12-26T03:35:47Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_160a791.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_160a791.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/d5922b4e96a8cd30f80db3308367da82d1196d62</id>
     <updated>2026-12-25T22:36:05Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「医学界の墓碑銘2026―荒川規矩男氏（享年96）」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分」の記載が追加されました。&lt;/li&gt;&lt;li&gt;追加: 「高齢者の3割に低価値処方、PPI長期使用が最多」の記載が追加されました。&lt;/li&gt;&lt;li&gt;変更: 「無症候性AFにアブレーションを行うべきか」「年表で振り返る2026年」「PM2.5への長期曝露で血圧は上がるか」ほか 4 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_d5922b4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「MT-MEET誘導バナー」が掲載されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/598fc78d8365a7d680f1b7dc1c39be0ca7a04b08</id>
     <updated>2026-12-25T07:36:23Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「MT-MEET誘導バナー」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「子どもに酒を口にさせると将来の飲酒リスクが高まるかも」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「災害時に「使える」医療DXの有用性と限界を実証」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「内科医のための外科手技④誘導バナー」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「更年期の片頭痛で何を見極めるか」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_598fc78.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「MT-MEET誘導バナー」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「子どもに酒を口にさせると将来の飲酒リスクが高まるかも」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 記事「災害時に「使える」医療DXの有用性と限界を実証」が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「内科医のための外科手技④誘導バナー」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「更年期の片頭痛で何を見極めるか」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_598fc78.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261226051534/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>メディカルトリビューン: 追加: 「高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連」</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-09T22:32:54Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 新着ニュースとして「バロキサビルの感受性低下は「耐性」にあらず」（2026-12-10）および「世界の高血圧、約3分の2が未治療・管理不良」が掲載されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「多発性骨髄腫、患者が食べる楽しみの支援を」「【ESC 2026】チームでつかんだNEJM同時掲載の快挙」「日本発信の模範的RCT爆誕！セフメタゾール標準化への第一歩」ほか 1 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_e49e12d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261210041215/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 追加: 「進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達」の記載が加わりました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/636fe8178275383832e72b868ebcd4d57b816af6</id>
-    <updated>2026-12-09T07:33:22Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「実臨床でのチルゼパチド、2年後の体重減少は約10％」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「10代の頻繁な塩味スナック摂取で炎症性腸疾患リスク増か」の記載が加わりました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「インフルエンザ8,000例増、6万例に迫る」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「〔10pt進呈〕新生血管型加齢黄斑変性（nAMD）への補体阻害薬追加に際し、柳靖雄氏が注意すべきとした点は？【MT医療検定 No.155】（12/14まで）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「BPSD診療は個別化の時代へ」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_636fe81.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
