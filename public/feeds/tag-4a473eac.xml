@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 医薬品・医療機器</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-4a473eac.xml</id>
-  <updated>2026-12-25T22:36:05Z</updated>
+  <updated>2026-12-26T03:35:47Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-4a473eac.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更: 「2026年12月11日 薬局方 日局におけるPDG調和文書への対応状況（試験法等）を更新しました」ほか 3 件の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/5b4523cd24a41277e1bd5632bb4da220563c73d7</id>
+    <updated>2026-12-26T03:35:47Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「2026年12月11日 薬局方 日局におけるPDG調和文書への対応状況（試験法等）を更新しました」ほか 3 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_5b4523c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬事日報: 追加: 「行政情報リスト　2026/12/25」</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/c44286625882eaa578d8b2505af9d1c4579811bf</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-19T07:33:48Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;変更：「医療機器WEB申請プラットフォーム（DWAP）の復旧対応状況について（2026年12月4日）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_a7312d5.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261220032646/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「申請電子データ提出に関する技術情報」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/8f7eab8e448ad9170ee7bad0b423886103ee773b</id>
-    <updated>2026-12-19T03:34:07Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「申請電子データ提出に関する技術情報」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「専門委員名簿を更新しました」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_8f7eab8.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261220032646/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
