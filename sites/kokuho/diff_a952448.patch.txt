@@ -1,0 +1,67 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index 8ab1881d6..e871d1353 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -194,16 +194,19 @@
+ 				<ul>
+ 					<li>
+ 						<p>
+-							2026年12月10日
++							2026年12月15日
+ 						</p>
+ 						<p>
+-							お知らせ
++							採用情報
+ 						</p>
+ 						<p>
+-							<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00004.html" rel="noopener noreferrer">
+-								「療養費、高額療養費等の現金給付分における給付事務の在り方に関する実務者検討チーム」中間とりまとめが公表されました。
++							<a href="recruit/mid-career.html" rel="noopener noreferrer">
++								中途採用情報を更新しました。
+ 							</a>
+-							（外部リンク）
++							<br>
++							中途採用の募集を掲載しております（システム企画・開発、保健師、広報記者）
++							<br>
++							ご応募、ぜひお待ちしております！
+ 						</p>
+ 					</li>
+ 					<li>
+@@ -211,29 +214,26 @@
+ 							2026年12月10日
+ 						</p>
+ 						<p>
+-							入札情報
++							お知らせ
+ 						</p>
+ 						<p>
+-							<a href="bid/index.html" rel="noopener noreferrer">
+-								入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。
++							<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index_00004.html" rel="noopener noreferrer">
++								「療養費、高額療養費等の現金給付分における給付事務の在り方に関する実務者検討チーム」中間とりまとめが公表されました。
+ 							</a>
++							（外部リンク）
+ 						</p>
+ 					</li>
+ 					<li>
+ 						<p>
+-							2026年12月3日
++							2026年12月10日
+ 						</p>
+ 						<p>
+-							採用情報
++							入札情報
+ 						</p>
+ 						<p>
+-							<a href="recruit/mid-career.html" rel="noopener noreferrer">
+-								中途採用情報を更新しました。
++							<a href="bid/index.html" rel="noopener noreferrer">
++								入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。
+ 							</a>
+-							<br>
+-							中途採用の募集を掲載しております（システム企画・開発、保健師）
+-							<br>
+-							ご応募、ぜひお待ちしております！
+ 						</p>
+ 					</li>
+ 					<li>

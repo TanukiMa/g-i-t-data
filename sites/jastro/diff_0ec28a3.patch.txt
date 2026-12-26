@@ -1,0 +1,13 @@
+diff --git a/sites/jastro/jp/or/jastro/index.html b/sites/jastro/jp/or/jastro/index.html
+index efbe2eb31..d7cd07089 100644
+--- a/sites/jastro/jp/or/jastro/index.html
++++ b/sites/jastro/jp/or/jastro/index.html
+@@ -69,7 +69,7 @@
+ 						</a>
+ 					</li>
+ 					<li>
+-						<a href="https://service.kktcs.co.jp/smms2/c/tmsj_jastro/member/extPage/Main.htm?id=1" rel="noopener noreferrer">
++						<a href="https://service.kktcs.co.jp/smms2/c/tmsj_jastro/member/Default.htm" rel="noopener noreferrer">
+ 							会員メニュー
+ 						</a>
+ 					</li>

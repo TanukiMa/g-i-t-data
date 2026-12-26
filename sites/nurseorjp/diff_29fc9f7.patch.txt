@@ -1,0 +1,74 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index 325edd18a..08c85ccda 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -341,18 +341,6 @@
+ 							</a>
+ 						</div>
+ 					</li>
+-					<li>
+-						<div>
+-							<a href="/nursing/shift_n_share/guideline/index.html#seminar" rel="noopener noreferrer">
+-								<img alt="task_shift_sharing_seminar_2026_PC" src="/assets/task_shift_sharing_seminar_2026_PC.png">
+-							</a>
+-						</div>
+-						<div>
+-							<a href="/nursing/shift_n_share/guideline/index.html#seminar" rel="noopener noreferrer">
+-								<img alt="task_shift_sharing_seminar_2026_SP" src="/assets/task_shift_sharing_seminar_2026_SP.png">
+-							</a>
+-						</div>
+-					</li>
+ 					<li>
+ 						<div>
+ 							<a href="https://www.nurse.or.jp/home/about/vision/" rel="noopener noreferrer">
+@@ -477,6 +465,21 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/12/25
++					</span>
++					<span>
++						募集のお知らせ
++					</span>
++					<div>
++						<a href="/nursing/shift_n_share/guideline/index.html#seminar" rel="noopener noreferrer">
++							「2026年度 看護の専門性の発揮に資するタスク・シフト／シェア全国セミナー」の申込受付を終了しました。
++						</a>
++						<div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/23
+@@ -613,28 +616,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/12/14
+-					</span>
+-					<span>
+-						募集のお知らせ
+-					</span>
+-					<div>
+-						<a href="/nursing/shift_n_share/guideline/index.html#seminar" rel="noopener noreferrer">
+-							「2026年度 看護の専門性の発揮に資するタスク・シフト／シェア全国セミナー」の参加を募集しています。
+-						</a>
+-						<div>
+-							<p>
+-								参加費： 無料
+-								<br>
+-								申込締切：12月24日（木）
+-								<span>
+-								</span>
+-							</p>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>

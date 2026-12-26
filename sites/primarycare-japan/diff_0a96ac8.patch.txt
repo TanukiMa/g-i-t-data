@@ -1,0 +1,278 @@
+diff --git a/sites/primarycare-japan/com/primarycare-japan/index.html b/sites/primarycare-japan/com/primarycare-japan/index.html
+index 9adb4ef4f..12f4f4f0e 100644
+--- a/sites/primarycare-japan/com/primarycare-japan/index.html
++++ b/sites/primarycare-japan/com/primarycare-japan/index.html
+@@ -807,6 +807,48 @@
+ 				</ul>
+ 				<div>
+ 					<ul>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1978" rel="noopener noreferrer">
++								<p>
++									<img alt="第22回若手医師のための家庭医療学冬期セミナー 参加申し込み開始のご案内" src="/pics/news/news-thumb-1978.png">
++								</p>
++								<h2>
++									第22回若手医師のための家庭医療学冬期セミナー 参加申し込み開始のご案内
++								</h2>
++								<p>
++									本日、2026年12月16日（水）より、第22回若手医師のための家庭医療学冬期セミナーの参加申し込…
++								</p>
++								<p>
++									<time>
++										2026.12.16
++									</time>
++									<span>
++										オススメ
++									</span>
++								</p>
++							</a>
++						</li>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1977" rel="noopener noreferrer">
++								<p>
++									<img alt="「腎疾患遠隔コンサルテーションネットワーク：Kidney Bridge」のご案内" src="/pics/news/news-thumb-1977.png">
++								</p>
++								<h2>
++									「腎疾患遠隔コンサルテーションネットワーク：Kidney Bridge」のご案内
++								</h2>
++								<p>
++									会員の皆様へ 日本腎臓学会より「Kidney Bridge」についての周知依頼が参りましたので、以…
++								</p>
++								<p>
++									<time>
++										2026.12.16
++									</time>
++									<span>
++										オススメ
++									</span>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1967" rel="noopener noreferrer">
+ 								<p>
+@@ -2505,42 +2547,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1868" rel="noopener noreferrer">
+-								<p>
+-									<img alt="熱帯夜でもぐっすり眠るには？「やってはいけない睡眠習慣」3選" src="/pics/youtube/news-youtube-1868.jpg">
+-								</p>
+-								<h2>
+-									熱帯夜でもぐっすり眠るには？「やってはいけない睡眠習慣」3選
+-								</h2>
+-								<p>
+-									寝苦しい夜が続いていますが、皆さんはいかがお過ごしですか？ 「良かれと思ってやっていること」が、 …
+-								</p>
+-								<p>
+-									<time>
+-										2026.09.08
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1866" rel="noopener noreferrer">
+-								<p>
+-									<img alt="第17回　日本プライマリ・ケア連合学会学術大会　学生セッション　受賞者インタビューVol.2　＜ポスター発表の部（活動・症例報告）　最優秀発表賞＞　山口大学医学部医学科" src="/pics/news/news-thumb-1866.jpg">
+-								</p>
+-								<h2>
+-									第17回　日本プライマリ・ケア連合学会学術大会　学生セッション　受賞者インタビューVol.2　＜ポスター発表の部（活動・症例報告）　最優秀発表賞＞　山口大学医学部医学科
+-								</h2>
+-								<p>
+-									2026年5月29日（金）〜31日（日）国立京都国際会館で開催された第17回　日本プライマリ・ケア…
+-								</p>
+-								<p>
+-									<time>
+-										2026.09.08
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -3136,6 +3142,27 @@
+ 				</div>
+ 				<div>
+ 					<ul>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1978" rel="noopener noreferrer">
++								<p>
++									<img alt="第22回若手医師のための家庭医療学冬期セミナー 参加申し込み開始のご案内" src="/pics/news/news-thumb-1978.png">
++								</p>
++								<h2>
++									第22回若手医師のための家庭医療学冬期セミナー 参加申し込み開始のご案内
++								</h2>
++								<p>
++									本日、2026年12月16日（水）より、第22回若手医師のための家庭医療学冬期セミナーの参加申し込…
++								</p>
++								<p>
++									<time>
++										2026.12.16
++									</time>
++									<span>
++										オススメ
++									</span>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1959" rel="noopener noreferrer">
+ 								<p>
+@@ -4846,24 +4873,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=595" rel="noopener noreferrer">
+-								<p>
+-									<img alt="JAPEPハイブリッドセミナー2023～多職種で学ぶ誤嚥性肺炎～" src="/pics/news/news-thumb-595.png">
+-								</p>
+-								<h2>
+-									JAPEPハイブリッドセミナー2023～多職種で学ぶ誤嚥性肺炎～
+-								</h2>
+-								<p>
+-									日本プライマリ・ケア連合学会から誤嚥性肺炎の多職種連携スキルアッププログラム(JAPEP:Japa…
+-								</p>
+-								<p>
+-									<time>
+-										2023.11.08
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -10554,128 +10563,6 @@
+ 						</a>
+ 					</li>
+ 				</ul>
+-				<h2>
+-					ランキング
+-					<span>
+-						Ranking
+-					</span>
+-				</h2>
+-				<ul>
+-					<li>
+-						<a rel="noopener noreferrer">
+-							Daily
+-						</a>
+-					</li>
+-					<li>
+-						<a rel="noopener noreferrer">
+-							Monthly
+-						</a>
+-					</li>
+-				</ul>
+-				<ul>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=282" rel="noopener noreferrer">
+-							<p>
+-								vol.08／「総合診療は学ぶことが多い領域だから、興味が尽きない。臨床医・教育者・研究者として成長を常に実感できる」【医師】家 研也さん
+-							</p>
+-							<p>
+-								2023.02.24
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=35" rel="noopener noreferrer">
+-							<p>
+-								風邪に対する漢方薬の考え方，使い方③　風邪が治りません…／Vol.2 No.1(3)
+-							</p>
+-							<p>
+-								2021.12.25
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1976" rel="noopener noreferrer">
+-							<p>
+-								専門医・認定医・指導医　2027年度更新申請受付開始のお知らせ
+-							</p>
+-							<p>
+-								2026.12.14
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1973" rel="noopener noreferrer">
+-							<p>
+-								Vol.70／「患者さんにとって身近で、いつでも頼れる医師でありたい」【専攻医】淺沼ほのか先生
+-							</p>
+-							<p>
+-								2026.12.09
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1973" rel="noopener noreferrer">
+-							<p>
+-								Vol.70／「患者さんにとって身近で、いつでも頼れる医師でありたい」【専攻医】淺沼ほのか先生
+-							</p>
+-							<p>
+-								2026.12.09
+-							</p>
+-						</a>
+-					</li>
+-				</ul>
+-				<ul>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=35" rel="noopener noreferrer">
+-							<p>
+-								風邪に対する漢方薬の考え方，使い方③　風邪が治りません…／Vol.2 No.1(3)
+-							</p>
+-							<p>
+-								2021.12.25
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1078" rel="noopener noreferrer">
+-							<p>
+-								悪い知らせの伝え方：SPIKES
+-							</p>
+-							<p>
+-								2024.11.14
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1953" rel="noopener noreferrer">
+-							<p>
+-								マイページの利用再開および各機能の再開予定について
+-							</p>
+-							<p>
+-								2026.11.16
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1926" rel="noopener noreferrer">
+-							<p>
+-								第18回日本プライマリ・ケア連合学会学術大会　一般演題募集のお知らせ
+-							</p>
+-							<p>
+-								2026.10.09
+-							</p>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.primarycare-japan.com/news-detail.php?nid=928" rel="noopener noreferrer">
+-							<p>
+-								プライマリ・ケア診療各論（漢方）／漢方薬が効きません…②－こむら返りに芍薬甘草湯－
+-							</p>
+-							<p>
+-								2024.10.16
+-							</p>
+-						</a>
+-					</li>
+-				</ul>
+ 				<ul>
+ 					<li>
+ 						<a href="./newsletter.php" rel="noopener noreferrer" title="登録はこちら">

@@ -1,0 +1,68 @@
+diff --git a/sites/jshporjp/jp/or/jshp/index.html b/sites/jshporjp/jp/or/jshp/index.html
+index f6fe2c3cd..87c545aa9 100644
+--- a/sites/jshporjp/jp/or/jshp/index.html
++++ b/sites/jshporjp/jp/or/jshp/index.html
+@@ -337,6 +337,20 @@
+ 				</ul>
+ 			</nav>
+ 			<div>
++				<div>
++					<span>
++						日本病院薬剤師会 年末年始休暇のお知らせ
++					</span>
++					<br>
++					令和8年12月29日(火) 〜 令和9年1月4日(月)まで、年末年始休業期間となります。
++					<br>
++					お問い合わせがございましたら、ホームページの「
++					<a href="banner/toiawase.html" rel="noopener noreferrer">
++						お問い合わせ
++					</a>
++					」フォームから受付し、5日(火)以降に順次返答いたします。
++				</div>
++				<br>
+ 				<div>
+ 					<div>
+ 						<a href="people/kokumin.html" rel="noopener noreferrer">
+@@ -389,6 +403,7 @@
+ 					日本病院薬剤師会　就職ポータルサイト　（病院薬剤師の求人・求職）
+ 				</a>
+ 				<br>
++				<br>
+ 				<div>
+ 					<ul>
+ 						<li>
+@@ -473,18 +488,30 @@
+ 				<br>
+ 				<div>
+ 					<a href="content/2026/1022-5.html" rel="noopener noreferrer">
+-						令和８年度　診療報酬改定特別調査
++						診療報酬改定特別調査
++						<span>
++							1/22まで！
++						</span>
+ 					</a>
+ 					<a href="content/2026/1116-9.html" rel="noopener noreferrer">
+-						令和８年度　病院薬剤師の労働条件等調査
++						病院薬剤師の労働条件等調査
++						<span>
++							1/22まで！
++						</span>
+ 					</a>
+ 				</div>
+ 				<div>
+ 					<a href="content/2026/0305-5.html" rel="noopener noreferrer">
+-						令和８年度　診療報酬改定について
++						診療報酬改定について
++						<span>
++							1/22まで！
++						</span>
+ 					</a>
+ 					<a href="content/2026/1029-4.html" rel="noopener noreferrer">
+-						令和８年度　診療所薬剤部門の現状調査
++						診療所薬剤部門の現状調査
++						<span>
++							1/22まで！
++						</span>
+ 					</a>
+ 				</div>
+ 				<div>

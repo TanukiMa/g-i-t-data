@@ -1,0 +1,42 @@
+diff --git a/sites/ganjohojp/jp/ganjoho/index.html b/sites/ganjohojp/jp/ganjoho/index.html
+index 5704ff42d..4373c16d4 100644
+--- a/sites/ganjohojp/jp/ganjoho/index.html
++++ b/sites/ganjohojp/jp/ganjoho/index.html
+@@ -2173,6 +2173,18 @@
+ 					</ul>
+ 				</div>
+ 				<ul>
++					<li>
++						<div>
++							2026年12月25日
++						</div>
++						<div>
++							「
++							<a href="/public/institution/prefectures/index.html" rel="noopener noreferrer">
++								地域のがん情報
++							</a>
++							」福井県の情報を更新しました。
++						</div>
++					</li>
+ 					<li>
+ 						<div>
+ 							2026年12月24日
+@@ -2219,18 +2231,6 @@
+ 							」を更新しました。
+ 						</div>
+ 					</li>
+-					<li>
+-						<div>
+-							2026年12月15日
+-						</div>
+-						<div>
+-							「
+-							<a href="/public/cancer/leukemia/index.html" rel="noopener noreferrer">
+-								白血病〈小児〉
+-							</a>
+-							」を更新しました。
+-						</div>
+-					</li>
+ 				</ul>
+ 				<div>
+ 					<a href="/public/news/index.html" rel="noopener noreferrer">

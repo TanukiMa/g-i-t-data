@@ -1,0 +1,24 @@
+diff --git a/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html b/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
+index 38bb1b924..864b92da9 100644
+--- a/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
++++ b/sites/mhlw-kyushu/jp/go/mhlw/kouseikyoku/kyushu.html
+@@ -771,7 +771,6 @@
+ 								<a href="https://kouseikyoku.mhlw.go.jp/kyushu/info/fushindenwatou.html" rel="noopener noreferrer">
+ 									【注意！】不審な電話等にご注意ください。
+ 								</a>
+-								<br>
+ 							</ul>
+ 						</div>
+ 					</div>
+@@ -823,11 +822,6 @@
+ 										指導医療官の募集情報
+ 									</a>
+ 								</li>
+-								<li>
+-									<a href="/kyushu/iji/iryouanzen/r08workshop.html" rel="noopener noreferrer">
+-										医療安全に関するワークショップ
+-									</a>
+-								</li>
+ 								<li>
+ 									<a href="https://www.mhlw.go.jp/stf/newpage_08277.html" rel="noopener noreferrer">
+ 										マイナ保険証利用について（厚生労働省HPへリンク）

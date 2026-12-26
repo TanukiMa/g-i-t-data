@@ -1,0 +1,100 @@
+diff --git a/sites/ryumachi-jp/com/ryumachi-jp/index.html b/sites/ryumachi-jp/com/ryumachi-jp/index.html
+index 9a879a799..cbd6c620e 100644
+--- a/sites/ryumachi-jp/com/ryumachi-jp/index.html
++++ b/sites/ryumachi-jp/com/ryumachi-jp/index.html
+@@ -1057,6 +1057,11 @@
+ 						<img alt="ACL2026osaka" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/09/ACR2026_tokyo_PC_260908.jpg">
+ 					</a>
+ 				</div>
++				<div>
++					<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
++						<img alt="JCR国際育成セミナー2027" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/12/58db2d62cf3e61c02196ac63084ab358.jpg">
++					</a>
++				</div>
+ 				<div>
+ 					<a href="https://medicalnote.jp/webinar/jcr_modern/?utm_source=society&amp;utm_medium=referral&amp;utm_campaign=jcr_modern14" rel="noopener noreferrer">
+ 						<img alt="JCR Modern Webinar" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/10/JCR-Modern-Webinar_14on_PC_261015.jpg">
+@@ -1077,11 +1082,6 @@
+ 						<img alt="JCR関節超音波検査 初級講習会" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/03/slide_echo2026_pc_20260319.jpg">
+ 					</a>
+ 				</div>
+-				<div>
+-					<a href="https://brc.ryumachi-jp.com/brc2026/index.html" rel="noopener noreferrer">
+-						<img alt="第13回JCRベーシックリサーチカンファレンス" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/09/BRC2026no_1000_320.jpg">
+-					</a>
+-				</div>
+ 				<div>
+ 					<a href="https://www.ryumachi-jp.com/medical-staff/counselor/" rel="noopener noreferrer">
+ 						<img alt="2026年度リウマチ相談員養成研修会" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/07/counselor_2026_PC.jpg">
+@@ -1106,6 +1106,11 @@
+ 						<img alt="ACL2026osaka" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/09/ACR2026_tokyo_SP_260908.jpg">
+ 					</a>
+ 				</div>
++				<div>
++					<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
++						<img alt="JCR国際育成セミナー2027" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/12/1ce425dfa1b909d31fa139481cf18577.jpg">
++					</a>
++				</div>
+ 				<div>
+ 					<a href="https://medicalnote.jp/webinar/jcr_modern/?utm_source=society&amp;utm_medium=referral&amp;utm_campaign=jcr_modern14" rel="noopener noreferrer">
+ 						<img alt="JCR Modern Webnar" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/10/JCR-Modern-Webinar_14on_SP_261015.jpg">
+@@ -1126,11 +1131,6 @@
+ 						<img alt="JCR関節超音波検査 初級講習会" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/03/slide_echo2026_sp_20260319.jpg">
+ 					</a>
+ 				</div>
+-				<div>
+-					<a href="https://brc.ryumachi-jp.com/brc2026/index.html" rel="noopener noreferrer">
+-						<img alt="第13回JCRベーシックリサーチカンファレンス" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/09/BRC2026no_750_400.jpg">
+-					</a>
+-				</div>
+ 				<div>
+ 					<a href="https://www.ryumachi-jp.com/medical-staff/counselor/" rel="noopener noreferrer">
+ 						<img alt="2026年度リウマチ相談員養成研修会" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/07/counselor_2026_SP.jpg">
+@@ -1486,6 +1486,23 @@
+ 					</span>
+ 				</h3>
+ 				<div>
++					<div>
++						<div>
++							<span>
++								2026.12.01
++							</span>
++						</div>
++						<div>
++							<span>
++								国際
++							</span>
++						</div>
++						<div>
++							<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
++								国際育成セミナー2027 募集開始のお知らせ
++							</a>
++						</div>
++					</div>
+ 					<div>
+ 						<div>
+ 							<span>
+@@ -1571,23 +1588,6 @@
+ 							</a>
+ 						</div>
+ 					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.11.05
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								学術集会・研修会
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/member/echo/" rel="noopener noreferrer">
+-								2026年度 JCR関節超音波検査 初級オンライン講習会 申し込み開始のお知らせ
+-							</a>
+-						</div>
+-					</div>
+ 					<div>
+ 						<div>
+ 							<a href="https://www.ryumachi-jp.com/information/" rel="noopener noreferrer">

@@ -1,0 +1,38 @@
+diff --git a/sites/jamtorjp/jp/or/jamt/index.html b/sites/jamtorjp/jp/or/jamt/index.html
+index eb886edcf..c8bb90559 100644
+--- a/sites/jamtorjp/jp/or/jamt/index.html
++++ b/sites/jamtorjp/jp/or/jamt/index.html
+@@ -732,6 +732,16 @@
+ 						</a>
+ 					</div>
+ 					<ul>
++						<li>
++							<a href="/information/kaiho/prompt_report/" rel="noopener noreferrer">
++								<span>
++									2026.12.15
++								</span>
++								<span>
++									会報JAMT　Vol.32  No.24を掲載しました
++								</span>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="/studysession/relation/#kanren6624" rel="noopener noreferrer">
+ 								<span>
+@@ -772,16 +782,6 @@
+ 								</span>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="/news/2026/news_006538.html" rel="noopener noreferrer">
+-								<span>
+-									2026.11.27
+-								</span>
+-								<span>
+-									【オンデマンド開催】2026年度　日臨技臨床検査精度管理調査総合報告会のご案内を掲載いたしました。
+-								</span>
+-							</a>
+-						</li>
+ 					</ul>
+ 				</div>
+ 				<div>

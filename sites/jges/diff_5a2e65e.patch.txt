@@ -1,0 +1,63 @@
+diff --git a/sites/jges/net/jges/index.html b/sites/jges/net/jges/index.html
+index d4e1776e1..28b4627f5 100644
+--- a/sites/jges/net/jges/index.html
++++ b/sites/jges/net/jges/index.html
+@@ -2019,6 +2019,25 @@
+ 				</div>
+ 			</div>
+ 			<ul>
++				<li>
++					<div>
++						<div>
++							<span>
++								2026年12月21日
++							</span>
++							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
++								学会
++							</a>
++						</div>
++						<div>
++							<a href="https://www.jstage.jst.go.jp/browse/gee/-char/ja/" rel="noopener noreferrer">
++								学会誌Vol.68 No.12がJ-STAGEで公開されました
++							</a>
++							<div>
++							</div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<div>
+ 						<div>
+@@ -2052,8 +2071,6 @@
+ 							<a href="https://www.jges.net/news/news-official/2026/12/17/115608" rel="noopener noreferrer">
+ 								「KaLibブラウザ版」正式リリースのお知らせ・アンケートご協力のお願い（締切：2027年1月20日）
+ 							</a>
+-							<div>
+-							</div>
+ 						</div>
+ 					</div>
+ 				</li>
+@@ -2176,23 +2193,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<div>
+-						<div>
+-							<span>
+-								2026年11月30日
+-							</span>
+-							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+-								学会
+-							</a>
+-						</div>
+-						<div>
+-							<a href="https://www.jges.net/news/news-official/2026/11/30/115091" rel="noopener noreferrer">
+-								2026年度 定時評議員会（秋期）の参加方法について
+-							</a>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 		</div>
+ 		<div>

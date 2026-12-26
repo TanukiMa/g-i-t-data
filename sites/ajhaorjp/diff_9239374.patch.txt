@@ -1,0 +1,38 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index a018b790d..04a88d5aa 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1878,12 +1878,12 @@
+ 							2026/12/14
+ 						</dt>
+ 						<dd>
+-							<a href="/seminar/" rel="noopener noreferrer">
+-								教育研修
++							<a href="/topics/admininfo/" rel="noopener noreferrer">
++								医療行政情報
+ 							</a>
+ 							<p>
+-								<a href="/seminar/msw/pdf/261214_3.pdf" rel="noopener noreferrer">
+-									2026年度 第2回 病院医療ソーシャルワーカーと多職種で取組む入退院支援研修会 開催のご案内
++								<a href="/topics/admininfo/" rel="noopener noreferrer">
++									医療行政情報を3件更新しました
+ 								</a>
+ 							</p>
+ 						</dd>
+@@ -1891,12 +1891,12 @@
+ 							2026/12/14
+ 						</dt>
+ 						<dd>
+-							<a href="/topics/admininfo/" rel="noopener noreferrer">
+-								医療行政情報
++							<a href="/seminar/" rel="noopener noreferrer">
++								教育研修
+ 							</a>
+ 							<p>
+-								<a href="/topics/admininfo/" rel="noopener noreferrer">
+-									医療行政情報を2件更新しました
++								<a href="/seminar/msw/pdf/261214_3.pdf" rel="noopener noreferrer">
++									2026年度 第2回 病院医療ソーシャルワーカーと多職種で取組む入退院支援研修会 開催のご案内
+ 								</a>
+ 							</p>
+ 						</dd>

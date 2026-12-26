@@ -1,0 +1,66 @@
+diff --git a/sites/pmda-ivd-0008/jp/go/pmda/safety-info-services-ivd-0008-html.html b/sites/pmda-ivd-0008/jp/go/pmda/safety-info-services-ivd-0008-html.html
+index f6a1d0789..7b3a41285 100644
+--- a/sites/pmda-ivd-0008/jp/go/pmda/safety-info-services-ivd-0008-html.html
++++ b/sites/pmda-ivd-0008/jp/go/pmda/safety-info-services-ivd-0008-html.html
+@@ -2296,6 +2296,34 @@
+ 											<th scope="col">
+ 												表題
+ 											</th>
++											<th scope="col">
++												調査結果
++											</th>
++										</tr>
++										<tr>
++											<td>
++												2026年12月16日
++												<br>
++												医薬安発1216第1号
++												<br>
++												厚生労働省医薬局医薬安全対策課長
++												<br>
++												各都道府県衛生主管部（局）長宛
++											</td>
++											<td>
++												<a href="/files/000284007.pdf" rel="noopener noreferrer">
++													ジゴキシンキットに係る添付文書の自主点検等について［102KB］
++												</a>
++												<br>
++												<a href="/files/000284009.xlsx" rel="noopener noreferrer">
++													別紙様式［12.0KB］
++												</a>
++											</td>
++											<td>
++												<a href="/files/000283912.pdf" rel="noopener noreferrer">
++													報告書300[KB]
++												</a>
++											</td>
+ 										</tr>
+ 										<tr>
+ 											<td>
+@@ -2316,6 +2344,8 @@
+ 													別紙様式[11.4KB]
+ 												</a>
+ 											</td>
++											<td>
++											</td>
+ 										</tr>
+ 										<tr>
+ 											<td>
+@@ -2332,6 +2362,8 @@
+ 													インフルエンザウイルスを検出する体外診断用医薬品の添付文書等の自主点検等について[211KB]
+ 												</a>
+ 											</td>
++											<td>
++											</td>
+ 										</tr>
+ 										<tr>
+ 											<td>
+@@ -2348,6 +2380,8 @@
+ 													測定系にビオチンを用いる体外診断用医薬品の添付文書の自主点検等について[115KB]
+ 												</a>
+ 											</td>
++											<td>
++											</td>
+ 										</tr>
+ 									</tbody>
+ 								</table>

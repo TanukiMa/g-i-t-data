@@ -1,0 +1,38 @@
+diff --git a/sites/jamtorjp/jp/or/jamt/index.html b/sites/jamtorjp/jp/or/jamt/index.html
+index 8856c16d1..4f3c5fdfc 100644
+--- a/sites/jamtorjp/jp/or/jamt/index.html
++++ b/sites/jamtorjp/jp/or/jamt/index.html
+@@ -717,6 +717,16 @@
+ 						</a>
+ 					</div>
+ 					<ul>
++						<li>
++							<a href="/information/official/shinsei/taikai.html" rel="noopener noreferrer">
++								<span>
++									2026.12.25
++								</span>
++								<span>
++									令和9年度会費について【ご参照願います】
++								</span>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="/news/2026/news_006641.html" rel="noopener noreferrer">
+ 								<span>
+@@ -757,16 +767,6 @@
+ 								</span>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="/information/kaiho/prompt_report/" rel="noopener noreferrer">
+-								<span>
+-									2026.12.15
+-								</span>
+-								<span>
+-									会報JAMT　Vol.32  No.24を掲載しました
+-								</span>
+-							</a>
+-						</li>
+ 					</ul>
+ 				</div>
+ 				<div>

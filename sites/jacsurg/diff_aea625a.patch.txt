@@ -1,0 +1,47 @@
+diff --git a/sites/jacsurg/jp/gr/jacsurg/index.html b/sites/jacsurg/jp/gr/jacsurg/index.html
+index be341e5c8..a67fea2fc 100644
+--- a/sites/jacsurg/jp/gr/jacsurg/index.html
++++ b/sites/jacsurg/jp/gr/jacsurg/index.html
+@@ -1030,7 +1030,7 @@
+ 				<div>
+ 					<div>
+ 						<div>
+-							<img src="./img/img01-12.jpg">
++							<img src="./img/img01-11.jpg">
+ 							<p>
+ 								撮影：千原幸司（静岡市医師会健診センター）夜明け前 静岡市 2023年12月
+ 							</p>
+@@ -1261,6 +1261,16 @@
+ 						<div>
+ 							<div>
+ 								<ul>
++									<li>
++										<span>
++											2026/12/03
++										</span>
++										<span>
++											<a href="./info/archives/news202612_01.html" rel="noopener noreferrer">
++												AIS Medical Network Webinar 2026 開催のお知らせ
++											</a>
++										</span>
++									</li>
+ 									<li>
+ 										<span>
+ 											2026/12/01
+@@ -1307,16 +1317,6 @@
+ 											</a>
+ 										</span>
+ 									</li>
+-									<li>
+-										<span>
+-											2026/09/18
+-										</span>
+-										<span>
+-											<a href="./committee/sci_award_app_2027.html" rel="noopener noreferrer">
+-												2027年度・第20回 日本呼吸器外科学会賞受賞候補者 募集のお知らせ
+-											</a>
+-										</span>
+-									</li>
+ 								</ul>
+ 							</div>
+ 							<p>

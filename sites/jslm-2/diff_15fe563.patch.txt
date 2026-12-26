@@ -1,0 +1,100 @@
+diff --git a/sites/jslm-2/org/jslm/index.html b/sites/jslm-2/org/jslm/index.html
+index e2192f048..18b24bb77 100644
+--- a/sites/jslm-2/org/jslm/index.html
++++ b/sites/jslm-2/org/jslm/index.html
+@@ -1153,10 +1153,6 @@
+ 										</div>
+ 									</blockquote>
+ 									<br>
+-									<div>
+-										<a rel="noopener noreferrer">
+-										</a>
+-									</div>
+ 								</div>
+ 							</div>
+ 							<div>
+@@ -1586,8 +1582,8 @@
+ 													https://www.lmce-kslm.org/html/
+ 												</a>
+ 												ASCPaLMウェブサイト：
+-												<a href="http://ascpalm2024.org/#" rel="noopener noreferrer">
+-													http://ascpalm2024.org/#
++												<a href="https://ascpalm2024.org/" rel="noopener noreferrer">
++													https://ascpalm2024.org/
+ 												</a>
+ 											</dd>
+ 											<dt>
+@@ -1601,8 +1597,8 @@
+ 												場所：トルコ（アンタルヤ）
+ 												<br>
+ 												Webサイト：
+-												<a href="http://waspalm2024.org" rel="noopener noreferrer">
+-													http://waspalm2024.org
++												<a href="https://waspalm2024.org" rel="noopener noreferrer">
++													https://waspalm2024.org
+ 												</a>
+ 											</dd>
+ 											<dt>
+@@ -1876,8 +1872,8 @@
+ 											オンデマンド配信期間：2026年12月11日（金）～2027年1月12日（火）
+ 											<br>
+ 											・ホームページ：
+-											<a href="http://www.gene-dt.jp/forum.html" rel="noopener noreferrer">
+-												http://www.gene-dt.jp/forum.html
++											<a href="https://www.gene-dt.jp/forum.html" rel="noopener noreferrer">
++												https://www.gene-dt.jp/forum.html
+ 											</a>
+ 										</dd>
+ 										<dt>
+@@ -2098,8 +2094,8 @@
+ 												第15回日本遺伝子診療学会：遺伝子診断・検査技術推進フォーラム公開シンポジウム2025「ゲノム医療の現場と基盤整備」
+ 											</a>
+ 											（日時：2025年12月5日（金）9:50～17:20、会場：御茶ノ水ソラシティカンファレンスセンター、開催形式：ハイブリッド開催、Webサイト：
+-											<a href="http://www.gene-dt.jp/forum.html" rel="noopener noreferrer">
+-												http://www.gene-dt.jp/forum.html）
++											<a href="https://www.gene-dt.jp/forum.html" rel="noopener noreferrer">
++												https://www.gene-dt.jp/forum.html）
+ 											</a>
+ 										</dd>
+ 										<dt>
+@@ -2664,7 +2660,7 @@
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="http://www.icdjc.jp/" rel="noopener noreferrer">
++							<a href="https://www.icdjc.jp/" rel="noopener noreferrer">
+ 								<img alt="ICD制度協議会" height="60" src="common/images/bnr_icdjcv2.png" width="170">
+ 							</a>
+ 						</div>
+@@ -2676,17 +2672,17 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="http://www.jaclap.org" rel="noopener noreferrer">
++									<a href="https://www.jaclap.org" rel="noopener noreferrer">
+ 										<img alt="日本臨床検査専門医会" height="30" src="common/images/top_u_banner2v3.jpg" width="170">
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="http://www.jamt.or.jp" rel="noopener noreferrer">
++									<a href="https://www.jamt.or.jp" rel="noopener noreferrer">
+ 										<img alt="日本臨床衛生検査技師会" height="30" src="common/images/top_u_banner3v2.jpg" width="170">
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="http://www.jrcla.or.jp" rel="noopener noreferrer">
++									<a href="https://www.jrcla.or.jp" rel="noopener noreferrer">
+ 										<img alt="日本衛生検査所協会" height="30" src="common/images/top_u_banner4v2.jpg" width="170">
+ 									</a>
+ 								</li>
+@@ -2719,8 +2715,8 @@
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="https://www.yodosha.co.jp/rnote/kensatips//" rel="noopener noreferrer">
+-									<img alt="" height="60" src="banner/book03.png" width="200">
++								<a href="https://www.yodosha.co.jp/rnote/kensatips/?jslm" rel="noopener noreferrer">
++									<img alt="" height="60" src="banner/yodosha_tips.png" width="200">
+ 								</a>
+ 							</li>
+ 						</ul>

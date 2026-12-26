@@ -1,0 +1,52 @@
+diff --git a/sites/jsao/org/jsao/index.html b/sites/jsao/org/jsao/index.html
+index 07ef97f1d..8e31375e4 100644
+--- a/sites/jsao/org/jsao/index.html
++++ b/sites/jsao/org/jsao/index.html
+@@ -251,6 +251,23 @@
+ 							</p>
+ 							<div>
+ 								<ul>
++									<li>
++										<dl>
++											<dt>
++												<time>
++													2026.12.15
++												</time>
++												<a href="/news/info" rel="noopener noreferrer">
++													お知らせ
++												</a>
++											</dt>
++											<dd>
++												<a href="/news/info/4089/" rel="noopener noreferrer">
++													職員公募のお知らせ（国立医薬品食品衛生研究所 医療機器部　埋植医療機器評価室長）
++												</a>
++											</dd>
++										</dl>
++									</li>
+ 									<li>
+ 										<dl>
+ 											<dt>
+@@ -404,23 +421,6 @@
+ 											</dd>
+ 										</dl>
+ 									</li>
+-									<li>
+-										<dl>
+-											<dt>
+-												<time>
+-													2026.04.27
+-												</time>
+-												<a href="/news/gijutsu" rel="noopener noreferrer">
+-													技術認定士
+-												</a>
+-											</dt>
+-											<dd>
+-												<a href="/gijutsu-ninteishi/nintei2026-01/" rel="noopener noreferrer">
+-													2026年度　体外循環技術認定士　認定・資格更新
+-												</a>
+-											</dd>
+-										</dl>
+-									</li>
+ 								</ul>
+ 							</div>
+ 						</div>

@@ -1,0 +1,116 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 214523bdf..0cd9a208f 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -46,6 +46,17 @@
+ 			</div>
+ 			<div>
+ 				<div>
++					<div>
++						<a href="https://www.umin.ac.jp/img/christmas/2026ChristmasCard.png
++" rel="noopener noreferrer">
++							<img alt="クリスマスカード" src="https://www.umin.ac.jp/img/christmas/2026ChristmasBanner.png
++" width="100%">
++							<br>
++							クリスマスカード
++						</a>
++						<p>
++						</p>
++					</div>
+ 					<div>
+ 						<div>
+ 							<div>
+@@ -998,63 +1009,63 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						CPCC株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068736" rel="noopener noreferrer">
+-							試験食品摂取による肌質改善効果確認試験
++						Department of Exercise Physiology, Faculty of Physical Education and Sport Sciences, Shahrood University of Technology, Semnan, Iran：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000066825" rel="noopener noreferrer">
++							Aerobic training and Thyme supplementation on dysmenorrhea and Premenstrual Syndrome
+ 						</a>
+ 					</li>
+ 					<li>
+-						ベトナム　国立栄養研究所：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073187" rel="noopener noreferrer">
+-							ベトナム人対象者における米飯摂取前の野菜摂取が食後血糖値に及ぼす影響
++						Shahrood University of Technology：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067492" rel="noopener noreferrer">
++							HeSSWell
+ 						</a>
+ 					</li>
+ 					<li>
+-						聖隷クリストファー大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071681" rel="noopener noreferrer">
+-							排便日誌を活用したナラティブ・メディスン教育研究
++						九州共立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069203" rel="noopener noreferrer">
++							学生アスリートにおける魚製品摂取による体組成の変化とスポーツパフォーマンスの関連性に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						丸善製薬株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073294" rel="noopener noreferrer">
+-							試験品の有効性評価
++						神戸大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073302" rel="noopener noreferrer">
++							HCU入室患者におけるパイプを用いた簡易エルゴメーターの効果：前後比較研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟医療福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073299" rel="noopener noreferrer">
+-							踵部パッドが着地・踏み出し動作に及ぼす影響
++						医療法人同信会福岡整形外科病院（臨床研究センター）：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073308" rel="noopener noreferrer">
++							人工膝関節術後慢性疼痛リハビリテーション研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京医療保健大学大学院 看護学研究科Graduate School of Nursing：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069742" rel="noopener noreferrer">
+-							ICU日記標準プロトコールの効果検証
++						CPCC株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068736" rel="noopener noreferrer">
++							試験食品摂取による肌質改善効果確認試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						新古賀病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073303" rel="noopener noreferrer">
+-							LA-ICE2 Study
++						ベトナム　国立栄養研究所：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073187" rel="noopener noreferrer">
++							ベトナム人対象者における米飯摂取前の野菜摂取が食後血糖値に及ぼす影響
+ 						</a>
+ 					</li>
+ 					<li>
+-						Indena S.p.A.：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068700" rel="noopener noreferrer">
+-							被験食品の摂取が健常者の排尿に及ぼす影響
++						聖隷クリストファー大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071681" rel="noopener noreferrer">
++							排便日誌を活用したナラティブ・メディスン教育研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京都立大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073150" rel="noopener noreferrer">
+-							職場におけるラジオ体操と気分に関する研究
++						丸善製薬株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073294" rel="noopener noreferrer">
++							試験品の有効性評価
+ 						</a>
+ 					</li>
+ 					<li>
+-						順天堂大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073132" rel="noopener noreferrer">
+-							女性アスリートにおけるE4/DRSPとEE/DRSPのcBAT・SHBGへの影響
++						新潟医療福祉大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073299" rel="noopener noreferrer">
++							踵部パッドが着地・踏み出し動作に及ぼす影響
+ 						</a>
+ 					</li>
+ 				</ul>

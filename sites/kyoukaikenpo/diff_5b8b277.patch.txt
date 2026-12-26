@@ -1,0 +1,127 @@
+diff --git a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+index f3dc0b8f3..b396107fe 100644
+--- a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
++++ b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+@@ -555,7 +555,7 @@
+ 							</time>
+ 							<h3>
+ 								<a href="/news/r08_dec/7251.html" rel="noopener noreferrer">
+-									協会けんぽを装った不審メール・ウェブサイトについて（12/17更新）
++									協会けんぽを装った不審メール・ウェブサイトについて（12/23更新）
+ 								</a>
+ 							</h3>
+ 						</article>
+@@ -1240,26 +1240,31 @@
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和08年12月22日
++										令和08年12月23日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/news/r08_dec/7574.html" rel="noopener noreferrer">
+-										情報提供サービスを一時停止させていただきます
++									<a href="/news/r08_dec/7609.html" rel="noopener noreferrer">
++										【注意喚起】「協会けんぽ」を装うフィッシング詐欺が全国で発生
+ 									</a>
+ 								</h3>
++								<ul>
++									<li>
++										注意喚起
++									</li>
++								</ul>
+ 							</article>
+ 						</li>
+ 						<li>
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和08年12月21日
++										令和08年12月22日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/disclosure/committee/r08/document_3886.html" rel="noopener noreferrer">
+-										第146回全国健康保険協会運営委員会の資料を掲載しました
++									<a href="/news/r08_dec/7574.html" rel="noopener noreferrer">
++										情報提供サービスを一時停止させていただきます
+ 									</a>
+ 								</h3>
+ 							</article>
+@@ -1268,12 +1273,12 @@
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和08年12月18日
++										令和08年12月21日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/news/r08_dec/7496.html" rel="noopener noreferrer">
+-										「やさしい日本語」は現在利用できません
++									<a href="/disclosure/committee/r08/document_3886.html" rel="noopener noreferrer">
++										第146回全国健康保険協会運営委員会の資料を掲載しました
+ 									</a>
+ 								</h3>
+ 							</article>
+@@ -1289,18 +1294,15 @@
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和08年12月11日
++										令和08年12月23日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/news/r08_dec/7251.html" rel="noopener noreferrer">
+-										協会けんぽを装った不審メール・ウェブサイトについて（12/17更新）
++									<a href="/news/r08_dec/7609.html" rel="noopener noreferrer">
++										【注意喚起】「協会けんぽ」を装うフィッシング詐欺が全国で発生
+ 									</a>
+ 								</h3>
+ 								<ul>
+-									<li>
+-										重要
+-									</li>
+ 									<li>
+ 										注意喚起
+ 									</li>
+@@ -1311,15 +1313,18 @@
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和08年11月30日
++										令和08年12月11日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/news/r08_nov/7221.html" rel="noopener noreferrer">
+-										協会けんぽ等を装った不審なメール・電話にご注意ください
++									<a href="/news/r08_dec/7251.html" rel="noopener noreferrer">
++										協会けんぽを装った不審メール・ウェブサイトについて（12/23更新）
+ 									</a>
+ 								</h3>
+ 								<ul>
++									<li>
++										重要
++									</li>
+ 									<li>
+ 										注意喚起
+ 									</li>
+@@ -1330,12 +1335,12 @@
+ 							<article>
+ 								<div>
+ 									<time>
+-										令和07年03月28日
++										令和08年11月30日
+ 									</time>
+ 								</div>
+ 								<h3>
+-									<a href="/news/r07_mar/2393.html" rel="noopener noreferrer">
+-										医療費等の還付を装った振り込め詐欺にご注意ください
++									<a href="/news/r08_nov/7221.html" rel="noopener noreferrer">
++										協会けんぽ等を装った不審なメール・電話にご注意ください
+ 									</a>
+ 								</h3>
+ 								<ul>

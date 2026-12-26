@@ -1,0 +1,28 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index e27f1ce4a..c16cb569f 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -693,6 +693,11 @@
+ 						GENERAL（医学・医療系リンク集）
+ 					</h5>
+ 					<ul>
++						<li>
++							<a href="https://trac.umin.jp/hospital/seeds2027/index.html" rel="noopener noreferrer">
++								東京大学 先端医療シーズ開発フォーラム2027
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://yakuriki.umin.jp/" rel="noopener noreferrer">
+ 								公益財団法人　薬力学研究会主催　第１１回講演会
+@@ -723,11 +728,6 @@
+ 								第42回日本生体磁気学会大会
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://gynecologycongress.com/" rel="noopener noreferrer">
+-								International Conference on Gynecology and Obstetrics 2027
+-							</a>
+-						</li>
+ 					</ul>
+ 					<h5>
+ 						Drug、Clinical Trial、Epidemiology、Statistics（医薬品、臨床試験、疫学、統計リンク集）

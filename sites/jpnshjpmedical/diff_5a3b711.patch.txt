@@ -1,0 +1,18 @@
+diff --git a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+index 7a69db96a..39caa1fda 100644
+--- a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
++++ b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+@@ -426,12 +426,7 @@
+ 									</li>
+ 									<li>
+ 										<a href="specialties.html" rel="noopener noreferrer">
+-											高血圧専門医（従来サイト）
+-										</a>
+-									</li>
+-									<li>
+-										<a href="specialties_n.html" rel="noopener noreferrer">
+-											高血圧専門医（新設サイト）
++											高血圧専門医
+ 										</a>
+ 									</li>
+ 									<li>

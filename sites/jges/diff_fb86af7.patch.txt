@@ -1,0 +1,145 @@
+diff --git a/sites/jges/net/jges/index.html b/sites/jges/net/jges/index.html
+index 28b4627f5..03850134c 100644
+--- a/sites/jges/net/jges/index.html
++++ b/sites/jges/net/jges/index.html
+@@ -1959,18 +1959,18 @@
+ 				<ul>
+ 					<li>
+ 						<span>
+-							2026年12月15日
++							2026年12月17日
+ 						</span>
+-						<a href="https://www.jges.net/news/2026/12/15/115530" rel="noopener noreferrer">
+-							2026年度 会費納入のご案内
++						<a href="https://www.jges.net/news/news-official/2026/12/17/115608" rel="noopener noreferrer">
++							「KaLibブラウザ版」正式リリースのお知らせ・アンケートご協力のお願い（締切：2027年1月20日）
+ 						</a>
+ 					</li>
+ 					<li>
+ 						<span>
+-							2026年12月14日
++							2026年12月15日
+ 						</span>
+-						<a href="https://www.jges.net/news/2026/12/14/115516" rel="noopener noreferrer">
+-							12月18日（金）事務局電話受付時間変更のお知らせ
++						<a href="https://www.jges.net/news/2026/12/15/115530" rel="noopener noreferrer">
++							2026年度 会費納入のご案内
+ 						</a>
+ 					</li>
+ 					<li>
+@@ -1991,10 +1991,10 @@
+ 					</li>
+ 					<li>
+ 						<span>
+-							2026年11月05日
++							2026年10月30日
+ 						</span>
+-						<a href="https://www.jges.net/news/news-official/2026/11/05/114444" rel="noopener noreferrer">
+-							「KaLibブラウザ版」（簡易版）の閲覧について（閲覧には会員ログインが必要です）
++						<a href="https://www.jges.net/procedure/council" rel="noopener noreferrer">
++							学術評議員申請を開始いたしました
+ 						</a>
+ 					</li>
+ 				</ul>
+@@ -2030,8 +2030,8 @@
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jstage.jst.go.jp/browse/gee/-char/ja/" rel="noopener noreferrer">
+-								学会誌Vol.68 No.12がJ-STAGEで公開されました
++							<a href="https://www.jges.net/specialist/exam/commentary" rel="noopener noreferrer">
++								日本消化器内視鏡学会 専門医学術試験問題とその解説 第345回を公開しました（公開日：12月21日）
+ 							</a>
+ 							<div>
+ 							</div>
+@@ -2042,15 +2042,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年12月18日
++								2026年12月21日
+ 							</span>
+ 							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+ 								学会
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jges.net/news/news-official/2026/12/18/115579" rel="noopener noreferrer">
+-								年末年始休業のお知らせ
++							<a href="https://www.jstage.jst.go.jp/browse/gee/-char/ja/" rel="noopener noreferrer">
++								学会誌Vol.68 No.12がJ-STAGEで公開されました
+ 							</a>
+ 							<div>
+ 							</div>
+@@ -2061,16 +2061,18 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年12月17日
++								2026年12月18日
+ 							</span>
+ 							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+ 								学会
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jges.net/news/news-official/2026/12/17/115608" rel="noopener noreferrer">
+-								「KaLibブラウザ版」正式リリースのお知らせ・アンケートご協力のお願い（締切：2027年1月20日）
++							<a href="https://www.jges.net/news/news-official/2026/12/18/115579" rel="noopener noreferrer">
++								年末年始休業のお知らせ
+ 							</a>
++							<div>
++							</div>
+ 						</div>
+ 					</div>
+ 				</li>
+@@ -2103,7 +2105,24 @@
+ 						</div>
+ 						<div>
+ 							<a href="https://www.jges.net/news/news-international/2026/12/16/115553" rel="noopener noreferrer">
+-								JGES Internationalのウェブサイト一時停止について
++								JGES Internationalのウェブサイト一時停止について（2026.12.20復旧しました）
++							</a>
++						</div>
++					</div>
++				</li>
++				<li>
++					<div>
++						<div>
++							<span>
++								2026年12月14日
++							</span>
++							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
++								学会
++							</a>
++						</div>
++						<div>
++							<a href="https://www.jges.net/news/2026/12/14/115516" rel="noopener noreferrer">
++								12月18日（金）事務局電話受付時間変更のお知らせ
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2176,23 +2195,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<div>
+-						<div>
+-							<span>
+-								2026年12月01日
+-							</span>
+-							<a href="https://www.jges.net/news/news-committee" rel="noopener noreferrer">
+-								各種委員会
+-							</a>
+-						</div>
+-						<div>
+-							<a href="https://www.jges.net/procedure/ethical-review-of-abstract-submission" rel="noopener noreferrer">
+-								倫理委員会からのお知らせ：本学会倫理規準等を2026年12月1日に改定し、2027年1月1日施行となります。詳しくは「演題応募における倫理審査」をご確認ください。
+-							</a>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 		</div>
+ 		<div>

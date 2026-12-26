@@ -1,0 +1,188 @@
+diff --git a/sites/haigan/jp/gr/haigan/index.html b/sites/haigan/jp/gr/haigan/index.html
+index f854b000f..46bd4cadc 100644
+--- a/sites/haigan/jp/gr/haigan/index.html
++++ b/sites/haigan/jp/gr/haigan/index.html
+@@ -630,13 +630,13 @@
+ 					直近のイベント
+ 				</h3>
+ 				<article>
+-					<a href="https://www.haigan.gr.jp/event/8778/" rel="noopener noreferrer">
++					<a href="https://www.haigan.gr.jp/event/11049/" rel="noopener noreferrer">
+ 						<time>
+ 							<span>
+-								2026
++								2027
+ 							</span>
+ 							<span>
+-								12.12
++								02.06
+ 							</span>
+ 							<span>
+ 								（土）
+@@ -645,31 +645,34 @@
+ 						<div>
+ 							<div>
+ 								<span>
+-									市民公開講座
++									支部会
+ 								</span>
+ 							</div>
+ 							<div>
+ 								<span>
+-									一般の方
++									医療従事者向け
++								</span>
++								<span>
++									医学生・研修医の方
+ 								</span>
+ 							</div>
+ 							<p>
+-								みんなのための肺がんまるわかり教室＠広島
++								第130回日本肺癌学会中部支部学術集会
+ 							</p>
+ 						</div>
+ 						<div>
+-							広島県
++							中部支部
+ 						</div>
+ 					</a>
+ 				</article>
+ 				<article>
+-					<a href="https://www.haigan.gr.jp/event/9355/" rel="noopener noreferrer">
++					<a href="https://www.haigan.gr.jp/event/7450/" rel="noopener noreferrer">
+ 						<time>
+ 							<span>
+-								2026
++								2027
+ 							</span>
+ 							<span>
+-								12.12
++								02.13
+ 							</span>
+ 							<span>
+ 								（土）
+@@ -690,26 +693,35 @@
+ 								</span>
+ 							</div>
+ 							<p>
+-								第206回日本肺癌学会関東支部学術集会
++								第125回日本肺癌学会関西支部学術集会
+ 							</p>
+ 						</div>
+ 						<div>
+-							関東支部
++							関西支部
+ 						</div>
+ 					</a>
+ 				</article>
+ 				<article>
+-					<a href="https://www.haigan.gr.jp/event/11049/" rel="noopener noreferrer">
++					<a href="https://www.haigan.gr.jp/event/11677/" rel="noopener noreferrer">
+ 						<time>
+ 							<span>
+ 								2027
+ 							</span>
+ 							<span>
+-								02.06
++								02.20
+ 							</span>
+ 							<span>
+ 								（土）
+ 							</span>
++							<span>
++								<span>
++									〜
++								</span>
++								02.21
++								<span>
++									（日）
++								</span>
++							</span>
+ 						</time>
+ 						<div>
+ 							<div>
+@@ -726,25 +738,25 @@
+ 								</span>
+ 							</div>
+ 							<p>
+-								第130回日本肺癌学会中部支部学術集会
++								第67回日本肺癌学会九州支部学術集会
+ 							</p>
+ 						</div>
+ 						<div>
+-							中部支部
++							九州支部
+ 						</div>
+ 					</a>
+ 				</article>
+ 				<article>
+-					<a href="https://www.haigan.gr.jp/event/7450/" rel="noopener noreferrer">
++					<a href="https://www.haigan.gr.jp/event/11418/" rel="noopener noreferrer">
+ 						<time>
+ 							<span>
+ 								2027
+ 							</span>
+ 							<span>
+-								02.13
++								02.21
+ 							</span>
+ 							<span>
+-								（土）
++								（日）
+ 							</span>
+ 						</time>
+ 						<div>
+@@ -762,35 +774,26 @@
+ 								</span>
+ 							</div>
+ 							<p>
+-								第125回日本肺癌学会関西支部学術集会
++								第55回日本肺癌学会北海道支部学術集会　　　　　　　（第6回 呼吸器関連5学会合同北海道地方会内）
+ 							</p>
+ 						</div>
+ 						<div>
+-							関西支部
++							北海道支部
+ 						</div>
+ 					</a>
+ 				</article>
+ 				<article>
+-					<a href="https://www.haigan.gr.jp/event/11677/" rel="noopener noreferrer">
++					<a href="https://www.haigan.gr.jp/event/9366/" rel="noopener noreferrer">
+ 						<time>
+ 							<span>
+ 								2027
+ 							</span>
+ 							<span>
+-								02.20
++								03.13
+ 							</span>
+ 							<span>
+ 								（土）
+ 							</span>
+-							<span>
+-								<span>
+-									〜
+-								</span>
+-								02.21
+-								<span>
+-									（日）
+-								</span>
+-							</span>
+ 						</time>
+ 						<div>
+ 							<div>
+@@ -807,11 +810,11 @@
+ 								</span>
+ 							</div>
+ 							<p>
+-								第67回日本肺癌学会九州支部学術集会
++								第207回日本肺癌学会関東支部学術集会
+ 							</p>
+ 						</div>
+ 						<div>
+-							九州支部
++							関東支部
+ 						</div>
+ 					</a>
+ 				</article>

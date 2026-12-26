@@ -1,0 +1,46 @@
+diff --git a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+index d761b7903..96f2f8d86 100644
+--- a/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
++++ b/sites/kyoukaikenpo/jp/or/kyoukaikenpo/index.html
+@@ -1236,6 +1236,20 @@
+ 				</div>
+ 				<div>
+ 					<ul>
++						<li>
++							<article>
++								<div>
++									<time>
++										令和08年12月18日
++									</time>
++								</div>
++								<h3>
++									<a href="/news/r08_dec/7496.html" rel="noopener noreferrer">
++										「やさしい日本語」は現在利用できません
++									</a>
++								</h3>
++							</article>
++						</li>
+ 						<li>
+ 							<article>
+ 								<div>
+@@ -1272,20 +1286,6 @@
+ 								</h3>
+ 							</article>
+ 						</li>
+-						<li>
+-							<article>
+-								<div>
+-									<time>
+-										令和08年12月03日
+-									</time>
+-								</div>
+-								<h3>
+-									<a href="/news/r08_dec/7278.html" rel="noopener noreferrer">
+-										情報提供サービスを一時停止させていただきます
+-									</a>
+-								</h3>
+-							</article>
+-						</li>
+ 					</ul>
+ 					<a href="/news" rel="noopener noreferrer">
+ 						お知らせ一覧を見る

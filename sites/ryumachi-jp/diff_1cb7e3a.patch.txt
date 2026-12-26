@@ -1,0 +1,431 @@
+diff --git a/sites/ryumachi-jp/com/ryumachi-jp/index.html b/sites/ryumachi-jp/com/ryumachi-jp/index.html
+index ce40f6982..80b6cf65e 100644
+--- a/sites/ryumachi-jp/com/ryumachi-jp/index.html
++++ b/sites/ryumachi-jp/com/ryumachi-jp/index.html
+@@ -1466,203 +1466,227 @@
+ 				</div>
+ 			</div>
+ 		</div>
+-		<div>
+-		</div>
+ 		<div>
+ 			<div>
+-				<h3>
+-					<span>
+-						日本リウマチ学会からのお知らせ
+-					</span>
+-				</h3>
+ 				<div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.22
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								医薬医療情報
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/publish/iyaku/news261222/" rel="noopener noreferrer">
+-								タブネオスカプセル10mgに係る製造販売承認の取消し等についてのお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.15
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								医薬医療情報
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/publish/iyaku/news261215/" rel="noopener noreferrer">
+-								ケナコルト－Ａ筋注用関節腔内用水懸注40mg/1mL及びケナコルト－Ａ皮内用関節腔内用水懸注50mg/5mLの供給状況についてのお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.11
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								ガイドライン
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/publish/others/sle_2026/" rel="noopener noreferrer">
+-								全身性エリテマトーデス診療ガイドライン2026 のお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.07
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								ガイドライン
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/guide/spa/guide_tnf_psa_as_2026/" rel="noopener noreferrer">
+-								乾癬性関節炎（PsA）、強直性脊椎炎（AS）、およびX線基準を満たさない体軸性脊椎関節炎（nr-axSpA）に対するTNF阻害薬使用の手引きのお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.07
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								ガイドライン
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/guide/spa/guide_upadacitinib_psa_as_2026/" rel="noopener noreferrer">
+-								乾癬性関節炎（PsA）、強直性脊椎炎（AS）、およびX線基準を満たさない体軸性脊椎関節炎（nr-axSpA）に対するJAK阻害薬・TYK2阻害薬使用の手引きのお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.01
+-							</span>
+-						</div>
+-						<div>
+-							<span>
+-								国際
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
+-								国際育成セミナー2027 募集開始のお知らせ
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/information/" rel="noopener noreferrer">
+-								<span>
+-									もっと見る      >
+-								</span>
+-							</a>
+-						</div>
+-					</div>
++					<a href="https://www.ryumachi-jp.com/publish/modern-rheumatology/" rel="noopener noreferrer">
++						<img alt="Modern Rheumatology" src="https://www.ryumachi-jp.com/jcr_wp/wp-content/themes/jcr-bs4-20210606/img/top_pc/mr_20261110.png">
++					</a>
++					<a href="https://www.ryumachi-jp.com/kaiin/jcr_journals_mr.html" rel="noopener noreferrer">
++						論文閲覧サイト(会員限定)
++					</a>
++				</div>
++				<div>
++					<a href="https://www.ryumachi-jp.com/publish/modern-rheumatology-case-reports/" rel="noopener noreferrer">
++						<img alt="Modern Rheumatology" src="https://www.ryumachi-jp.com/jcr_wp/wp-content/themes/jcr-bs4-20210606/img/top_pc/mrcr_20261110.png">
++					</a>
++					<a href="https://www.ryumachi-jp.com/kaiin/jcr_journals_mrcr.html" rel="noopener noreferrer">
++						論文閲覧サイト(会員限定)
++					</a>
+ 				</div>
+ 			</div>
++		</div>
++		<div>
+ 			<div>
+-				<h3>
+-					<span>
+-						News Topics 更新情報
+-					</span>
+-				</h3>
+ 				<div>
+ 					<div>
+-						<div>
+-							<span>
+-								2026.12.17
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/member/sono/" rel="noopener noreferrer">
+-								登録ソノグラファーページ 更新いたしました
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.12.07
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/meeting-education/abcl/brc/" rel="noopener noreferrer">
+-								ベーシックリサーチカンファレンスページ 更新いたしました
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<span>
+-								2026.11.26
+-							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
+-								JCR国際育成セミナー2027 ページ更新いたしました
+-							</a>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
++						<h3>
+ 							<span>
+-								2026.11.25
++								日本リウマチ学会からのお知らせ
+ 							</span>
+-						</div>
++						</h3>
+ 						<div>
+-							<a href="https://www.ryumachi-jp.com/guidance/iinkai/pleasure/" rel="noopener noreferrer">
+-								PLEASURE-J研究ページ　更新いたしました
+-							</a>
++							<div>
++								<div>
++									<span>
++										2026.12.22
++									</span>
++								</div>
++								<div>
++									<span>
++										医薬医療情報
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/publish/iyaku/news261222/" rel="noopener noreferrer">
++										タブネオスカプセル10mgに係る製造販売承認の取消し等についてのお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.15
++									</span>
++								</div>
++								<div>
++									<span>
++										医薬医療情報
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/publish/iyaku/news261215/" rel="noopener noreferrer">
++										ケナコルト－Ａ筋注用関節腔内用水懸注40mg/1mL及びケナコルト－Ａ皮内用関節腔内用水懸注50mg/5mLの供給状況についてのお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.11
++									</span>
++								</div>
++								<div>
++									<span>
++										ガイドライン
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/publish/others/sle_2026/" rel="noopener noreferrer">
++										全身性エリテマトーデス診療ガイドライン2026 のお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.07
++									</span>
++								</div>
++								<div>
++									<span>
++										ガイドライン
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/guide/spa/guide_tnf_psa_as_2026/" rel="noopener noreferrer">
++										乾癬性関節炎（PsA）、強直性脊椎炎（AS）、およびX線基準を満たさない体軸性脊椎関節炎（nr-axSpA）に対するTNF阻害薬使用の手引きのお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.07
++									</span>
++								</div>
++								<div>
++									<span>
++										ガイドライン
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/guide/spa/guide_upadacitinib_psa_as_2026/" rel="noopener noreferrer">
++										乾癬性関節炎（PsA）、強直性脊椎炎（AS）、およびX線基準を満たさない体軸性脊椎関節炎（nr-axSpA）に対するJAK阻害薬・TYK2阻害薬使用の手引きのお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.01
++									</span>
++								</div>
++								<div>
++									<span>
++										国際
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
++										国際育成セミナー2027 募集開始のお知らせ
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/information/" rel="noopener noreferrer">
++										<span>
++											もっと見る      >
++										</span>
++									</a>
++								</div>
++							</div>
+ 						</div>
+ 					</div>
++				</div>
++				<div>
+ 					<div>
+-						<div>
++						<h3>
+ 							<span>
+-								2026.11.12
++								News Topics 更新情報
+ 							</span>
+-						</div>
+-						<div>
+-							<a href="https://www.ryumachi-jp.com/meeting-education/shibu/" rel="noopener noreferrer">
+-								支部学術集会ページ 更新いたしました
+-							</a>
+-						</div>
+-					</div>
+-					<div>
++						</h3>
+ 						<div>
+-							<a href="https://www.ryumachi-jp.com/update/" rel="noopener noreferrer">
+-								<span>
+-									もっと見る      >
+-								</span>
+-							</a>
++							<div>
++								<div>
++									<span>
++										2026.12.17
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/member/sono/" rel="noopener noreferrer">
++										登録ソノグラファーページ 更新いたしました
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.12.07
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/meeting-education/abcl/brc/" rel="noopener noreferrer">
++										ベーシックリサーチカンファレンスページ 更新いたしました
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.11.26
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/member/g_info/" rel="noopener noreferrer">
++										JCR国際育成セミナー2027 ページ更新いたしました
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.11.25
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/guidance/iinkai/pleasure/" rel="noopener noreferrer">
++										PLEASURE-J研究ページ　更新いたしました
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<span>
++										2026.11.12
++									</span>
++								</div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/meeting-education/shibu/" rel="noopener noreferrer">
++										支部学術集会ページ 更新いたしました
++									</a>
++								</div>
++							</div>
++							<div>
++								<div>
++									<a href="https://www.ryumachi-jp.com/update/" rel="noopener noreferrer">
++										<span>
++											もっと見る      >
++										</span>
++									</a>
++								</div>
++							</div>
+ 						</div>
+ 					</div>
+ 				</div>
+@@ -1670,18 +1694,6 @@
+ 		</div>
+ 		<div>
+ 			<div>
+-				<div>
+-					<a href="https://www.ryumachi-jp.com/publish/modern-rheumatology/" rel="noopener noreferrer">
+-						<img alt="Modern Rheumatology" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/08/jp_banner_mr_pc_211220.jpg">
+-						<img alt="Modern Rheumatology" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/08/jp_banner_mr_sp_211220.jpg">
+-					</a>
+-				</div>
+-				<div>
+-					<a href="https://www.ryumachi-jp.com/publish/modern-rheumatology-case-reports/" rel="noopener noreferrer">
+-						<img alt="Modern Rheumatology Case Reports" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/08/jp_banner_mrcr_pc_211220.jpg">
+-						<img alt="Modern Rheumatology Case Reports" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/08/jp_banner_mrcr_sp_211220.jpg">
+-					</a>
+-				</div>
+ 				<div>
+ 					<a href="https://www.ryumachi-jp.com/nyukai/" rel="noopener noreferrer">
+ 						<img alt="入会案内" src="https://www.ryumachi-jp.com/jcr_wp/media/2026/08/bnr_nyukai_20210405_pc.png">

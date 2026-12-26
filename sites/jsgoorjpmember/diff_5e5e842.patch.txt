@@ -1,0 +1,32 @@
+diff --git a/sites/jsgoorjpmember/jp/or/jsgo/entry-member.html b/sites/jsgoorjpmember/jp/or/jsgo/entry-member.html
+index 3a9213885..2e094859a 100644
+--- a/sites/jsgoorjpmember/jp/or/jsgo/entry-member.html
++++ b/sites/jsgoorjpmember/jp/or/jsgo/entry-member.html
+@@ -349,6 +349,27 @@
+ 						</div>
+ 						<div>
+ 							<div>
++								<div>
++									<h2>
++										重要なお知らせ
++									</h2>
++								</div>
++								<div>
++									<table>
++										<tbody>
++											<tr>
++												<th>
++													2026/12/21
++												</th>
++												<td>
++													<a href="/entry_member/news/20261221/4788/" rel="noopener noreferrer">
++														第72回学術集会会長(2030年)の候補者募集のお知らせ
++													</a>
++												</td>
++											</tr>
++										</tbody>
++									</table>
++								</div>
+ 								<h2>
+ 									お知らせ
+ 								</h2>

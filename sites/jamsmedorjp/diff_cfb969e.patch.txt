@@ -1,0 +1,19 @@
+diff --git a/sites/jamsmedorjp/jp/or/med/jams/index.html b/sites/jamsmedorjp/jp/or/med/jams/index.html
+index a8fe245ae..b4fffd40b 100644
+--- a/sites/jamsmedorjp/jp/or/med/jams/index.html
++++ b/sites/jamsmedorjp/jp/or/med/jams/index.html
+@@ -145,6 +145,14 @@
+ 				お知らせ
+ 			</h2>
+ 			<dl>
++				<dt>
++					2026年12月4日
++				</dt>
++				<dd>
++					<a href="event/online_library_symposium.html" rel="noopener noreferrer">
++						第169回日本医学会シンポジウム「AIの実臨床応用」（ハイブリッド開催）をOnlineライブラリーに掲載しました。
++					</a>
++				</dd>
+ 				<dt>
+ 					2026年12月2日
+ 				</dt>

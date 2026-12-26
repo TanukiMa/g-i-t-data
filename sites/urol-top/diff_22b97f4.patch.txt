@@ -1,0 +1,42 @@
+diff --git a/sites/urol-top/jp/or/urol/top-html.html b/sites/urol-top/jp/or/urol/top-html.html
+index b51fb2c25..807c0b5ec 100644
+--- a/sites/urol-top/jp/or/urol/top-html.html
++++ b/sites/urol-top/jp/or/urol/top-html.html
+@@ -82,6 +82,16 @@
+ 						</div>
+ 						<div>
+ 							<dl>
++								<dt>
++									2026.12.2
++								</dt>
++								<dd>
++									「
++									<a href="info/medical-society.html" rel="noopener noreferrer">
++										医学会・医学会連合・医師会からの通達
++									</a>
++									」を更新しました。
++								</dd>
+ 								<dt>
+ 									2026.12.1
+ 								</dt>
+@@ -184,20 +194,6 @@
+ 									</a>
+ 									」を更新しました。
+ 								</dd>
+-								<dt>
+-									2026.11.20
+-								</dt>
+-								<dd>
+-									「
+-									<a href="specialist/unit/" rel="noopener noreferrer">
+-										単位認定申請
+-									</a>
+-									」「
+-									<a href="specialist/system/unit.html" rel="noopener noreferrer">
+-										研修単位・業績発表
+-									</a>
+-									」を更新しました。
+-								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="wn-log.html" rel="noopener noreferrer">

@@ -1,0 +1,56 @@
+diff --git a/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html b/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
+index 735b1413b..5c7af0e66 100644
+--- a/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
++++ b/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
+@@ -810,29 +810,29 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/chugokushikoku/news/2012/r08shinryouhousyuukaitei-keikasochi.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/chousaka/kijunjuriichiran_shinkihenkou_shikkou_00001.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月8日
++													2026年12月23日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて掲載しました。
++													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」（直近届出分）のページを更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/chousaka/kijunjuriichiran_shinkihenkou_shikkou_00001.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/news/2012/r08shinryouhousyuukaitei-keikasochi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月8日
+@@ -841,14 +841,14 @@
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」（直近届出分）のページを更新しました。
++													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>

@@ -1,0 +1,79 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index 32a8043fb..739e56f1b 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1875,33 +1875,20 @@
+ 				<div>
+ 					<dl>
+ 						<dt>
+-							2026/12/23
+-						</dt>
+-						<dd>
+-							<a href="/seminar/other/" rel="noopener noreferrer">
+-								教育研修
+-							</a>
+-							<p>
+-								<a href="/seminar/other/pdf/261223_4.pdf" rel="noopener noreferrer">
+-									WEBセミナー 生成AIで変わる医療現場　― 実践から実装・定着へ ― 開催についてのご案内
+-								</a>
+-							</p>
+-						</dd>
+-						<dt>
+-							2026/12/23
++							2026/12/24
+ 						</dt>
+ 						<dd>
+-							<a href="/seminar/other/" rel="noopener noreferrer">
++							<a href="/seminar/" rel="noopener noreferrer">
+ 								教育研修
+ 							</a>
+ 							<p>
+-								<a href="/seminar/other/pdf/261223_3.pdf" rel="noopener noreferrer">
+-									2026年度 第2回 医療機関のためのサイバーセキュリティ研修 開催についてのご案内
++								<a href="/seminar/pdf/seminar_info.pdf" rel="noopener noreferrer">
++									研修参加申込状況を更新しました
+ 								</a>
+ 							</p>
+ 						</dd>
+ 						<dt>
+-							2026/12/23
++							2026/12/24
+ 						</dt>
+ 						<dd>
+ 							<a href="/topics/admininfo/" rel="noopener noreferrer">
+@@ -1914,28 +1901,28 @@
+ 							</p>
+ 						</dd>
+ 						<dt>
+-							2026/12/21
++							2026/12/23
+ 						</dt>
+ 						<dd>
+ 							<a href="/seminar/other/" rel="noopener noreferrer">
+ 								教育研修
+ 							</a>
+ 							<p>
+-								<a href="/seminar/other/pdf/261218_1.pdf" rel="noopener noreferrer">
+-									第15回若手経営者の会（2027.2.13）開催についてのご案内
++								<a href="/seminar/other/pdf/261223_4.pdf" rel="noopener noreferrer">
++									WEBセミナー 生成AIで変わる医療現場　― 実践から実装・定着へ ― 開催についてのご案内
+ 								</a>
+ 							</p>
+ 						</dd>
+ 						<dt>
+-							2026/12/17
++							2026/12/23
+ 						</dt>
+ 						<dd>
+-							<a href="/seminar/" rel="noopener noreferrer">
++							<a href="/seminar/other/" rel="noopener noreferrer">
+ 								教育研修
+ 							</a>
+ 							<p>
+-								<a href="/seminar/pdf/seminar_info.pdf" rel="noopener noreferrer">
+-									研修参加申込状況を更新しました
++								<a href="/seminar/other/pdf/261223_3.pdf" rel="noopener noreferrer">
++									2026年度 第2回 医療機関のためのサイバーセキュリティ研修 開催についてのご案内
+ 								</a>
+ 							</p>
+ 						</dd>

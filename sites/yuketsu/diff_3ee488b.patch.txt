@@ -1,0 +1,200 @@
+diff --git a/sites/yuketsu/jp/or/jstmct/yuketsu/index.html b/sites/yuketsu/jp/or/jstmct/yuketsu/index.html
+index 647e10a4a..c2e5439b7 100644
+--- a/sites/yuketsu/jp/or/jstmct/yuketsu/index.html
++++ b/sites/yuketsu/jp/or/jstmct/yuketsu/index.html
+@@ -408,16 +408,17 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/18
++											2026/12/21
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_.png" width="68">
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_7
++.png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										「産科危機的出血への対応指針 改訂案パブリックコメントの募集」を
+-										<a href="https://yuketsu.jstmct.or.jp/medical/public_comment/" rel="noopener noreferrer">
+-											パブリックコメント
++										「AMED【公募予告】「再生・細胞医療・遺伝子治療研究開発課題（基礎応用研究課題）」に係る令和９年度公募について」を
++										<a href="https://yuketsu.jstmct.or.jp/related_info/amed%e3%80%90%e5%85%ac%e5%8b%9f%e4%ba%88%e5%91%8a%e3%80%91%e3%80%8c%e5%86%8d%e7%94%9f%e3%83%bb%e7%b4%b0%e8%83%9e%e5%8c%bb%e7%99%82%e3%83%bb%e9%81%ba%e4%bc%9d%e5%ad%90%e6%b2%bb%e7%99%82%e5%ae%9f-2/" rel="noopener noreferrer">
++											関連情報
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -427,17 +428,17 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/17
++											2026/12/21
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_8
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_2
+ .png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										「日本組織適合性学会 令和8年度オンライン講習会開催のご案内」を
+-										<a href="https://yuketsu.jstmct.or.jp/related_info/%e6%97%a5%e6%9c%ac%e7%b5%84%e7%b9%94%e9%81%a9%e5%90%88%e6%80%a7%e5%ad%a6%e4%bc%9a-%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e7%bf%92%e4%bc%9a%e9%96%8b/" rel="noopener noreferrer">
+-											関連情報
++										「日本輸血細胞治療学会雑誌二次掲載の廃止について」を
++										<a href="https://yuketsu.jstmct.or.jp/journals/" rel="noopener noreferrer">
++											学会誌
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -447,17 +448,16 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/17
++											2026/12/18
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_4
+-.png" width="68">
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_.png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										第130回東北支部例会「開催案内詳細および支部例会HP」を
+-										<a href="https://yuketsu.jstmct.or.jp/society_branch/branch_tohoku/" rel="noopener noreferrer">
+-											東北支部
++										「産科危機的出血への対応指針 改訂案パブリックコメントの募集」を
++										<a href="https://yuketsu.jstmct.or.jp/medical/public_comment/" rel="noopener noreferrer">
++											パブリックコメント
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -467,17 +467,17 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/11
++											2026/12/17
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_4
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_8
+ .png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										滋賀県臨床検査技師会　輸血細胞治療部門　令和8年度研修会「ご案内」を
+-										<a href="https://yuketsu.jstmct.or.jp/society_branch/branch_kinki/" rel="noopener noreferrer">
+-											近畿支部【講演会・講習会・シンポジウム・フォーラム】
++										「日本組織適合性学会 令和8年度オンライン講習会開催のご案内」を
++										<a href="https://yuketsu.jstmct.or.jp/related_info/%e6%97%a5%e6%9c%ac%e7%b5%84%e7%b9%94%e9%81%a9%e5%90%88%e6%80%a7%e5%ad%a6%e4%bc%9a-%e4%bb%a4%e5%92%8c8%e5%b9%b4%e5%ba%a6%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%ac%9b%e7%bf%92%e4%bc%9a%e9%96%8b/" rel="noopener noreferrer">
++											関連情報
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -487,17 +487,17 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/10
++											2026/12/17
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_7
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_4
+ .png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										「第75回日本輸血・細胞治療学会学術総会 ホームページ復旧のお知らせ」を
+-										<a href="https://yuketsu.jstmct.or.jp/info/" rel="noopener noreferrer">
+-											学会からのお知らせ
++										第130回東北支部例会「開催案内詳細および支部例会HP」を
++										<a href="https://yuketsu.jstmct.or.jp/society_branch/branch_tohoku/" rel="noopener noreferrer">
++											東北支部
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -507,17 +507,17 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/10
++											2026/12/11
+ 										</div>
+ 										<div>
+-											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_7
++											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_4
+ .png" width="68">
+ 										</div>
+ 									</div>
+ 									<div>
+-										令和8年度赤十字血液シンポジウム（東北ブロック）プログラムを
+-										<a href="https://yuketsu.jstmct.or.jp/info/" rel="noopener noreferrer">
+-											学会からのお知らせ
++										滋賀県臨床検査技師会　輸血細胞治療部門　令和8年度研修会「ご案内」を
++										<a href="https://yuketsu.jstmct.or.jp/society_branch/branch_kinki/" rel="noopener noreferrer">
++											近畿支部【講演会・講習会・シンポジウム・フォーラム】
+ 										</a>
+ 										に掲載しました。
+ 									</div>
+@@ -527,7 +527,7 @@
+ 								<div>
+ 									<div>
+ 										<div>
+-											2026/12/07
++											2026/12/10
+ 										</div>
+ 										<div>
+ 											<img alt="アイコン" height="20" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/common/icon_news_7
+@@ -535,7 +535,7 @@
+ 										</div>
+ 									</div>
+ 									<div>
+-										令和8年度赤十字血液シンポジウム（関東甲信越ブロック）プログラムを
++										「第75回日本輸血・細胞治療学会学術総会 ホームページ復旧のお知らせ」を
+ 										<a href="https://yuketsu.jstmct.or.jp/info/" rel="noopener noreferrer">
+ 											学会からのお知らせ
+ 										</a>
+@@ -712,6 +712,19 @@
+ 								<img alt="関連情報" height="19" src="https://yuketsu.jstmct.or.jp/wp-content/themes/jstmct/images/top/img_top_related_info.gif" width="69">
+ 							</div>
+ 							<div>
++								<div>
++									<div>
++										2026/12/21
++									</div>
++									<div>
++										<a href="https://yuketsu.jstmct.or.jp/related_info/amed%e3%80%90%e5%85%ac%e5%8b%9f%e4%ba%88%e5%91%8a%e3%80%91%e3%80%8c%e5%86%8d%e7%94%9f%e3%83%bb%e7%b4%b0%e8%83%9e%e5%8c%bb%e7%99%82%e3%83%bb%e9%81%ba%e4%bc%9d%e5%ad%90%e6%b2%bb%e7%99%82%e5%ae%9f-2/" rel="noopener noreferrer">
++											AMED【公募予告】「再生・細胞医療・遺伝子治療研究開発課題（基礎応用研究課題）」に係る令和９年度公募について
++										</a>
++										<br>
++									</div>
++									<div>
++									</div>
++								</div>
+ 								<div>
+ 									<div>
+ 										2026/12/17
+@@ -764,19 +777,6 @@
+ 									<div>
+ 									</div>
+ 								</div>
+-								<div>
+-									<div>
+-										2026/01/13
+-									</div>
+-									<div>
+-										<a href="https://yuketsu.jstmct.or.jp/related_info/amed%e3%80%90%e5%85%ac%e5%8b%9f%e4%ba%88%e5%91%8a%e3%80%91%e3%80%8c%e5%86%8d%e7%94%9f%e3%83%bb%e7%b4%b0%e8%83%9e%e5%8c%bb%e7%99%82%e3%83%bb%e9%81%ba%e4%bc%9d%e5%ad%90%e6%b2%bb%e7%99%82%e5%ae%9f/" rel="noopener noreferrer">
+-											AMED再生・細胞医療・遺伝子治療研究開発課題（基礎応用研究課題）令和8年度公募について
+-										</a>
+-										<br>
+-									</div>
+-									<div>
+-									</div>
+-								</div>
+ 								<p>
+ 									<a href="/related_info/" rel="noopener noreferrer">
+ 										関連情報一覧を見る

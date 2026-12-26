@@ -1,0 +1,34 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index 441b18a66..2565db7d5 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -112,8 +112,13 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="/saigai/saigai_r081125/index.html" rel="noopener noreferrer">
+-										<img alt="令和8年11月20日からの大雪に伴う災害に関するお知らせ" height="346" src="index.images/mvimg_saigai_R081125.png" width="500">
++									<a href="/oshirase/oshirase_r071205.html" rel="noopener noreferrer">
++										<img alt="" height="333" src="index.images/mvimg_20261201.png" width="500">
++									</a>
++								</li>
++								<li>
++									<a href="/saigai/index.html" rel="noopener noreferrer">
++										<img alt="災害に関するお知らせ" height="346" src="index.images/mvimg_saigai_all.png" width="500">
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -281,6 +286,13 @@
+ 						</h2>
+ 					</div>
+ 					<ul>
++						<li>
++							<span>
++								<a href="/oshirase/oshirase_r071205.html" rel="noopener noreferrer">
++									物流増加に伴う送付物の遅延について（令和8年12月1日）
++								</a>
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								<a href="/seikyushiharai/titansys/index.html" rel="noopener noreferrer">

@@ -1,0 +1,13 @@
+diff --git a/sites/jsnet/website/jsnet/index.html b/sites/jsnet/website/jsnet/index.html
+index 2a5d4f268..efae85c91 100644
+--- a/sites/jsnet/website/jsnet/index.html
++++ b/sites/jsnet/website/jsnet/index.html
+@@ -2856,7 +2856,7 @@
+ 			</div>
+ 			<div>
+ 				<div>
+-					<a href="https://www.jnet-ejournal.org/" rel="noopener noreferrer">
++					<a href="https://www.jnet-ejournal.org/en/index.html" rel="noopener noreferrer">
+ 						<figure>
+ 							<img alt="学会誌（JNET）" src="https://jsnet.website/cms/wp-content/themes/jsnet/assets/images/top/pickup_icon_01.svg">
+ 						</figure>

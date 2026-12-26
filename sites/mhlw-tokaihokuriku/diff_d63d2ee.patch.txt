@@ -1,0 +1,110 @@
+diff --git a/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html b/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
+index 3698d5aa2..af0b5c1f0 100644
+--- a/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
++++ b/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
+@@ -981,26 +981,26 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/tokaihokuriku/iryo_hoken/data-teisyutsu.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/gyomu/gyomu/hoken_kikan/shitei.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月26日
++													2026年12月7日
+ 												</time>
+ 												<em>
+ 													<span>
+-														通知・通達
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													データ提出加算・外来データ提出加算等関係通知を新たに掲載しました。
++													保険医療機関等の指定状況等について情報を更新しました（2026年12月分）
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/newpage_00481.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/iryo_hoken/data-teisyutsu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年11月26日
+@@ -1013,54 +1013,54 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													罹災関係通知・事務連絡等（医療保険関係）を新たに掲載しました。
++													データ提出加算・外来データ提出加算等関係通知を新たに掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/newpage_00843.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/newpage_00481.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月25日
++													2026年11月26日
+ 												</time>
+ 												<em>
+ 													<span>
+-														その他
++														通知・通達
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」について更新しました。
++													罹災関係通知・事務連絡等（医療保険関係）を新たに掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/saiyo/index.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/newpage_00843.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年11月25日
+ 												</time>
+ 												<em>
+ 													<span>
+-														採用情報
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													採用情報
++													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」について更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/saiyo/index_00007.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/saiyo/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月24日
++													2026年11月25日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -1070,7 +1070,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													新規採用（係長級・補佐級）
++													採用情報
+ 												</span>
+ 											</div>
+ 										</a>

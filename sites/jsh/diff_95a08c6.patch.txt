@@ -1,0 +1,47 @@
+diff --git a/sites/jsh/jp/or/jsh/medical.html b/sites/jsh/jp/or/jsh/medical.html
+index 49dda9dd9..c0f0ccb6f 100644
+--- a/sites/jsh/jp/or/jsh/medical.html
++++ b/sites/jsh/jp/or/jsh/medical.html
+@@ -594,11 +594,6 @@
+ 							<img alt="肝臓専門医 - 新たな専門医制度 -" src="/lib/img/medical/slide_specialists.jpg">
+ 						</a>
+ 					</div>
+-					<div>
+-						<a href="https://www.jddw.jp/jddw2026/" rel="noopener noreferrer">
+-							<img alt="JDDW2026" src="/lib/img/medical/slide_jddw2026.png">
+-						</a>
+-					</div>
+ 					<div>
+ 						<a href="https://jshe46.jp/" rel="noopener noreferrer">
+ 							<img alt="第46回日本肝臓学会東部会" src="/lib/img/medical/slide_jshe46.png">
+@@ -609,6 +604,11 @@
+ 							<img alt="第63回日本肝臓学会総会" src="/lib/img/medical/slide_jsh63.png">
+ 						</a>
+ 					</div>
++					<div>
++						<a href="https://www.jddw.jp/jddw2027/" rel="noopener noreferrer">
++							<img alt="JDDW2026" src="/lib/img/medical/slide_jddw2027.jpg">
++						</a>
++					</div>
+ 				</div>
+ 			</div>
+ 			<div>
+@@ -617,15 +617,15 @@
+ 						<div>
+ 							<img alt="肝臓専門医 - 新たな専門医制度 -" src="/lib/img/medical/slide_specialists.jpg">
+ 						</div>
+-						<div>
+-							<img alt="JDDW2026" src="/lib/img/medical/slide_jddw2026.png">
+-						</div>
+ 						<div>
+ 							<img alt="第46回日本肝臓学会東部会" src="/lib/img/medical/slide_jshe46.png">
+ 						</div>
+ 						<div>
+ 							<img alt="第63回日本肝臓学会総会" src="/lib/img/medical/slide_jsh63.png">
+ 						</div>
++						<div>
++							<img alt="JDDW2026" src="/lib/img/medical/slide_jddw2027.jpg">
++						</div>
+ 					</div>
+ 				</div>
+ 			</div>

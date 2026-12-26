@@ -1,0 +1,16 @@
+diff --git a/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html b/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
+index 1d06225a9..3c5ee6656 100644
+--- a/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
++++ b/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
+@@ -389,6 +389,11 @@
+ 										<img alt="第69回日本老年医学会学術集会" src="common/images/jgs69.jpg">
+ 									</a>
+ 								</div>
++								<div>
++									<a href="shukai_tihou/tihoukai/future_index.html#hokuriku" rel="noopener noreferrer">
++										<img alt="第37回北陸地方会" src="common/images/hokuriku37_01.png">
++									</a>
++								</div>
+ 								<div>
+ 									<a href="kensyu/koreisha.html" rel="noopener noreferrer">
+ 										<img alt="高齢者医療研修会" src="common/images/koreisha202703_01.JPG?20261202">

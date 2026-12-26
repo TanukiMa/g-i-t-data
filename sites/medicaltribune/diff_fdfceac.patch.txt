@@ -1,0 +1,413 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 150aebdaf..3eb07ea21 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月11日の新着ニュース
++															12月12日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="COPD、オピオイド使用で呼吸器有害転帰が増加" src="https://asset.mtweb.jp/media/2026/12/10191706/ChatGPT20261210_COPDxOpioid.jpg">
++																<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="https://asset.mtweb.jp/media/2026/12/07174711/com_mizohiro_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625199" rel="noopener noreferrer">
+-																			COPD、オピオイド使用で呼吸器有害転帰が増加
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																			指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-11
++																			2026-12-12
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,13 +1513,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="SGLT2i vs. GLP-1RA、網膜症リスクに差は？" src="https://asset.mtweb.jp/media/2026/06/08091941/com_dr_yanagi_thum_w440h275.jpg">
++																<img alt="妊娠中のADHD治療薬は子の神経発達障害リスク上昇と関連せず" src="https://asset.mtweb.jp/media/2026/12/11170459/000732_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
+-																			SGLT2i vs. GLP-1RA、網膜症リスクに差は？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625375" rel="noopener noreferrer">
++																			妊娠中のADHD治療薬は子の神経発達障害リスク上昇と関連せず
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="医薬分業の次に目指す、医薬「協業」の形" src="https://asset.mtweb.jp/media/2026/12/07112743/com_insight2026syakai-hazama_thum_w440h275.png">
++																<img alt="夏の気温上昇は肥満有病率の上昇と関連" src="https://asset.mtweb.jp/media/2026/12/11165820/000734_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
+-																			医薬分業の次に目指す、医薬「協業」の形
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625371" rel="noopener noreferrer">
++																			夏の気温上昇は肥満有病率の上昇と関連
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="75歳以上前立腺がん患者、アビラテロン追加で他病死が増加" src="https://asset.mtweb.jp/media/2026/12/04155546/ChatGPT20261204_ARPI-x-mHSPC.jpg">
++																<img alt="心不全治療の「進歩」は「恩恵」をもたらしたか" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624260" rel="noopener noreferrer">
+-																			75歳以上前立腺がん患者、アビラテロン追加で他病死が増加
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625009" rel="noopener noreferrer">
++																			心不全治療の「進歩」は「恩恵」をもたらしたか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,20 +1660,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="小指の「機能欠如」は演奏を妨げない？" src="https://asset.mtweb.jp/media/2026/11/27145932/com_dr_AyaKanazuka_thum_w440h275.jpg">
++																<img alt="COPD、オピオイド使用で呼吸器有害転帰が増加" src="https://asset.mtweb.jp/media/2026/12/10191706/ChatGPT20261210_COPDxOpioid.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
+-																			小指の「機能欠如」は演奏を妨げない？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625199" rel="noopener noreferrer">
++																			COPD、オピオイド使用で呼吸器有害転帰が増加
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-10
++																			2026-12-11
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1709,20 +1709,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="最も減量効果が高い抗肥満薬は？" src="https://asset.mtweb.jp/media/2026/11/02134400/com_ranking_thum_w440h275.jpg">
++																<img alt="SGLT2i vs. GLP-1RA、網膜症リスクに差は？" src="https://asset.mtweb.jp/media/2026/06/08091941/com_dr_yanagi_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
+-																			最も減量効果が高い抗肥満薬は？
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
++																			SGLT2i vs. GLP-1RA、網膜症リスクに差は？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-10
++																			2026-12-11
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																<img alt="医薬分業の次に目指す、医薬「協業」の形" src="https://asset.mtweb.jp/media/2026/12/07112743/com_insight2026syakai-hazama_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
+-																			〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
++																			医薬分業の次に目指す、医薬「協業」の形
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-10
++																			2026-12-11
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月11日の新着連載
++															12月12日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
+-																					<img alt="SGLT2i vs. GLP-1RA、網膜症リスクに差は？" src="/assets/images/rensai/doceye/thumbnails/柳靖雄（眼科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-11
++																							2026-12-12
+ 																						</time>
+ 																						<h2>
+-																							SGLT2i vs. GLP-1RA、網膜症リスクに差は？
++																							指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																						</h2>
+ 																						<p>
+-																							CKD合併2型糖尿病患者で実薬比較
++																							基礎から始める組織マネジメント♯07 採用戦略
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1855,10 +1855,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									5
+ 																								</span>
+ 																								<span>
+-																									4件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
+-																					<img alt="医薬分業の次に目指す、医薬「協業」の形" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625009" rel="noopener noreferrer">
++																					<img alt="心不全治療の「進歩」は「恩恵」をもたらしたか" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625009" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-11
+ 																						</time>
+ 																						<h2>
+-																							医薬分業の次に目指す、医薬「協業」の形
++																							心不全治療の「進歩」は「恩恵」をもたらしたか
+ 																						</h2>
+ 																						<p>
+-																							薬剤師との連携が変える2040年の地域医療
++																							臨床試験評価に「患者視点」の必要性
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1896,20 +1896,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									1
++																									3
+ 																								</span>
+ 																								<span>
+-																									1件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									11
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									11件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1926,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
+-																					<img alt="小指の「機能欠如」は演奏を妨げない？" src="/assets/images/rensai/doceye/thumbnails/金塚彩（舞台医学・整形外科）.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
++																					<img alt="SGLT2i vs. GLP-1RA、網膜症リスクに差は？" src="/assets/images/rensai/doceye/thumbnails/柳靖雄（眼科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=624405" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-10
++																							2026-12-11
+ 																						</time>
+ 																						<h2>
+-																							小指の「機能欠如」は演奏を妨げない？
++																							SGLT2i vs. GLP-1RA、網膜症リスクに差は？
+ 																						</h2>
+ 																						<p>
+-																							若手音楽家31人、浅指屈筋テストと演奏成績で検証
++																							CKD合併2型糖尿病患者で実薬比較
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1947,20 +1947,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									5
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									36
++																									11
+ 																								</span>
+ 																								<span>
+-																									36件「いいね！」されています
++																									11件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1977,19 +1977,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
+-																					<img alt="最も減量効果が高い抗肥満薬は？" src="/assets/images/rensai/thumbnails/com_ranking_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
++																					<img alt="医薬分業の次に目指す、医薬「協業」の形" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-10
++																							2026-12-11
+ 																						</time>
+ 																						<h2>
+-																							最も減量効果が高い抗肥満薬は？
++																							医薬分業の次に目指す、医薬「協業」の形
+ 																						</h2>
+ 																						<p>
+-																							11万人超のメタ解析・心血管代謝指標と安全性も評価
++																							薬剤師との連携が変える2040年の地域医療
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1998,20 +1998,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									1
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									21
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2028,18 +2028,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
++																					<img alt="小指の「機能欠如」は演奏を妨げない？" src="/assets/images/rensai/doceye/thumbnails/金塚彩（舞台医学・整形外科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）
++																							小指の「機能欠如」は演奏を妨げない？
+ 																						</h2>
+ 																						<p>
++																							若手音楽家31人、浅指屈筋テストと演奏成績で検証
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2048,20 +2049,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									3
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									37
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									37件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

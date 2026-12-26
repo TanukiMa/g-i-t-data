@@ -1,0 +1,42 @@
+diff --git a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+index 3ee959ba1..87bbba12c 100644
+--- a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
++++ b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+@@ -398,6 +398,18 @@
+ 								からのお知らせ
+ 							</h2>
+ 							<ul>
++								<li>
++									<a href="topic/20261204.pdf" rel="noopener noreferrer">
++										医学・医療におけるAIの活用と倫理に関するステートメントについて
++									</a>
++									（2026/12/4）
++								</li>
++								<li>
++									<a href="https://www.nistep.go.jp/wellbeing-research-culture-survey" rel="noopener noreferrer">
++										「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い (周知依頼)
++									</a>
++									（2026/12/4）
++								</li>
+ 								<li>
+ 									<a href="topic/20261202.pdf" rel="noopener noreferrer">
+ 										「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について (周知依頼)
+@@ -422,18 +434,6 @@
+ 									</a>
+ 									（2026/11/25）
+ 								</li>
+-								<li>
+-									<a href="topic/20261116_4.pdf" rel="noopener noreferrer">
+-										レカネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について (周知依頼)
+-									</a>
+-									（2026/11/16）
+-								</li>
+-								<li>
+-									<a href="topic/20261116_3.pdf" rel="noopener noreferrer">
+-										ペムブロリズマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について (周知依頼)
+-									</a>
+-									（2026/11/16）
+-								</li>
+ 							</ul>
+ 						</div>
+ 					</div>

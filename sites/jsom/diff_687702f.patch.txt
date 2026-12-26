@@ -1,0 +1,16 @@
+diff --git a/sites/jsom/jp/or/jsom/index.html b/sites/jsom/jp/or/jsom/index.html
+index f10d2b2f7..b1ad0f426 100644
+--- a/sites/jsom/jp/or/jsom/index.html
++++ b/sites/jsom/jp/or/jsom/index.html
+@@ -555,6 +555,11 @@
+ 									<img alt="manaable 研修一覧検索&amp;研修申込サイト" height="230" src="/img/index_cbanner_manaable.jpg" width="375">
+ 								</a>
+ 							</li>
++							<li>
++								<a href="https://www.jsom-member.jp/jsomWebMember/html/senmoni_kensaku_search.html" rel="noopener noreferrer" title="漢方専門医検索">
++									<img alt="index_cbanner_specialist search.png" height="230" src="https://www.jsom.or.jp/img/index_cbanner_specialist%20search.png" width="375">
++								</a>
++							</li>
+ 							<li>
+ 								<a href="https://www.jsom.or.jp/kampo/about/" rel="noopener noreferrer">
+ 									<img alt="漢方診療体験ストーリー　漢方とは" height="230" src="/img/index_cbanner_story.jpg" width="375">

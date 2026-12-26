@@ -1,0 +1,93 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index d00e897bf..66fcd63b3 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -701,42 +701,42 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													事業に関するお知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/souyakukibansympo20270323.html" rel="noopener noreferrer">
+-											（令和9年3月23日開催）「創薬基盤推進研究事業 公開シンポジウム」開催のお知らせ
++										<a href="/news/program/20270207_RS.html" rel="noopener noreferrer">
++											患者・市民参画シンポジウム「ALS臨床試験の近未来展望」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月22日
++												令和8年12月23日
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
+-											「再生医療市民パートナープログラム参加者募集」のご案内
++										<a href="/news/event/20270112taiwa.html" rel="noopener noreferrer">
++											（令和9年1月12日開催）対話シリーズ「一緒に考えよう、これからのPPI」（第2回）開催について（AMED研究班...
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月22日
++												令和8年12月23日
+ 											</span>
+ 											<div>
+ 												<span>
+-													その他お知らせ
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/other/20261222.html" rel="noopener noreferrer">
+-											オンライン課題評価システム（ARS）の停止について
++										<a href="/news/event/souyakukibansympo20270323.html" rel="noopener noreferrer">
++											（令和9年3月23日開催）「創薬基盤推進研究事業 公開シンポジウム」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -746,27 +746,27 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													事業に関するお知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270118.html" rel="noopener noreferrer">
+-											（令和9年1月18日開催）「AMEDヘルスケアサービス社会実装プログラム in 福岡」開催のお知らせ
++										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
++											「再生医療市民パートナープログラム参加者募集」のご案内
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月21日
++												令和8年12月22日
+ 											</span>
+ 											<div>
+ 												<span>
+-													トピックス
++													その他お知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
+-											（情報更新）「公募カレンダー」最新情報を掲載しました
++										<a href="/news/other/20261222.html" rel="noopener noreferrer">
++											オンライン課題評価システム（ARS）の停止について
+ 										</a>
+ 									</li>
+ 								</ul>

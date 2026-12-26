@@ -1,0 +1,134 @@
+diff --git a/sites/jshhe/org/jshhe/index.html b/sites/jshhe/org/jshhe/index.html
+index 6320bbc72..b801c54a3 100644
+--- a/sites/jshhe/org/jshhe/index.html
++++ b/sites/jshhe/org/jshhe/index.html
+@@ -250,21 +250,25 @@
+ 									お知らせ
+ 								</a>
+ 							</div>
++							<div>
++								<i>
++								</i>
++							</div>
+ 							<ul>
+ 								<li>
+-									2026年10月21日
++									2026年12月3日
+ 								</li>
+ 							</ul>
+ 							<h2>
+-								<a href="https://jshhe.org/archives/1662" rel="noopener noreferrer">
+-									【男女共同参画学協会連絡会】第6回大規模アンケートご協力のお願い
++								<a href="https://jshhe.org/archives/1678" rel="noopener noreferrer">
++									第15回日本医学雑誌編集者会議(JAMJE)総会・シンポジウムの収録動画および議事要旨の公開について
+ 								</a>
+ 							</h2>
+ 							<p>
+-								本調査は、科学技術系の研究者・技術者を取り巻く環境や課題を把握し、政策提言や研究・就業環境の改善に役立てることを目的として、約5年ごとに実施しています。 今回も、研究・就業環境やキャリア形成、ハラスメ […]
++								2026年10月6日(火)に日本医師会館大講堂にて第15回日本医学雑誌編集者会議(JAMJE)総会・第15回シンポジウム「学術情報とAIをめぐる国内外の動向」が現地開催されました。 収録動画、および議 […]
+ 							</p>
+ 							<div>
+-								<a href="https://jshhe.org/archives/1662" rel="noopener noreferrer">
++								<a href="https://jshhe.org/archives/1678" rel="noopener noreferrer">
+ 									More
+ 								</a>
+ 							</div>
+@@ -273,25 +277,29 @@
+ 					<article>
+ 						<div>
+ 							<div>
+-								<a href="https://jshhe.org/archives/category/annualmeeting" rel="noopener noreferrer">
+-									総会
++								<a href="https://jshhe.org/archives/category/notice" rel="noopener noreferrer">
++									お知らせ
+ 								</a>
+ 							</div>
++							<div>
++								<i>
++								</i>
++							</div>
+ 							<ul>
+ 								<li>
+-									2026年7月29日
++									2026年12月3日
+ 								</li>
+ 							</ul>
+ 							<h2>
+-								<a href="https://jshhe.org/archives/1650" rel="noopener noreferrer">
+-									第91回日本健康学会総会のご案内（第2報）
++								<a href="https://jshhe.org/archives/1675" rel="noopener noreferrer">
++									「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の改訂について(令和8年11月30日)
+ 								</a>
+ 							</h2>
+ 							<p>
+-								第91回日本健康学会総会のウェブサイトを公開しました。参加登録や演題発表申込の詳細については総会ウェブサイトをご覧ください。皆様のご参加を心よりお待ち申し上げます。 第91回日本健康学会総会ウェブサイ […]
++								令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第1号）に伴い、本日付で「人を対象とする生命科学・ […]
+ 							</p>
+ 							<div>
+-								<a href="https://jshhe.org/archives/1650" rel="noopener noreferrer">
++								<a href="https://jshhe.org/archives/1675" rel="noopener noreferrer">
+ 									More
+ 								</a>
+ 							</div>
+@@ -306,22 +314,22 @@
+ 							</div>
+ 							<ul>
+ 								<li>
+-									2026年7月1日
++									2026年10月21日
+ 								</li>
+ 							</ul>
+ 							<h2>
+-								<a href="https://jshhe.org/archives/1627" rel="noopener noreferrer">
+-									既存の連携研究会の更新と新規研究会の募集について
++								<a href="https://jshhe.org/archives/1662" rel="noopener noreferrer">
++									【男女共同参画学協会連絡会】第6回大規模アンケートご協力のお願い
+ 									<small>
+-										(更新・募集期間は終了しました)
++										(回答期間は終了しました)
+ 									</small>
+ 								</a>
+ 							</h2>
+ 							<p>
+-								日本健康学会会員の皆様 本学会では2013年から2014年の「日本民族衛生学会・学会活性化ワーキンググループ」での検討の結果、多角的・総合的な研究活動の推進を目的として、学会傘下に本学会3名以上の会員 […]
++								本調査は、科学技術系の研究者・技術者を取り巻く環境や課題を把握し、政策提言や研究・就業環境の改善に役立てることを目的として、約5年ごとに実施しています。 今回も、研究・就業環境やキャリア形成、ハラスメ […]
+ 							</p>
+ 							<div>
+-								<a href="https://jshhe.org/archives/1627" rel="noopener noreferrer">
++								<a href="https://jshhe.org/archives/1662" rel="noopener noreferrer">
+ 									More
+ 								</a>
+ 							</div>
+@@ -330,25 +338,25 @@
+ 					<article>
+ 						<div>
+ 							<div>
+-								<a href="https://jshhe.org/archives/category/%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88" rel="noopener noreferrer">
+-									イベント
++								<a href="https://jshhe.org/archives/category/annualmeeting" rel="noopener noreferrer">
++									総会
+ 								</a>
+ 							</div>
+ 							<ul>
+ 								<li>
+-									2026年6月30日
++									2026年7月29日
+ 								</li>
+ 							</ul>
+ 							<h2>
+-								<a href="https://jshhe.org/archives/1617" rel="noopener noreferrer">
+-									【2027/6/7〜11開催】「プラネタリーヘルス国際会議2027」のお知らせ
++								<a href="https://jshhe.org/archives/1650" rel="noopener noreferrer">
++									第91回日本健康学会総会のご案内（第2報）
+ 								</a>
+ 							</h2>
+ 							<p>
+-								「プラネタリーヘルス国際会議2027」が来年6月に東京で開催されます。一般演題の募集が始まりました。 ▼会議概要と演題募集概要はこちら https://phajapan.jp/5712/ 演題登録締切 […]
++								第91回日本健康学会総会のウェブサイトを公開しました。参加登録や演題発表申込の詳細については総会ウェブサイトをご覧ください。皆様のご参加を心よりお待ち申し上げます。 第91回日本健康学会総会ウェブサイ […]
+ 							</p>
+ 							<div>
+-								<a href="https://jshhe.org/archives/1617" rel="noopener noreferrer">
++								<a href="https://jshhe.org/archives/1650" rel="noopener noreferrer">
+ 									More
+ 								</a>
+ 							</div>

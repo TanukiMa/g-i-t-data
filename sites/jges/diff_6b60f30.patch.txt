@@ -1,0 +1,270 @@
+diff --git a/sites/jges/net/jges/index.html b/sites/jges/net/jges/index.html
+index aeca078ee..a1c08ae46 100644
+--- a/sites/jges/net/jges/index.html
++++ b/sites/jges/net/jges/index.html
+@@ -1964,14 +1964,6 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
+-					<li>
+-						<span>
+-							2026年11月26日
+-						</span>
+-						<a href="https://www.jges.net/news/2026/11/26/115105" rel="noopener noreferrer">
+-							システムメンテナンスの実施について　※終了いたしました。
+-						</a>
+-					</li>
+ 					<li>
+ 						<span>
+ 							2026年11月12日
+@@ -2004,6 +1996,14 @@
+ 							2026年度　会費払込用紙 (郵便) 再送のご案内
+ 						</a>
+ 					</li>
++					<li>
++						<span>
++							2026年09月28日
++						</span>
++						<a href="https://www.jges.net/conference/jddw" rel="noopener noreferrer">
++							JDDW 2026抄録閲覧用 ID・パスワードについて
++						</a>
++					</li>
+ 				</ul>
+ 			</div>
+ 			<p>
+@@ -2032,13 +2032,13 @@
+ 							<span>
+ 								2026年11月30日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+-								学会
++							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
++								官公庁など
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="/journal/japanese/kalib-guide" rel="noopener noreferrer">
+-								学会誌Vol.68 No.11がKaLibで公開されました
++							<a href="/wp-content/uploads/2026/11/193ead022e385a6881dea24880393119.pdf" rel="noopener noreferrer">
++								「再生医療等安全性確保法に基づきウイルスベクターを製造する施設における作業者の健康管理等について」について厚生労働省より周知依頼がございました。
+ 							</a>
+ 							<div>
+ 							</div>
+@@ -2049,16 +2049,18 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月26日
++								2026年11月30日
+ 							</span>
+ 							<a href="https://www.jges.net/news" rel="noopener noreferrer">
+ 								お知らせ
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://isoukai2027.jp/registration/index.html" rel="noopener noreferrer">
+-								第32回日本医学会総会 産業医セッションの受講申込開始および事前参加登録について
++							<a href="https://www.jges.net/event/2026-115170" rel="noopener noreferrer">
++								第5回 ピロリ陰性時代の胃癌に関する研究会にて演題募集を開始いたしました
+ 							</a>
++							<div>
++							</div>
+ 						</div>
+ 					</div>
+ 				</li>
+@@ -2066,16 +2068,18 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月26日
++								2026年11月30日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
+-								官公庁など
++							<a href="https://www.jges.net/news/news-committee" rel="noopener noreferrer">
++								各種委員会
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="/wp-content/uploads/2026/11/d2469d4a7c5b5063ef20ce403dd61e58.pdf" rel="noopener noreferrer">
+-								「治験エコシステム導入推進を目的とした情報発信協力機関への登録のお願い （追加募集）」について、医薬品医療機器総合機構（PMDA）から周知依頼がございました。
++							<a href="https://www.jges.net/event/2026-115166" rel="noopener noreferrer">
++								第1回　経鼻内視鏡による嚥下内視鏡検査（経鼻VE）研究会にて演題募集を開始いたしました
+ 							</a>
++							<div>
++							</div>
+ 						</div>
+ 					</div>
+ 				</li>
+@@ -2083,16 +2087,18 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月25日
++								2026年11月30日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-committee" rel="noopener noreferrer">
+-								各種委員会
++							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
++								学会
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://onlinelibrary.wiley.com/toc/14431661/2026/38/11" rel="noopener noreferrer">
+-								英文誌 DEN 11月号が発行されました
++							<a href="/journal/japanese/kalib-guide" rel="noopener noreferrer">
++								学会誌Vol.68 No.11がKaLibで公開されました
+ 							</a>
++							<div>
++							</div>
+ 						</div>
+ 					</div>
+ 				</li>
+@@ -2100,15 +2106,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月25日
++								2026年11月26日
+ 							</span>
+-							<a href="https://www.jges.net/news/experience-record" rel="noopener noreferrer">
+-								体験記・寄稿
++							<a href="https://www.jges.net/news" rel="noopener noreferrer">
++								お知らせ
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jges.net/news/experience-record/2026/11/25/114852" rel="noopener noreferrer">
+-								世界で活躍するために ― グローバルキャリア形成への道
++							<a href="https://isoukai2027.jp/registration/index.html" rel="noopener noreferrer">
++								第32回日本医学会総会 産業医セッションの受講申込開始および事前参加登録について
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2117,15 +2123,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月24日
++								2026年11月26日
+ 							</span>
+-							<a href="https://www.jges.net/news" rel="noopener noreferrer">
+-								お知らせ
++							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
++								官公庁など
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jges.net/event/2026-115069" rel="noopener noreferrer">
+-								第3回医療フォトニクスシンポジウム～実用化成功の鍵を探る～のご案内
++							<a href="/wp-content/uploads/2026/11/d2469d4a7c5b5063ef20ce403dd61e58.pdf" rel="noopener noreferrer">
++								「治験エコシステム導入推進を目的とした情報発信協力機関への登録のお願い （追加募集）」について、医薬品医療機器総合機構（PMDA）から周知依頼がございました。
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2134,15 +2140,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月20日
++								2026年11月26日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+-								学会
++							<a href="https://www.jges.net/news" rel="noopener noreferrer">
++								お知らせ
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://www.jges.net/report/2026/11/20/115026" rel="noopener noreferrer">
+-								「UEG Week 2026 参加レポート」掲載のご案内（閲覧には会員ログインが必要です）
++							<a href="https://www.jges.net/news/2026/11/26/115105" rel="noopener noreferrer">
++								システムメンテナンスの実施について　※終了いたしました。
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2151,15 +2157,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月20日
++								2026年11月25日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-official" rel="noopener noreferrer">
+-								学会
++							<a href="https://www.jges.net/news/news-committee" rel="noopener noreferrer">
++								各種委員会
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="https://site2.convention.co.jp/113jges/endai/" rel="noopener noreferrer">
+-								第113回総会（2027年5月）の演題募集期間が最終延長されました（11月30日まで）
++							<a href="https://onlinelibrary.wiley.com/toc/14431661/2026/38/11" rel="noopener noreferrer">
++								英文誌 DEN 11月号が発行されました
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2168,15 +2174,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月20日
++								2026年11月25日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
+-								官公庁など
++							<a href="https://www.jges.net/news/experience-record" rel="noopener noreferrer">
++								体験記・寄稿
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="/wp-content/uploads/2026/11/918e356d4bb00902261ddc5c20ad2c91.pdf" rel="noopener noreferrer">
+-								「肝炎治療特別促進事業の実務上の取扱いについて」の一部改正について厚生労働省より周知依頼がございました。
++							<a href="https://www.jges.net/news/experience-record/2026/11/25/114852" rel="noopener noreferrer">
++								世界で活躍するために ― グローバルキャリア形成への道
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2185,15 +2191,15 @@
+ 					<div>
+ 						<div>
+ 							<span>
+-								2026年11月20日
++								2026年11月24日
+ 							</span>
+-							<a href="https://www.jges.net/news/news-government" rel="noopener noreferrer">
+-								官公庁など
++							<a href="https://www.jges.net/news" rel="noopener noreferrer">
++								お知らせ
+ 							</a>
+ 						</div>
+ 						<div>
+-							<a href="/wp-content/uploads/2026/11/bee8b3e12cfd40ec6fc91a8371551f1f.pdf" rel="noopener noreferrer">
+-								「感染症対策特別促進事業の実施について」の一部改正について厚生労働省より周知依頼がございました。
++							<a href="https://www.jges.net/event/2026-115069" rel="noopener noreferrer">
++								第3回医療フォトニクスシンポジウム～実用化成功の鍵を探る～のご案内
+ 							</a>
+ 						</div>
+ 					</div>
+@@ -2265,8 +2271,8 @@
+ 							12月12日（土） - 12月12日（土）終日
+ 						</p>
+ 						<p>
+-							<a href="https://www.jges.net/event/2025-100935" rel="noopener noreferrer">
+-								第70回　日本消化器内視鏡学会東海支部例会
++							<a href="https://www.jges.net/event/2025-100042" rel="noopener noreferrer">
++								第117回　日本消化器内視鏡学会近畿支部例会
+ 							</a>
+ 						</p>
+ 					</div>
+@@ -2280,8 +2286,8 @@
+ 							12月12日（土） - 12月12日（土）終日
+ 						</p>
+ 						<p>
+-							<a href="https://www.jges.net/event/2025-100042" rel="noopener noreferrer">
+-								第117回　日本消化器内視鏡学会近畿支部例会
++							<a href="https://www.jges.net/event/2025-100935" rel="noopener noreferrer">
++								第70回　日本消化器内視鏡学会東海支部例会
+ 							</a>
+ 						</p>
+ 					</div>

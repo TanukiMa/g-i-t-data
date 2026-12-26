@@ -1,0 +1,48 @@
+diff --git a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+index b2010bff0..a3cac9a4e 100644
+--- a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
++++ b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+@@ -2656,6 +2656,17 @@
+ 											</tr>
+ 										</thead>
+ 										<tbody>
++											<tr>
++												<td>
++													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
++													<a href="detail-list?bun=010020020" rel="noopener noreferrer" title="科学技術部会">
++														科学技術部会
++													</a>
++												</td>
++												<td>
++													2026/12/17
++												</td>
++											</tr>
+ 											<tr>
+ 												<td>
+ 													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+@@ -2687,16 +2698,6 @@
+ 													2026/11/20
+ 												</td>
+ 											</tr>
+-											<tr>
+-												<td>
+-													<a href="detail-list?bun=010020020" rel="noopener noreferrer" title="科学技術部会">
+-														科学技術部会
+-													</a>
+-												</td>
+-												<td>
+-													2026/10/13
+-												</td>
+-											</tr>
+ 											<tr>
+ 												<td>
+ 													<a href="detail-list?bun=010020080" rel="noopener noreferrer" title="感染症部会">
+@@ -2704,7 +2705,7 @@
+ 													</a>
+ 												</td>
+ 												<td>
+-													2026/10/01
++													2026/10/28
+ 												</td>
+ 											</tr>
+ 											<tr>

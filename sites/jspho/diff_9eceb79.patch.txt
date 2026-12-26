@@ -1,0 +1,35 @@
+diff --git a/sites/jspho/org/jspho/index.html b/sites/jspho/org/jspho/index.html
+index d42241ae3..da6eaaaf6 100644
+--- a/sites/jspho/org/jspho/index.html
++++ b/sites/jspho/org/jspho/index.html
+@@ -440,6 +440,22 @@
+ 							<img alt="お知らせ" src="common/img/home/hl_txt_news.png">
+ 						</h1>
+ 						<div>
++							<div>
++								<div>
++									2026.12.09
++								</div>
++								<div>
++									2026 年度 日本小児血液・がん学会 地区セミナー in 九州山口
++									<br>
++									日時：2027年1月10日（日）9:00〜12:10
++									<br>
++									詳細は下記URLよりご確認ください。
++									<br>
++									<a href="https://www.jspho.org/activity/seminar.html#section1" rel="noopener noreferrer">
++										https://www.jspho.org/activity/seminar.html#section1
++									</a>
++								</div>
++							</div>
+ 							<div>
+ 								<div>
+ 									2026.12.07
+@@ -462,7 +478,6 @@
+ 									<a href="https://jams.med.or.jp/jamje/library/15_jamje/menu.html" rel="noopener noreferrer">
+ 										https://jams.med.or.jp/jamje/library/15_jamje/menu.html
+ 									</a>
+-									<br>
+ 								</div>
+ 							</div>
+ 							<div>

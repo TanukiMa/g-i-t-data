@@ -1,0 +1,415 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index d492c3eb1..1c8db8ec9 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -785,6 +785,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015748" rel="noopener noreferrer">
++							久留米大学 感染医学講座 ウイルス・寄生虫学部門 教授公募
++						</a>
++					</li>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015747" rel="noopener noreferrer">
++							名古屋市立大学 医学研究科　先進救急災害医学（准教授、講師または助教） その他公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015746" rel="noopener noreferrer">
+@@ -833,18 +845,6 @@
+ 							国立大学法人筑波大学 医学医療系　災害・地域精神医学分野 その他公募
+ 						</a>
+ 					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015728" rel="noopener noreferrer">
+-							名古屋大学 大学院医学系研究科　総合保健学専攻　予防・リハビリテーション科学　作業療法科学 助教公募
+-						</a>
+-					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015740" rel="noopener noreferrer">
+-							東京大学大学院 医学系研究科  社会連携講座 ナーシングデータサイエンス講座 特任研究員または特任助教（1名） 特任研究員公募
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="http://www.umin.ac.jp/find/" rel="noopener noreferrer">
+@@ -872,6 +872,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						研究助成：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018088" rel="noopener noreferrer">
++							循環器病研究振興財団 循環器疾患看護研究助成（2027年度）
++						</a>
++					</li>
++					<li>
++						研究論文作成支援：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017946" rel="noopener noreferrer">
++							日本腎臓財団 J-DOPPS CLIP 2026
++						</a>
++					</li>
+ 					<li>
+ 						会議助成：
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018087" rel="noopener noreferrer">
+@@ -908,18 +920,6 @@
+ 							三菱財団 第58回（2027年度）三菱財団社会福祉事業並びに研究助成
+ 						</a>
+ 					</li>
+-					<li>
+-						研究助成：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017970" rel="noopener noreferrer">
+-							リカケンホールディングス株式会社 2027年度 リカケンホールディングス 若手研究者支援助成
+-						</a>
+-					</li>
+-					<li>
+-						海外看護研修助成：海外医療機関での研修費、宿泊費及び海外渡航費の助成：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018024" rel="noopener noreferrer">
+-							木村看護教育振興財団 海外看護研修助成
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="https://center9.umin.ac.jp/personal/list" rel="noopener noreferrer">
+@@ -998,117 +998,279 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						三菱ケミカル株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068846" rel="noopener noreferrer">
+-							オリーブ抽出物の血糖値上昇抑制作用ならびに日中の眠気・活力への影響に関する探索的研究
++						福井医療大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069391" rel="noopener noreferrer">
++							新規複合トレーニングの効果検証
+ 						</a>
+ 					</li>
+ 					<li>
+-						山口大学呼吸器・感染症内科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071946" rel="noopener noreferrer">
+-							呼吸器疾患における包括的レジストリー研究  多面的データの収集・解析による病態解明
++						京都大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000070664" rel="noopener noreferrer">
++							薬局利用者に対する個別化服薬支援モデルの構築と評価_A
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京科学大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072655" rel="noopener noreferrer">
+-							集中治療領域でせん妄患者をケアする看護師の困難感軽減に向けたプログラム開発および実施可能性の検討
++						Beijing Union University：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000070766" rel="noopener noreferrer">
++							Effects of Mental Health Curriculum Combined with Guided Narrative Technique Writing Intervention on University Students' Mental Health
+ 						</a>
+ 					</li>
+ 					<li>
+-						岡山大学学術研究院医歯薬学域 循環器内科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072861" rel="noopener noreferrer">
+-							REAL-EV
++						関西医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072021" rel="noopener noreferrer">
++							REMI研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						株式会社ロッテ：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072940" rel="noopener noreferrer">
+-							ガム咀嚼時の食感が集中力へと与える影響の検討
++						自治医科大学臨床検査医学講座：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071933" rel="noopener noreferrer">
++							食事由来のリンと尿細管障害
+ 						</a>
+ 					</li>
+ 					<li>
+-						株式会社ロッテ：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072942" rel="noopener noreferrer">
+-							日中のガム咀嚼が睡眠状態へ与える影響についての検討
++						近畿大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072513" rel="noopener noreferrer">
++							人工心肺を用いた心臓血管手術における貼付型体温計の測定部位別精度に関する前向き観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073003" rel="noopener noreferrer">
+-							Niigata RAISE-GI Study
++						東北大学病院　呼吸器内科：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072507" rel="noopener noreferrer">
++							SHINATSU研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						松波総合病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073004" rel="noopener noreferrer">
+-							総胆管結石中長期経過観察例における胆管炎早期発症リスク因子の同定
++						千葉大学医学部附属病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072584" rel="noopener noreferrer">
++							DIALA
+ 						</a>
+ 					</li>
+ 					<li>
+-						近畿大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073007" rel="noopener noreferrer">
+-							心臓CTを利用した左脚領域ペーシング手技の最適化 ―至適透視投影角の推定―
++						群馬大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072555" rel="noopener noreferrer">
++							先延ばし傾向のある大学生に対する短縮版マインドフルネス認知療法（MBCT）のパイロットスタディ
++						</a>
++					</li>
++					<li>
++						金沢大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072675" rel="noopener noreferrer">
++							心臓病と交感神経の研究
++						</a>
++					</li>
++					<li>
++						千葉大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072736" rel="noopener noreferrer">
++							足関節固定術後の早期荷重に関する多施設研究
++						</a>
++					</li>
++					<li>
++						独立行政法人自動車技術総合機構交通安全環境研究所：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072598" rel="noopener noreferrer">
++							眼内レンズ・グレア研究
++						</a>
++					</li>
++					<li>
++						千葉大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072753" rel="noopener noreferrer">
++							外反母趾に対するminimally invasive surgery (MIS) 後の再発因子の放射線学的検討
++						</a>
++					</li>
++					<li>
++						宝塚医療大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072770" rel="noopener noreferrer">
++							インターバル速歩研究
++						</a>
++					</li>
++					<li>
++						日本消化器内視鏡学会：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072791" rel="noopener noreferrer">
++							Japan Endoscopy Database (JED) Project
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本臨床試験協会（JACTA）：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073016" rel="noopener noreferrer">
+-							フェイスマスク試験
++						和歌山大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072829" rel="noopener noreferrer">
++							梅PG・運動介入研究
++						</a>
++					</li>
++					<li>
++						山形大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072790" rel="noopener noreferrer">
++							相談のしやすさに関する検討　福祉とテクノロジーの視点から
++						</a>
++					</li>
++					<li>
++						森永乳業株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072852" rel="noopener noreferrer">
++							食品摂取と腸内・口腔内環境および健康状態の三者間関連性に関する統合研究
++						</a>
++					</li>
++					<li>
++						畿央大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072847" rel="noopener noreferrer">
++							サンダルと歩行の研究
++						</a>
++					</li>
++					<li>
++						国立研究開発法人国立長寿医療研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072882" rel="noopener noreferrer">
++							足漕ぎ型車いすによる活動量評価
++						</a>
++					</li>
++					<li>
++						千葉大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072897" rel="noopener noreferrer">
++							人工足関節置換術後の関節裂隙の高さの変化に関する研究
++						</a>
++					</li>
++					<li>
++						早稲田大学スポーツ科学学術院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072950" rel="noopener noreferrer">
++							女子サッカー選手の夕食時間と睡眠・運動能力の関係
++						</a>
++					</li>
++					<li>
++						福島県立医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072959" rel="noopener noreferrer">
++							反復末梢性磁気刺激と経皮的神経電気刺激によるH反射とD1抑制への影響
++						</a>
++					</li>
++					<li>
++						株式会社ヤクルト本社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072964" rel="noopener noreferrer">
++							試験食品摂取による脂質代謝関連指標への影響を評価する探索的試験
++						</a>
++					</li>
++					<li>
++						福井県立病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072967" rel="noopener noreferrer">
++							上部消化管内視鏡検査における患者主導の一時中断と苦痛軽減研究
++						</a>
++					</li>
++					<li>
++						Sichuan Bayi Rehabilitation Center：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000072974" rel="noopener noreferrer">
++							DGMP-THA
+ 						</a>
+ 					</li>
+ 					<li>
+ 						大阪労災病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073017" rel="noopener noreferrer">
+-							DUAL-MAP
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072828" rel="noopener noreferrer">
++							TKA有棘糸縫合RCT
++						</a>
++					</li>
++					<li>
++						アポプラスステーション株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072984" rel="noopener noreferrer">
++							発酵乳飲料の水分補給に関する有効性の検討
++						</a>
++					</li>
++					<li>
++						国立研究開発法人国立長寿医療研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073006" rel="noopener noreferrer">
++							介護ベッドの背上げ研究
++						</a>
++					</li>
++					<li>
++						関西医療大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073011" rel="noopener noreferrer">
++							若年女性における冷え症の循環動態と自律神経活動および体組成の特徴と関連性について
++						</a>
++					</li>
++					<li>
++						静岡県立総合病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072993" rel="noopener noreferrer">
++							ミラベグロンvsビベグロン服薬継続率研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073015" rel="noopener noreferrer">
+-							肺癌患者の肺炎球菌ワクチン安全性研究
++						国立研究開発法人国立長寿医療研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073021" rel="noopener noreferrer">
++							空気圧で動く靴下を使ったときの歩き方と負担を調べる研究
++						</a>
++					</li>
++					<li>
++						北里大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071209" rel="noopener noreferrer">
++							オンライン診療における医療者の非言語的コミュニケーションが患者の医療者に対する印象に与える影響：システマティックレビュー
++						</a>
++					</li>
++					<li>
++						筑波大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073024" rel="noopener noreferrer">
++							ESQOL
+ 						</a>
+ 					</li>
+ 					<li>
+ 						近畿大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073020" rel="noopener noreferrer">
+-							経カテーテル的大動脈弁留置術におけるレミマゾラム・レミフェンタニルを用いたモニター下麻酔管理の臨床成績
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073034" rel="noopener noreferrer">
++							経カテーテル的大動脈弁置換術におけるVitaWave Finger Cuff の有用性の検討
++						</a>
++					</li>
++					<li>
++						中部徳洲会病院腹部総合ヘルニアセンター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072572" rel="noopener noreferrer">
++							R-VISTAヘルニア研究
++						</a>
++					</li>
++					<li>
++						和洋女子大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073036" rel="noopener noreferrer">
++							カフェイン入りみそ汁の覚醒効果研究
++						</a>
++					</li>
++					<li>
++						新宮市立医療センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073042" rel="noopener noreferrer">
++							TUEB安全性・治療成績研究
++						</a>
++					</li>
++					<li>
++						十文字学園女子大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073040" rel="noopener noreferrer">
++							脳波測定を用いた食品の香りや摂取による感性の評価-食感による感性の評価-
++						</a>
++					</li>
++					<li>
++						ＴＯＴＯ株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073044" rel="noopener noreferrer">
++							女性の1年を12か月に！プロジェクト
+ 						</a>
+ 					</li>
+ 					<li>
+-						岡山医療専門職大学健康科学部 理学療法学科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073026" rel="noopener noreferrer">
+-							大学生の段差歩行とつまずきに関する研究
++						有限会社中通薬局：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072988" rel="noopener noreferrer">
++							からだチェック研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						奈良県立医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073025" rel="noopener noreferrer">
+-							DOPPS Hb-var研究
++						よしおかクリニック：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073001" rel="noopener noreferrer">
++							サウナと酵素風呂の併用による健康効果への影響：ランダム化比較試験による検証
+ 						</a>
+ 					</li>
+ 					<li>
+-						味の素株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073028" rel="noopener noreferrer">
+-							朝食習慣改善研究
++						国立研究開発法人国立がん研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073037" rel="noopener noreferrer">
++							鎮静下消化器内視鏡検査における偶発症に関する前向き症例集積試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本体育大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073031" rel="noopener noreferrer">
+-							月経周期におけるカフェイン摂取が持久性パフォーマンスに与える影響
++						藤沢市民病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072606" rel="noopener noreferrer">
++							膵腫瘤に対するEUS-TAの至適ストローク回数
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本体育大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073032" rel="noopener noreferrer">
+-							月経周期を考慮したカフェイン摂取用量の違いが持久性パフォーマンスに及ぼす影響
++						兵庫医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073047" rel="noopener noreferrer">
++							前立腺がん術後の尿もれ体操研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						九州栄養福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073030" rel="noopener noreferrer">
+-							回復期リハビリテーション病棟における転倒予測研究
++						藤沢市民病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072607" rel="noopener noreferrer">
++							粘膜下腫瘍におけるEUS-TAの至適ストローク回数
+ 						</a>
+ 					</li>
+ 				</ul>

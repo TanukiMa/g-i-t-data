@@ -1,0 +1,172 @@
+diff --git a/sites/cancer/jp/or/cancer/index.html b/sites/cancer/jp/or/cancer/index.html
+index 016c8aac2..5147feb94 100644
+--- a/sites/cancer/jp/or/cancer/index.html
++++ b/sites/cancer/jp/or/cancer/index.html
+@@ -534,16 +534,6 @@
+ 													関連機関の催し案内
+ 												</a>
+ 											</li>
+-											<li>
+-												<a href="https://www.cancer.or.jp/modules/public/index.php?content_id=83" rel="noopener noreferrer">
+-													第48回 一般社団法人日本癌学会市民公開講座
+-												</a>
+-											</li>
+-											<li>
+-												<a href="https://www.cancer.or.jp/modules/public/index.php?content_id=82" rel="noopener noreferrer">
+-													第47回 一般社団法人日本癌学会市民公開講座
+-												</a>
+-											</li>
+ 										</ul>
+ 									</div>
+ 								</div>
+@@ -692,6 +682,23 @@
+ 								<div>
+ 									<div>
+ 										<div>
++											<ul>
++												<li>
++													2026年12月1日
++												</li>
++												<li>
++													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
++														<div>
++															人材募集
++														</div>
++													</a>
++												</li>
++												<li>
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=652" rel="noopener noreferrer">
++														金沢大学がん進展制御研究所：特任助教（機能ゲノミクス研究分野）の公募延長について
++													</a>
++												</li>
++											</ul>
+ 											<ul>
+ 												<li>
+ 													2026年11月27日
+@@ -1202,23 +1209,6 @@
+ 													</a>
+ 												</li>
+ 											</ul>
+-											<ul>
+-												<li>
+-													2026年9月26日
+-												</li>
+-												<li>
+-													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+-														<div>
+-															人材募集
+-														</div>
+-													</a>
+-												</li>
+-												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=652" rel="noopener noreferrer">
+-														金沢大学がん進展制御研究所：特任助教（機能ゲノミクス研究分野）候補者の公募について
+-													</a>
+-												</li>
+-											</ul>
+ 											<ul>
+ 												<li>
+ 													2026年9月26日
+@@ -3402,7 +3392,7 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													2026年11月27日
++													2026年12月1日
+ 												</li>
+ 												<li>
+ 													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+@@ -3412,8 +3402,8 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=685" rel="noopener noreferrer">
+-														国立がん研究センター：人材募集のお知らせ
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=652" rel="noopener noreferrer">
++														金沢大学がん進展制御研究所：特任助教（機能ゲノミクス研究分野）の公募延長について
+ 													</a>
+ 												</li>
+ 											</ul>
+@@ -3429,14 +3419,14 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=684" rel="noopener noreferrer">
+-														AMED：研究開発マネジメント業務 任期制職員の募集について
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=685" rel="noopener noreferrer">
++														国立がん研究センター：人材募集のお知らせ
+ 													</a>
+ 												</li>
+ 											</ul>
+ 											<ul>
+ 												<li>
+-													2026年11月19日
++													2026年11月27日
+ 												</li>
+ 												<li>
+ 													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+@@ -3446,14 +3436,14 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=681" rel="noopener noreferrer">
+-														群馬大学大学院医学系研究科：講師および助教の公募について
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=684" rel="noopener noreferrer">
++														AMED：研究開発マネジメント業務 任期制職員の募集について
+ 													</a>
+ 												</li>
+ 											</ul>
+ 											<ul>
+ 												<li>
+-													2026年10月29日
++													2026年11月19日
+ 												</li>
+ 												<li>
+ 													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+@@ -3463,14 +3453,14 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=635" rel="noopener noreferrer">
+-														【募集期間延長】金沢大学がん進展制御研究所：助教（免疫環境ダイナミクス研究分野）の公募について
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=681" rel="noopener noreferrer">
++														群馬大学大学院医学系研究科：講師および助教の公募について
+ 													</a>
+ 												</li>
+ 											</ul>
+ 											<ul>
+ 												<li>
+-													2026年9月30日
++													2026年10月29日
+ 												</li>
+ 												<li>
+ 													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+@@ -3480,14 +3470,14 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=653" rel="noopener noreferrer">
+-														若手アカデミー候補者〔連携会員（特任）候補者〕の募集について
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=635" rel="noopener noreferrer">
++														【募集期間延長】金沢大学がん進展制御研究所：助教（免疫環境ダイナミクス研究分野）の公募について
+ 													</a>
+ 												</li>
+ 											</ul>
+ 											<ul>
+ 												<li>
+-													2026年9月26日
++													2026年9月30日
+ 												</li>
+ 												<li>
+ 													<a href="/modules/newslist/index.php?content_id=4" rel="noopener noreferrer">
+@@ -3497,8 +3487,8 @@
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=652" rel="noopener noreferrer">
+-														金沢大学がん進展制御研究所：特任助教（機能ゲノミクス研究分野）候補者の公募について
++													<a href="https://www.cancer.or.jp/modules/news/index.php?content_id=653" rel="noopener noreferrer">
++														若手アカデミー候補者〔連携会員（特任）候補者〕の募集について
+ 													</a>
+ 												</li>
+ 											</ul>

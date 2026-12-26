@@ -1,0 +1,122 @@
+diff --git a/sites/jns-official/jp/jns-official/index.html b/sites/jns-official/jp/jns-official/index.html
+index 5935fae4e..d1dcb4acf 100644
+--- a/sites/jns-official/jp/jns-official/index.html
++++ b/sites/jns-official/jp/jns-official/index.html
+@@ -449,12 +449,12 @@
+ 																<th>
+ 																	»
+ 																	<span>
+-																		2026年12月01日
++																		2026年12月22日
+ 																	</span>
+ 																</th>
+ 																<td>
+-																	<a href="https://jns-official.jp/topics/20261201/22251" rel="noopener noreferrer">
+-																		年末年始事務局休業のお知らせ
++																	<a href="https://jns-official.jp/topics/20261222/22323" rel="noopener noreferrer">
++																		「人を対象とする生命科学・医学系研究に関する倫理指針」改正のポイント（令和8年12月1日施行）
+ 																	</a>
+ 																</td>
+ 															</tr>
+@@ -462,12 +462,12 @@
+ 																<th>
+ 																	»
+ 																	<span>
+-																		2026年11月17日
++																		2026年12月01日
+ 																	</span>
+ 																</th>
+ 																<td>
+-																	<a href="https://jns-official.jp/topics/20261117/22207" rel="noopener noreferrer">
+-																		日独脳神経外科交流のためのドイツ短期留学生の募集
++																	<a href="https://jns-official.jp/topics/20261201/22251" rel="noopener noreferrer">
++																		年末年始事務局休業のお知らせ
+ 																	</a>
+ 																</td>
+ 															</tr>
+@@ -475,12 +475,12 @@
+ 																<th>
+ 																	»
+ 																	<span>
+-																		2026年11月13日
++																		2026年11月17日
+ 																	</span>
+ 																</th>
+ 																<td>
+-																	<a href="https://jns-official.jp/topics/20261113/22182" rel="noopener noreferrer">
+-																		ドナネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について
++																	<a href="https://jns-official.jp/topics/20261117/22207" rel="noopener noreferrer">
++																		日独脳神経外科交流のためのドイツ短期留学生の募集
+ 																	</a>
+ 																</td>
+ 															</tr>
+@@ -492,8 +492,8 @@
+ 																	</span>
+ 																</th>
+ 																<td>
+-																	<a href="https://jns-official.jp/topics/20261113/22179" rel="noopener noreferrer">
+-																		レカネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について
++																	<a href="https://jns-official.jp/topics/20261113/22182" rel="noopener noreferrer">
++																		ドナネマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの一部改正について
+ 																	</a>
+ 																</td>
+ 															</tr>
+@@ -537,12 +537,12 @@
+ 												<th>
+ 													»
+ 													<span>
+-														2026年12月07日
++														2026年12月22日
+ 													</span>
+ 												</th>
+ 												<td>
+-													<a href="https://jns-official.jp/topics/20261207/22276" rel="noopener noreferrer" title="第15回日本医学雑誌編集者会議（JAMJE）総会・第15回シンポジウムの収録動画等の案内">
+-														第15回日本医学雑誌編集者会議（JAMJE）総会・第15回シンポジウムの収録動画等の案内
++													<a href="https://jns-official.jp/topics/20261222/22336" rel="noopener noreferrer" title="テモゾロミド（一般名）の保険適応について（第二報）">
++														テモゾロミド（一般名）の保険適応について（第二報）
+ 													</a>
+ 												</td>
+ 											</tr>
+@@ -550,12 +550,12 @@
+ 												<th>
+ 													»
+ 													<span>
+-														2026年11月27日
++														2026年12月07日
+ 													</span>
+ 												</th>
+ 												<td>
+-													<a href="https://jns-official.jp/topics/20261127/22239" rel="noopener noreferrer" title="医薬品・医療機器等安全性情報（No.434）のご案内">
+-														医薬品・医療機器等安全性情報（No.434）のご案内
++													<a href="https://jns-official.jp/topics/20261207/22276" rel="noopener noreferrer" title="第15回日本医学雑誌編集者会議（JAMJE）総会・第15回シンポジウムの収録動画等の案内">
++														第15回日本医学雑誌編集者会議（JAMJE）総会・第15回シンポジウムの収録動画等の案内
+ 													</a>
+ 												</td>
+ 											</tr>
+@@ -563,12 +563,12 @@
+ 												<th>
+ 													»
+ 													<span>
+-														2026年11月12日
++														2026年11月27日
+ 													</span>
+ 												</th>
+ 												<td>
+-													<a href="https://jns-official.jp/topics/20261112/22167" rel="noopener noreferrer" title="「臓器のあっせん業の許可等について」の一部改正について">
+-														「臓器のあっせん業の許可等について」の一部改正について
++													<a href="https://jns-official.jp/topics/20261127/22239" rel="noopener noreferrer" title="医薬品・医療機器等安全性情報（No.434）のご案内">
++														医薬品・医療機器等安全性情報（No.434）のご案内
+ 													</a>
+ 												</td>
+ 											</tr>
+@@ -580,8 +580,8 @@
+ 													</span>
+ 												</th>
+ 												<td>
+-													<a href="https://jns-official.jp/topics/20261112/22162" rel="noopener noreferrer" title="「「臓器のあっせん業の許可等について」に係る質疑応答集」の一部改正について">
+-														「「臓器のあっせん業の許可等について」に係る質疑応答集」の一部改正について
++													<a href="https://jns-official.jp/topics/20261112/22167" rel="noopener noreferrer" title="「臓器のあっせん業の許可等について」の一部改正について">
++														「臓器のあっせん業の許可等について」の一部改正について
+ 													</a>
+ 												</td>
+ 											</tr>

@@ -1,0 +1,28 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 71fed7aef..e52eec967 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -727,6 +727,11 @@
+ 						Drug、Clinical Trial、Epidemiology、Statistics（医薬品、臨床試験、疫学、統計リンク集）
+ 					</h5>
+ 					<ul>
++						<li>
++							<a href="https://wiki.cdisc.org/x/uYdxFw" rel="noopener noreferrer">
++								2027 CDISC Academic Workshop 開催のお知らせ
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.hosp.kobe-u.ac.jp/ctrc/researcher/documents/seminar/seminar_20261221.pdf" rel="noopener noreferrer">
+ 								12/21 臨床研究推進セミナー（神戸大学）「社会実装から逆算する臨床研究 ―アルコール依存症治療アプリ開発経験を踏まえて―」
+@@ -757,11 +762,6 @@
+ 								令和9年度「オンライン臨床試験特論コース」　全18回
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="http://medstat.jp/seminar320261210.html" rel="noopener noreferrer">
+-								12/10　医学統計学研究センターセミナー　欠測データを含む不完全データ解析の統計手法（入門）
+-							</a>
+-						</li>
+ 					</ul>
+ 				</ul>
+ 				<h2>

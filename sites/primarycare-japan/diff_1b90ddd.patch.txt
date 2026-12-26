@@ -1,0 +1,93 @@
+diff --git a/sites/primarycare-japan/com/primarycare-japan/index.html b/sites/primarycare-japan/com/primarycare-japan/index.html
+index b16fe5a5e..191a83100 100644
+--- a/sites/primarycare-japan/com/primarycare-japan/index.html
++++ b/sites/primarycare-japan/com/primarycare-japan/index.html
+@@ -892,23 +892,20 @@
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1967" rel="noopener noreferrer">
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1982" rel="noopener noreferrer">
+ 								<p>
+-									<img alt="マイページの二段階認証導入のお知らせ" src="/pics/news/news-thumb-1967.png">
++									<img alt="「専門医になる前に、まず医師になる」大学で総合診療を教える、その大切な使命とは／東邦大学医学部総合診療・救急医学講座　教授　佐々木陽典先生" src="/pics/news/news-thumb-1982.png">
+ 								</p>
+ 								<h2>
+-									マイページの二段階認証導入のお知らせ
++									「専門医になる前に、まず医師になる」大学で総合診療を教える、その大切な使命とは／東邦大学医学部総合診療・救急医学講座　教授　佐々木陽典先生
+ 								</h2>
+ 								<p>
+-									マイページの二段階認証導入のお知らせ会員の皆様がより安心してマイページをご利用いただけるよう、12…
++									大学の総合診療部門を率いる教授に大学ならではの人材育成や教育・研究・臨床などの取り組みについて幅広…
+ 								</p>
+ 								<p>
+ 									<time>
+-										2026.12.01
++										2026.12.22
+ 									</time>
+-									<span>
+-										オススメ
+-									</span>
+ 								</p>
+ 							</a>
+ 						</li>
+@@ -1110,6 +1107,24 @@
+ 								</p>
+ 							</a>
+ 						</li>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1967" rel="noopener noreferrer">
++								<p>
++									<img alt="マイページの二段階認証導入のお知らせ" src="/pics/news/news-thumb-1967.png">
++								</p>
++								<h2>
++									マイページの二段階認証導入のお知らせ
++								</h2>
++								<p>
++									マイページの二段階認証導入のお知らせ会員の皆様がより安心してマイページをご利用いただけるよう、12…
++								</p>
++								<p>
++									<time>
++										2026.12.01
++									</time>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1965" rel="noopener noreferrer">
+ 								<p>
+@@ -2532,24 +2547,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1860" rel="noopener noreferrer">
+-								<p>
+-									<img alt="第17回　日本プライマリ・ケア連合学会学術大会　学生セッション　受賞者インタビューVol.3　＜ポスター発表の部（活動・症例報告）　優秀発表賞＞　島根大学医学部医学科" src="/pics/news/news-1860-1.jpg">
+-								</p>
+-								<h2>
+-									第17回　日本プライマリ・ケア連合学会学術大会　学生セッション　受賞者インタビューVol.3　＜ポスター発表の部（活動・症例報告）　優秀発表賞＞　島根大学医学部医学科
+-								</h2>
+-								<p>
+-									2026年5月29日（金）〜31日（日）国立京都国際会館で開催された第17回　日本プライマリ・ケア…
+-								</p>
+-								<p>
+-									<time>
+-										2026.09.15
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -7045,9 +7042,6 @@
+ 									<time>
+ 										2026.12.01
+ 									</time>
+-									<span>
+-										オススメ
+-									</span>
+ 								</p>
+ 							</a>
+ 						</li>

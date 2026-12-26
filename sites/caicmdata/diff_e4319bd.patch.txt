@@ -1,0 +1,40 @@
+diff --git a/sites/caicmdata/jp/go/caicm/action-data.html b/sites/caicmdata/jp/go/caicm/action-data.html
+index f6718c71b..c47d909d0 100644
+--- a/sites/caicmdata/jp/go/caicm/action-data.html
++++ b/sites/caicmdata/jp/go/caicm/action-data.html
+@@ -310,6 +310,17 @@
+ 									</tr>
+ 								</thead>
+ 								<tbody>
++									<tr>
++										<td>
++											2026年11月30日
++										</td>
++										<td>
++											<a href="https://www.forth.go.jp/topics/2026/20261130_00001.html" rel="noopener noreferrer">
++												黄熱－アフリカ地域（2026年11月6日）
++												<img alt="別ウィンドウで開く" src="/common/images/caicm_icon_blank.svg">
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											2026年11月25日
+@@ -343,17 +354,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											2026年8月25日
+-										</td>
+-										<td>
+-											<a href="https://www.forth.go.jp/topics/2026/20260825_00001.html" rel="noopener noreferrer">
+-												黄熱－世界情勢（2026年6月24日）
+-												<img alt="別ウィンドウで開く" src="/common/images/caicm_icon_blank.svg">
+-											</a>
+-										</td>
+-									</tr>
+ 									<tr>
+ 										<td>
+ 											2026年8月6日

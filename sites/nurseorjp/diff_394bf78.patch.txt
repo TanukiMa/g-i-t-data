@@ -1,0 +1,67 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index 3883f6c2c..619457410 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -329,6 +329,18 @@
+ 							</a>
+ 						</div>
+ 					</li>
++					<li>
++						<div>
++							<a href="/nursing/shift_n_share/insights/index.html" rel="noopener noreferrer">
++								<img alt="nurse_expertise_20261221_pc" src="/assets/nurse_expertise_20261221_pc.png">
++							</a>
++						</div>
++						<div>
++							<a href="/nursing/shift_n_share/insights/index.html" rel="noopener noreferrer">
++								<img alt="nurse_expertise_20261221_sp" src="/assets/nurse_expertise_20261221_sp.png">
++							</a>
++						</div>
++					</li>
+ 					<li>
+ 						<div>
+ 							<a href="/nursing/shift_n_share/guideline/index.html#seminar" rel="noopener noreferrer">
+@@ -465,6 +477,21 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/12/21
++					</span>
++					<span>
++						掲載のお知らせ
++					</span>
++					<div>
++						<a href="/home/about/kikanshi/" rel="noopener noreferrer">
++							機関誌「看護」1月号を掲載しました。
++						</a>
++						<div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/21
+@@ -608,21 +635,6 @@
+ 						</div>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/12/07
+-					</span>
+-					<span>
+-						DiNQL事業
+-					</span>
+-					<div>
+-						<a href="/nursing/database/index.html#info" rel="noopener noreferrer">
+-							「2027年度DiNQL事業参加説明会（未参加病院向け）」の開催について掲載しました。
+-						</a>
+-						<div>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>
