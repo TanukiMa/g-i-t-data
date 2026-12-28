@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 全日本病院協会</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/ajhaorjp.xml</id>
-  <updated>2026-12-28T03:36:38Z</updated>
+  <updated>2026-12-28T22:32:43Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/ajhaorjp.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhaorjp/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>全日本病院協会: 変更: 「医療行政情報を5件更新しました」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhaorjp/4cdbb9541fb016844b7ad61398941b13b51805e2</id>
+    <updated>2026-12-28T22:32:43Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhaorjp/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「医療行政情報を5件更新しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;追加: 「医療行政情報を10件更新しました」「好評！」の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ajha.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhaorjp/diff_4cdbb95.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>全日本病院協会: 追加: 四病院団体協議会「令和9年度介護報酬改定に伴う病院の職員等の処遇改善に関する緊急要望書」を上野厚生労働大臣に提出いたしました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhaorjp/1343c1fedfeb94c67e80ebb576add567d4c82e7c</id>
@@ -350,12 +357,5 @@
     <updated>2026-11-12T22:33:20Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhaorjp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;変更: 日付「2026/11/10」が「2026/11/12」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ajha.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhaorjp/diff_80696a1.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261112084024/https://www.ajha.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>全日本病院協会: 追加: 2026/11/12「研修参加申込状況を更新しました」（/seminar/pdf/seminar_info.pdf）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/ajhaorjp/1676ba3d7cb54b7e324d1fce3c26fc3cd7744b5a</id>
-    <updated>2026-11-12T07:33:26Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/ajhaorjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 2026/11/12「研修参加申込状況を更新しました」（/seminar/pdf/seminar_info.pdf）&lt;/li&gt;&lt;li&gt;変更: 2026/11/09「2026年度　医療事故調査制度 適切な対応・事例検討研修会（札幌会場）開催のご案内」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.ajha.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/ajhaorjp/diff_1676ba3.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261112034957/https://www.ajha.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
