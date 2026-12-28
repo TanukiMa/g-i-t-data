@@ -2,25 +2,60 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 診療報酬・保険</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-9bb7f779.xml</id>
-  <updated>2026-12-28T03:36:40Z</updated>
+  <updated>2026-12-28T07:36:07Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-9bb7f779.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
   <entry>
+    <title>診療報酬情報提供サービス - ファイルダウンロード: 変更：「11,841件」から「11,842件」に変更されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu-download-menu/7b1886874c51579782644133c19329a82a1e0940</id>
+    <updated>2026-12-28T07:36:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「11,841件」から「11,842件」に変更されました。&lt;/li&gt;&lt;li&gt;変更：「令和 8年12月 1日」から「令和 8年12月28日」に変更されました。&lt;/li&gt;&lt;li&gt;変更：「（9.23KB）」から「（8.65KB）」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/diff_7b18868.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>診療報酬情報提供サービス: 追加: メンテナンス作業によるシステム一時停止日時の案内として、以下の日時が追加されました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu/0e1a2db553aca15b39a877f08853f7b0e66e5542</id>
+    <updated>2026-12-28T07:36:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: メンテナンス作業によるシステム一時停止日時の案内として、以下の日時が追加されました。&lt;ul&gt;&lt;li&gt;2027年 1月 9日（土）9時から19時30分&lt;/li&gt;&lt;li&gt;2027年 1月10日（日）9時から21時&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 更新日として「令和 8年12月28日」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「令和 8年10月30日」「・令和 8年10月20日」「・令和 8年10月13日」ほか 3 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu/diff_0e1a2db.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>厚生労働省 - 医療保険: 変更：「2026年12月18日掲載 診療報酬改定DXについて」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlwiryohoken/8fcfd01424c06288fab4a8056012a45ca04631d4</id>
+    <updated>2026-12-28T07:36:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlwiryohoken/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「2026年12月18日掲載 診療報酬改定DXについて」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：「2026年12月28日更新 医療費の地域差分析」が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlwiryohoken/diff_8fcfd01.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>協会けんぽ: 追加: 「年末年始の電子申請サービス利用停止について」（/news/r08_dec/7688.html）が掲載されました（日付は令和08年12月28日）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/dd7f5df44b3980c52bef262faf121ba412179e29</id>
+    <updated>2026-12-28T07:36:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「年末年始の電子申請サービス利用停止について」（&lt;code&gt;/news/r08_dec/7688.html&lt;/code&gt;）が掲載されました（日付は令和08年12月28日）。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【健康保険】令和9年度の任意継続被保険者の標準報酬月額の上限について」（&lt;code&gt;/news/r08_dec/7655.html&lt;/code&gt;、令和08年12月25日）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_dd7f5df.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 追加: 令和8年12月28日「基本マスター（医科診療行為）及びコメント関連テーブルを更新しました」</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/8a0e2ff6beb003b60b7388a72182fa4e23fc763c</id>
+    <updated>2026-12-28T07:36:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和8年12月28日「基本マスター（医科診療行為）及びコメント関連テーブルを更新しました」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和8年12月28日「電子点数表（医科・歯科）を更新しました」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和8年12月28日「ＤＸ審査支払機構における審査の一般的な取扱い（医科）を追加」&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 令和8年12月28日「ＤＸ審査支払機構における審査の一般的な取扱い（調剤）を追加」&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_8a0e2ff.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
     <title>協会けんぽ: 追加：新着情報として「健康保険の任意継続被保険者の１月分の保険料の納付期限は１月12日です」（令和08年12月28日）が追加されました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/kyoukaikenpo/b66fcb12aa9ffec252979d584dfe065cd45f4a2a</id>
     <updated>2026-12-28T03:36:40Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kyoukaikenpo/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：新着情報として「健康保険の任意継続被保険者の１月分の保険料の納付期限は１月12日です」（令和08年12月28日）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：新着情報として「年末年始休業のお知らせ」（令和08年12月28日）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「【注意喚起】「協会けんぽ」を装うフィッシング詐欺が全国で発生」「情報提供サービスを一時停止させていただきます」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_b66fcb1.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：新着情報として「健康保険の任意継続被保険者の１月分の保険料の納付期限は１月12日です」（令和08年12月28日）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：新着情報として「年末年始休業のお知らせ」（令和08年12月28日）が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;：「【注意喚起】「協会けんぽ」を装うフィッシング詐欺が全国で発生」「情報提供サービスを一時停止させていただきます」ほか 2 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kyoukaikenpo.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kyoukaikenpo/diff_b66fcb1.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261228064612/https://www.kyoukaikenpo.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>国民健康保険中央会: 追加: 2026年12月28日「医療費速報　令和8年9月診療分」等を掲載しました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/873017381e78a6430e71d11fca4b3ae308b450c7</id>
     <updated>2026-12-28T03:36:40Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月28日「医療費速報　令和8年9月診療分」等を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月28日「介護給付費の状況 令和8年9月」等を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「医療費速報　令和8年8月診療分」等を掲載しました。」ほか 5 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_8730173.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月28日「医療費速報　令和8年9月診療分」等を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月28日「介護給付費の状況 令和8年9月」等を掲載しました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「「医療費速報　令和8年8月診療分」等を掲載しました。」ほか 5 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_8730173.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261228064518/https://www.kokuho.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 追加: 令和8年12月25日のプレスリリースとして「令和９年度における審査支払業務の平均手数料は、 令和８年度から０.２０円引き下げの ４５．３０円／件に」が追加されました。</title>
@@ -322,40 +357,5 @@
     <updated>2026-12-15T07:33:34Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;：令和 8年12月15日付けで「12月14日に掲載の『医薬品マスター』について、12月15日の15時15分頃、差替えを行いました。すでにダウンロードを実施しているベンダー様におかれましては、お手数ですが再ダウンロードをお願いします。」の記載が追加されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu/diff_abe0e32.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261215173400/https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>厚生労働省 - 社会保障審議会（医療保険部会）: 追加: 「第225回」の記載が追加されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/mhlwgojp28708/28395c2936e80f7abf319344fc6d774b119f2673</id>
-    <updated>2026-12-15T07:33:33Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/mhlwgojp28708/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「第225回」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年12月17日」「（令和8年12月17日）」の日付が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「医療保険制度における出産に対する支援の強化について」「高齢者医療制度について」「医療保険制度改革について」の項目が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 開催案内（/stf/newpage_78038.html）へのリンクおよび「12月15日」の記載が追加されました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「12月1日」「11月26日」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.mhlw.go.jp/stf/newpage_28708.html"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/mhlwgojp28708/diff_28395c2.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.mhlw.go.jp/stf/newpage_28708.html"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>国民健康保険中央会: 変更: 「2026年12月3日 中途採用の募集を掲載しております（システム企画・開発、保健師）」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/kokuho/a9524488ee1eb06bdc7f4a7af4027f9c95b206a8</id>
-    <updated>2026-12-15T03:33:06Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/kokuho/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「2026年12月3日 中途採用の募集を掲載しております（システム企画・開発、保健師）」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 2026年12月15日「中途採用の募集を掲載しております（システム企画・開発、保健師、広報記者）」が掲載されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.kokuho.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/kokuho/diff_a952448.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.kokuho.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>診療報酬情報提供サービス - ファイルダウンロード: 変更：件数が「19,464件」から「19,466件」に変更されました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu-download-menu/07690d42411c06f49e3f5cf47ca0edc903631e92</id>
-    <updated>2026-12-14T07:33:29Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：件数が「19,464件」から「19,466件」に変更されました。&lt;/li&gt;&lt;li&gt;変更：ファイルサイズが「821KB」から「820KB」に変更されました。&lt;/li&gt;&lt;li&gt;変更：日付が「令和 8年12月 3日」から「令和 8年12月14日」に変更されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu-download-menu/diff_07690d4.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://shinryohoshu.mhlw.go.jp/shinryohoshu/downloadMenu/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>診療報酬情報提供サービス: 追加：令和8年度診療報酬改定に係る医薬品マスターの変更と更新（令和8年12月14日）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/shinryohoshu/761051e7dab775e1cc10dbb9ab9f8b50834df52a</id>
-    <updated>2026-12-14T07:33:29Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/shinryohoshu/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加：令和8年度診療報酬改定に係る医薬品マスターの変更と更新（令和8年12月14日）&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/shinryohoshu/diff_761051e.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://shinryohoshu.mhlw.go.jp/shinryohoshu/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>医療情報基盤・診療報酬審査支払機構（DX審査支払機構）: 変更: 「令和8年12月3日」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/hpdx/18a3e321f8377c2d166a82368a64773fc38141c8</id>
-    <updated>2026-12-14T07:33:27Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/hpdx/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更: 「令和8年12月3日」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「基本マスター（医科診療行為・歯科診療行為）を更新しました」ほか 7 件の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.hpdx.or.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/hpdx/diff_18a3e32.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/20261214133500/https://www.hpdx.or.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

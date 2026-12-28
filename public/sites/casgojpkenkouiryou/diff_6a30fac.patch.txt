@@ -1,0 +1,22 @@
+diff --git a/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html b/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
+index 2d40dcdf1..f37aed617 100644
+--- a/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
++++ b/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
+@@ -162,6 +162,17 @@
+ 						トピックス
+ 					</h2>
+ 					<ul>
++						<li>
++							<span>
++								令和８年12月28日
++							</span>
++							<span>
++								<a href="siryou/index.html" rel="noopener noreferrer">
++									令和９年度予算における統合プロジェクトの概要
++								</a>
++								を掲載しました。
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								令和８年12月25日
