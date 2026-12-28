@@ -1,0 +1,229 @@
+diff --git a/sites/jscn/jp/ac/umin/square/JSCN-index-html.html b/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
+index be270152f..35d2e4fb3 100644
+--- a/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
++++ b/sites/jscn/jp/ac/umin/square/JSCN-index-html.html
+@@ -371,47 +371,45 @@
+ 					</h3>
+ 					<ul>
+ 						<li>
+-							2026.12.11
++							2026.12.28
+ 							<span>
+-								学術大会・セミナー
++								認定制度
+ 							</span>
+ 							<p>
+-								<a href="https://www.c-linkage.co.jp/jscn2027/" rel="noopener noreferrer">
+-									第57回 日本臨床神経生理学会 学術大会/第64回 日本臨床神経生理学会 技術講習会のお知らせ
++								<a href="info/2026-12-28_1.html" rel="noopener noreferrer">
++									2027年の専門医・専門技術師（脳波分野/筋電図・神経伝導分野）認定試験について
+ 								</a>
+ 							</p>
+ 						</li>
+ 						<li>
+-							2026.12.02
++							2026.12.28
+ 							<span>
+-								学務庶務
++								認定制度
+ 							</span>
+ 							<p>
+-								<a href="files/info/ICCN2030.pdf" rel="noopener noreferrer">
+-									ICCN2030のホストが日本（京都）に決定いたしました
++								<a href="info/2026-12-28_2.html" rel="noopener noreferrer">
++									2027年の認定医・認定技術師（術中脳脊髄モニタリング分野）認定試験について
+ 								</a>
+-								<br>
+-								この決定に伴い、ICCN2030および第60回日本臨床神経生理学会学術大会（会長：松本理器先生）を同時期に開催いたします。
+ 							</p>
+ 						</li>
+ 						<li>
+-							2026.11.09
++							2026.12.28
+ 							<span>
+-								その他
++								学術大会・セミナー
+ 							</span>
+ 							<p>
+-								<a href="files/info/TNI-Academy_202611.pdf" rel="noopener noreferrer">
+-									日本臨床神経生理学会は、内閣府が主導するムーンショット型研究開発事業の一環として、脳波の計測からAIによる解析・評価までを学ぶ動画教材の制作に協力致しました。
++								<a href="seminar/workshop.html#270227" rel="noopener noreferrer">
++									第20回 脳波・筋電図セミナーのお知らせ
+ 								</a>
+ 							</p>
+ 						</li>
+ 						<li>
+-							2026.11.09
++							2026.12.28
+ 							<span>
+ 								学会誌
+ 							</span>
+ 							<p>
+-								学会誌「臨床神経生理学」54巻（2026）5号が発行されました。本誌に掲載された論文はJ-Stageに掲載されており、下記リンクもしくは「
++								学会誌「臨床神経生理学」54巻（2026）6号が発行されました。本誌に掲載された論文はJ-Stageに掲載されており、下記リンクもしくは「
+ 								<a href="books/index.html" rel="noopener noreferrer">
+ 									学会誌
+ 								</a>
+@@ -422,6 +420,84 @@
+ 								</a>
+ 							</p>
+ 						</li>
++						<li>
++							2026.12.28
++							<span>
++								助成金・人事募集
++							</span>
++							<p>
++								<a href="research/grant.html" rel="noopener noreferrer">
++									大阪大学脳神経外科 BMI治療 医師募集について
++								</a>
++							</p>
++						</li>
++						<li>
++							2026.12.28
++							<span>
++								認定制度
++							</span>
++							<p>
++								<a href="specialist/shisetsu.html" rel="noopener noreferrer">
++									認定施設一覧
++								</a>
++								の更新
++							</p>
++						</li>
++						<li>
++							2026.12.11
++							<span>
++								認定制度
++							</span>
++							<p>
++								<a href="specialist/list.html" rel="noopener noreferrer">
++									専門医・専門技術師一覧
++								</a>
++								、
++								<a href="specialist/shidoui.html" rel="noopener noreferrer">
++									指導医一覧
++								</a>
++								、
++								<a href="specialist/nintei.html" rel="noopener noreferrer">
++									認定医・認定技術師（術中脳脊髄モニタリング）一覧
++								</a>
++								の更新
++							</p>
++						</li>
++						<li>
++							2026.12.11
++							<span>
++								学術大会・セミナー
++							</span>
++							<p>
++								<a href="https://www.c-linkage.co.jp/jscn2027/" rel="noopener noreferrer">
++									第57回 日本臨床神経生理学会 学術大会/第64回 日本臨床神経生理学会 技術講習会のお知らせ
++								</a>
++							</p>
++						</li>
++						<li>
++							2026.12.02
++							<span>
++								学務庶務
++							</span>
++							<p>
++								<a href="files/info/ICCN2030.pdf" rel="noopener noreferrer">
++									ICCN2030のホストが日本（京都）に決定いたしました
++								</a>
++								<br>
++								この決定に伴い、ICCN2030および第60回日本臨床神経生理学会学術大会（会長：松本理器先生）を同時期に開催いたします。
++							</p>
++						</li>
++						<li>
++							2026.11.09
++							<span>
++								その他
++							</span>
++							<p>
++								<a href="files/info/TNI-Academy_202611.pdf" rel="noopener noreferrer">
++									日本臨床神経生理学会は、内閣府が主導するムーンショット型研究開発事業の一環として、脳波の計測からAIによる解析・評価までを学ぶ動画教材の制作に協力致しました。
++								</a>
++							</p>
++						</li>
+ 						<li>
+ 							2026.10.20
+ 							<span>
+@@ -795,39 +871,6 @@
+ 								</a>
+ 							</p>
+ 						</li>
+-						<li>
+-							2026.01.27
+-							<span>
+-								認定制度
+-							</span>
+-							<p>
+-								<a href="specialist/shisetsu.html" rel="noopener noreferrer">
+-									認定施設一覧の更新
+-								</a>
+-							</p>
+-						</li>
+-						<li>
+-							2026.01.09
+-							<span>
+-								認定制度
+-							</span>
+-							<p>
+-								<a href="info/2026-01-09_1.html" rel="noopener noreferrer">
+-									2026年の専門医・専門技術師（脳波分野/筋電図・神経伝導分野）認定試験について
+-								</a>
+-							</p>
+-						</li>
+-						<li>
+-							2026.01.09
+-							<span>
+-								認定制度
+-							</span>
+-							<p>
+-								<a href="info/2026-01-09_2.html" rel="noopener noreferrer">
+-									2026年の認定医・認定技術師（術中脳脊髄モニタリング分野）認定試験について
+-								</a>
+-							</p>
+-						</li>
+ 						<li>
+ 							2026.01.09
+ 							<span>
+@@ -839,37 +882,6 @@
+ 								</a>
+ 							</p>
+ 						</li>
+-						<li>
+-							2025.12.22
+-							<span>
+-								認定制度
+-							</span>
+-							<p>
+-								<a href="specialist/list.html" rel="noopener noreferrer">
+-									専門医・専門技術師一覧
+-								</a>
+-								、
+-								<a href="specialist/shidoui.html" rel="noopener noreferrer">
+-									指導医一覧
+-								</a>
+-								、
+-								<a href="specialist/nintei.html" rel="noopener noreferrer">
+-									認定医・認定技術師（術中脳脊髄モニタリング）一覧
+-								</a>
+-								の更新
+-							</p>
+-						</li>
+-						<li>
+-							2025.12.22
+-							<span>
+-								学術大会・セミナー
+-							</span>
+-							<p>
+-								<a href="https://www.c-linkage.co.jp/jscn2026/" rel="noopener noreferrer">
+-									第56回 日本臨床神経生理学会 学術大会/第63回 日本臨床神経生理学会 技術講習会のお知らせ
+-								</a>
+-							</p>
+-						</li>
+ 						<li>
+ 							2025.12.05
+ 							<span>

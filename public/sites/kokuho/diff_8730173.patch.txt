@@ -1,0 +1,122 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index c33b9d053..b72e7a8d9 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -192,6 +192,32 @@
+ 			</h2>
+ 			<div>
+ 				<ul>
++					<li>
++						<p>
++							2026年12月28日
++						</p>
++						<p>
++							統計情報
++						</p>
++						<p>
++							<a href="https://www.kokuho.or.jp/statistics/iryouhi/2026-0729-0946-11.html" rel="noopener noreferrer">
++								「医療費速報　令和8年9月診療分」等を掲載しました。
++							</a>
++						</p>
++					</li>
++					<li>
++						<p>
++							2026年12月28日
++						</p>
++						<p>
++							統計情報
++						</p>
++						<p>
++							<a href="statistics/kaigo/index.html" rel="noopener noreferrer">
++								「介護給付費の状況 令和8年9月」等を掲載しました。
++							</a>
++						</p>
++					</li>
+ 					<li>
+ 						<p>
+ 							2026年12月23日
+@@ -288,45 +314,6 @@
+ 							（外部リンク）
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年12月10日
+-						</p>
+-						<p>
+-							入札情報
+-						</p>
+-						<p>
+-							<a href="bid/index.html" rel="noopener noreferrer">
+-								入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年11月30日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/statistics/iryouhi/2026-0729-0946-11.html" rel="noopener noreferrer">
+-								「医療費速報　令和8年8月診療分」等を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年11月30日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="statistics/kaigo/index.html" rel="noopener noreferrer">
+-								「介護給付費の状況 令和8年8月」等を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年11月24日
+@@ -418,38 +405,6 @@
+ 							</a>
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年10月23日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								広島
+-							</a>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								県在宅保健師等会会報を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年10月19日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								島根
+-							</a>
+-							<a href="https://www.kokuho.or.jp/hoken/home.html" rel="noopener noreferrer">
+-								県在宅保健師等会会報を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年10月13日

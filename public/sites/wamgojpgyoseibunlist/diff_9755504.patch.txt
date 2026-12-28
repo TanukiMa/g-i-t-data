@@ -1,0 +1,75 @@
+diff --git a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+index bb95fc6fa..8a82a1dc1 100644
+--- a/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
++++ b/sites/wamgojpgyoseibunlist/jp/go/wam/gyoseiShiryou-bun-list-bun1-010.html
+@@ -1968,6 +1968,17 @@
+ 											</tr>
+ 										</thead>
+ 										<tbody>
++											<tr>
++												<td>
++													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
++													<a href="detail-list?bun=010010020" rel="noopener noreferrer" title="介護給付費分科会">
++														介護給付費分科会
++													</a>
++												</td>
++												<td>
++													2026/12/28
++												</td>
++											</tr>
+ 											<tr>
+ 												<td>
+ 													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+@@ -2012,17 +2023,6 @@
+ 													2026/12/24
+ 												</td>
+ 											</tr>
+-											<tr>
+-												<td>
+-													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+-													<a href="detail-list?bun=010010020" rel="noopener noreferrer" title="介護給付費分科会">
+-														介護給付費分科会
+-													</a>
+-												</td>
+-												<td>
+-													2026/12/22
+-												</td>
+-											</tr>
+ 											<tr>
+ 												<td>
+ 													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+@@ -2657,6 +2657,17 @@
+ 											</tr>
+ 										</thead>
+ 										<tbody>
++											<tr>
++												<td>
++													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
++													<a href="detail-list?bun=010020250" rel="noopener noreferrer" title="疾病対策部会│難病対策委員会">
++														疾病対策部会│難病対策委員会
++													</a>
++												</td>
++												<td>
++													2026/12/28
++												</td>
++											</tr>
+ 											<tr>
+ 												<td>
+ 													<img alt="" src="/content/css/img/icon_szl_new.gif" title="新着アイコン">
+@@ -2740,16 +2751,6 @@
+ 													2026/06/03
+ 												</td>
+ 											</tr>
+-											<tr>
+-												<td>
+-													<a href="detail-list?bun=010020250" rel="noopener noreferrer" title="疾病対策部会│難病対策委員会">
+-														疾病対策部会│難病対策委員会
+-													</a>
+-												</td>
+-												<td>
+-													2025/12/25
+-												</td>
+-											</tr>
+ 											<tr>
+ 												<td>
+ 													<a href="detail-list?bun=010020010" rel="noopener noreferrer" title="厚生科学審議会">
