@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t gemmed</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/gemmed.xml</id>
-  <updated>2026-12-29T03:33:07Z</updated>
+  <updated>2026-12-29T07:36:03Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/gemmed.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>gemmed: 追加：「新たな分娩費、診療側は『基本単価＋αで60万円超』を再要望、顔認証カードリーダー更新時に周辺機器更新は必須でない―社保審・医療保険部会」（2026.12.29）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/e945c415cd272d171e00f449f0d25b96cbe1c8fb</id>
+    <updated>2026-12-29T07:36:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;追加：「新たな分娩費、診療側は『基本単価＋αで60万円超』を再要望、顔認証カードリーダー更新時に周辺機器更新は必須でない―社保審・医療保険部会」（2026.12.29）&lt;/li&gt;&lt;li&gt;変更：「『訪問看護、居宅介護支援等の処遇改善加算』も他サービスと同様に拡充、27年8月から介護施設の基準費用額引き上げ―社保審・介護給付費分科会」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「介護従事者の賃金『月2万6000円増』を可能とする2027年度介護報酬改定を実施、介護利用料2割負担の対象を拡大―上野厚労相（2）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_e945c41.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>gemmed: 追加：「有床診療所は2026年10月末に施設数4934施設、ベッド数6万4214床に減少、27年末に4700施設・28年1月に6万床を割る可能性」（2026.12.29）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/15f53bfc4fe690b03924079711e72d139a5714ca</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-09T03:33:22Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「漢方製剤「柴苓湯」では「間質性肺炎」に留意、空咳、息切れ・息苦しさ、発熱等出現時は速やかに医療機関受診するよう指導を―PMDA」（2026.12.9.）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「介護サービス利用料「2割」対象者拡大をどう考えるか？2015年の2割負担導入時には「利用控え→状態悪化」は生じなかった—社保審・介護保険部会」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「人工心臓弁など新たな医療機器の保険適用を踏まえ、新機器を用いる手術の点数算定ルールを新設—厚労省」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_347412a.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gemmed: 追加: 「糖尿病治療薬のメトホルミン塩酸塩とその配合剤、「ミトコンドリア病の患者」には投与しないことが望ましい—厚労省」（2026.12.9.）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/a88b0d6f4f76f0dc52073ec13847a57e8bbe1235</id>
-    <updated>2026-12-08T22:32:58Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「糖尿病治療薬のメトホルミン塩酸塩とその配合剤、「ミトコンドリア病の患者」には投与しないことが望ましい—厚労省」（2026.12.9.）&lt;/li&gt;&lt;li&gt;変更: 「2027年度の費用対効果評価制度改革では「透明性の確保」などが中心、「価格調整範囲の拡大」などは宿題に—中医協（3）」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「2026年度の薬価乖離率は4.4％に縮小、ただし乖離率の大きな「値引き販売している医薬品」カテゴリもある―中医協（2）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_a88b0d6.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
