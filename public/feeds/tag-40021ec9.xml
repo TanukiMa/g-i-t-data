@@ -2,12 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 公的機関</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-40021ec9.xml</id>
-  <updated>2026-12-28T22:32:45Z</updated>
+  <updated>2026-12-29T03:33:08Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-40021ec9.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>独立行政法人 医薬品医療機器総合機構(PMDA): 変更：「調達予定案件一覧」（2026年12月14日）の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/pmda/011ae4549d17fec2ed886e641ec7e765bc17ae47</id>
+    <updated>2026-12-29T03:33:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「調達予定案件一覧」（2026年12月14日）の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「事務補助員（医薬品・医療機器の審査等に関する事務補助（事務系））の募集について」（2026年12月14日）の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_011ae45.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 新潟大学 保健管理センター 講師公募ほか教職員・医療職の公募情報が複数追加され、一部の従来案件の記載が消えました。</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/81d28bcc2ab1f002f33a2c0cdbe1231be0b6099a</id>
@@ -350,12 +357,5 @@
     <updated>2026-12-24T22:36:08Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/pmda/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;追加：2026年12月24日「「バイオ後続品」のページを更新しました」&lt;/li&gt;&lt;li&gt;変更：「MID-NET Update 2027の受付を開始しました」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmda.go.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/pmda/diff_46a6e68.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.pmda.go.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>大学病院医療情報ネットワークセンター(UMIN): 追加: 年末年始のお問い合わせ対応について（2026.12.24掲載）として、通常業務休止期間が2026年12月29日（火）～2027年1月3日（日）であることが追加され、システ…</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/uminacjp/6c282d9c746b3930bd0e11bee29db8fb489e1109</id>
-    <updated>2026-12-24T07:36:10Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/uminacjp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 年末年始のお問い合わせ対応について（2026.12.24掲載）として、通常業務休止期間が2026年12月29日（火）～2027年1月3日（日）であることが追加され、システム障害以外のお問い合わせへの対応や2027年1月4日（月）からの業務再開に関する案内が掲載されました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.umin.ac.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/uminacjp/diff_6c282d9.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.umin.ac.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
