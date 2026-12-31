@@ -1,0 +1,16 @@
+diff --git a/sites/medorjp/jp/or/med/index.html b/sites/medorjp/jp/or/med/index.html
+index a9a46a868..64e469e1f 100644
+--- a/sites/medorjp/jp/or/med/index.html
++++ b/sites/medorjp/jp/or/med/index.html
+@@ -210,6 +210,11 @@
+ 			<div>
+ 			</div>
+ 			<ul>
++				<li>
++					<a href="/nichiionline/article/013013.html" rel="noopener noreferrer">
++						<img alt="日医on-line 令和９年　年頭所感" src="/n_images/mainvisual_ol_r09_greeting.jpg">
++					</a>
++				</li>
+ 				<li>
+ 					<a href="/doctor/sys/jma_sys/004784.html" rel="noopener noreferrer">
+ 						<img alt="令和８年度日本医師会医療情報システム協議会【令和9年3月13日、14日開催】" src="/n_images/mainvisual_55.jpg">
