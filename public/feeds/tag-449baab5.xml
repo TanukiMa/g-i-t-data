@@ -2,12 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>G醫t 分類: 報道・情報</title>
   <id>tag:giiit.goudge.org,2026:g-i-t-data/feeds/tag-449baab5.xml</id>
-  <updated>2026-12-31T22:35:18Z</updated>
+  <updated>2027-01-01T03:35:36Z</updated>
   <link rel="self" type="application/atom+xml" href="https://giiit.goudge.org/feeds/tag-449baab5.xml" />
   <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites.html" />
   <author>
     <name>G醫t</name>
   </author>
+  <entry>
+    <title>薬事日報: 内容に実質的な変更はありません（表示の調整のみ）。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/cf0315ccb74ff3e372e0dd1d07ce2232b9054447</id>
+    <updated>2027-01-01T03:35:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
+    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_cf0315c.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>メディカルトリビューン: 変更: 「【眼科・柳 靖雄】が読み解く重要論文3選」の記載が消えました。</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/6e1b52f460a5bb6481ff94451772ef19c2f1d02e</id>
+    <updated>2027-01-01T03:35:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【眼科・柳 靖雄】が読み解く重要論文3選」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_6e1b52f.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>gemmed: 追加: 「2026年中の新成人（18歳）数は110万人で前年から1万人増、しかし出生数は減少しており「社会保障制度」維持等に大きな課題―総務省」（2027.1.1.）</title>
+    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/b89a6515e381136edd3e4f049d77ea6da4876126</id>
+    <updated>2027-01-01T03:35:34Z</updated>
+    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
+    <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 「2026年中の新成人（18歳）数は110万人で前年から1万人増、しかし出生数は減少しており「社会保障制度」維持等に大きな課題―総務省」（2027.1.1.）&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「新人看護師が「知識不足・確認不足・焦り」などから薬剤投与を誤る事故も散発、周囲による十分なフォローが重要―医療機能評価機構」の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「標準的な出産への新たな分娩費、診療側は「産科医療機関の経営維持」を、支払側は「周産期医療体制の再構築」を重視―中医協」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_b89a651.html"&gt;差分&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>薬事日報: 追加：薬事日報　2027/01/01　新春随想　2027年　新年（2027年01月01日）</title>
     <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/56e306f856232f1b83f2f352c8c0d9e2accd3720</id>
@@ -336,26 +357,5 @@
     <updated>2026-12-24T03:36:33Z</updated>
     <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
     <content type="html">&lt;ul&gt;&lt;li&gt;&lt;strong&gt;変更&lt;/strong&gt;: 「【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ」ほか 10 件の記載が消えました。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【総務省調査】医薬品研究費が過去最高‐研究者数も1割増に反転&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【臨床薬理学会で報告】使用成績調査、低い認知度‐意義啓発の重要性訴える&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【シスメックス】特設サイト「Sysmex MIRAI Lab.」を開設‐血液検査で医療の未来はどう変わる？&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【日立／日立ハイテク／藤田医大】放射線治療後の経過予測AI技術を開発‐治療前のCT画像・臨床…&lt;/li&gt;&lt;li&gt;&lt;strong&gt;追加&lt;/strong&gt;: 【新製品】女性のための飲み会サプリ「ノムクミン」新発売　ベルタ&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_7b59a9d.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>メディカルトリビューン: 内容に実質的な変更はありません（表示の調整のみ）。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/medicaltribune/dd46688242b5203f7d9bcc4be65c4d59e5c938a5</id>
-    <updated>2026-12-24T03:36:32Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/medicaltribune/history.html" />
-    <content type="html">&lt;p&gt;内容に実質的な変更はありません（表示の調整のみ）。&lt;/p&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://medical-tribune.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/medicaltribune/diff_dd46688.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://medical-tribune.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>gemmed: 追加: 「がん悪液質治療に用いる「エドルミズ錠」、刺激伝導系障害・肝機能障害患者は禁忌、心・肝機能の定期チェックも―PMDA」（2026.12.24.）</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/gemmed/d04e881e0d9b1d8bddfe7ee5c1cde745b854319b</id>
-    <updated>2026-12-24T03:36:31Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/gemmed/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;追加: 「がん悪液質治療に用いる「エドルミズ錠」、刺激伝導系障害・肝機能障害患者は禁忌、心・肝機能の定期チェックも―PMDA」（2026.12.24.）&lt;/li&gt;&lt;li&gt;変更: 「地域医療構想の実現に向け「原案・ビジョン提示する司令塔機能」「準急性期拠点病院」「機能決定病院への支援」などが必要—日病・相澤会長」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更: 「2027年度薬価中間年改定の骨格固まる、2025年度改定を踏襲するとともに医薬品安定供給・革新的新薬の評価を組み合わせ―中医協（2）」の記載が消えました。&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://gemmed.ghc-j.com/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/gemmed/diff_d04e881.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://gemmed.ghc-j.com/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>薬事日報: 変更：「【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も」の記載が消えました。</title>
-    <id>tag:giiit.goudge.org,2026:g-i-t-data/yakujicojp/58c0faf36fd215985024821173af5ec7d8db2596</id>
-    <updated>2026-12-23T22:38:20Z</updated>
-    <link rel="alternate" type="text/html" href="https://giiit.goudge.org/sites/yakujicojp/history.html" />
-    <content type="html">&lt;ul&gt;&lt;li&gt;変更：「【MR認定センター】MR総数が12年連続減少‐新人に薬剤師資格者期待も」の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【厚労省調査】ポリファーマシー認知6％‐用語の難しさ浸透の壁に」ほか2件の記載が消えました。&lt;/li&gt;&lt;li&gt;変更：「【タニタ】『タニタ健康大賞』、日本プロ野球選手会に贈呈」ほか3件の記載が消えました。&lt;/li&gt;&lt;li&gt;追加：【ツムラ】「相談漢方」を薬用養命酒に‐薬剤師の適正使用支援へ&lt;/li&gt;&lt;li&gt;追加：【医薬品イノベ評価研】薬価に別枠分上乗せ提案‐MFN参照リスク対応で&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;small&gt;gemini-3.5-flash-lite による要約&lt;/small&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.yakuji.co.jp/"&gt;確認先のページ&lt;/a&gt; ・ &lt;a href="https://giiit.goudge.org/sites/yakujicojp/diff_58c0faf.html"&gt;差分&lt;/a&gt; ・ &lt;a href="https://web.archive.org/web/https://www.yakuji.co.jp/"&gt;Wayback Machine&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
