@@ -1,0 +1,38 @@
+diff --git a/sites/jahisorjp/jp/jahis/index.html b/sites/jahisorjp/jp/jahis/index.html
+index a02622319..8aa725594 100644
+--- a/sites/jahisorjp/jp/jahis/index.html
++++ b/sites/jahisorjp/jp/jahis/index.html
+@@ -314,6 +314,16 @@
+ 								</h2>
+ 								<table>
+ 									<tbody>
++										<tr>
++											<th>
++												2027/01/01
++											</th>
++											<td>
++												<a href="https://www.jahis.jp/topics_detail14/id=1287" rel="noopener noreferrer">
++													新年のご挨拶
++												</a>
++											</td>
++										</tr>
+ 										<tr>
+ 											<th>
+ 												2026/12/15
+@@ -504,16 +514,6 @@
+ 												</a>
+ 											</td>
+ 										</tr>
+-										<tr>
+-											<th>
+-												2025/08/28
+-											</th>
+-											<td>
+-												<a href="https://www.jahis.jp/sections/id=574?contents_type=29" rel="noopener noreferrer">
+-													「JAHIS医療情報システムにおける無線通信技術利用ガイド」(セキュリティ委員会 セキュアトークンWG)を掲載しました
+-												</a>
+-											</td>
+-										</tr>
+ 									</tbody>
+ 								</table>
+ 							</div>
