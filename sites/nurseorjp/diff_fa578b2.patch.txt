@@ -1,0 +1,105 @@
+diff --git a/sites/nurseorjp/jp/or/nurse/index.html b/sites/nurseorjp/jp/or/nurse/index.html
+index 4113982cb..3f044c994 100644
+--- a/sites/nurseorjp/jp/or/nurse/index.html
++++ b/sites/nurseorjp/jp/or/nurse/index.html
+@@ -249,18 +249,13 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="/nursing/training/" rel="noopener noreferrer">
+-										研修ポータルサイト
+-									</a>
+-								</li>
+-								<li>
+-									<a href="/aim/simin/episode/index.html" rel="noopener noreferrer">
+-										「忘れられない看護エピソード」
++									<a href="/system/" rel="noopener noreferrer">
++										会員の皆さまへ
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="/system/" rel="noopener noreferrer">
+-										会員の皆さまへ
++									<a href="/nursing/training/" rel="noopener noreferrer">
++										研修ポータルサイト
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -269,8 +264,8 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="/nursing/shuroanzen/n_harassment/index.html" rel="noopener noreferrer">
+-										看護現場におけるハラスメント対策
++									<a href="/nursing/rinri/" rel="noopener noreferrer">
++										看護倫理
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -279,8 +274,8 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="/nursing/rinri/" rel="noopener noreferrer">
+-										看護倫理
++									<a href="/aim/become/" rel="noopener noreferrer">
++										看護職になるには
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -293,6 +288,11 @@
+ 										看護職とは
+ 									</a>
+ 								</li>
++								<li>
++									<a href="/nursing/shuroanzen/hatarakikata/index.html" rel="noopener noreferrer">
++										看護職の働き方改革
++									</a>
++								</li>
+ 							</ul>
+ 						</div>
+ 						<div>
+@@ -477,6 +477,21 @@
+ 				</span>
+ 			</h2>
+ 			<ul>
++				<li>
++					<span>
++						2026/12/07
++					</span>
++					<span>
++						掲載のお知らせ
++					</span>
++					<div>
++						<a href="/system/index.html" rel="noopener noreferrer">
++							2026年度都道府県看護協会職能委員会の活動に関する情報収集の結果を「キャリナース」に掲載しました。
++						</a>
++						<div>
++						</div>
++					</div>
++				</li>
+ 				<li>
+ 					<span>
+ 						2026/12/07
+@@ -621,21 +636,6 @@
+ 						</a>
+ 					</div>
+ 				</li>
+-				<li>
+-					<span>
+-						2026/11/20
+-					</span>
+-					<span>
+-						掲載のお知らせ
+-					</span>
+-					<div>
+-						<a href="/nursing/anzen/jikocho.html#movie" rel="noopener noreferrer">
+-							「医療事故調査制度」に関する動画を掲載しました。
+-						</a>
+-						<div>
+-						</div>
+-					</div>
+-				</li>
+ 			</ul>
+ 			<div>
+ 				<div>

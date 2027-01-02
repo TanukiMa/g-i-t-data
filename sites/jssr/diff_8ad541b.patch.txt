@@ -1,0 +1,44 @@
+diff --git a/sites/jssr/jp/jssr/index.html b/sites/jssr/jp/jssr/index.html
+index 65fd0b35b..31b10df97 100644
+--- a/sites/jssr/jp/jssr/index.html
++++ b/sites/jssr/jp/jssr/index.html
+@@ -325,6 +325,19 @@
+ 						</li>
+ 					</ul>
+ 					<div>
++						<dl>
++							<dt>
++								2026.12.18
++								<span>
++									学会からのお知らせ
++								</span>
++							</dt>
++							<dd>
++								<a href="nexus.php" rel="noopener noreferrer">
++									学会準機関誌『睡眠医療ネクサス』（2巻4号）発行のご案内
++								</a>
++							</dd>
++						</dl>
+ 						<dl>
+ 							<dt>
+ 								2026.12.02
+@@ -1336,6 +1349,19 @@
+ 						</dl>
+ 					</div>
+ 					<div>
++						<dl>
++							<dt>
++								2026.12.18
++								<span>
++									学会からのお知らせ
++								</span>
++							</dt>
++							<dd>
++								<a href="nexus.php" rel="noopener noreferrer">
++									学会準機関誌『睡眠医療ネクサス』（2巻4号）発行のご案内
++								</a>
++							</dd>
++						</dl>
+ 						<dl>
+ 							<dt>
+ 								2026.12.02

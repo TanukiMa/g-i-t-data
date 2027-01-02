@@ -1,0 +1,32 @@
+diff --git a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+index b2bd8a792..7865c1703 100644
+--- a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
++++ b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+@@ -189,6 +189,13 @@
+ 							新着情報
+ 						</h2>
+ 						<ul>
++							<li>
++								「
++								<a href="region/program/kinki_41.htm" rel="noopener noreferrer">
++									第41回日本体力医学会近畿地方会
++								</a>
++								」一般演題募集延長のご案内（2026/12/11）
++							</li>
+ 							<li>
+ 								「
+ 								<a href="region/program/kantou_178.pdf" rel="noopener noreferrer">
+@@ -202,13 +209,6 @@
+ 								</a>
+ 								（2026/11/27）
+ 							</li>
+-							<li>
+-								「
+-								<a href="region/program/kinki_41.htm" rel="noopener noreferrer">
+-									第41回日本体力医学会近畿地方会
+-								</a>
+-								」開催案内・一般演題募集のご案内（2026/11/26）
+-							</li>
+ 							<li>
+ 								<a href="recent-topics/index.htm" rel="noopener noreferrer">
+ 									体力医科学に関する最近のトピック

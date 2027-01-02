@@ -1,0 +1,157 @@
+diff --git a/sites/jsge/jp/or/jsge/index.html b/sites/jsge/jp/or/jsge/index.html
+index c0707f0f2..4f72829e6 100644
+--- a/sites/jsge/jp/or/jsge/index.html
++++ b/sites/jsge/jp/or/jsge/index.html
+@@ -1534,72 +1534,82 @@
+ 																		</div>
+ 																		<ul>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261202/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/%e8%a8%ba%e7%99%82%e3%82%ac%e3%82%a4%e3%83%89%e3%83%a9%e3%82%a4%e3%83%b3-%e3%83%91%e3%83%96%e3%83%aa%e3%83%83%e3%82%af%e3%82%b3%e3%83%a1%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e3%81%ae%e3%81%8a%e7%9f%a5/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年12月02日
++																						2026年12月03日
+ 																					</time>
+ 																					<span>
+ 																						学会より
+ 																					</span>
+ 																					<h3>
+-																						2027年度年会費請求について（重要）
++																						診療ガイドライン パブリックコメント募集のお知らせ
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261126/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261202-2/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年11月26日
++																						2026年12月02日
+ 																					</time>
+ 																					<span>
+-																						専門医関連
++																						周知依頼
+ 																					</span>
+ 																					<h3>
+-																						2027年第37回消化器病専門医試験 専門医認定申請のご案内（申請準備・確認）
++																						日本医学会・厚生労働省等からの周知依頼
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261120-2/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261202/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年11月20日
++																						2026年12月02日
+ 																					</time>
+ 																					<span>
+-																						周知依頼
++																						学会より
+ 																					</span>
+ 																					<h3>
+-																						APAGE Newsletter – APDNews Nov 2026発行について
++																						2027年度年会費請求について（重要）
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/committee-on-healthy-eating-and-digestive-diseases/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261126/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年11月19日
++																						2026年11月26日
+ 																					</time>
+ 																					<span>
+-																						学会より
++																						専門医関連
+ 																					</span>
+ 																					<h3>
+-																						食と消化器病委員会のホームページ更新のお知らせ
++																						2027年第37回消化器病専門医試験 専門医認定申請のご案内（申請準備・確認）
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261120/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261120-2/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年11月19日
++																						2026年11月20日
+ 																					</time>
+ 																					<span>
+-																						専門医関連
++																						周知依頼
+ 																					</span>
+ 																					<h3>
+-																						2026年（第36回）消化器病専門医試験（2026年10月4日実施）結果通知について
++																						APAGE Newsletter – APDNews Nov 2026発行について
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+ 																		</ul>
+ 																		<ul>
++																			<li>
++																				<a href="https://www.jsge.or.jp/news/%e8%a8%ba%e7%99%82%e3%82%ac%e3%82%a4%e3%83%89%e3%83%a9%e3%82%a4%e3%83%b3-%e3%83%91%e3%83%96%e3%83%aa%e3%83%83%e3%82%af%e3%82%b3%e3%83%a1%e3%83%b3%e3%83%88%e5%8b%9f%e9%9b%86%e3%81%ae%e3%81%8a%e7%9f%a5/" rel="noopener noreferrer">
++																					<time>
++																						2026年12月03日
++																					</time>
++																					<h3>
++																						診療ガイドライン パブリックコメント募集のお知らせ
++																					</h3>
++																				</a>
++																			</li>
+ 																			<li>
+ 																				<a href="https://www.jsge.or.jp/news/20261202/" rel="noopener noreferrer">
+ 																					<time>
+@@ -1640,16 +1650,6 @@
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+-																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261104/" rel="noopener noreferrer">
+-																					<time>
+-																						2026年11月04日
+-																					</time>
+-																					<h3>
+-																						2026年度（第7回）日本消化器病学会女性研究者賞 JSGE Women Scient...
+-																					</h3>
+-																				</a>
+-																			</li>
+ 																		</ul>
+ 																		<ul>
+ 																			<li>
+@@ -1704,6 +1704,16 @@
+ 																			</li>
+ 																		</ul>
+ 																		<ul>
++																			<li>
++																				<a href="https://www.jsge.or.jp/news/20261202-2/" rel="noopener noreferrer">
++																					<time>
++																						2026年12月02日
++																					</time>
++																					<h3>
++																						日本医学会・厚生労働省等からの周知依頼
++																					</h3>
++																				</a>
++																			</li>
+ 																			<li>
+ 																				<a href="https://www.jsge.or.jp/news/20261120-2/" rel="noopener noreferrer">
+ 																					<time>
+@@ -1744,16 +1754,6 @@
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+-																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261005/" rel="noopener noreferrer">
+-																					<time>
+-																						2026年10月05日
+-																					</time>
+-																					<h3>
+-																						第3報 「ガストログラフイン経口・注腸用」限定出荷について（周知依頼）
+-																					</h3>
+-																				</a>
+-																			</li>
+ 																		</ul>
+ 																		<ul>
+ 																			<li>

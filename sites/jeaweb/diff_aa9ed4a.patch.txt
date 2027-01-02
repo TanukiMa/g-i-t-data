@@ -1,0 +1,44 @@
+diff --git a/sites/jeaweb/jp/jeaweb/index.html b/sites/jeaweb/jp/jeaweb/index.html
+index 8cf98af50..85fc228ab 100644
+--- a/sites/jeaweb/jp/jeaweb/index.html
++++ b/sites/jeaweb/jp/jeaweb/index.html
+@@ -346,6 +346,19 @@
+ 							関連団体からのお知らせ
+ 						</h2>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026年12月02日
++									</time>
++									<span>
++										募集
++									</span>
++									<a href="https://jeaweb.jp/jeanews/network/individual.html?entry_id=2907" rel="noopener noreferrer">
++										【内閣府食品安全委員会】食品安全モニター募集のご案内
++									</a>
++								</h3>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -398,19 +411,6 @@
+ 									</a>
+ 								</h3>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026年11月25日
+-									</time>
+-									<span>
+-										周知依頼
+-									</span>
+-									<a href="https://jeaweb.jp/jeanews/network/individual.html?entry_id=2899" rel="noopener noreferrer">
+-										【環境省】エコチル調査データ共有 説明会のご案内
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 						<div>
+ 							<a href="https://jeaweb.jp/jeanews/network/index.html" rel="noopener noreferrer">

@@ -1,0 +1,336 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 980551d8b..e828f5600 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2370,6 +2370,70 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/drug-reviews/about-reviews/p-drugs/0028.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													審査
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「申請電子データ提出に関する技術情報」を更新しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/rs-std-jp/standards-development/guidance-guideline/0003.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													基準
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/about-pmda/outline/0016.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													専門委員名簿を更新しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/recruit/0881.html" rel="noopener noreferrer">
++												<p>
++													2026年12月3日
++												</p>
++												<p>
++													採用
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition/1714.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2632,70 +2696,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/procurements/public-bidding/general-competition/1712.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月27日
+-												</p>
+-												<p>
+-													調達
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													令和8年度（2028年度） PMDA-ATC Seminar2027に係る海外参加者招へい事業の委託
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/procurements/contract-info/0002.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月27日
+-												</p>
+-												<p>
+-													調達
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													契約締結状況について
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/about-pmda/news-release/0107.pdf" rel="noopener noreferrer">
+-												<p>
+-													2026年11月27日
+-												</p>
+-												<p>
+-													その他
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/review-services/gmp-qms-gctp/gmp/0023.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月27日
+-												</p>
+-												<p>
+-													審査
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2714,6 +2714,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/drug-reviews/about-reviews/p-drugs/0028.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「申請電子データ提出に関する技術情報」を更新しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/f2f-pre/consultations/0005.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2779,9 +2795,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													GMPラウンドテーブル会議（地方開催：福島）の開催報告を掲載しました
+ 												</p>
+@@ -3120,26 +3133,23 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月1日
+-												</p>
++											<a href="/rs-std-jp/standards-development/guidance-guideline/0003.html" rel="noopener noreferrer">
+ 												<p>
+-													薬局方
++													2026年12月4日
+ 												</p>
+ 												<p>
+-													パブコメ
++													基準
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													日本薬局方収載原案に関する改正案の報告について（2026年12月）
++													治療抵抗性高血圧症に対する治療薬の開発にあたっての留意事項（Early Consideration）（日本語・英訳版）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html" rel="noopener noreferrer">
++											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0269.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月1日
+ 												</p>
+@@ -3153,12 +3163,12 @@
+ 													New
+ 												</p>
+ 												<p>
+-													日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）
++													日本薬局方収載原案に関する改正案の報告について（2026年12月）
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html" rel="noopener noreferrer">
++											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0268.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月1日
+ 												</p>
+@@ -3172,33 +3182,26 @@
+ 													New
+ 												</p>
+ 												<p>
+-													日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）
++													日本薬局方収載原案に関するご意見の募集について（2026年12月分 その1）
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/rs-std-jp/standards-development/guidance-guideline/0006.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月19日
+-												</p>
++											<a href="/rs-std-jp/standards-development/jp/pub-comments/jp/0270.html" rel="noopener noreferrer">
+ 												<p>
+-													基準
++													2026年12月1日
+ 												</p>
+ 												<p>
+-													小児用医薬品開発に関する治験相談についてのQ&A（英訳版）を掲載しました
++													薬局方
+ 												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/rs-std-jp/standards-development/guidance-guideline/0003.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年11月19日
++													パブコメ
+ 												</p>
+ 												<p>
+-													基準
++													New
+ 												</p>
+ 												<p>
+-													「DNAシークエンサーを使用したコンパニオン診断薬等の同等性評価に関する留意事項（Early Consideration）」について 、及び「治験実施施設で選択された検査で患者組入れが行われ、有効性及び安全性が検証された医薬品のコンパニオン診断薬等の開発にかかる留意事項（Early Consideration）」について（日本語・英訳版）を掲載しました
++													日本薬局方収載原案に関するご意見の募集について（2026年12月分 その2）
+ 												</p>
+ 											</a>
+ 										</li>
+@@ -3289,6 +3292,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/about-pmda/outline/0016.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													専門委員名簿を更新しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/recruit/0881.html" rel="noopener noreferrer">
++												<p>
++													2026年12月3日
++												</p>
++												<p>
++													採用
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													事務補助員（医薬品等の安全性情報の収集業務（技術系））の募集について
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition/1714.html" rel="noopener noreferrer">
+ 												<p>
+@@ -3361,9 +3396,6 @@
+ 												<p>
+ 													その他
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													医療従事者からの副反応疑い報告、副作用・感染症・不具合報告及び患者報告のオンライン報告による受付の一時停止について[381KB]（2026年11月27日）
+ 												</p>
+@@ -3408,19 +3440,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/about-pmda/news-release/0098.pdf" rel="noopener noreferrer">
+-												<p>
+-													2026年11月19日
+-												</p>
+-												<p>
+-													その他
+-												</p>
+-												<p>
+-													新霞が関ビル全館停電に伴うファクシミリによる受付の一時停止について[156KB]（2026年11月19日）
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>

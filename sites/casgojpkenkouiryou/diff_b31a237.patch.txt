@@ -1,0 +1,22 @@
+diff --git a/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html b/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
+index 1f9c355b6..7abd6fb3e 100644
+--- a/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
++++ b/sites/casgojpkenkouiryou/jp/go/cas/jp-seisakukaigi-kenkouiryou.html
+@@ -162,6 +162,17 @@
+ 						トピックス
+ 					</h2>
+ 					<ul>
++						<li>
++							<span>
++								令和８年12月23日
++							</span>
++							<span>
++								<a href="iyakuhin/iyakuhinkyougikai_dai3/gijisidai.html" rel="noopener noreferrer">
++									第３回 医薬品開発協議会
++								</a>
++								が開催されました。
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								令和８年12月14日

@@ -1,0 +1,82 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index 66fcd63b3..2adf2ea4d 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -701,12 +701,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													トピックス
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/20270207_RS.html" rel="noopener noreferrer">
+-											患者・市民参画シンポジウム「ALS臨床試験の近未来展望」開催のお知らせ
++										<a href="/news/topics/20250630-2.html" rel="noopener noreferrer">
++											（情報更新）情報提供：PMDA 広報誌『PMDA Updates』2026 No.3 が発行されました
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -716,12 +716,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													事業に関するお知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270112taiwa.html" rel="noopener noreferrer">
+-											（令和9年1月12日開催）対話シリーズ「一緒に考えよう、これからのPPI」（第2回）開催について（AMED研究班...
++										<a href="/news/program/20270207_RS.html" rel="noopener noreferrer">
++											患者・市民参画シンポジウム「ALS臨床試験の近未来展望」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -735,23 +735,23 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/souyakukibansympo20270323.html" rel="noopener noreferrer">
+-											（令和9年3月23日開催）「創薬基盤推進研究事業 公開シンポジウム」開催のお知らせ
++										<a href="/news/event/20270112taiwa.html" rel="noopener noreferrer">
++											（令和9年1月12日開催）対話シリーズ「一緒に考えよう、これからのPPI」（第2回）開催について（AMED研究班...
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月22日
++												令和8年12月23日
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
+-											「再生医療市民パートナープログラム参加者募集」のご案内
++										<a href="/news/event/souyakukibansympo20270323.html" rel="noopener noreferrer">
++											（令和9年3月23日開催）「創薬基盤推進研究事業 公開シンポジウム」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -761,12 +761,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													その他お知らせ
++													事業に関するお知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/other/20261222.html" rel="noopener noreferrer">
+-											オンライン課題評価システム（ARS）の停止について
++										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
++											「再生医療市民パートナープログラム参加者募集」のご案内
+ 										</a>
+ 									</li>
+ 								</ul>

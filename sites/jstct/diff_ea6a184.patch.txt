@@ -1,0 +1,48 @@
+diff --git a/sites/jstct/jp/or/jstct/index.html b/sites/jstct/jp/or/jstct/index.html
+index 892360c76..fcda19f41 100644
+--- a/sites/jstct/jp/or/jstct/index.html
++++ b/sites/jstct/jp/or/jstct/index.html
+@@ -715,6 +715,21 @@
+ 			お知らせ
+ 		</h2>
+ 		<div>
++			<div>
++				<div>
++					<div>
++						情報提供
++					</div>
++				</div>
++				<div>
++					2026年12月2日
++				</div>
++				<div>
++					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=851" rel="noopener noreferrer">
++						造血幹細胞移植支援システムの改修による仕様変更について
++					</a>
++				</div>
++			</div>
+ 			<div>
+ 				<div>
+ 					<div>
+@@ -931,21 +946,6 @@
+ 					</a>
+ 				</div>
+ 			</div>
+-			<div>
+-				<div>
+-					<div>
+-						認定医
+-					</div>
+-				</div>
+-				<div>
+-					2026年9月3日
+-				</div>
+-				<div>
+-					<a href="https://www.jstct.or.jp/modules/news/index.php?content_id=830" rel="noopener noreferrer">
+-						2026年度 認定医認定申請の受付について
+-					</a>
+-				</div>
+-			</div>
+ 		</div>
+ 		<div>
+ 			<a href="/modules/newslist/" rel="noopener noreferrer">

@@ -1,0 +1,15 @@
+diff --git a/sites/jshporjp/jp/or/jshp/index.html b/sites/jshporjp/jp/or/jshp/index.html
+index 79161e90f..864606040 100644
+--- a/sites/jshporjp/jp/or/jshp/index.html
++++ b/sites/jshporjp/jp/or/jshp/index.html
+@@ -400,7 +400,9 @@
+ 				</div>
+ 				<br>
+ 				<div>
+-					<img src="img/slide-04.jpg" width="100%">
++					<a href="https://jshp.info/entry/users/info/2026koureisha" rel="noopener noreferrer">
++						<img src="img/slide-20.jpg" width="100%">
++					</a>
+ 				</div>
+ 				<div>
+ 					<div>

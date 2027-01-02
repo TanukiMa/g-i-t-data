@@ -1,0 +1,44 @@
+diff --git a/sites/jgagrjp/jp/gr/jga/index.html b/sites/jgagrjp/jp/gr/jga/index.html
+index ac8d56f56..adaef6fa2 100644
+--- a/sites/jgagrjp/jp/gr/jga/index.html
++++ b/sites/jgagrjp/jp/gr/jga/index.html
+@@ -1140,6 +1140,19 @@
+ 							<div>
+ 								<nav>
+ 									<ul>
++										<li>
++											<a href="/medical/confirm-effective.html" rel="noopener noreferrer">
++												<time>
++													2026.12.09
++												</time>
++												<span>
++													更新
++												</span>
++												<span>
++													効果・効能について情報を更新しました。
++												</span>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261207_006044.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1179,19 +1192,6 @@
+ 												</span>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="https://www.jga.gr.jp/news/261201_006042.html" rel="noopener noreferrer">
+-												<time>
+-													2026.12.01
+-												</time>
+-												<span>
+-													トピックス
+-												</span>
+-												<span>
+-													人気コンテンツ動画第45弾公開！『GE薬協コラム Factに迫る！「センスメイキング」について』
+-												</span>
+-											</a>
+-										</li>
+ 									</ul>
+ 								</nav>
+ 							</div>

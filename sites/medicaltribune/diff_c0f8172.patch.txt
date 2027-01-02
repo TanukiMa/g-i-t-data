@@ -1,0 +1,366 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index d16ac2538..12927bfde 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -379,16 +379,39 @@
+ 																		</a>
+ 																	</li>
+ 																	<li>
+-																		<a href="/special/feature/vaccine2026/" rel="noopener noreferrer">
++																		<a href="/special/feature/update2027/" rel="noopener noreferrer">
+ 																			<div>
+-																				<img alt="サービス" src="https://asset.mtweb.jp/media/2026/09/02134641/com_vaccine2026_thum_w440h275.png">
++																				<img alt="Clinical Evidence Update 2026-2027" src="https://asset.mtweb.jp/media/2026/12/28100837/com_ceupdate_thum_w440h275.jpg">
+ 																				<div>
+-																					ワクチンを予防医療のインフラに
++																					各領域の重要論文3本を厳選！
+ 																				</div>
+ 																			</div>
+ 																		</a>
+ 																	</li>
+ 																</div>
++																<div>
++																	<div>
++																		<span>
++																			2027年
++																		</span>
++																	</div>
++																	<li>
++																		<a href="/special/feature/update2027/" rel="noopener noreferrer">
++																			<div>
++																				<span>
++																					1月
++																				</span>
++																				Clinical Evidence Update 2026-2027
++																			</div>
++																		</a>
++																	</li>
++																	<li>
++																	</li>
++																	<li>
++																	</li>
++																	<li>
++																	</li>
++																</div>
+ 																<div>
+ 																	<div>
+ 																		<span>
+@@ -989,6 +1012,25 @@
+ 								<div>
+ 									<div>
+ 										<ul>
++											<div>
++												<span>
++													2027年
++												</span>
++											</div>
++											<li>
++												<a href="/special/feature/update2027/" rel="noopener noreferrer">
++													<p>
++														<span>
++															1月
++														</span>
++														Clinical Evidence Update 2026-2027
++														<span>
++															<span>
++															</span>
++														</span>
++													</p>
++												</a>
++											</li>
+ 											<div>
+ 												<span>
+ 													2026年
+@@ -1298,8 +1340,8 @@
+ 					<div>
+ 						<div>
+ 							<div>
+-								<a href="https://medical-tribune.co.jp/special/feature/insight2026/" rel="noopener noreferrer">
+-									<img alt="年末特集" src="https://asset.mtweb.jp/media/2026/11/20131259/crsl_insight2026_bn_w840h210.png">
++								<a href="https://medical-tribune.co.jp/special/feature/update2027/" rel="noopener noreferrer">
++									<img alt="Clinical Evidence Update" src="https://asset.mtweb.jp/media/2026/12/28092102/crsl_ceupdate_bn_w840h210.jpg">
+ 								</a>
+ 							</div>
+ 							<div>
+@@ -1489,13 +1531,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="補助人工心臓で心機能が回復、心臓移植を回避できる可能性" src="https://asset.mtweb.jp/media/2026/12/25183740/000839_ft.jpeg">
++																<img alt="進行がん免疫療法、分子適合度が高い例で転帰良好" src="https://asset.mtweb.jp/media/2026/12/22192910/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-22-19.28.48.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627622" rel="noopener noreferrer">
+-																			補助人工心臓で心機能が回復、心臓移植を回避できる可能性
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627032" rel="noopener noreferrer">
++																			進行がん免疫療法、分子適合度が高い例で転帰良好
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1538,20 +1580,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）" src="https://asset.mtweb.jp/media/2026/12/03120345/com_insight2026_thum_w440h275-2.png">
++																<img alt="乾癬患者へ、「もう少し良くしたい」を医師に伝えて" src="https://asset.mtweb.jp/media/2026/12/25170121/71450_photo01_v2.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624213" rel="noopener noreferrer">
+-																			医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626499" rel="noopener noreferrer">
++																			乾癬患者へ、「もう少し良くしたい」を医師に伝えて
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-27
++																			2026-12-28
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1587,20 +1629,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="医学界の墓碑銘2026―羽生田俊氏（享年78）" src="https://asset.mtweb.jp/media/2026/12/01103816/com_insight2026_thum_w440h275-1.png">
++																<img alt="補助人工心臓で心機能が回復、心臓移植を回避できる可能性" src="https://asset.mtweb.jp/media/2026/12/25183740/000839_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624828" rel="noopener noreferrer">
+-																			医学界の墓碑銘2026―羽生田俊氏（享年78）
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627622" rel="noopener noreferrer">
++																			補助人工心臓で心機能が回復、心臓移植を回避できる可能性
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-26
++																			2026-12-28
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1636,20 +1678,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="医学界の墓碑銘2026―荒川規矩男氏（享年96）" src="https://asset.mtweb.jp/media/2026/12/03120345/com_insight2026_thum_w440h275-2.png">
++																<img alt="医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）" src="https://asset.mtweb.jp/media/2026/12/03120345/com_insight2026_thum_w440h275-2.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624189" rel="noopener noreferrer">
+-																			医学界の墓碑銘2026―荒川規矩男氏（享年96）
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624213" rel="noopener noreferrer">
++																			医学界の墓碑銘2026―名郷直樹氏（1961年生まれ）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-26
++																			2026-12-27
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1685,20 +1727,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分" src="https://asset.mtweb.jp/media/2026/12/25145427/com_mounthsyounin12_thum_w440h275.jpg">
++																<img alt="医学界の墓碑銘2026―羽生田俊氏（享年78）" src="https://asset.mtweb.jp/media/2026/12/01103816/com_insight2026_thum_w440h275-1.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627570" rel="noopener noreferrer">
+-																			新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624828" rel="noopener noreferrer">
++																			医学界の墓碑銘2026―羽生田俊氏（享年78）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-25
++																			2026-12-26
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1734,20 +1776,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高齢者の3割に低価値処方、PPI長期使用が最多" src="https://asset.mtweb.jp/media/2026/12/23192530/ChatGPT-Image-20261223_LVP.jpg">
++																<img alt="医学界の墓碑銘2026―荒川規矩男氏（享年96）" src="https://asset.mtweb.jp/media/2026/12/03120345/com_insight2026_thum_w440h275-2.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627240" rel="noopener noreferrer">
+-																			高齢者の3割に低価値処方、PPI長期使用が最多
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624189" rel="noopener noreferrer">
++																			医学界の墓碑銘2026―荒川規矩男氏（享年96）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-25
++																			2026-12-26
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1783,13 +1825,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="男性不妊、治せる原因を見逃していないか" src="https://asset.mtweb.jp/media/2026/10/02110059/com_normalinterv_thum_w440h275-1-300x188-1.jpg">
++																<img alt="新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分" src="https://asset.mtweb.jp/media/2026/12/25145427/com_mounthsyounin12_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626296" rel="noopener noreferrer">
+-																			男性不妊、治せる原因を見逃していないか
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627570" rel="noopener noreferrer">
++																			新薬承認：初の経口肥満症薬、シェーグレン病薬など10成分
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1880,10 +1922,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									21
++																									29
+ 																								</span>
+ 																								<span>
+-																									21件「いいね！」されています
++																									29件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1931,10 +1973,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									12
++																									20
+ 																								</span>
+ 																								<span>
+-																									12件「いいね！」されています
++																									20件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1982,10 +2024,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									32
++																									33
+ 																								</span>
+ 																								<span>
+-																									32件「いいね！」されています
++																									33件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2494,6 +2536,16 @@
+ 												</p>
+ 											</div>
+ 										</div>
++										<div>
++											<div>
++												<a href="/special/feature/update2027/" rel="noopener noreferrer">
++													<img alt="Clinical Evidence Update 2026-2027" src="https://asset.mtweb.jp/media/2026/12/28101141/rcol_ceupdate_bn_w450h120-1.jpg">
++												</a>
++											</div>
++											<p>
++												各領域の重要論文3本を厳選！
++											</p>
++										</div>
+ 										<div>
+ 											<div>
+ 												<a href="/special/feature/insight2026/" rel="noopener noreferrer">
+@@ -2564,66 +2616,6 @@
+ 												睡眠医療、追い風の2026年
+ 											</p>
+ 										</div>
+-										<div>
+-											<div>
+-												<a href="/special/feature/ibd2026/" rel="noopener noreferrer">
+-													<img alt="IBD2026" src="https://medical-tribune.co.jp/assets/images/banners/rcol_ibd2026_bn_w450h120.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												非専門医に知ってほしい診療のコツ
+-											</p>
+-										</div>
+-										<div>
+-											<div>
+-												<a href="/special/feature/medicalfees2026/" rel="noopener noreferrer">
+-													<img alt="26年度改定から読む医療の未来" src="https://medical-tribune.co.jp/assets/images/banners/rcol_2026kaitei_bn_w450h120.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												26年度改定から読む医療の未来
+-											</p>
+-										</div>
+-										<div>
+-											<div>
+-												<a href="/special/feature/undouki2026/" rel="noopener noreferrer">
+-													<img alt="運動器の健康を守る" src="https://medical-tribune.co.jp/assets/images/banners/rcol_undouki2026_bn_w450h120.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												はかないが故に尊い運動器の健康を守る取り組みを紹介します。
+-											</p>
+-										</div>
+-										<div>
+-											<div>
+-												<a href="/special/feature/rare_diseases2026/" rel="noopener noreferrer">
+-													<img alt="つなげる、つながる希少疾患" src="https://medical-tribune.co.jp/assets/images/banners/rcol_rarediseases2026_bn_w450h120.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												専門医と非専門医、患者と社会をつなぐヒントを提示
+-											</p>
+-										</div>
+-										<div>
+-											<div>
+-												<a href="/service/quiz/lp/" rel="noopener noreferrer">
+-													<img alt="医療ウェビナー" src="https://medical-tribune.co.jp/assets/images/banners/rcol_webinar_bn_w450h120B.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												臨床医学のオリジナル動画を配信！
+-											</p>
+-										</div>
+-										<div>
+-											<div>
+-												<a href="https://medical-tribune.co.jp/rensai/?blogid=11&amp;category=%E5%8C%BB%E7%99%82%E5%B4%A9%E5%A3%8A" rel="noopener noreferrer">
+-													<img alt="医療崩壊" src="https://medical-tribune.co.jp/assets/images/banners/rcol_houkai_bn_w450h120.jpg">
+-												</a>
+-											</div>
+-											<p>
+-												医療崩壊のリアルを緊急レポート
+-											</p>
+-										</div>
+ 										<div>
+ 											<div>
+ 												<a href="/rensai/?blogid=11&amp;category=新薬エクスプレス" rel="noopener noreferrer">

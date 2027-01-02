@@ -1,0 +1,21 @@
+diff --git a/sites/med-safejp/jp/med-safe/index.html b/sites/med-safejp/jp/med-safe/index.html
+index cbdc3abee..5db4eb9cc 100644
+--- a/sites/med-safejp/jp/med-safe/index.html
++++ b/sites/med-safejp/jp/med-safe/index.html
+@@ -202,6 +202,16 @@
+ 							こちら
+ 						</a>
+ 					</div>
++					<div>
++						<strong>
++							2026.12.25
++						</strong>
++						<br>
++						第87回報告書を公開致しました。
++						<a href="pdf/report_87.pdf" rel="noopener noreferrer">
++							PDF
++						</a>
++					</div>
+ 					<div>
+ 						<strong>
+ 							2026.12.23

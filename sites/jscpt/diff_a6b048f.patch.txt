@@ -1,0 +1,19 @@
+diff --git a/sites/jscpt/jp/jscpt/index.html b/sites/jscpt/jp/jscpt/index.html
+index d9ff41f81..d2305902c 100644
+--- a/sites/jscpt/jp/jscpt/index.html
++++ b/sites/jscpt/jp/jscpt/index.html
+@@ -410,10 +410,10 @@
+ 							アドバンスト研修会
+ 						</a>
+ 						<br>
+-						2026年10月31日(土)　開催方式：WEB開催　参加申込は
+-						<a href="https://forms.gle/bZNtJCnbB4kRyRz56" rel="noopener noreferrer">
+-							こちら
+-						</a>
++						2026年10月31日(土)　開催方式：WEB開催
++						<span>
++							終了しました
++						</span>
+ 						<br>
+ 					</dd>
+ 					<dd>

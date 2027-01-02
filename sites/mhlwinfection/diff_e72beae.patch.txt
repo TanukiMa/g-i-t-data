@@ -1,0 +1,326 @@
+diff --git a/sites/mhlwinfection/jp/go/mhlw/stf-seisakunitsuite-bunya-kenkou-iryou-kenkou-kekkaku-kansenshou.html b/sites/mhlwinfection/jp/go/mhlw/stf-seisakunitsuite-bunya-kenkou-iryou-kenkou-kekkaku-kansenshou.html
+index 54998257f..a12770cff 100644
+--- a/sites/mhlwinfection/jp/go/mhlw/stf-seisakunitsuite-bunya-kenkou-iryou-kenkou-kekkaku-kansenshou.html
++++ b/sites/mhlwinfection/jp/go/mhlw/stf-seisakunitsuite-bunya-kenkou-iryou-kenkou-kekkaku-kansenshou.html
+@@ -1361,7 +1361,7 @@
+ 								</li>
+ 								<li>
+ 									<a href="#h2_free3" rel="noopener noreferrer">
+-										発生動向調査・届出
++										感染症とは
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -1370,8 +1370,8 @@
+ 									</a>
+ 								</li>
+ 								<li>
+-									<a href="#h2_free6" rel="noopener noreferrer">
+-										外部リンク
++									<a href="#h2_free5" rel="noopener noreferrer">
++										発生動向調査・届出
+ 									</a>
+ 								</li>
+ 								<li>
+@@ -1387,13 +1387,31 @@
+ 									<div>
+ 										<ul>
+ 											<li>
+-												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kansenshou-towa.html" rel="noopener noreferrer">
++												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/sagasu_namae.html" rel="noopener noreferrer">
++													<span>
++														感染症名で探す
++													</span>
++												</a>
++											</li>
++											<li>
++												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/sagasu_ruikei.html" rel="noopener noreferrer">
++													<span>
++														類型で探す
++													</span>
++												</a>
++											</li>
++											<li>
++												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/index.html" rel="noopener noreferrer">
+ 													<span>
+-														感染症とは
++														予防接種・ワクチン情報
+ 													</span>
+ 												</a>
+ 											</li>
+ 										</ul>
++									</div>
++								</div>
++								<div>
++									<div>
+ 										<div>
+ 											<h2>
+ 												お知らせ
+@@ -1405,17 +1423,21 @@
+ 													<div>
+ 														<p>
+ 															<br>
+-															<img alt="iみんなで予防インフルエンザ" src="/content/10900000/001595490.jpg">
++															<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html" rel="noopener noreferrer">
++																<img alt="iみんなで予防インフルエンザ" src="/content/10900000/001595490.jpg">
++															</a>
+ 														</p>
+ 														<div>
+ 															<p>
+ 																インフルエンザにご注意ください！
+ 															</p>
+-															<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/aids/index.html" rel="noopener noreferrer">
+-															</a>
+-															<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html" rel="noopener noreferrer">
+-																インフルエンザはこちら
+-															</a>
++															<div>
++																<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/aids/index.html" rel="noopener noreferrer">
++																</a>
++																<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/index.html" rel="noopener noreferrer">
++																	インフルエンザはこちら
++																</a>
++															</div>
+ 															<p>
+ 															</p>
+ 														</div>
+@@ -1423,17 +1445,21 @@
+ 													<div>
+ 														<p>
+ 															<br>
+-															<img alt="今冬の流行に備え感染症対策をしましょう！" src="/content/001758122.jpg">
++															<a href="/content/10900000/001601282.pdf" rel="noopener noreferrer">
++																<img alt="今冬の流行に備え感染症対策をしましょう！" src="/content/001758122.jpg">
++															</a>
+ 														</p>
+ 														<div>
+ 															<p>
+ 																今冬の流行に備え感染対策をしましょう！
+ 															</p>
+-															<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/aids/index.html" rel="noopener noreferrer">
+-															</a>
+-															<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou/kekkaku-kansenshou19/ari.html" rel="noopener noreferrer">
+-																急性呼吸器感染症(ARI)はこちら
+-															</a>
++															<div>
++																<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/aids/index.html" rel="noopener noreferrer">
++																</a>
++																<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou/kekkaku-kansenshou19/ari.html" rel="noopener noreferrer">
++																	急性呼吸器感染症(ARI)はこちら
++																</a>
++															</div>
+ 														</div>
+ 													</div>
+ 												</div>
+@@ -1444,54 +1470,6 @@
+ 												お知らせ一覧
+ 											</a>
+ 										</p>
+-										<div>
+-											<div>
+-												<ul>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/sagasu_namae.html" rel="noopener noreferrer">
+-															<span>
+-																感染症名で探す
+-															</span>
+-														</a>
+-													</li>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/sagasu_ruikei.html" rel="noopener noreferrer">
+-															<span>
+-																類型で探す
+-															</span>
+-														</a>
+-													</li>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/index.html" rel="noopener noreferrer">
+-															<span>
+-																予防接種・ワクチン情報
+-															</span>
+-														</a>
+-													</li>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/0000164708_00001.html" rel="noopener noreferrer">
+-															<span>
+-																新型コロナウイルス感染症
+-															</span>
+-														</a>
+-													</li>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou18/index.html" rel="noopener noreferrer">
+-															<span>
+-																動物由来感染症
+-															</span>
+-														</a>
+-													</li>
+-													<li>
+-														<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/" rel="noopener noreferrer">
+-															<span>
+-																性感染症
+-															</span>
+-														</a>
+-													</li>
+-												</ul>
+-											</div>
+-										</div>
+ 									</div>
+ 								</div>
+ 							</div>
+@@ -1648,44 +1626,48 @@
+ 						</p>
+ 						<div>
+ 							<h2>
+-								発生動向調査・届出
++								感染症とは
+ 							</h2>
+ 						</div>
+ 						<div>
+ 							<div>
+ 								<ul>
+ 									<li>
+-										<a href="/stf/seisakunitsuite/bunya/0000115283.html" rel="noopener noreferrer">
+-											感染症発生動向調査
++										<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/kansenshou-towa.html" rel="noopener noreferrer">
++											感染症とは
+ 										</a>
++									</li>
++								</ul>
++								<p>
++									「感染症」とは細菌、ウイルス、真菌、寄生虫などの病原体（＝病気を引き起こす微生物)が体内に侵入し、増えることによって体に異常（症状）が生じる状態のことです。感染症の原因（感染源）となる病原体の種類も、感染経路もさまざまですが、病原体の体内への侵入経路を遮断することが「感染予防」につながります。
++								</p>
++								<div>
++									<div>
+ 										<ul>
+ 											<li>
+-												<span>
+-													<a href="/stf/seisakunitsuite/bunya/0000121431_00086.html" rel="noopener noreferrer">
+-														新型コロナウイルス感染症の発生状況
+-													</a>
+-												</span>
++												<a href="/stf/seisakunitsuite/bunya/0000164708_00001.html" rel="noopener noreferrer">
++													<span>
++														新型コロナウイルス感染症
++													</span>
++												</a>
+ 											</li>
+ 											<li>
+-												<span>
+-													<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html" rel="noopener noreferrer">
+-														インフルエンザの発生状況
+-													</a>
+-												</span>
++												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou18/index.html" rel="noopener noreferrer">
++													<span>
++														動物由来感染症
++													</span>
++												</a>
++											</li>
++											<li>
++												<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/seikansenshou/" rel="noopener noreferrer">
++													<span>
++														性感染症
++													</span>
++												</a>
+ 											</li>
+ 										</ul>
+-									</li>
+-									<li>
+-										<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/todokede/index.html" rel="noopener noreferrer">
+-											届出申請関係
+-										</a>
+-									</li>
+-									<li>
+-										<a href="https://www.niid.go.jp/niid/ja/idwr.html" rel="noopener noreferrer">
+-											感染症発生動向調査（IDWR）｜国立健康危機管理研究機構 (JIHS)
+-										</a>
+-									</li>
+-								</ul>
++									</div>
++								</div>
+ 							</div>
+ 						</div>
+ 						<p>
+@@ -1700,11 +1682,6 @@
+ 						</div>
+ 						<div>
+ 							<div>
+-								<div>
+-									<h3>
+-										その他の感染症対策
+-									</h3>
+-								</div>
+ 								<ul>
+ 									<li>
+ 										<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou18/index_00003.html" rel="noopener noreferrer">
+@@ -1800,20 +1777,41 @@
+ 						</p>
+ 						<div>
+ 							<h2>
+-								外部リンク
++								発生動向調査・届出
+ 							</h2>
+ 						</div>
+ 						<div>
+ 							<div>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.forth.go.jp/index.html" rel="noopener noreferrer">
+-											FORTH（厚生労働省検疫所）
++										<a href="/stf/seisakunitsuite/bunya/0000115283.html" rel="noopener noreferrer">
++											感染症発生動向調査
+ 										</a>
++										<ul>
++											<li>
++												<span>
++													<a href="/stf/seisakunitsuite/bunya/0000121431_00086.html" rel="noopener noreferrer">
++														新型コロナウイルス感染症の発生状況
++													</a>
++												</span>
++											</li>
++											<li>
++												<span>
++													<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou01/houdou.html" rel="noopener noreferrer">
++														インフルエンザの発生状況
++													</a>
++												</span>
++											</li>
++										</ul>
+ 									</li>
+ 									<li>
+-										<a href="https://www.anzen.mofa.go.jp/" rel="noopener noreferrer">
+-											海外安全ホームページ｜外務省
++										<a href="/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/todokede/index.html" rel="noopener noreferrer">
++											届出申請関係
++										</a>
++									</li>
++									<li>
++										<a href="https://www.niid.go.jp/niid/ja/idwr.html" rel="noopener noreferrer">
++											感染症発生動向調査（IDWR）｜国立健康危機管理研究機構 (JIHS)
+ 										</a>
+ 									</li>
+ 								</ul>
+@@ -1863,6 +1861,23 @@
+ 										</a>
+ 									</li>
+ 								</ul>
++								<div>
++									<h3>
++										外部リンク
++									</h3>
++								</div>
++								<ul>
++									<li>
++										<a href="https://www.forth.go.jp/index.html" rel="noopener noreferrer">
++											FORTH（厚生労働省検疫所）
++										</a>
++									</li>
++									<li>
++										<a href="https://www.anzen.mofa.go.jp/" rel="noopener noreferrer">
++											海外安全ホームページ｜外務省
++										</a>
++									</li>
++								</ul>
+ 								<img alt="感染症・予防接種相談窓口" src="/content/001710229.png">
+ 							</div>
+ 						</div>

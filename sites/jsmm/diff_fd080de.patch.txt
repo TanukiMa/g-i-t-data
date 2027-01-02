@@ -1,0 +1,62 @@
+diff --git a/sites/jsmm/org/jsmm/main-html.html b/sites/jsmm/org/jsmm/main-html.html
+index 0e36014c6..3b56830a2 100644
+--- a/sites/jsmm/org/jsmm/main-html.html
++++ b/sites/jsmm/org/jsmm/main-html.html
+@@ -191,6 +191,27 @@
+ 											</b>
+ 										</td>
+ 									</tr>
++									<tr>
++										<td>
++											2026年12月18日に掲載した内容
++										</td>
++									</tr>
++									<tr>
++										<td>
++											<ul>
++												<li>
++													<a href="branch.html" rel="noopener noreferrer">
++														支部・関連学会 開催予定を更新しました。
++													</a>
++												</li>
++											</ul>
++										</td>
++									</tr>
++									<tr>
++										<td>
++											<br>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											2026年12月16日に掲載した内容
+@@ -271,29 +292,6 @@
+ 									</tr>
+ 									<tr>
+ 									</tr>
+-									<tr>
+-										<td>
+-											2026年12月02日に掲載した内容
+-										</td>
+-									</tr>
+-									<tr>
+-										<td>
+-											<ul>
+-												<li>
+-													<a href="yakuin.html" rel="noopener noreferrer">
+-														役員構成を更新しました。
+-													</a>
+-												</li>
+-											</ul>
+-										</td>
+-									</tr>
+-									<tr>
+-										<td>
+-											<br>
+-										</td>
+-									</tr>
+-									<tr>
+-									</tr>
+ 									<tr>
+ 										<td>
+ 											<img height="16" src="main_img/spacer.gif" width="8">

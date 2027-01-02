@@ -1,0 +1,70 @@
+diff --git a/sites/medorjp/jp/or/med/index.html b/sites/medorjp/jp/or/med/index.html
+index edc141cf6..ebe07d92e 100644
+--- a/sites/medorjp/jp/or/med/index.html
++++ b/sites/medorjp/jp/or/med/index.html
+@@ -230,11 +230,6 @@
+ 						<img alt="日本医師会入会案内と入会申込はこちら" src="/n_images/mainvisual_nyukai.jpg">
+ 					</a>
+ 				</li>
+-				<li>
+-					<a href="/people/akahige/" rel="noopener noreferrer">
+-						<img alt="赤ひげ大賞" src="/n_images/mainvisual_35c.jpg">
+-					</a>
+-				</li>
+ 				<li>
+ 					<a href="/doctor/sonota/sonota_etc/011988.html" rel="noopener noreferrer">
+ 						<img alt="日本医師会ペイシェントハラスメント・ネット上の悪質な書込み相談窓口（日医ペイハラ・ネット相談窓口）" src="/n_images/mainvisual_47.jpg">
+@@ -499,33 +494,34 @@
+ 					</h2>
+ 					<ul>
+ 						<li>
+-							<a href="https://www.med.or.jp/doctor/sien/s_sien/002049.html" rel="noopener noreferrer">
++							<a href="https://www.med.or.jp/people/akahige/backnumber/013010.html" rel="noopener noreferrer">
+ 								<em>
+-									2026.12.23
++									2026.12.24
+ 								</em>
+ 								<span>
+-									災害医療対策について
++									第14回日本医師会赤ひげ大賞受賞者のご紹介(順列は北から)
+ 								</span>
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://www.med.or.jp/dl-med/people/plaza/609.pdf" rel="noopener noreferrer">
++							<a href="https://www.med.or.jp/doctor/sien/s_sien/010842.html" rel="noopener noreferrer">
+ 								<em>
+-									2026.12.20
++									2026.12.24
+ 								</em>
+ 								<span>
+-									骨粗鬆症を予防しましょう【健康ぷらざNo.609】
+-									<img alt="PDF" src="https://www.med.or.jp/common/images/i_pdf01.gif">
++									公益社団法人日本医師会倫理審査委員会
++									<br>
++									JMA Ethics Review Committee
+ 								</span>
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://www.med.or.jp/doctor/hospital_based/nichiinews/000306.html" rel="noopener noreferrer">
++							<a href="https://www.med.or.jp/doctor/sien/s_sien/002049.html" rel="noopener noreferrer">
+ 								<em>
+-									2026.12.20
++									2026.12.23
+ 								</em>
+ 								<span>
+-									勤務医のページ(勤務医関連の記事)
++									災害医療対策について
+ 								</span>
+ 							</a>
+ 						</li>
+@@ -554,7 +550,7 @@
+ 						<li>
+ 							<a href="https://www.med.or.jp/doctor/sys/jma_sys/004784.html" rel="noopener noreferrer">
+ 								<em>
+-									2026.12.21
++									2026.12.24
+ 								</em>
+ 								<span>
+ 									令和８年度日本医師会医療情報システム協議会【令和9年3月13日、14日開催】

@@ -1,0 +1,82 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index 7380c0013..275a47118 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -701,12 +701,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													事業に関するお知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270118.html" rel="noopener noreferrer">
+-											（令和9年1月18日開催）「AMEDヘルスケアサービス社会実装プログラム in 福岡」開催のお知らせ
++										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
++											「再生医療市民パートナープログラム参加者募集」のご案内
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -716,27 +716,27 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													その他お知らせ
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/saisei202703.html" rel="noopener noreferrer">
+-											「再生医療市民パートナープログラム参加者募集」のご案内
++										<a href="/news/other/20261222.html" rel="noopener noreferrer">
++											オンライン課題評価システム（ARS）の停止について
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月21日
++												令和8年12月22日
+ 											</span>
+ 											<div>
+ 												<span>
+-													トピックス
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
+-											（情報更新）「公募カレンダー」最新情報を掲載しました
++										<a href="/news/event/20270118.html" rel="noopener noreferrer">
++											（令和9年1月18日開催）「AMEDヘルスケアサービス社会実装プログラム in 福岡」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -746,12 +746,12 @@
+ 											</span>
+ 											<div>
+ 												<span>
+-													事業に関するお知らせ
++													トピックス
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/20261221-2.html" rel="noopener noreferrer">
+-											「再生医療等製品製造ステップアップリスト」を更新しました
++										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
++											（情報更新）「公募カレンダー」最新情報を掲載しました
+ 										</a>
+ 									</li>
+ 									<li>
+@@ -765,8 +765,8 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/program/20261221.html" rel="noopener noreferrer">
+-											AMEDの全研究課題へのフォローアップ調査の実施について
++										<a href="/news/program/20261221-2.html" rel="noopener noreferrer">
++											「再生医療等製品製造ステップアップリスト」を更新しました
+ 										</a>
+ 									</li>
+ 								</ul>

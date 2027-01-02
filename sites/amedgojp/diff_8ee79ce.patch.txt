@@ -1,0 +1,48 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index fbc5abaa3..a9d609798 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -694,6 +694,21 @@
+ 						<div>
+ 							<div>
+ 								<ul>
++									<li>
++										<div>
++											<span>
++												令和8年12月18日
++											</span>
++											<div>
++												<span>
++													事業に関するお知らせ
++												</span>
++											</div>
++										</div>
++										<a href="/news/program/su20270115.html" rel="noopener noreferrer">
++											（情報更新）「AMED事務処理実務講習会（スタートアップ等向け）」（令和9年1月15日開催）開催のお知らせ
++										</a>
++									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+@@ -754,21 +769,6 @@
+ 											（令和9年1月12日開催）「AMEDヘルスケアサービス社会実装プログラム in 名古屋」開催のお知らせ
+ 										</a>
+ 									</li>
+-									<li>
+-										<div>
+-											<span>
+-												令和8年12月14日
+-											</span>
+-											<div>
+-												<span>
+-													トピックス
+-												</span>
+-											</div>
+-										</div>
+-										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
+-											（情報更新）「公募カレンダー」最新情報を掲載しました
+-										</a>
+-									</li>
+ 								</ul>
+ 								<ul>
+ 									<li>

@@ -1,0 +1,122 @@
+diff --git a/sites/jgagrjp/jp/gr/jga/index.html b/sites/jgagrjp/jp/gr/jga/index.html
+index 479bc5e6e..6cbcf0ef7 100644
+--- a/sites/jgagrjp/jp/gr/jga/index.html
++++ b/sites/jgagrjp/jp/gr/jga/index.html
+@@ -1140,6 +1140,19 @@
+ 							<div>
+ 								<nav>
+ 									<ul>
++										<li>
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/224.html" rel="noopener noreferrer">
++												<time>
++													2026.12.25
++												</time>
++												<span>
++													トピックス
++												</span>
++												<span>
++													JGAニュース12月号全体版PDFを発刊しました
++												</span>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261224_006058.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1179,25 +1192,25 @@
+ 												</span>
+ 											</a>
+ 										</li>
++									</ul>
++								</nav>
++							</div>
++							<div>
++								<nav>
++									<ul>
+ 										<li>
+-											<a href="https://www.jga.gr.jp/news/261217_006054.html" rel="noopener noreferrer">
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/224.html" rel="noopener noreferrer">
+ 												<time>
+-													2026.12.17
++													2026.12.25
+ 												</time>
+ 												<span>
+ 													トピックス
+ 												</span>
+ 												<span>
+-													JGAニュース12月号を発刊しました
++													JGAニュース12月号全体版PDFを発刊しました
+ 												</span>
+ 											</a>
+ 										</li>
+-									</ul>
+-								</nav>
+-							</div>
+-							<div>
+-								<nav>
+-									<ul>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261224_006058.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1237,25 +1250,25 @@
+ 												</span>
+ 											</a>
+ 										</li>
++									</ul>
++								</nav>
++							</div>
++							<div>
++								<nav>
++									<ul>
+ 										<li>
+-											<a href="https://www.jga.gr.jp/news/261216_006053.html" rel="noopener noreferrer">
++											<a href="https://www.jga.gr.jp/information/jga-news/2026/224.html" rel="noopener noreferrer">
+ 												<time>
+-													2026.12.16
++													2026.12.25
+ 												</time>
+ 												<span>
+ 													トピックス
+ 												</span>
+ 												<span>
+-													人気コンテンツ動画第46弾公開！『GE薬協コラム Factに迫る！「スキルファースト」について』
++													JGAニュース12月号全体版PDFを発刊しました
+ 												</span>
+ 											</a>
+ 										</li>
+-									</ul>
+-								</nav>
+-							</div>
+-							<div>
+-								<nav>
+-									<ul>
+ 										<li>
+ 											<a href="https://www.jga.gr.jp/news/261224_006058.html" rel="noopener noreferrer">
+ 												<time>
+@@ -1295,19 +1308,6 @@
+ 												</span>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="https://www.jga.gr.jp/news/261216_006053.html" rel="noopener noreferrer">
+-												<time>
+-													2026.12.16
+-												</time>
+-												<span>
+-													トピックス
+-												</span>
+-												<span>
+-													人気コンテンツ動画第46弾公開！『GE薬協コラム Factに迫る！「スキルファースト」について』
+-												</span>
+-											</a>
+-										</li>
+ 									</ul>
+ 								</nav>
+ 							</div>
+@@ -1335,6 +1335,7 @@
+ 					</div>
+ 					<div>
+ 						<a href="https://www.jga.gr.jp/information/jga-news/2026/224.html" rel="noopener noreferrer">
++							<img alt="2026年12月（No.224）" src="https://www.jga.gr.jp/assets_c/2026/12/0f5c59150fda2c1227a0226b030f260232431fa0-thumb-406xauto-17572.jpg">
+ 							<p>
+ 								2026年12月（No.224）
+ 							</p>

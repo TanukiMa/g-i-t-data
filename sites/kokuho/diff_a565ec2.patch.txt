@@ -1,0 +1,44 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index 85cda1e2f..d267e8a29 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -192,6 +192,19 @@
+ 			</h2>
+ 			<div>
+ 				<ul>
++					<li>
++						<p>
++							2026年11月30日
++						</p>
++						<p>
++							統計情報
++						</p>
++						<p>
++							<a href="statistics/kaigo/index.html" rel="noopener noreferrer">
++								「介護給付費の状況 令和8年8月」等を掲載しました。
++							</a>
++						</p>
++					</li>
+ 					<li>
+ 						<p>
+ 							2026年11月24日
+@@ -270,19 +283,6 @@
+ 							</a>
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年10月29日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="statistics/kaigo/index.html" rel="noopener noreferrer">
+-								「介護給付費の状況 令和8年7月」等を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+ 					<li>
+ 						<p>
+ 							2026年10月28日

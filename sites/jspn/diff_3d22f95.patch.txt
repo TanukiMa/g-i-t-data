@@ -1,0 +1,42 @@
+diff --git a/sites/jspn/jp/or/jspn/index.html b/sites/jspn/jp/or/jspn/index.html
+index ba86ca896..513ec58eb 100644
+--- a/sites/jspn/jp/or/jspn/index.html
++++ b/sites/jspn/jp/or/jspn/index.html
+@@ -1399,6 +1399,21 @@
+ 					</div>
+ 					<div>
+ 						<ul>
++							<li>
++								2026年12月23日
++								<span>
++									会員向け
++								</span>
++								<span>
++									«重要»
++								</span>
++								<br>
++								<a href="https://www.jspn.or.jp/modules/info/index.php?content_id=1355" rel="noopener noreferrer">
++									<span>
++										会員システム　稼働停止のお知らせ
++									</span>
++								</a>
++							</li>
+ 							<li>
+ 								2026年12月17日
+ 								<br>
+@@ -1555,15 +1570,6 @@
+ 									</span>
+ 								</a>
+ 							</li>
+-							<li>
+-								2026年9月2日
+-								<br>
+-								<a href="https://www.jspn.or.jp/modules/info/index.php?content_id=1338" rel="noopener noreferrer">
+-									<span>
+-										2026年度指導医講習会eラーニング (受講対象者限定)
+-									</span>
+-								</a>
+-							</li>
+ 						</ul>
+ 					</div>
+ 				</div>

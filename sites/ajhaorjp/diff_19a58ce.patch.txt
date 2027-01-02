@@ -1,0 +1,62 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index 99fdf4586..6d9d176db 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1875,15 +1875,15 @@
+ 				<div>
+ 					<dl>
+ 						<dt>
+-							2026/12/21
++							2026/12/22
+ 						</dt>
+ 						<dd>
+-							<a href="/seminar/other/" rel="noopener noreferrer">
+-								教育研修
++							<a href="/topics/admininfo/" rel="noopener noreferrer">
++								医療行政情報
+ 							</a>
+ 							<p>
+-								<a href="/seminar/other/pdf/261218_1.pdf" rel="noopener noreferrer">
+-									第15回若手経営者の会（2027.2.13）開催についてのご案内
++								<a href="/topics/admininfo/" rel="noopener noreferrer">
++									医療行政情報を5件更新しました
+ 								</a>
+ 							</p>
+ 						</dd>
+@@ -1891,12 +1891,12 @@
+ 							2026/12/21
+ 						</dt>
+ 						<dd>
+-							<a href="/topics/admininfo/" rel="noopener noreferrer">
+-								医療行政情報
++							<a href="/seminar/other/" rel="noopener noreferrer">
++								教育研修
+ 							</a>
+ 							<p>
+-								<a href="/topics/admininfo/" rel="noopener noreferrer">
+-									医療行政情報を5件更新しました
++								<a href="/seminar/other/pdf/261218_1.pdf" rel="noopener noreferrer">
++									第15回若手経営者の会（2027.2.13）開催についてのご案内
+ 								</a>
+ 							</p>
+ 						</dd>
+@@ -1913,19 +1913,6 @@
+ 								</a>
+ 							</p>
+ 						</dd>
+-						<dt>
+-							2026/12/15
+-						</dt>
+-						<dd>
+-							<a href="/news/" rel="noopener noreferrer">
+-								全日病NEWS
+-							</a>
+-							<p>
+-								<a href="/news/backnumber/pdf/2026/261215.pdf" rel="noopener noreferrer">
+-									全日病ニュース　第1115回／2026年12月15日号 更新しました
+-								</a>
+-							</p>
+-						</dd>
+ 						<dt>
+ 							2026/11/12
+ 						</dt>

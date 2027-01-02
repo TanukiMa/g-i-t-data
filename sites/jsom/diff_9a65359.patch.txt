@@ -1,0 +1,60 @@
+diff --git a/sites/jsom/jp/or/jsom/index.html b/sites/jsom/jp/or/jsom/index.html
+index 56e6a5d0b..a4845b9d7 100644
+--- a/sites/jsom/jp/or/jsom/index.html
++++ b/sites/jsom/jp/or/jsom/index.html
+@@ -607,6 +607,22 @@
+ 					<div>
+ 						すべて
+ 						<div>
++							<a href="https://www.jsom.or.jp/information/20261208101431.html" rel="noopener noreferrer">
++								<dl>
++									<dt>
++										2026年12月08日
++										<span>
++											お知らせ
++										</span>
++										<span>
++											重要
++										</span>
++									</dt>
++									<dd>
++										本会の委託先（manaable株式会社）における個人情報漏えいの可能性について
++									</dd>
++								</dl>
++							</a>
+ 							<a href="https://www.jsom.or.jp/file/1dentouigaku_2610.pdf" rel="noopener noreferrer">
+ 								<dl>
+ 									<dt>
+@@ -665,25 +681,25 @@
+ 									</dd>
+ 								</dl>
+ 							</a>
+-							<a href="https://www.jsom.or.jp/information/20260810151943.html" rel="noopener noreferrer">
++						</div>
++						重要
++						<div>
++							<a href="https://www.jsom.or.jp/information/20261208101431.html" rel="noopener noreferrer">
+ 								<dl>
+ 									<dt>
+-										2026年08月10日
++										2026年12月08日
+ 										<span>
+ 											お知らせ
+ 										</span>
+ 										<span>
+-											医療関係者
++											重要
+ 										</span>
+ 									</dt>
+ 									<dd>
+-										令和8年熊本地震について（お見舞い・漢方薬の活用）
++										本会の委託先（manaable株式会社）における個人情報漏えいの可能性について
+ 									</dd>
+ 								</dl>
+ 							</a>
+-						</div>
+-						重要
+-						<div>
+ 							<a href="https://www.jsom.or.jp/file/1dentouigaku_2610.pdf" rel="noopener noreferrer">
+ 								<dl>
+ 									<dt>

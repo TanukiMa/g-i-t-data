@@ -1,0 +1,38 @@
+diff --git a/sites/jsph/jp/jsph/index.html b/sites/jsph/jp/jsph/index.html
+index 60ab011c7..4ad12b59c 100644
+--- a/sites/jsph/jp/jsph/index.html
++++ b/sites/jsph/jp/jsph/index.html
+@@ -555,6 +555,16 @@
+ 							What's new
+ 						</h2>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026.12.15
++									</time>
++									<a href="https://www.jsph.jp/information/individual.html?entry_id=1163" rel="noopener noreferrer" title="日本公衆衛生学会事務局　年末年始のお知らせ">
++										日本公衆衛生学会事務局　年末年始のお知らせ
++									</a>
++								</h3>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -578,16 +588,6 @@
+ 									</a>
+ 								</h3>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2025.07.22
+-									</time>
+-									<a href="https://www.jsph.jp/information/individual.html?entry_id=1131" rel="noopener noreferrer" title="第20回役員選挙　代議員名簿">
+-										第20回役員選挙　代議員名簿
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 						<div>
+ 							<a href="https://www.jsph.jp/information/index.html" rel="noopener noreferrer">

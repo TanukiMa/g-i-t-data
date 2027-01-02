@@ -1,0 +1,30 @@
+diff --git a/sites/helics/jp/ac/umin/square/helics-html.html b/sites/helics/jp/ac/umin/square/helics-html.html
+index a59ff9dae..835cd308f 100644
+--- a/sites/helics/jp/ac/umin/square/helics-html.html
++++ b/sites/helics/jp/ac/umin/square/helics-html.html
+@@ -83,6 +83,16 @@
+ 							</a>
+ 							<br>
+ 							<br>
++							<dt>
++								2026/12/1
++							</dt>
++							<dd>
++								「ePath HL7 FHIR記述仕様」（受付番号：20260929-01）の
++								<a href="committee_2026092901.html" rel="noopener noreferrer">
++									審査委員会
++								</a>
++								を設置しました。
++							</dd>
+ 							<dt>
+ 								2026/9/15
+ 							</dt>
+@@ -97,7 +107,7 @@
+ 							</dt>
+ 							<dd>
+ 								「リモートサービスセキュリティガイドライン」(受付番号:20250602-01)の
+-								<a href="committee.html" rel="noopener noreferrer">
++								<a href="committee_2025060201.html" rel="noopener noreferrer">
+ 									審査委員会
+ 								</a>
+ 								を設置しました。

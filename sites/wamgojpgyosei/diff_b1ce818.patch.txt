@@ -1,0 +1,72 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index 9ab24f7c9..24b6d48f3 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2805,18 +2805,6 @@
+ 															<div>
+ 																<table>
+ 																	<tbody>
+-																		<tr>
+-																			<td>
+-																				<div>
+-																					福祉全般
+-																				</div>
+-																			</td>
+-																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23209&amp;ct=070010010" rel="noopener noreferrer">
+-																					第4回 精神医療に関する地域医療構想検討ワーキンググループ（令和8年12月24日開催予定）
+-																				</a>
+-																			</td>
+-																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+@@ -2824,20 +2812,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23210&amp;ct=070010030" rel="noopener noreferrer">
+-																					第132回 社会保障審議会医療部会の開催について（令和8年12月24日開催予定）
+-																				</a>
+-																			</td>
+-																		</tr>
+-																		<tr>
+-																			<td>
+-																				<div>
+-																					高齢・介護
+-																				</div>
+-																			</td>
+-																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23220&amp;ct=070010020" rel="noopener noreferrer">
+-																					第143回 社会保障審議会 介護保険部会（令和8年12月24日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23202&amp;ct=070010030" rel="noopener noreferrer">
++																					第77回難病対策委員会・第8回小児慢性特定疾病対策委員会(合同開催)（ペーパーレス）の開催について（令和8年12月25日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2848,20 +2824,20 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23202&amp;ct=070010030" rel="noopener noreferrer">
+-																					第77回難病対策委員会・第8回小児慢性特定疾病対策委員会(合同開催)（ペーパーレス）の開催について（令和8年12月25日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23222&amp;ct=070010030" rel="noopener noreferrer">
++																					中央社会保険医療協議会の開催について（令和8年12月25日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					医療
++																					子ども・家庭
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23222&amp;ct=070010030" rel="noopener noreferrer">
+-																					中央社会保険医療協議会の開催について（令和8年12月25日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23226&amp;ct=070010060" rel="noopener noreferrer">
++																					第10回 こども家庭審議会 成育医療等分科会（令和9年1月6日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>

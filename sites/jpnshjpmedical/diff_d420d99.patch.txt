@@ -1,0 +1,224 @@
+diff --git a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+index aea5eed45..f776ec6f9 100644
+--- a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
++++ b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+@@ -692,16 +692,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.11.11
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/900.html" rel="noopener noreferrer">
+-											2028年度「高血圧フォーラム」 会長公募のお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.11.2
+@@ -752,6 +742,16 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
++								<dl>
++									<dt>
++										2026.8.27
++									</dt>
++									<dd>
++										<a href="http://www.jpnsh.jp/topics/891.html" rel="noopener noreferrer">
++											「高血圧と認知症」啓発資料の公開について
++										</a>
++									</dd>
++								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.8.21
+@@ -795,16 +795,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.6.22
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/881.html" rel="noopener noreferrer">
+-											第51回(2029年)日本高血圧学会総会 会長公募について
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.6.11
+@@ -858,16 +848,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.4.24
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/867.html" rel="noopener noreferrer">
+-											【重要】高血圧腎デナベーション治療(HRT)チームe-ラーニング停止(6/1～6/14)のお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.4.6
+@@ -888,16 +868,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.3.24
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/864.html" rel="noopener noreferrer">
+-											ホームページメンテナンスのお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2026.2.10
+@@ -958,16 +928,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2026.1.7
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/850.html" rel="noopener noreferrer">
+-											ホームページ メンテナンスのお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2025.12.25
+@@ -1141,26 +1101,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2025.7.9
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/825.html" rel="noopener noreferrer">
+-											ホームページ メンテナンスのお知らせ【7/23夜～7/24朝】
+-										</a>
+-									</dd>
+-								</dl>
+-								<dl>
+-									<dt>
+-										2025.6.21
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/823.html" rel="noopener noreferrer">
+-											ジルチアゼム塩酸塩Rカプセル100mg「サワイ」出荷量回復の見込み
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2025.6.20
+@@ -1311,56 +1251,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2024.8.1
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/799.html" rel="noopener noreferrer">
+-											システムメンテナンスによるホームページ停止のお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+-								<dl>
+-									<dt>
+-										2024.7.29
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/798.html" rel="noopener noreferrer">
+-											サーバーメンテナンスによるホームページ停止のお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+-								<dl>
+-									<dt>
+-										2024.7.19
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/797.html" rel="noopener noreferrer">
+-											学術委員会よりラジレス錠についてのお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+-								<dl>
+-									<dt>
+-										2024.7.9
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/796.html" rel="noopener noreferrer">
+-											2024年度 理事選挙結果発表
+-										</a>
+-									</dd>
+-								</dl>
+-								<dl>
+-									<dt>
+-										2024.7.3
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/795.html" rel="noopener noreferrer">
+-											第49回(2027年)日本高血圧学会総会 会長公募について
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2024.6.12
+@@ -1447,16 +1337,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2024.2.27
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/783.html" rel="noopener noreferrer">
+-											緊急サーバーメンテナンスのお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2024.2.22
+@@ -1507,16 +1387,6 @@
+ 										</a>
+ 									</dd>
+ 								</dl>
+-								<dl>
+-									<dt>
+-										2023.11.10
+-									</dt>
+-									<dd>
+-										<a href="http://www.jpnsh.jp/topics/774.html" rel="noopener noreferrer">
+-											「高血圧フォーラム2025」会長公募のお知らせ
+-										</a>
+-									</dd>
+-								</dl>
+ 								<dl>
+ 									<dt>
+ 										2023.11.1

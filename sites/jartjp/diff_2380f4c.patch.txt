@@ -1,0 +1,167 @@
+diff --git a/sites/jartjp/jp/jart/index.html b/sites/jartjp/jp/jart/index.html
+index 28b105dff..d0854937e 100644
+--- a/sites/jartjp/jp/jart/index.html
++++ b/sites/jartjp/jp/jart/index.html
+@@ -545,10 +545,10 @@
+ 															<div>
+ 																<div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261228-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261229-01" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/28
++																					2026/12/29
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -557,46 +557,46 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				JARTIS会員マイページからの認定証書ダウンロードについて
++																				【重要】認定証書・請求書等の発行に関するシステム障害のお知らせ
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261224" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261228-01" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/24
++																					2026/12/28
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						その他団体
++																						お知らせ
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				第32回日本医学会総会2027の開催および参加登録のご案内
++																				JARTIS会員マイページからの認定証書ダウンロードについて
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261201" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261224" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/01
++																					2026/12/24
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						お知らせ
++																						その他団体
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				第43回放射性医薬品取り扱いガイドライン講習会（オンライン開催）について
++																				第32回日本医学会総会2027の開催および参加登録のご案内
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/202612-03" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261201" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+ 																					2026/12/01
+@@ -608,24 +608,24 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				告示研修用動画視聴システム一時休止のお知らせ（2026年12月12日～13日）
++																				第43回放射性医薬品取り扱いガイドライン講習会（オンライン開催）について
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/202612-02" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/202612-03" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+ 																					2026/12/01
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						会告/告示
++																						お知らせ
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				2026年度 放射線被ばく相談員ナイトセミナーの開催について
++																				告示研修用動画視聴システム一時休止のお知らせ（2026年12月12日～13日）
+ 																			</p>
+ 																		</a>
+ 																	</div>
+@@ -1210,27 +1210,30 @@
+ 															<div>
+ 																<div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/external/20271221" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/external/20261229-02" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/21
++																					2026/12/29
+ 																				</div>
+ 																				<ul>
++																					<li>
++																						その他官公庁
++																					</li>
+ 																					<li>
+ 																						その他団体
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				2027年度からの肺がんCT検診認定技師制度の変更について（予定）
++																				環境省「令和9年度放射線の健康影響に係る研究調査事業」新規研究課題の公募について
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/external/20261216-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/external/20271221" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/16
++																					2026/12/21
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -1239,15 +1242,15 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				日本オートプシー・イメージング技術学会 2026年度「人材育成委員会セミナー 」キックオフミーティング 「Ai人材育成、何から始める？」開催について
++																				2027年度からの肺がんCT検診認定技師制度の変更について（予定）
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/external/20261212-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/external/20261216-01" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/12/12
++																					2026/12/16
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -1256,7 +1259,7 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				【日本画像医療システム工業会（JIRA）】「第23回医療機器導入実態調査」説明会 のご案内
++																				日本オートプシー・イメージング技術学会 2026年度「人材育成委員会セミナー 」キックオフミーティング 「Ai人材育成、何から始める？」開催について
+ 																			</p>
+ 																		</a>
+ 																	</div>

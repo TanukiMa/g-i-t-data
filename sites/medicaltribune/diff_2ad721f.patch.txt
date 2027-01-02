@@ -1,0 +1,418 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index ff981ff20..7ed115a68 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月21日の新着ニュース
++															12月22日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="腰痛による障害負担、危険因子の構造に変化" src="https://asset.mtweb.jp/media/2026/12/18143041/ChatGPT-Image-20261216_low-back-pain.jpg">
++																<img alt="PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善" src="https://asset.mtweb.jp/media/2026/12/18163102/ChatGPT-Image-20261218_sICASxPCSK9i.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626333" rel="noopener noreferrer">
+-																			腰痛による障害負担、危険因子の構造に変化
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626383" rel="noopener noreferrer">
++																			PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-21
++																			2026-12-22
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,20 +1513,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="「ドラマーの呪い」を否定、死亡率はボーカルが最高" src="https://asset.mtweb.jp/media/2026/12/18135336/ChatGPT-Image-20261218_Drummers-died.jpg">
++																<img alt="ADHDのゲーム・ギャンブル障害、女性に特有の臨床像" src="https://asset.mtweb.jp/media/2026/12/19130315/ChatGPT-Image-20261219_addictive-disorders.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626319" rel="noopener noreferrer">
+-																			「ドラマーの呪い」を否定、死亡率はボーカルが最高
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626491" rel="noopener noreferrer">
++																			ADHDのゲーム・ギャンブル障害、女性に特有の臨床像
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-21
++																			2026-12-22
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="2型糖尿病、死亡の最大の予測因子は腎機能低下" src="https://asset.mtweb.jp/media/2026/12/17185733/T2DM-Survival_TOP.jpg">
++																<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="https://asset.mtweb.jp/media/2026/12/10194225/com_dr_kobayashi_thum_w440h275-300x188-1.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626134" rel="noopener noreferrer">
+-																			2型糖尿病、死亡の最大の予測因子は腎機能低下
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																			潰瘍性大腸炎、どこまで寛解を目指すべきか？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,20 +1611,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="家庭高血圧の発症確率を予測するウェブツール公開" src="https://asset.mtweb.jp/media/2026/12/18120928/ChatGPT-Image-20261218_Home-Hypertention.jpg">
++																<img alt="膀胱がんへのBCG日本株、米国株に非劣性" src="https://asset.mtweb.jp/media/2026/12/20173444/ChatGPT-Image-20261220_NMIBC-x-BCG.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626289" rel="noopener noreferrer">
+-																			家庭高血圧の発症確率を予測するウェブツール公開
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626505" rel="noopener noreferrer">
++																			膀胱がんへのBCG日本株、米国株に非劣性
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-20
++																			2026-12-21
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1660,20 +1660,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="https://asset.mtweb.jp/media/2026/12/07174711/com_mizohiro_thum_w440h275.jpg">
++																<img alt="腰痛による障害負担、危険因子の構造に変化" src="https://asset.mtweb.jp/media/2026/12/18143041/ChatGPT-Image-20261216_low-back-pain.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+-																			指南㉕なぜ、何人採用しても「人が足りない」のか？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626333" rel="noopener noreferrer">
++																			腰痛による障害負担、危険因子の構造に変化
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-19
++																			2026-12-21
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1709,20 +1709,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="重症インフルへのタミフルで死亡増、有害性の懸念" src="https://asset.mtweb.jp/media/2026/12/18112853/ChatGPT-Image-20261218_Oseltamivir.jpg.jpg">
++																<img alt="「ドラマーの呪い」を否定、死亡率はボーカルが最高" src="https://asset.mtweb.jp/media/2026/12/18135336/ChatGPT-Image-20261218_Drummers-died.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626276" rel="noopener noreferrer">
+-																			重症インフルへのタミフルで死亡増、有害性の懸念
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626319" rel="noopener noreferrer">
++																			「ドラマーの呪い」を否定、死亡率はボーカルが最高
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-18
++																			2026-12-21
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ファリシマブ、投与間隔延長しても視力改善が維持" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
++																<img alt="2型糖尿病、死亡の最大の予測因子は腎機能低下" src="https://asset.mtweb.jp/media/2026/12/17185733/T2DM-Survival_TOP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626268" rel="noopener noreferrer">
+-																			ファリシマブ、投与間隔延長しても視力改善が維持
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626134" rel="noopener noreferrer">
++																			2型糖尿病、死亡の最大の予測因子は腎機能低下
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-18
++																			2026-12-21
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月21日の新着連載
++															12月22日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+-																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																					<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="/assets/images/rensai/doceye/thumbnails/小林拓（消化器）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-19
++																							2026-12-21
+ 																						</time>
+ 																						<h2>
+-																							指南㉕なぜ、何人採用しても「人が足りない」のか？
++																							潰瘍性大腸炎、どこまで寛解を目指すべきか？
+ 																						</h2>
+ 																						<p>
+-																							基礎から始める組織マネジメント♯07 採用戦略
++																							VERDICT試験が示したこと、示せなかったこと
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1845,20 +1845,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									8
++																									5
+ 																								</span>
+ 																								<span>
+-																									8件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									30
++																									12
+ 																								</span>
+ 																								<span>
+-																									30件「いいね！」されています
++																									12件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+-																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-18
++																							2026-12-19
+ 																						</time>
+ 																						<h2>
+-																							心不全も高血圧も、絶対リスクでこそ見える治療像
++																							指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																						</h2>
+ 																						<p>
+-																							相対リスクのみに注目する危うさ
++																							基礎から始める組織マネジメント♯07 採用戦略
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1896,20 +1896,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									8
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									8件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									34
++																									31
+ 																								</span>
+ 																								<span>
+-																									34件「いいね！」されています
++																									31件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1926,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+-																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							高齢者の肺炎球菌ワクチン定期接種が変わった！
++																							心不全も高血圧も、絶対リスクでこそ見える治療像
+ 																						</h2>
+ 																						<p>
+-																							莢膜多糖体型から結合型ワクチンへ
++																							相対リスクのみに注目する危うさ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1947,10 +1947,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									7
++																									5
+ 																								</span>
+ 																								<span>
+-																									7件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+@@ -1977,19 +1977,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+-																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							継続できない痤瘡治療、患者はSNSで何を見ているか
++																							高齢者の肺炎球菌ワクチン定期接種が変わった！
+ 																						</h2>
+ 																						<p>
+-																							デジタルコンテンツと治療アドヒアランス
++																							莢膜多糖体型から結合型ワクチンへ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1998,10 +1998,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									7
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									7件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+@@ -2028,19 +2028,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
+-																					<img alt="「LP（a）低下もCVイベント抑制せず」はなぜ？" src="/assets/images/thumbnails/com_kaigaiwatch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-17
++																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							「LP（a）低下もCVイベント抑制せず」はなぜ？
++																							継続できない痤瘡治療、患者はSNSで何を見ているか
+ 																						</h2>
+ 																						<p>
+-																							ネガティブRCTに見る患者選択の落とし穴｜AHA 2026
++																							デジタルコンテンツと治療アドヒアランス
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2049,20 +2049,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									2
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									36
++																									37
+ 																								</span>
+ 																								<span>
+-																									36件「いいね！」されています
++																									37件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

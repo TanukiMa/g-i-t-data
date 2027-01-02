@@ -1,0 +1,42 @@
+diff --git a/sites/haigan/jp/gr/haigan/index.html b/sites/haigan/jp/gr/haigan/index.html
+index f0e60f1d1..a0f8158b8 100644
+--- a/sites/haigan/jp/gr/haigan/index.html
++++ b/sites/haigan/jp/gr/haigan/index.html
+@@ -362,6 +362,18 @@
+ 					事務局からのお知らせ
+ 				</h3>
+ 				<ol>
++					<li>
++						<a href="https://www.haigan.gr.jp/news/12462/" rel="noopener noreferrer">
++							<div>
++								<time>
++									2026年12月24日
++								</time>
++							</div>
++							<div>
++								年末年始休業のお知らせ
++							</div>
++						</a>
++					</li>
+ 					<li>
+ 						<a href="https://www.haigan.gr.jp/news/12045/" rel="noopener noreferrer">
+ 							<div>
+@@ -410,18 +422,6 @@
+ 							</div>
+ 						</a>
+ 					</li>
+-					<li>
+-						<a href="https://www.haigan.gr.jp/news/10196/" rel="noopener noreferrer">
+-							<div>
+-								<time>
+-									2026年06月03日
+-								</time>
+-							</div>
+-							<div>
+-								台風6号の接近に伴うリモートワーク実施とご連絡方法についてのお願い
+-							</div>
+-						</a>
+-					</li>
+ 				</ol>
+ 				<div>
+ 					<a href="/news/category/secretariat/" rel="noopener noreferrer">

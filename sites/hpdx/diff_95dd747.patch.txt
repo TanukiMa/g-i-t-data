@@ -1,0 +1,17 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index c7a2dc5d8..3756deef5 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -171,9 +171,11 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="https://search.ssk-apps.com/search-management-staff/" rel="noopener noreferrer">
++								<a href="" rel="noopener noreferrer">
+ 									<img alt="" src="/images/fixed_info_icon2.png" width="90">
+ 									<span>
++										【メンテナンス中】
++										<br>
+ 										医療機関等照会連絡先
+ 										<br>
+ 										（問い合わせ先）検索

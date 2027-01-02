@@ -1,0 +1,38 @@
+diff --git a/sites/jacsurg/jp/gr/jacsurg/index.html b/sites/jacsurg/jp/gr/jacsurg/index.html
+index da55e14e8..9e41f6d32 100644
+--- a/sites/jacsurg/jp/gr/jacsurg/index.html
++++ b/sites/jacsurg/jp/gr/jacsurg/index.html
+@@ -1169,6 +1169,16 @@
+ 						<div>
+ 							<div>
+ 								<ul>
++									<li>
++										<span>
++											2026/12/26
++										</span>
++										<span>
++											<a href="./info/archives/news202612_03.html" rel="noopener noreferrer">
++												手術支援ロボット使用時の操作に関する注意喚起
++											</a>
++										</span>
++									</li>
+ 									<li>
+ 										<span>
+ 											2026/11/02
+@@ -1209,16 +1219,6 @@
+ 											</a>
+ 										</span>
+ 									</li>
+-									<li>
+-										<span>
+-											2025/08/27
+-										</span>
+-										<span>
+-											<a href="./info/archives/news202508_03.html" rel="noopener noreferrer">
+-												評議員資格審査新規・更新に関わる業績基準変更のお知らせ
+-											</a>
+-										</span>
+-									</li>
+ 								</ul>
+ 							</div>
+ 							<p>

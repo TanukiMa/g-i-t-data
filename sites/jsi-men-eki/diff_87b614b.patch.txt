@@ -1,0 +1,112 @@
+diff --git a/sites/jsi-men-eki/org/jsi-men-eki/index.html b/sites/jsi-men-eki/org/jsi-men-eki/index.html
+index 7d5b54617..081b2c2c8 100644
+--- a/sites/jsi-men-eki/org/jsi-men-eki/index.html
++++ b/sites/jsi-men-eki/org/jsi-men-eki/index.html
+@@ -363,6 +363,34 @@
+ 											<div>
+ 											</div>
+ 										</div>
++										<div>
++											<ul>
++												<li>
++													<strong>
++														2026/11
++													</strong>
++													<strong>
++														/30
++													</strong>
++												</li>
++											</ul>
++											<ul>
++												<li>
++													<a href="/scientist/info/" rel="noopener noreferrer" title="お知らせ">
++														会員及び研究者向け＞お知らせ
++													</a>
++													「
++													<a href="https://www.jsi-men-eki.org/jsi-jsciseminar3/" rel="noopener noreferrer" title="2027年 免疫学連携セミナー">
++														2027年JSI-JSCI合同セミナー開催のお知らせ
++													</a>
++													」を掲載しました。
++												</li>
++											</ul>
++										</div>
++										<div>
++											<div>
++											</div>
++										</div>
+ 										<div>
+ 											<ul>
+ 												<li>
+@@ -1250,15 +1278,6 @@
+ 											<div>
+ 											</div>
+ 										</div>
+-										<div>
+-											<figure>
+-												<a href="https://www2.aeplan.co.jp/jsi2026/index.html" rel="noopener noreferrer">
+-													<img alt="" height="" src="https://image.jimcdn.com/app/cms/image/transf/dimension=184x10000:format=gif/path/s2e59e96cb131be76/image/i1ccafc235092416e/version/1766045430/image.gif" width="184">
+-												</a>
+-											</figure>
+-											<div>
+-											</div>
+-										</div>
+ 										<div>
+ 											<figure>
+ 												<a href="/general/kibou/kibou1/" rel="noopener noreferrer">
+@@ -1277,6 +1296,15 @@
+ 												</div>
+ 											</div>
+ 										</div>
++										<div>
++											<figure>
++												<a href="https://www2.aeplan.co.jp/jsi2026/index.html" rel="noopener noreferrer">
++													<img alt="" height="" src="https://image.jimcdn.com/app/cms/image/transf/dimension=184x10000:format=gif/path/s2e59e96cb131be76/image/i1ccafc235092416e/version/1766045430/image.gif" width="184">
++												</a>
++											</figure>
++											<div>
++											</div>
++										</div>
+ 										<div>
+ 											<figure>
+ 												<a href="/high-school-biology/" rel="noopener noreferrer">
+@@ -1347,15 +1375,6 @@
+ 												</div>
+ 											</div>
+ 										</div>
+-										<div>
+-											<figure>
+-												<a href="https://www2.aeplan.co.jp/jsi2025/index.html" rel="noopener noreferrer">
+-													<img alt="" height="" src="https://image.jimcdn.com/app/cms/image/transf/dimension=184x10000:format=gif/path/s2e59e96cb131be76/image/ibf5dae55619c1cf6/version/1741673408/image.gif" width="184">
+-												</a>
+-											</figure>
+-											<div>
+-											</div>
+-										</div>
+ 										<div>
+ 											<figure>
+ 												<a href="https://iuis2025.org/" rel="noopener noreferrer">
+@@ -1365,24 +1384,6 @@
+ 											<div>
+ 											</div>
+ 										</div>
+-										<div>
+-											<figure>
+-												<a href="https://jsi-ss2026.jimdofree.com/" rel="noopener noreferrer">
+-													<img alt="" src="https://image.jimcdn.com/app/cms/image/transf/dimension=184x10000:format=jpg/path/s2e59e96cb131be76/image/i5da138d8d164d846/version/1771552698/image.jpg">
+-												</a>
+-											</figure>
+-											<div>
+-											</div>
+-										</div>
+-										<div>
+-											<figure>
+-												<a href="/general/mirai/" rel="noopener noreferrer">
+-													<img alt="" height="" src="https://image.jimcdn.com/app/cms/image/transf/dimension=184x10000:format=gif/path/s2e59e96cb131be76/image/ie8829f67fa5d4b5e/version/1779410117/image.gif" width="184">
+-												</a>
+-											</figure>
+-											<div>
+-											</div>
+-										</div>
+ 										<div>
+ 											<figure>
+ 												<a href="/50th-album/" rel="noopener noreferrer">

@@ -1,0 +1,56 @@
+diff --git a/sites/jsnfs/jp/or/jsnfs/index.html b/sites/jsnfs/jp/or/jsnfs/index.html
+index c1948c639..64932cffc 100644
+--- a/sites/jsnfs/jp/or/jsnfs/index.html
++++ b/sites/jsnfs/jp/or/jsnfs/index.html
+@@ -208,6 +208,12 @@
+ 									<ul>
+ 									</ul>
+ 									<ul>
++										<li>
++											【お知らせ】
++											<a href="https://www.jsnfs.or.jp/news/news_20261215.html" rel="noopener noreferrer">
++												「マイページ」および「Web入会申請」をご利用いただけない場合について
++											</a>
++										</li>
+ 										<li>
+ 											【公募・助成】
+ 											<a href="https://www.jsnfs.or.jp/job_grant/grant_20270331.html" rel="noopener noreferrer">
+@@ -286,12 +292,6 @@
+ 												安藤百福国際奨学金 食科学フェローシップ 2027年度採用募集要項
+ 											</a>
+ 										</li>
+-										<li>
+-											【公募・助成】
+-											<a href="https://www.jsnfs.or.jp/job_grant/job_20261130.html" rel="noopener noreferrer">
+-												秋田県職員（総合食品研究センター研究員）募集のお知らせ
+-											</a>
+-										</li>
+ 									</ul>
+ 									<p>
+ 										»
+@@ -312,6 +312,12 @@
+ 									<ul>
+ 									</ul>
+ 									<ul>
++										<li>
++											【お知らせ】
++											<a href="https://www.jsnfs.or.jp/news/news_20261215.html" rel="noopener noreferrer">
++												「マイページ」および「Web入会申請」をご利用いただけない場合について
++											</a>
++										</li>
+ 										<li>
+ 											【お知らせ】
+ 											<a href="https://www.jsnfs.or.jp/news/news_20261130.html" rel="noopener noreferrer">
+@@ -366,12 +372,6 @@
+ 												日本栄養·食糧学会 参与候補者推薦のお願い
+ 											</a>
+ 										</li>
+-										<li>
+-											【お知らせ】
+-											<a href="https://www.jsnfs.or.jp/news/news_20261005.html" rel="noopener noreferrer">
+-												医薬品・医療機器等安全性情報 No.432
+-											</a>
+-										</li>
+ 									</ul>
+ 									<p>
+ 										»

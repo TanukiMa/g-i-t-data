@@ -1,0 +1,576 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 94f2627bf..766b2e158 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2221,19 +2221,29 @@
+ 					<div>
+ 						<div>
+ 							<p>
+-								<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++								<a href="/about-pmda/news-release/0110.pdf" rel="noopener noreferrer">
+ 									<strong>
+-										年末年始における業務システムの停止について（2026年12月21日）
++										年末年始におけるPMDAウェブサイトの安全性情報の閲覧制限について（2026年12月23日）
+ 									</strong>
+ 								</a>
+ 								<span>
+ 									<br>
+-									サイバーセキュリティ上の予防的措置として、年末年始の期間中は、一部の業務システムを一時停止いたします。
++									年末年始の期間中は、サイバー攻撃の増加が懸念されることから、被害の発生または拡大を防止し、情報を守るための予防的な措置として、情報提供に係るサービスを一時停止することといたしました。
+ 									<br>
+-									停止する業務システム、停止期間等の詳細は上記リンクをご確認ください。
++									停止期間中の閲覧等については、上記リンクをご確認ください。
+ 								</span>
+ 							</p>
+ 							<hr>
++							<strong>
++								年末年始における業務システムの停止について（2026年12月21日）
++							</strong>
++							<br>
++							サイバーセキュリティ上の予防的措置として、年末年始の期間中は、一部の業務システムを一時停止いたします。
++							<br>
++							停止する業務システム、停止期間等の詳細は下記URLをご確認ください。
++							<br>
++							https://www.pmda.go.jp/about-pmda/news-release/0110.html
++							<hr>
+ 							<strong>
+ 								医療機器WEB申請プラットフォーム（DWAP）復旧対応状況について（2026年12月4日）
+ 							</strong>
+@@ -2369,42 +2379,39 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/symposia/0032.html" rel="noopener noreferrer">
++											<a href="/about-pmda/news-release/0111.pdf" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月23日
+ 												</p>
+ 												<p>
+-													安全
+-												</p>
+-												<p>
+-													イベント
++													その他
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													MID-NET Update 2027の受付を開始しました
++													年末年始におけるPMDAおくすりサーチの閲覧制限について[233KB]（2026年12月23日）
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/f2f-pre/consultations/0015.html" rel="noopener noreferrer">
++											<a href="/about-pmda/news-release/0110.pdf" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月23日
+ 												</p>
+ 												<p>
+-													審査
++													その他
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													2月の簡易相談実施予定を掲載しました（医療機器等）
++													年末年始におけるPMDAウェブサイトの安全性情報の閲覧制限について[233KB]（2026年12月23日）
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/drug-reviews/foreign-mfr/0003.html" rel="noopener noreferrer">
++											<a href="/review-services/drug-reviews/review-information/p-drugs/0040.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月23日
+ 												</p>
+@@ -2415,30 +2422,30 @@
+ 													New
+ 												</p>
+ 												<p>
+-													外国製造業者認定・登録番号を掲載しました
++													新医薬品の承認品目一覧（2026年12月18日承認分まで）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/int-activities/outline/0007.html" rel="noopener noreferrer">
++											<a href="/review-services/drug-reviews/review-information/cd/0001.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月23日
+ 												</p>
+ 												<p>
+-													国際
++													審査
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													PMDA Updates（2026 No.4）を掲載しました
++													医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年12月14日版）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/mhlw-released/0001.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+ 													安全
+@@ -2447,14 +2454,14 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました
++													使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/ctp/0016.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+ 													安全
+@@ -2463,49 +2470,49 @@
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他2件
++													「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/procurements/public-bidding/general-competition/1717.html" rel="noopener noreferrer">
++											<a href="/safety/symposia/0032.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+-													調達
++													安全
++												</p>
++												<p>
++													イベント
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													プログラム医療機器に対するMicrosoft Copilotを用いた審査支援に関する調査等業務の調達
++													MID-NET Update 2027の受付を開始しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/symposia/0214.html" rel="noopener noreferrer">
++											<a href="/review-services/f2f-pre/consultations/0015.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+ 													審査
+ 												</p>
+-												<p>
+-													イベント
+-												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「PMDA信頼性保証部説明会2027早春」を開催します
++													2月の簡易相談実施予定を掲載しました（医療機器等）
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/relief-services/0011.html" rel="noopener noreferrer">
++											<a href="/review-services/drug-reviews/foreign-mfr/0003.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+ 													審査
+@@ -2514,28 +2521,28 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「治験エコシステムに関する情報発信協力機関の一覧」を更新しました
++													外国製造業者認定・登録番号を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html" rel="noopener noreferrer">
++											<a href="/int-activities/outline/0007.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月22日
++													2026年12月23日
+ 												</p>
+ 												<p>
+-													安全
++													国際
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました
++													PMDA Updates（2026 No.4）を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/ctp/0006.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/mhlw-released/0001.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+@@ -2546,12 +2553,12 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました
++													「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/devices/0090.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+@@ -2562,46 +2569,49 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他2件
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
++											<a href="/procurements/public-bidding/general-competition/1717.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+ 												<p>
+-													安全
++													調達
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました
++													プログラム医療機器に対するMicrosoft Copilotを用いた審査支援に関する調査等業務の調達
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
++											<a href="/review-services/symposia/0214.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月21日
++													2026年12月22日
+ 												</p>
+ 												<p>
+-													その他
++													審査
++												</p>
++												<p>
++													イベント
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													年末年始における業務システムの停止について
++													「PMDA信頼性保証部説明会2027早春」を開催します
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/drug-reviews/review-information/ctp/0018.html" rel="noopener noreferrer">
++											<a href="/relief-services/0011.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月21日
++													2026年12月22日
+ 												</p>
+ 												<p>
+ 													審査
+@@ -2610,46 +2620,46 @@
+ 													New
+ 												</p>
+ 												<p>
+-													2026年度 新再生医療等製品の承認品目一覧（2026年11月30日承認分まで）を掲載しました
++													「治験エコシステムに関する情報発信協力機関の一覧」を更新しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/about-pmda/news-release/0109.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月21日
++													2026年12月22日
+ 												</p>
+ 												<p>
+-													その他
++													安全
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													年末年始のお知らせ
++													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/drug-reviews/review-information/p-drugs/0028.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/ctp/0006.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月18日
++													2026年12月22日
+ 												</p>
+ 												<p>
+-													審査
++													安全
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													医薬品の最適使用推進ガイドラインを掲載しました
++													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/adr-info/suspected-adr/0005.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/devices/0090.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月18日
++													2026年12月22日
+ 												</p>
+ 												<p>
+ 													安全
+@@ -2658,42 +2668,39 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「副作用が疑われる症例報告に関する情報」に2026年8月分の情報を追加しました
++													「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/rs-std-jp/symposia/0036.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月18日
+-												</p>
++											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
+ 												<p>
+-													RS
++													2026年12月22日
+ 												</p>
+ 												<p>
+-													イベント
++													安全
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「欧州薬局方と日本薬局方の医薬品各条のプロスペクティブ調和に関する共同ワークショップ」の開催について
++													「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/review-services/drug-reviews/about-reviews/p-drugs/0030.html" rel="noopener noreferrer">
++											<a href="/about-pmda/news-release/0110.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月18日
++													2026年12月21日
+ 												</p>
+ 												<p>
+-													審査
++													その他
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													年末年始の申請電子データシステム（ゲートウェイシステム）の停止のお知らせ
++													年末年始における業務システムの停止について
+ 												</p>
+ 											</a>
+ 										</li>
+@@ -2715,6 +2722,41 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/review-services/drug-reviews/review-information/p-drugs/0040.html" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													新医薬品の承認品目一覧（2026年12月18日承認分まで）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/review-services/drug-reviews/review-information/cd/0001.html" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													体外診
++												</p>
++												<p>
++													医療機器
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													医薬品の適応判定を目的として承認されたコンパニオン診断薬等（2026年12月14日版）を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/f2f-pre/consultations/0015.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2879,19 +2921,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/review-services/drug-reviews/review-information/p-drugs/0040.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月9日
+-												</p>
+-												<p>
+-													医薬品
+-												</p>
+-												<p>
+-													新医薬品の承認品目一覧（2026年12月4日承認分まで）を掲載しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2910,6 +2939,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													使用上の注意の改訂指示通知（医薬品）2026年12月23日付（厚生労働省より発出）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/ctp/0016.html" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													再生
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「再生医療等製品に関する評価中のリスク等の情報について」を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/safety/symposia/0032.html" rel="noopener noreferrer">
+ 												<p>
+@@ -3062,9 +3123,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました
+ 												</p>
+@@ -3282,6 +3340,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/about-pmda/news-release/0111.pdf" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始におけるPMDAおくすりサーチの閲覧制限について[233KB]（2026年12月23日）
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/about-pmda/news-release/0110.pdf" rel="noopener noreferrer">
++												<p>
++													2026年12月23日
++												</p>
++												<p>
++													その他
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													年末年始におけるPMDAウェブサイトの安全性情報の閲覧制限について[233KB]（2026年12月23日）
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition/1717.html" rel="noopener noreferrer">
+ 												<p>

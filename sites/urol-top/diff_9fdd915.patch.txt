@@ -1,0 +1,89 @@
+diff --git a/sites/urol-top/jp/or/urol/top-html.html b/sites/urol-top/jp/or/urol/top-html.html
+index 677812e45..2cf2da2ff 100644
+--- a/sites/urol-top/jp/or/urol/top-html.html
++++ b/sites/urol-top/jp/or/urol/top-html.html
+@@ -30,34 +30,34 @@
+ 				<div>
+ 					<ul>
+ 						<li>
+-							<a href="https://www.congre.co.jp/ejua2026/outline.html" rel="noopener noreferrer">
+-								第91回日本泌尿器科学会
++							<a href="https://site2.convention.co.jp/jua2027/" rel="noopener noreferrer">
++								第114回日本泌尿器科学会
+ 								<span>
+-									東部総会
++									総会（神戸）
+ 								</span>
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://www.p-forest.co.jp/c-jua2026/" rel="noopener noreferrer">
+-								第76回日本泌尿器科学会
++							<a href="https://site2.convention.co.jp/ejua92/" rel="noopener noreferrer">
++								第92回日本泌尿器科学会
+ 								<span>
+-									中部総会
++									東部総会
+ 								</span>
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://wjua2026.org/" rel="noopener noreferrer">
+-								第78回西日本泌尿器科学会
++							<a href="https://www.congre.co.jp/c-jua2027/" rel="noopener noreferrer">
++								第77回日本泌尿器科学会
+ 								<span>
+-									総会
++									中部総会
+ 								</span>
+ 							</a>
+ 						</li>
+ 						<li>
+-							<a href="https://site2.convention.co.jp/jua2027/" rel="noopener noreferrer">
+-								第114回日本泌尿器科学会
++							<a href="https://kwcs.jp/wjua2027/" rel="noopener noreferrer">
++								第79回西日本泌尿器科学会
+ 								<span>
+-									総会（神戸）
++									総会
+ 								</span>
+ 							</a>
+ 						</li>
+@@ -82,6 +82,20 @@
+ 						</div>
+ 						<div>
+ 							<dl>
++								<dt>
++									2026.12.11
++								</dt>
++								<dd>
++									「
++									<a href="meeting/branch.html" rel="noopener noreferrer">
++										地区総会 開催案内
++									</a>
++									」「
++									<a href="meeting/branch-past.html" rel="noopener noreferrer">
++										地区総会 開催履歴
++									</a>
++									」を更新しました。
++								</dd>
+ 								<dt>
+ 									2026.12.7
+ 								</dt>
+@@ -188,16 +202,6 @@
+ 									</a>
+ 									」を更新しました。
+ 								</dd>
+-								<dt>
+-									2026.11.25
+-								</dt>
+-								<dd>
+-									「
+-									<a href="specialist/unit/" rel="noopener noreferrer">
+-										単位認定申請
+-									</a>
+-									」を更新しました。
+-								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="wn-log.html" rel="noopener noreferrer">

@@ -1,0 +1,73 @@
+diff --git a/sites/primarycare-japan/com/primarycare-japan/index.html b/sites/primarycare-japan/com/primarycare-japan/index.html
+index 9c595174a..6e2b8ec74 100644
+--- a/sites/primarycare-japan/com/primarycare-japan/index.html
++++ b/sites/primarycare-japan/com/primarycare-japan/index.html
+@@ -8102,6 +8102,24 @@
+ 				</div>
+ 				<div>
+ 					<ul>
++						<li>
++							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1966" rel="noopener noreferrer">
++								<p>
++									<img alt="事務局 冬期休業のお知らせ" src="/pics/news/news-thumb-1966.png">
++								</p>
++								<h2>
++									事務局 冬期休業のお知らせ
++								</h2>
++								<p>
++									日頃より当学会の活動にご理解とご協力を賜り、有難うございます。誠に勝手ながら、下記期間につきまして…
++								</p>
++								<p>
++									<time>
++										2026.12.01
++									</time>
++								</p>
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.primarycare-japan.com/news-detail.php?nid=1947" rel="noopener noreferrer">
+ 								<p>
+@@ -9812,24 +9830,6 @@
+ 								</p>
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.primarycare-japan.com/news-detail.php?nid=666" rel="noopener noreferrer">
+-								<p>
+-									<img alt="第19回若手医師のための家庭医療学冬期セミナー 申込終了まで残り5日！" src="/pics/news/news-thumb-666.jpg">
+-								</p>
+-								<h2>
+-									第19回若手医師のための家庭医療学冬期セミナー 申込終了まで残り5日！
+-								</h2>
+-								<p>
+-									「第19回 若手医師のための家庭医療学冬期セミナー」（2024年2月10日ー11日開催）の申し込み…
+-								</p>
+-								<p>
+-									<time>
+-										2024.01.10
+-									</time>
+-								</p>
+-							</a>
+-						</li>
+ 					</ul>
+ 					<p>
+ 						<a rel="noopener noreferrer">
+@@ -9971,6 +9971,18 @@
+ 					会員へのお知らせ
+ 				</h2>
+ 				<ul>
++					<li>
++						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1966" rel="noopener noreferrer">
++							<p>
++								事務局 冬期休業のお知らせ
++							</p>
++							<p>
++								<time>
++									2026.12.01
++								</time>
++							</p>
++						</a>
++					</li>
+ 					<li>
+ 						<a href="https://www.primarycare-japan.com/news-detail.php?nid=1947" rel="noopener noreferrer">
+ 							<p>

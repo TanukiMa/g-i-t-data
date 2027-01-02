@@ -1,0 +1,254 @@
+diff --git a/sites/jartjp/jp/jart/index.html b/sites/jartjp/jp/jart/index.html
+index 05db36a0a..c7db371d6 100644
+--- a/sites/jartjp/jp/jart/index.html
++++ b/sites/jartjp/jp/jart/index.html
+@@ -545,10 +545,10 @@
+ 															<div>
+ 																<div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261130-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/202612-03" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/11/30
++																					2026/12/01
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -557,35 +557,32 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				第42回日本診療放射線技師学術大会 オンデマンド配信期間延長について
++																				告示研修用動画視聴システム一時休止のお知らせ（2026年12月12日～13日）
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261116-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/202612-02" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/11/16
++																					2026/12/01
+ 																				</div>
+ 																				<ul>
+-																					<li>
+-																						告示研修
+-																					</li>
+ 																					<li>
+ 																						会告/告示
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				告示研修（実技研修）2026年度 開催日程（2026/11/16更新）
++																				2026年度 放射線被ばく相談員ナイトセミナーの開催について
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261115" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/202612" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/11/15
++																					2026/12/01
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -594,15 +591,15 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				【再掲】医療安全管理者養成研修の開催について【開催決定と募集の延長について】
++																				2026年度 マネジメント研修会の開催について
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261113-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261130-01" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/11/13
++																					2026/11/30
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+@@ -611,24 +608,27 @@
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				【重要】「JARTIS」および告示研修等のオンライン受講(etudes)の完全復旧について (PHP脆弱性対応)
++																				第42回日本診療放射線技師学術大会 オンデマンド配信期間延長について
+ 																			</p>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/news/info/20261111-01" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/news/info/20261116-01" rel="noopener noreferrer">
+ 																			<div>
+ 																				<div>
+-																					2026/11/11
++																					2026/11/16
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						お知らせ
++																						告示研修
++																					</li>
++																					<li>
++																						会告/告示
+ 																					</li>
+ 																				</ul>
+ 																			</div>
+ 																			<p>
+-																				【報告】メールマガジン配信サービスにおける不正アクセス調査完了および本会会員情報の安全確認について
++																				告示研修（実技研修）2026年度 開催日程（2026/11/16更新）
+ 																			</p>
+ 																		</a>
+ 																	</div>
+@@ -796,100 +796,109 @@
+ 															<div>
+ 																<div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/seminar/告示研修実技研修東京都2027/1/9" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv3" rel="noopener noreferrer">
+ 																			<div>
+-																				<img alt="" height="781" src="https://www.jart.jp/hs-fs/hubfs/%E6%BA%80%E5%B8%AD%E3%81%AE%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E4%B8%8D%E5%8F%AF%E6%A1%88%E5%86%85.png?width=2012&amp;height=781&amp;name=%E6%BA%80%E5%B8%AD%E3%81%AE%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E4%B8%8D%E5%8F%AF%E6%A1%88%E5%86%85.png" width="2012">
++																				<img alt="" height="536" src="https://www.jart.jp/hs-fs/hubfs/img_about_06_STAT2026-3.png?width=1072&amp;height=536&amp;name=img_about_06_STAT2026-3.png" width="1072">
+ 																			</div>
+ 																			<div>
+ 																				<ul>
+ 																					<li>
+-																						告示研修
++																						生涯教育
++																					</li>
++																					<li>
++																						マネジメントラダー
+ 																					</li>
+ 																				</ul>
+ 																				<div>
+-																					申込み不可
++																					受付前
+ 																				</div>
+ 																				<div>
+-																					告示研修（実技研修）東京都2027/1/9
++																					2026年度　マネジメント研修会（マネジメントラダーLv3）
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						受付期間：2026/11/02〜2026/12/14
++																						受付期間：2026/12/14〜2027/01/08
+ 																					</li>
+ 																					<li>
+-																						開催日：2027/01/09〜2027/01/09
++																						開催日：2027/01/31〜2027/01/31
+ 																					</li>
+ 																					<li>
+-																						開催地域：東京都
++																						開催地域：JART
+ 																					</li>
+ 																				</ul>
+ 																				<div>
+ 																					<p>
+-																						医政発0709第7号に基づく業務範囲の見直しに伴う告示研修（実技研修）です。告示研修（基礎研修）修了者が対象です。開催地：国立がん研究センター中央病院。日本診療放射線技師会（JART）が実施します。
++																						マネジメントレベル所持者でなくても受講可能です。 開催日程についてはレベル順ではございません。
+ 																					</p>
+ 																				</div>
+ 																			</div>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/seminar/告示研修実技研修東京都2027/1/10" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv4" rel="noopener noreferrer">
+ 																			<div>
+-																				<img alt="" height="781" src="https://www.jart.jp/hs-fs/hubfs/%E6%BA%80%E5%B8%AD%E3%81%AE%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E4%B8%8D%E5%8F%AF%E6%A1%88%E5%86%85-1.png?width=2012&amp;height=781&amp;name=%E6%BA%80%E5%B8%AD%E3%81%AE%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E4%B8%8D%E5%8F%AF%E6%A1%88%E5%86%85-1.png" width="2012">
++																				<img alt="" height="536" src="https://www.jart.jp/hs-fs/hubfs/img_about_06_STAT2026-3.png?width=1072&amp;height=536&amp;name=img_about_06_STAT2026-3.png" width="1072">
+ 																			</div>
+ 																			<div>
+ 																				<ul>
+ 																					<li>
+-																						告示研修
++																						生涯教育
++																					</li>
++																					<li>
++																						マネジメントラダー
+ 																					</li>
+ 																				</ul>
+ 																				<div>
+-																					申込み不可
++																					受付前
+ 																				</div>
+ 																				<div>
+-																					告示研修（実技研修）東京都2027/1/10
++																					2026年度　マネジメント研修会（マネジメントラダーLv4）
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						受付期間：2026/11/02〜2026/12/14
++																						受付期間：2026/12/14～2027/01/08
+ 																					</li>
+ 																					<li>
+-																						開催日：2027/01/10〜2027/01/10
++																						開催日：2027/02/14〜2027/02/14
+ 																					</li>
+ 																					<li>
+-																						開催地域：東京都
++																						開催地域：JART
+ 																					</li>
+ 																				</ul>
+ 																				<div>
+ 																					<p>
+-																						医政発0709第7号に基づく業務範囲の見直しに伴う告示研修（実技研修）です。告示研修（基礎研修）修了者が対象です。開催地：国立がん研究センター中央病院。日本診療放射線技師会（JART）が実施します。
++																						マネジメントレベル所持者でなくても受講可能です。 開催日程についてはレベル順ではございません。
+ 																					</p>
+ 																				</div>
+ 																			</div>
+ 																		</a>
+ 																	</div>
+ 																	<div>
+-																		<a href="https://www.jart.jp/seminar/2026年度-がん対策委員会webセミナー-核医学治療の現在地" rel="noopener noreferrer">
++																		<a href="https://www.jart.jp/seminar/2026年度-マネジメント研修会マネジメントラダーlv5" rel="noopener noreferrer">
+ 																			<div>
+-																				<img alt="" height="536" src="https://www.jart.jp/hs-fs/hubfs/jart-corp/about/image/img_about_06.png?width=1072&amp;height=536&amp;name=img_about_06.png" width="1072">
++																				<img alt="" height="536" src="https://www.jart.jp/hs-fs/hubfs/img_about_06_STAT2026-3.png?width=1072&amp;height=536&amp;name=img_about_06_STAT2026-3.png" width="1072">
+ 																			</div>
+ 																			<div>
+ 																				<ul>
+ 																					<li>
+ 																						生涯教育
+ 																					</li>
++																					<li>
++																						マネジメントラダー
++																					</li>
+ 																				</ul>
+ 																				<div>
+-																					申込み可
++																					受付前
+ 																				</div>
+ 																				<div>
+-																					2026年度　がん対策委員会Webセミナー　核医学治療の現在地
++																					2026年度　マネジメント研修会（マネジメントラダーLv5）
+ 																				</div>
+ 																				<ul>
+ 																					<li>
+-																						受付期間：2026/10/05〜2026/12/06
++																						受付期間：2026/12/14〜2027/01/08
+ 																					</li>
+ 																					<li>
+-																						開催日：2026/12/20〜2026/12/20
++																						開催日：2027/01/24〜2027/01/24
+ 																					</li>
+ 																					<li>
+ 																						開催地域：JART
+@@ -897,7 +906,7 @@
+ 																				</ul>
+ 																				<div>
+ 																					<p>
+-																						核医学治療の現在地について学ぶWebセミナーです。がん対策委員会の企画によるオンライン開催です。日本診療放射線技師会（JART）が主催します。 お申込みは、2026年10月15日正午より開始となります。
++																						マネジメントレベル所持者でなくても受講可能です。 開催日程についてはレベル順ではございません。
+ 																					</p>
+ 																				</div>
+ 																			</div>

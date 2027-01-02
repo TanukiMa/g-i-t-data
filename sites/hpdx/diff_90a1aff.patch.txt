@@ -1,0 +1,26 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index 570dcdc7d..2736dee97 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -383,6 +383,21 @@
+ 						</h2>
+ 					</div>
+ 					<ul>
++						<li>
++							<span>
++								<span>
++									令和8年12月21日
++								</span>
++								<span>
++									ベンダー
++								</span>
++							</span>
++							<span>
++								<a href="/seikyushiharai/tensuhyo/kihonmasta/index.html" rel="noopener noreferrer">
++									基本マスター（傷病名・修飾語）を更新しました
++								</a>
++							</span>
++						</li>
+ 						<li>
+ 							<span>
+ 								<span>

@@ -1,0 +1,90 @@
+diff --git a/sites/jpeds/jp/or/jpeds/index.html b/sites/jpeds/jp/or/jpeds/index.html
+index b3a1ae4f9..24926a7b1 100644
+--- a/sites/jpeds/jp/or/jpeds/index.html
++++ b/sites/jpeds/jp/or/jpeds/index.html
+@@ -1191,6 +1191,23 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/25
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities" rel="noopener noreferrer">
++												学会の活動
++											</a>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160935.html" rel="noopener noreferrer">
++												日本小児科学会事務局の年末年始休業について
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2024,23 +2041,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/10/22
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/news-pediatrician" rel="noopener noreferrer">
+-												専門医・認定資格等
+-											</a>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/post-159870.html" rel="noopener noreferrer">
+-												Kids’ Doctors milestone Smart System（KIDS）緊急メンテナンスについて
+-											</a>
+-										</td>
+-									</tr>
+ 								</tbody>
+ 							</table>
+ 							<div>
+@@ -2054,6 +2054,18 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/25
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160935.html" rel="noopener noreferrer">
++												日本小児科学会事務局の年末年始休業について
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2126,18 +2138,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/12/18
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160686.html" rel="noopener noreferrer">
+-												投稿時チェックリストの掲載について
+-											</a>
+-										</td>
+-									</tr>
+ 								</tbody>
+ 							</table>
+ 							<div>

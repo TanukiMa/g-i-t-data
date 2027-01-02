@@ -1,0 +1,359 @@
+diff --git a/sites/yakujicojp/jp/co/yakuji/index.html b/sites/yakujicojp/jp/co/yakuji/index.html
+index 0b584a7ed..800fda273 100644
+--- a/sites/yakujicojp/jp/co/yakuji/index.html
++++ b/sites/yakujicojp/jp/co/yakuji/index.html
+@@ -397,20 +397,20 @@
+ 				<div>
+ 					<div>
+ 						<h2>
+-							<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+-								【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
++							<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++								【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
+ 							</a>
+ 						</h2>
+ 					</div>
+ 					<div>
+-						2026年12月15日 (火) 06:31
++						2026年12月15日 (火) 08:31
+ 					</div>
+ 					<div>
+ 						<p>
+-							厚生労働省は、2026年の薬剤耐性ワンヘルス動向調査年次報告書原案をまとめ、3日の薬剤耐性ワンヘルス動向調査検討会に示した。薬剤耐性菌（AMR）の動向では、25年における黄色ブドウ球菌に占めるメチシリン耐性黄色ブドウ球菌（MRSA）の割合が約45％となり、依然としてアクションプランで掲げる27年の目標値「20％以下」から大きく乖離していた。
++							2026年度薬価調査速報値で平均乖離率が過去最小の4.4％となったことを受け、製薬団体や医薬品卸売業界からは乖離率の縮小を評価する声が上がった一方で、製薬企業の厳しい経営環境や価格交渉の負担を指摘する意見も出た。また、日本薬剤師会などからはさらなる乖離率の縮小に懸念が示された。
+ 						</p>
+ 						<p>
+-							<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++							<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+ 								続きを読む »
+ 							</a>
+ 						</p>
+@@ -432,10 +432,10 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+-									【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++									【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -448,10 +448,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
+-									【厚労省】MRSA、高水準で推移‐27年目標値から大きく乖離
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
++									【JACDS】ベア評価料の補填不十分‐26年度調剤報酬改定で影響
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -464,14 +464,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
+-									【機器・体診部会】穿刺血検査薬OTC化へ‐血糖自己測定検査薬から
++								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++									【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -480,14 +480,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
+-									【厚労省】ドラッグロス毎年調査へ‐欧米承認薬の開発把握
++								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
++									【厚労省】MRSA、高水準で推移‐27年目標値から大きく乖離
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -496,11 +496,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142977.html" rel="noopener noreferrer">
+-									<img alt="上野厚労相（右から4人目）に緊急提言を提出" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13253_02-01-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142977.html" rel="noopener noreferrer">
+-									【自民党勉強会】8.5％薬価引き上げを要望‐欧米並みの水準求める
++								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
++									【機器・体診部会】穿刺血検査薬OTC化へ‐血糖自己測定検査薬から
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -513,10 +512,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142975.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142975.html" rel="noopener noreferrer">
+-									【医療保険部会】バイオ後続品使用促進明記‐医療費適正化へ議論整理案
++								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
++									【厚労省】ドラッグロス毎年調査へ‐欧米承認薬の開発把握
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -630,15 +629,15 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142960.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/915f32a2af1a657c2ad747f9b92eb580-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									<img alt="会場" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/01c85253d762b1b6af26ece7daf7961d-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142960.html" rel="noopener noreferrer">
+-									【医機連×医療機器センター】“教科書”発刊
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									【医機連】メディアセミナー開催、山本会長が講演
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -647,14 +646,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142955.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/4c4bb48d4f7e2092402c2c6364180691-100x100.webp" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142955.html" rel="noopener noreferrer">
+-									医療機関の倒産情報　2026年12月3日
++								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
++									【スマートコスメ】発売わずか3カ月で快挙‐ドン・キホーテのクレンジングカテゴリーで売上No.…
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1194,14 +1194,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142964.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142964.html" rel="noopener noreferrer">
+-									日本プライマリ・ケア連合学会　研修会　2027/01
++								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
++									京都薬科大学　研修会　2027/02
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1210,14 +1210,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142902.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142902.html" rel="noopener noreferrer">
+-									埼玉県病院薬剤師会　研修会　2027/02
++								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
++									京都薬科大学　研修会　2027/01
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月11日 (金)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1690,10 +1690,10 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+-									【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
++								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
++									京都薬科大学　研修会　2027/02
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -1706,10 +1706,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
+-									【厚労省】MRSA、高水準で推移‐27年目標値から大きく乖離
++								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
++									京都薬科大学　研修会　2027/01
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -1722,15 +1722,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143040.html" rel="noopener noreferrer">
+-									<img alt="服薬アドヒアランスとは？コンプライアンスとの違いや低下の要因、改善方法を解説" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/20261214-100x100.png" width="100">
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143040.html" rel="noopener noreferrer">
+-									服薬アドヒアランスとは？コンプライアンスとの違いや低下の要因、改善方法を解説
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++									【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1739,14 +1738,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143039.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143039.html" rel="noopener noreferrer">
+-									行政情報リスト　2026/12/14
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
++									【JACDS】ベア評価料の補填不十分‐26年度調剤報酬改定で影響
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1755,14 +1754,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143000.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									<img alt="会場" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/01c85253d762b1b6af26ece7daf7961d-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143000.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト：新製品　2026/12/14
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									【医機連】メディアセミナー開催、山本会長が講演
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1771,14 +1771,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142999.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/4c4bb48d4f7e2092402c2c6364180691-100x100.webp" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142999.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト　2026/12/14
++								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
++									【スマートコスメ】発売わずか3カ月で快挙‐ドン・キホーテのクレンジングカテゴリーで売上No.…
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1787,14 +1788,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142964.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143031.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142964.html" rel="noopener noreferrer">
+-									日本プライマリ・ケア連合学会　研修会　2027/01
++								<a href="https://www.yakuji.co.jp/entry143031.html" rel="noopener noreferrer">
++									医療機関の倒産情報　2026年12月2日
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1803,15 +1804,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142936.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/notification_image_20251205_01-01-100x100.png" width="100">
++								<a href="https://www.yakuji.co.jp/entry143029.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142936.html" rel="noopener noreferrer">
+-									2026年度 年末年始休業に伴う商品出荷（発送）停止のお知らせ
++								<a href="https://www.yakuji.co.jp/entry143029.html" rel="noopener noreferrer">
++									【日本光電】「インターネットIR表彰」で優良賞‐「ホームページ充実度ランキング」で優秀サイ…
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1831,7 +1831,7 @@
+ 					</div>
+ 					<div>
+ 						年月別 全記事一覧
+-		 2026年12月  (205)
++		 2026年12月  (217)
+ 	 2026年11月  (337)
+ 	 2026年10月  (380)
+ 	 2026年9月  (341)

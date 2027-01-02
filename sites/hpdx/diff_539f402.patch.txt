@@ -1,0 +1,106 @@
+diff --git a/sites/hpdx/jp/or/hpdx/index.html b/sites/hpdx/jp/or/hpdx/index.html
+index e2594e5b1..1988487eb 100644
+--- a/sites/hpdx/jp/or/hpdx/index.html
++++ b/sites/hpdx/jp/or/hpdx/index.html
+@@ -374,87 +374,57 @@
+ 						<li>
+ 							<span>
+ 								<span>
+-									令和8年11月25日
+-								</span>
+-								<span>
+-									医療機関・保険者
+-								</span>
+-							</span>
+-							<span>
+-								<a href="/shinryohoshu/saikaisyou_torikumi/kashikarepo/index.html" rel="noopener noreferrer">
+-									「審査の差異の可視化レポート」の「審査の一般的な取扱い事例」の再フォローアップ検証(医科1事例)及び再々フォローアップ検証(医科1事例)のレポートを掲載しました
+-								</a>
+-							</span>
+-						</li>
+-						<li>
+-							<span>
+-								<span>
+-									令和8年11月18日
+-								</span>
+-							</span>
+-							<span>
+-								<a href="/shinryohoshu/kankeitsuuchi/kankeitsuuchi_r08.html" rel="noopener noreferrer">
+-									令和8年度診療報酬改定関係を更新しました
+-								</a>
+-							</span>
+-						</li>
+-						<li>
+-							<span>
+-								<span>
+-									令和8年11月17日
++									令和8年11月30日
+ 								</span>
+ 								<span>
+-									医療機関・保険者
++									ベンダー
+ 								</span>
+ 							</span>
+ 							<span>
+-								<a href="/shinryohoshu/saikaisyou_torikumi/kashikarepo/index.html" rel="noopener noreferrer">
+-									審査の差異の可視化レポート「審査の一般的な取扱い・審査情報提供事例」（2事例）検証前レポートを掲載しました。
++								<a href="/seikyushiharai/tensuhyo/kihonmasta/index.html" rel="noopener noreferrer">
++									基本マスター（調剤行為・特定器材）を更新しました
+ 								</a>
+ 							</span>
+ 						</li>
+ 						<li>
+ 							<span>
+ 								<span>
+-									令和8年11月12日
++									令和8年11月30日
+ 								</span>
+ 								<span>
+ 									ベンダー
+ 								</span>
+ 							</span>
+ 							<span>
+-								<a href="/seikyushiharai/tensuhyo/kihonmasta/index.html" rel="noopener noreferrer">
+-									基本マスター（歯科診療行為・医薬品・コメント）、コメント関連テーブル、レセプト電算処理システムマスターファイル仕様説明書及びコメント関連テーブルファイル仕様説明書を更新しました
++								<a href="/user_ippan/vendor/vendor_01.html" rel="noopener noreferrer">
++									レセ電通信（医科）を掲載しました。
+ 								</a>
+ 							</span>
+ 						</li>
+ 						<li>
+ 							<span>
+ 								<span>
+-									令和8年11月11日
++									令和8年11月25日
+ 								</span>
+ 								<span>
+-									プレスリリース
++									医療機関・保険者
+ 								</span>
+ 							</span>
+ 							<span>
+-								<a href="/pressrelease/pressrelease_r08/press_081111_1.html" rel="noopener noreferrer">
+-									基盤機構関係功績者79名が厚生労働大臣から表彰を受ける
++								<a href="/shinryohoshu/saikaisyou_torikumi/kashikarepo/index.html" rel="noopener noreferrer">
++									「審査の差異の可視化レポート」の「審査の一般的な取扱い事例」の再フォローアップ検証(医科1事例)及び再々フォローアップ検証(医科1事例)のレポートを掲載しました
+ 								</a>
+ 							</span>
+ 						</li>
+ 						<li>
+ 							<span>
+ 								<span>
+-									令和8年11月10日
+-								</span>
+-								<span>
+-									医療機関・保険者
++									令和8年11月18日
+ 								</span>
+ 							</span>
+ 							<span>
+-								<a href="/about/kohoshi/gekkankikin/r08/r08_11.html" rel="noopener noreferrer">
+-									月刊DX審査支払機構「医療をつなぐ」を掲載しました。
++								<a href="/shinryohoshu/kankeitsuuchi/kankeitsuuchi_r08.html" rel="noopener noreferrer">
++									令和8年度診療報酬改定関係を更新しました
+ 								</a>
+ 							</span>
+ 						</li>

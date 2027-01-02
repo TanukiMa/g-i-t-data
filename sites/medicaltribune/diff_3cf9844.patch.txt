@@ -1,0 +1,411 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index ddd2b4f57..34bb0311c 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月10日の新着ニュース
++															12月11日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="川崎病の冠動脈病変とIVIG不応に年齢差なし" src="https://asset.mtweb.jp/media/2026/12/07174826/ChatGPT-Image-20261207_KD.jpg">
++																<img alt="医薬分業の次に目指す、医薬「協業」の形" src="https://asset.mtweb.jp/media/2026/12/07112743/com_insight2026syakai-hazama_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624530" rel="noopener noreferrer">
+-																			川崎病の冠動脈病変とIVIG不応に年齢差なし
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
++																			医薬分業の次に目指す、医薬「協業」の形
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-10
++																			2026-12-11
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,20 +1513,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="凍結療法は早期乳がんの新たな治療選択肢に？" src="https://asset.mtweb.jp/media/2026/12/10131537/000731_ft.jpeg">
++																<img alt="75歳以上前立腺がん患者、アビラテロン追加で他病死が増加" src="https://asset.mtweb.jp/media/2026/12/04155546/ChatGPT20261204_ARPI-x-mHSPC.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625108" rel="noopener noreferrer">
+-																			凍結療法は早期乳がんの新たな治療選択肢に？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624260" rel="noopener noreferrer">
++																			75歳以上前立腺がん患者、アビラテロン追加で他病死が増加
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-10
++																			2026-12-11
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="抗CGRP抗体初の点滴静注、治療困難例に有効か" src="https://asset.mtweb.jp/media/2026/11/27192235/com_dr_hashimoto_thum_w440h275-300x188-5.jpg">
++																<img alt="小指の「機能欠如」は演奏を妨げない？" src="https://asset.mtweb.jp/media/2026/11/27145932/com_dr_AyaKanazuka_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623366" rel="noopener noreferrer">
+-																			抗CGRP抗体初の点滴静注、治療困難例に有効か
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
++																			小指の「機能欠如」は演奏を妨げない？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="バロキサビルの感受性低下は「耐性」にあらず" src="https://asset.mtweb.jp/media/2026/06/19183756/com_drwatanabe_thum_w440h275_old.jpg">
++																<img alt="最も減量効果が高い抗肥満薬は？" src="https://asset.mtweb.jp/media/2026/11/02134400/com_ranking_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
+-																			バロキサビルの感受性低下は「耐性」にあらず
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
++																			最も減量効果が高い抗肥満薬は？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,20 +1660,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="世界の高血圧、約3分の2が未治療・管理不良" src="https://asset.mtweb.jp/media/2026/12/08180938/ChatGPT-Image-20261207_Hypertention.jpg">
++																<img alt="〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624756" rel="noopener noreferrer">
+-																			世界の高血圧、約3分の2が未治療・管理不良
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
++																			〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-09
++																			2026-12-10
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1709,20 +1709,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達" src="https://asset.mtweb.jp/media/2026/12/08145032/com_haigan67_thum_w440h275.png">
++																<img alt="アトピー全身療法、デュピルマブが依然主流" src="https://asset.mtweb.jp/media/2026/12/09102056/ChatGPT-Image-20261208_Atopic.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624665" rel="noopener noreferrer">
+-																			進行NSCLCへのロルラチニブ、日本人の7年PFSも未到達
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624802" rel="noopener noreferrer">
++																			アトピー全身療法、デュピルマブが依然主流
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-09
++																			2026-12-10
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="実臨床でのチルゼパチド、2年後の体重減少は約10％" src="https://asset.mtweb.jp/media/2026/12/07115143/Tirzepatide_RWD_TOP.jpg">
++																<img alt="川崎病の冠動脈病変とIVIG不応に年齢差なし" src="https://asset.mtweb.jp/media/2026/12/07174826/ChatGPT-Image-20261207_KD.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624395" rel="noopener noreferrer">
+-																			実臨床でのチルゼパチド、2年後の体重減少は約10％
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624530" rel="noopener noreferrer">
++																			川崎病の冠動脈病変とIVIG不応に年齢差なし
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-09
++																			2026-12-10
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月10日の新着連載
++															12月11日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623366" rel="noopener noreferrer">
+-																					<img alt="抗CGRP抗体初の点滴静注、治療困難例に有効か" src="/assets/images/rensai/doceye/thumbnails/橋本洋一郎（脳卒中）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
++																					<img alt="医薬分業の次に目指す、医薬「協業」の形" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623366" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624319" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-10
++																							2026-12-11
+ 																						</time>
+ 																						<h2>
+-																							抗CGRP抗体初の点滴静注、治療困難例に有効か
++																							医薬分業の次に目指す、医薬「協業」の形
+ 																						</h2>
+ 																						<p>
+-																							エプチネズマブ・EMBRACEⅢ試験
++																							薬剤師との連携が変える2040年の地域医療
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1855,10 +1855,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									7
++																									3
+ 																								</span>
+ 																								<span>
+-																									7件「いいね！」されています
++																									3件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,32 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
+-																					<img alt="バロキサビルの感受性低下は「耐性」にあらず" src="/assets/images/rensai/thumbnails/com_drwatanabe_thum_w440h275_new.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
++																					<img alt="小指の「機能欠如」は演奏を妨げない？" src="/assets/images/rensai/doceye/thumbnails/金塚彩（舞台医学・整形外科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624306" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623252" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							バロキサビルの感受性低下は「耐性」にあらず
++																							小指の「機能欠如」は演奏を妨げない？
+ 																						</h2>
+ 																						<p>
+-																						</p>
+-																						<p>
+-																							PA/I
+-																							<sub>
+-																								38
+-																							</sub>
+-																							変異の臨床的影響と投与推奨レベル引き上げの動き
+-																						</p>
+-																						<p>
+-																							公益財団法人宮城県結核予防会 理事長／
+-																							<br>
+-																							元・東北文化学園大学 特任教授／元・東北大学加齢医学研究所 教授　渡辺 彰
+-																						</p>
+-																						<p>
++																							若手音楽家31人、浅指屈筋テストと演奏成績で検証
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1909,20 +1896,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									1
++																									3
+ 																								</span>
+ 																								<span>
+-																									1件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									13
++																									11
+ 																								</span>
+ 																								<span>
+-																									13件「いいね！」されています
++																									11件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1939,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
+-																					<img alt="性病の原因菌MG、耐性はどこまで進んだのか" src="/assets/images/rensai/doceye/thumbnails/小堀善友（泌尿器）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
++																					<img alt="最も減量効果が高い抗肥満薬は？" src="/assets/images/rensai/thumbnails/com_ranking_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623885" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624839" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-09
++																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							性病の原因菌MG、耐性はどこまで進んだのか
++																							最も減量効果が高い抗肥満薬は？
+ 																						</h2>
+ 																						<p>
+-																							世界の耐性率で考える尿道炎治療の転換点
++																							11万人超のメタ解析・心血管代謝指標と安全性も評価
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1970,10 +1957,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									12
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									12件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1990,19 +1977,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
+-																					<img alt="【ESC 2026】チームでつかんだNEJM同時掲載の快挙" src="/assets/images/thumbnails/com_keywords2026_thum_w440h275.png">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623331" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=624169" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-08
++																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							【ESC 2026】チームでつかんだNEJM同時掲載の快挙
++																							〔10pt進呈〕橋本洋一郎氏が紹介した総説で、体位性頻脈症候群（POTS）症状出現の契機として報告されていたものは？【MT医療検定 No.156】（12/16まで）
+ 																						</h2>
+ 																						<p>
+-																							PREMIUM試験の舞台裏
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2011,20 +1997,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									1
++																									0
+ 																								</span>
+ 																								<span>
+-																									1件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									43
++																									10
+ 																								</span>
+ 																								<span>
+-																									43件「いいね！」されています
++																									10件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2041,19 +2027,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
+-																					<img alt="インフルエンザ8,000例増、6万例に迫る" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623366" rel="noopener noreferrer">
++																					<img alt="抗CGRP抗体初の点滴静注、治療困難例に有効か" src="/assets/images/rensai/doceye/thumbnails/橋本洋一郎（脳卒中）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624657" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=623366" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-08
++																							2026-12-10
+ 																						</time>
+ 																						<h2>
+-																							インフルエンザ8,000例増、6万例に迫る
++																							抗CGRP抗体初の点滴静注、治療困難例に有効か
+ 																						</h2>
+ 																						<p>
+-																							【感染症動向調査第48週：11月23～29日】
++																							エプチネズマブ・EMBRACEⅢ試験
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2072,10 +2058,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									35
++																									9
+ 																								</span>
+ 																								<span>
+-																									35件「いいね！」されています
++																									9件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

@@ -1,0 +1,45 @@
+diff --git a/sites/jspho/org/jspho/index.html b/sites/jspho/org/jspho/index.html
+index 7d31aff25..50801b0dc 100644
+--- a/sites/jspho/org/jspho/index.html
++++ b/sites/jspho/org/jspho/index.html
+@@ -440,6 +440,32 @@
+ 							<img alt="お知らせ" src="common/img/home/hl_txt_news.png">
+ 						</h1>
+ 						<div>
++							<div>
++								<div>
++									2026.12.24
++								</div>
++								<div>
++									【一般社団法人AYAがんの医療と支援のあり方研究会からのお知らせ】
++									<br>
++									AYA研では、AYAがんの医療と支援に係る研究や活動を推進するため
++									<br>
++									思春期・若年成人がん領域の研究や、教育・啓発・支援活動の助成制度と優れた研究・活動を称える表彰制度を設けています。
++									<br>
++									2023年より開始した事業で、現在、第5回目の公募を行っております。
++									<br>
++									期間や概要につきましては、以下のサイトをご参照ください。
++									<br>
++									・
++									<a href="files/oshirase/20261224.pdf" rel="noopener noreferrer">
++										第5回AYA研究・活動助成及び奨励賞募集のご案内
++									</a>
++									<br>
++									・
++									<a href="https://aya-ken.jp/activities/selection2023" rel="noopener noreferrer">
++										研究/活動助成 表彰 | 一般社団法人 AYAがんの医療と支援のあり方研究会
++									</a>
++								</div>
++							</div>
+ 							<div>
+ 								<div>
+ 									2026.12.23
+@@ -481,7 +507,6 @@
+ 									TEL 03-5253-1111（代表）
+ 									<br>
+ 									担当：杉﨑様（内線：2736）
+-									<br>
+ 								</div>
+ 							</div>
+ 							<div>

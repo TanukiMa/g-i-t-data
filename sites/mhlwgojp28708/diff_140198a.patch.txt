@@ -1,0 +1,36 @@
+diff --git a/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html b/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
+index 1e0cf5bd6..5bee04b95 100644
+--- a/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
++++ b/sites/mhlwgojp28708/jp/go/mhlw/stf-newpage-28708-html.html
+@@ -1379,7 +1379,18 @@
+ 											－
+ 										</td>
+ 										<td>
+-											－
++											<ul>
++												<li>
++													<a href="/stf/newpage_77933.html" rel="noopener noreferrer">
++														資料等
++													</a>
++													<span>
++														<time>
++															12月9日
++														</time>
++													</span>
++												</li>
++											</ul>
+ 										</td>
+ 										<td>
+ 											<ul>
+@@ -1492,11 +1503,6 @@
+ 													<a href="/stf/newpage_77563.html" rel="noopener noreferrer">
+ 														開催案内
+ 													</a>
+-													<span>
+-														<time>
+-															11月24日
+-														</time>
+-													</span>
+ 												</li>
+ 											</ul>
+ 										</td>

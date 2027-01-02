@@ -1,0 +1,418 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index 81b9176ed..a62087e7a 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2051,24 +2051,24 @@
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					高齢・介護
++																					医療
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1559（PDF：1.6MB） ">
+-																					介護保険最新情報Vol.1559（PDF：1.6MB）
++																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
++																					麻しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					障害者福祉
++																					医療
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23178&amp;ct=050080170" rel="noopener noreferrer" title="第73回 障害福祉報酬改定検討チーム（令和8年12月14日開催）">
+-																					第73回 障害福祉報酬改定検討チーム（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23191&amp;ct=030100395" rel="noopener noreferrer" title="第48回 がん検診のあり方に関する検討会（令和8年12月16日開催）">
++																					第48回 がん検診のあり方に関する検討会（令和8年12月16日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2079,44 +2079,44 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23177&amp;ct=010020270" rel="noopener noreferrer" title="第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）">
+-																					第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23187&amp;ct=010010220" rel="noopener noreferrer" title="第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）">
++																					第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					審議会
++																					福祉全般
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23167&amp;ct=010010030" rel="noopener noreferrer" title="第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）">
+-																					第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23186&amp;ct=070010010" rel="noopener noreferrer" title="第23回 こども家庭審議会 障害児支援部会（令和8年12月22日開催予定）">
++																					第23回 こども家庭審議会 障害児支援部会（令和8年12月22日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					医療
++																					審議会
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23171&amp;ct=030010150" rel="noopener noreferrer" title="第197回 先進医療技術審査部会（令和8年12月11日開催）">
+-																					第197回 先進医療技術審査部会（令和8年12月11日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23184&amp;ct=010010020" rel="noopener noreferrer" title="第280回 社会保障審議会 介護給付費分科会（令和8年12月16日開催）">
++																					第280回 社会保障審議会 介護給付費分科会（令和8年12月16日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					子ども・家庭
++																					高齢・介護
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23169&amp;ct=090080185" rel="noopener noreferrer" title="第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）">
+-																					第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou-files/documents/2026/1216101026481/ksvol.1560.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1560（PDF：367KB） ">
++																					介護保険最新情報Vol.1560（PDF：367KB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2125,12 +2125,12 @@
+ 																				<div>
+ 																				</div>
+ 																				<div>
+-																					子ども・家庭
++																					高齢・介護
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23168&amp;ct=090080225" rel="noopener noreferrer" title="第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）">
+-																					第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1559（PDF：1.6MB） ">
++																					介護保険最新情報Vol.1559（PDF：1.6MB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2164,8 +2164,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23177&amp;ct=010020270" rel="noopener noreferrer" title="第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）">
+-																					第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23184&amp;ct=010010020" rel="noopener noreferrer" title="第280回 社会保障審議会 介護給付費分科会（令和8年12月16日開催）">
++																					第280回 社会保障審議会 介護給付費分科会（令和8年12月16日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2176,8 +2176,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23167&amp;ct=010010030" rel="noopener noreferrer" title="第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）">
+-																					第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23187&amp;ct=010010220" rel="noopener noreferrer" title="第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）">
++																					第65回 社会保障審議会 生活保護基準部会（令和8年12月8日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2188,8 +2188,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23147&amp;ct=010010020" rel="noopener noreferrer" title="第279回 社会保障審議会 介護給付費分科会（令和8年12月10日開催）">
+-																					第279回 社会保障審議会 介護給付費分科会（令和8年12月10日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23177&amp;ct=010020270" rel="noopener noreferrer" title="第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）">
++																					第80回 厚生科学審議会 予防接種・ワクチン分科会 予防接種基本方針部会（令和8年12月14日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2200,8 +2200,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23151&amp;ct=010010030" rel="noopener noreferrer" title="第140回 社会保障審議会 介護保険部会（令和8年12月7日開催）">
+-																					第140回 社会保障審議会 介護保険部会（令和8年12月7日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23167&amp;ct=010010030" rel="noopener noreferrer" title="第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）">
++																					第141回 社会保障審議会 介護保険部会（令和8年12月14日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2212,8 +2212,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23149&amp;ct=010010255" rel="noopener noreferrer" title="第26回 匿名介護情報等の提供に関する専門委員会（令和8年12月10日開催）">
+-																					第26回 匿名介護情報等の提供に関する専門委員会（令和8年12月10日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23147&amp;ct=010010020" rel="noopener noreferrer" title="第279回 社会保障審議会 介護給付費分科会（令和8年12月10日開催）">
++																					第279回 社会保障審議会 介護給付費分科会（令和8年12月10日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2247,8 +2247,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1559（PDF：1.6MB） ">
+-																					介護保険最新情報Vol.1559（PDF：1.6MB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1216101026481/ksvol.1560.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1560（PDF：367KB） ">
++																					介護保険最新情報Vol.1560（PDF：367KB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2259,8 +2259,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1558（PDF：642KB） ">
+-																					介護保険最新情報Vol.1558（PDF：642KB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1559（PDF：1.6MB） ">
++																					介護保険最新情報Vol.1559（PDF：1.6MB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2271,8 +2271,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100245342/ksvol.1557.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1557（PDF：755KB） ">
+-																					介護保険最新情報Vol.1557（PDF：755KB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1558（PDF：642KB） ">
++																					介護保険最新情報Vol.1558（PDF：642KB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2283,8 +2283,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100124494/ksvol.1556.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1556（PDF：2.3MB） ">
+-																					介護保険最新情報Vol.1556（PDF：2.3MB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1207100245342/ksvol.1557.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1557（PDF：755KB） ">
++																					介護保険最新情報Vol.1557（PDF：755KB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2295,8 +2295,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23015&amp;ct=020050010" rel="noopener noreferrer" title="介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）">
+-																					介護保険事務処理システム変更に係る参考資料（その２）（令和8年12月4日事務連絡）
++																				<a href="/gyoseiShiryou-files/documents/2026/1207100124494/ksvol.1556.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1556（PDF：2.3MB） ">
++																					介護保険最新情報Vol.1556（PDF：2.3MB）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2330,8 +2330,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23171&amp;ct=030010150" rel="noopener noreferrer" title="第197回 先進医療技術審査部会（令和8年12月11日開催）">
+-																					第197回 先進医療技術審査部会（令和8年12月11日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
++																					麻しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2342,8 +2342,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23173&amp;ct=030100310" rel="noopener noreferrer" title="インフルエンザ最新情報（令和8年12月11日更新）">
+-																					インフルエンザ最新情報（令和8年12月11日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23191&amp;ct=030100395" rel="noopener noreferrer" title="第48回 がん検診のあり方に関する検討会（令和8年12月16日開催）">
++																					第48回 がん検診のあり方に関する検討会（令和8年12月16日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2354,8 +2354,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23139&amp;ct=030100360" rel="noopener noreferrer" title="第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）">
+-																					第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23171&amp;ct=030010150" rel="noopener noreferrer" title="第197回 先進医療技術審査部会（令和8年12月11日開催）">
++																					第197回 先進医療技術審査部会（令和8年12月11日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2366,8 +2366,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23142&amp;ct=030100130" rel="noopener noreferrer" title="風しん最新情報（令和8年12月8日更新）">
+-																					風しん最新情報（令和8年12月8日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23173&amp;ct=030100310" rel="noopener noreferrer" title="インフルエンザ最新情報（令和8年12月11日更新）">
++																					インフルエンザ最新情報（令和8年12月11日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2378,8 +2378,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23141&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月8日更新）">
+-																					麻しん最新情報（令和8年12月8日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23139&amp;ct=030100360" rel="noopener noreferrer" title="第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）">
++																					第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2496,8 +2496,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23168&amp;ct=090080225" rel="noopener noreferrer" title="第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）">
+-																					第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23188&amp;ct=090080300" rel="noopener noreferrer" title="令和8年度 事業主団体との協議の場（令和8年12月14日開催）">
++																					令和8年度 事業主団体との協議の場（令和8年12月14日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2508,8 +2508,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23169&amp;ct=090080185" rel="noopener noreferrer" title="第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）">
+-																					第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23168&amp;ct=090080225" rel="noopener noreferrer" title="第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）">
++																					第17回 こども家庭審議会 科学技術部会 ヒト受精胚を用いる生殖補助医療研究等に関する専門委員会（令和8年12月14日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2520,8 +2520,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23079&amp;ct=090080155" rel="noopener noreferrer" title="第11回 こどもの自殺対策に関する関係省庁連絡会議（令和8年11月20日開催）">
+-																					第11回 こどもの自殺対策に関する関係省庁連絡会議（令和8年11月20日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23169&amp;ct=090080185" rel="noopener noreferrer" title="第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）">
++																					第17回 こども家庭審議会 子ども・子育て支援等分科会（令和8年12月14日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2532,8 +2532,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23071&amp;ct=090080145" rel="noopener noreferrer" title="第72回 青少年インターネット環境の整備等に関する検討会・第12回 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（令和8年11月16日開催）">
+-																					第72回 青少年インターネット環境の整備等に関する検討会・第12回 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（令和8年11月16日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23190&amp;ct=090080145" rel="noopener noreferrer" title="第73回 青少年インターネット環境の整備等に関する検討会・第12回 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（令和8年12月7日開催）">
++																					第73回 青少年インターネット環境の整備等に関する検討会・第12回 青少年インターネット環境整備法の在り方等に関する検討ワーキンググループ（令和8年12月7日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2544,8 +2544,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23032&amp;ct=090080345" rel="noopener noreferrer" title="第3回 こどもの預かりサービスの在り方に関する専門委員会（令和8年11月9日開催）">
+-																					第3回 こどもの預かりサービスの在り方に関する専門委員会（令和8年11月9日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23079&amp;ct=090080155" rel="noopener noreferrer" title="第11回 こどもの自殺対策に関する関係省庁連絡会議（令和8年11月20日開催）">
++																					第11回 こどもの自殺対策に関する関係省庁連絡会議（令和8年11月20日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2856,12 +2856,12 @@
+ 																		<tr>
+ 																			<td>
+ 																				<div>
+-																					福祉全般
++																					医療
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23174&amp;ct=070010010" rel="noopener noreferrer">
+-																					第27回 匿名医療・介護情報等の提供に関する委員会の開催について（令和8年12月18日開催予定）
++																				<a href="/gyoseiShiryou/detail?gno=23185&amp;ct=070010030" rel="noopener noreferrer">
++																					第225回 社会保障審議会 医療保険部会の開催について（令和8年12月17日開催予定）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2891,60 +2891,60 @@
+ 																	<tr>
+ 																		<td>
+ 																			<div>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer">
+-																					介護保険最新情報Vol.1559（PDF：1.6MB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1216101026481/ksvol.1560.pdf" rel="noopener noreferrer">
++																					介護保険最新情報Vol.1560（PDF：367KB）
+ 																				</a>
+ 																				<span>
+-																					[2026/12/14]
++																					[2026/12/15]
+ 																				</span>
+ 																			</div>
+ 																			<p>
+-																				「通信機能を備えた福祉用具の取扱いに関する Q&amp;A について」及び「通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について」
++																				指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案等に係るパブリックコメントの開始についての送付について
+ 																			</p>
+ 																		</td>
+ 																	</tr>
+ 																	<tr>
+ 																		<td>
+ 																			<div>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf" rel="noopener noreferrer">
+-																					介護保険最新情報Vol.1558（PDF：642KB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer">
++																					介護保険最新情報Vol.1559（PDF：1.6MB）
+ 																				</a>
+ 																				<span>
+-																					[2026/12/04]
++																					[2026/12/14]
+ 																				</span>
+ 																			</div>
+ 																			<p>
+-																				「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について
++																				「通信機能を備えた福祉用具の取扱いに関する Q&amp;A について」及び「通信機能を備えた福祉用具の効果の実態把握に係る報告書の活用について」
+ 																			</p>
+ 																		</td>
+ 																	</tr>
+ 																	<tr>
+ 																		<td>
+ 																			<div>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100245342/ksvol.1557.pdf" rel="noopener noreferrer">
+-																					介護保険最新情報Vol.1557（PDF：755KB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1207100342499/ksvol.1558.pdf" rel="noopener noreferrer">
++																					介護保険最新情報Vol.1558（PDF：642KB）
+ 																				</a>
+ 																				<span>
+ 																					[2026/12/04]
+ 																				</span>
+ 																			</div>
+ 																			<p>
+-																				「ケアプラン点検の効果的な実施方法に関する調査研究事業（令和８年度老人保健健康増進等事業）」における令和８年度「ケアプラン点検人材養成研修」の開催について（周知及び参加依頼）
++																				「介護職員等処遇改善加算に関するＱ＆Ａ（第２版）」について
+ 																			</p>
+ 																		</td>
+ 																	</tr>
+ 																	<tr>
+ 																		<td>
+ 																			<div>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1207100124494/ksvol.1556.pdf" rel="noopener noreferrer">
+-																					介護保険最新情報Vol.1556（PDF：2.3MB）
++																				<a href="/gyoseiShiryou-files/documents/2026/1207100245342/ksvol.1557.pdf" rel="noopener noreferrer">
++																					介護保険最新情報Vol.1557（PDF：755KB）
+ 																				</a>
+ 																				<span>
+ 																					[2026/12/04]
+ 																				</span>
+ 																			</div>
+ 																			<p>
+-																				「介護現場における生産性向上推進フォーラム」のご案内と周知のお願い
++																				「ケアプラン点検の効果的な実施方法に関する調査研究事業（令和８年度老人保健健康増進等事業）」における令和８年度「ケアプラン点検人材養成研修」の開催について（周知及び参加依頼）
+ 																			</p>
+ 																		</td>
+ 																	</tr>

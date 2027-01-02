@@ -1,0 +1,484 @@
+diff --git a/sites/yakujicojp/jp/co/yakuji/index.html b/sites/yakujicojp/jp/co/yakuji/index.html
+index ff1590a66..1b842bb06 100644
+--- a/sites/yakujicojp/jp/co/yakuji/index.html
++++ b/sites/yakujicojp/jp/co/yakuji/index.html
+@@ -397,20 +397,20 @@
+ 				<div>
+ 					<div>
+ 						<h2>
+-							<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+-								【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
++							<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
++								【NPhA】コロナ薬が廃棄リスクに‐1薬局当たり平均12.5万円
+ 							</a>
+ 						</h2>
+ 					</div>
+ 					<div>
+-						2026年12月15日 (火) 08:31
++						2026年12月16日 (水) 06:31
+ 					</div>
+ 					<div>
+ 						<p>
+-							2026年度薬価調査速報値で平均乖離率が過去最小の4.4％となったことを受け、製薬団体や医薬品卸売業界からは乖離率の縮小を評価する声が上がった一方で、製薬企業の厳しい経営環境や価格交渉の負担を指摘する意見も出た。また、日本薬剤師会などからはさらなる乖離率の縮小に懸念が示された。
++							使用期限内に払い出せない見込みの新型コロナウイルス感染症治療薬の在庫が、1薬局当たり平均約12万5000円に上るとの試算結果が、日本保険薬局協会（NPhA）の調査で明らかになった。直近の納品時点で使用期限まで1年未満の割合は、「パキロビッドパック300」が91.4％、「同600」が85.6％、「ラゲブリオ錠400mg」が70.4％と3品目で7割を超えた。使用期限まで6カ月未満の割合も38.6～57.3％に上り、薬局が期限切れによる廃棄リスクに直面している実態が浮かび上がった。
+ 						</p>
+ 						<p>
+-							<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++							<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
+ 								続きを読む »
+ 							</a>
+ 						</p>
+@@ -432,14 +432,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+-									【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
++								<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
++									【NPhA】コロナ薬が廃棄リスクに‐1薬局当たり平均12.5万円
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -448,14 +448,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143110.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
+-									【JACDS】ベア評価料の補填不十分‐26年度調剤報酬改定で影響
++								<a href="https://www.yakuji.co.jp/entry143110.html" rel="noopener noreferrer">
++									【介護給付費分科会】訪問看護でも服薬状況確認‐薬剤師など医療者に周知
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -464,10 +464,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+-									【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
++								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++									【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -480,10 +480,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
+-									【厚労省】MRSA、高水準で推移‐27年目標値から大きく乖離
++								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
++									【JACDS】ベア評価料の補填不十分‐26年度調剤報酬改定で影響
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -496,14 +496,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142972.html" rel="noopener noreferrer">
+-									【機器・体診部会】穿刺血検査薬OTC化へ‐血糖自己測定検査薬から
++								<a href="https://www.yakuji.co.jp/entry142981.html" rel="noopener noreferrer">
++									【武田薬品】32年までの戦略発表‐六つ以上の新薬上市目指す
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -512,14 +512,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142974.html" rel="noopener noreferrer">
+-									【厚労省】ドラッグロス毎年調査へ‐欧米承認薬の開発把握
++								<a href="https://www.yakuji.co.jp/entry142980.html" rel="noopener noreferrer">
++									【厚労省】MRSA、高水準で推移‐27年目標値から大きく乖離
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月15日 (火)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -629,15 +629,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
+-									<img alt="会場" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/01c85253d762b1b6af26ece7daf7961d-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143096.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
+-									【医機連】メディアセミナー開催、山本会長が講演
++								<a href="https://www.yakuji.co.jp/entry143096.html" rel="noopener noreferrer">
++									来年2月14日に「アンチ・ドーピング講習会」　東京都薬剤師会
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -646,11 +645,11 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/4c4bb48d4f7e2092402c2c6364180691-100x100.webp" width="100">
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									<img alt="会場" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/01c85253d762b1b6af26ece7daf7961d-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143032.html" rel="noopener noreferrer">
+-									【スマートコスメ】発売わずか3カ月で快挙‐ドン・キホーテのクレンジングカテゴリーで売上No.…
++								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
++									【医機連】メディアセミナー開催、山本会長が講演
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -725,15 +724,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142956.html" rel="noopener noreferrer">
+-									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/2e34726e3872331bf440fc16485ed7ca-100x100.webp" width="100">
++								<a href="https://www.yakuji.co.jp/entry143103.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142956.html" rel="noopener noreferrer">
+-									【新製品】『エクセル』の美容液UV下地＆コンシーラーから限定色登場‐ミルクをひとさじ加えた…
++								<a href="https://www.yakuji.co.jp/entry143103.html" rel="noopener noreferrer">
++									【新製品】緊急避妊薬を発売　第一三共エスファ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -742,15 +740,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142951.html" rel="noopener noreferrer">
+-									<img alt="細径深部電極 NE-730A/750A" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/202614_1211ka7-1-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143102.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142951.html" rel="noopener noreferrer">
+-									【新製品】細径深部電極 NE-730A/750AとLSBアンカーボルト NA-A4AA/BAを発売　日本光電
++								<a href="https://www.yakuji.co.jp/entry143102.html" rel="noopener noreferrer">
++									【新製品】血液浄化療法の専用液剤‐「シービーパック」発売　ニプロ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -771,14 +768,15 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142717.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143098.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_11-01-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142717.html" rel="noopener noreferrer">
+-									本社を東京・丸の内に移転　丸紅ファーマシューティカルズ
++								<a href="https://www.yakuji.co.jp/entry143098.html" rel="noopener noreferrer">
++									新社長にカルヴァーリョ氏‐本社で中枢神経領域など統括　ノバルティスファーマ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月09日 (水)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -787,10 +785,10 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142716.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142717.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142716.html" rel="noopener noreferrer">
+-									大阪北浜に本社移転　日本臓器製薬
++								<a href="https://www.yakuji.co.jp/entry142717.html" rel="noopener noreferrer">
++									本社を東京・丸の内に移転　丸紅ファーマシューティカルズ
+ 								</a>
+ 								<br>
+ 								<span>
+@@ -818,14 +816,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
+-									創薬の価値を社会に伝えるために
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
++									私大再編と薬大の使命
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -834,14 +832,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142849.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142849.html" rel="noopener noreferrer">
+-									体が資本
++								<a href="https://www.yakuji.co.jp/entry142970.html" rel="noopener noreferrer">
++									創薬の価値を社会に伝えるために
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月11日 (金)
++									2026年12月14日 (月)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1284,14 +1282,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
+-									薬事日報　2026/12/14
++								<a href="https://www.yakuji.co.jp/entry143104.html" rel="noopener noreferrer">
++									薬事日報　2026/12/16
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月14日 (月)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1300,14 +1298,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142861.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142861.html" rel="noopener noreferrer">
+-									薬事日報　2026/12/11
++								<a href="https://www.yakuji.co.jp/entry142971.html" rel="noopener noreferrer">
++									薬事日報　2026/12/14
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月11日 (金)
++									2026年12月14日 (月)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1690,14 +1688,14 @@
+ 					<ul>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143083.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143083.html" rel="noopener noreferrer">
+-									行政情報リスト　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143107.html" rel="noopener noreferrer">
++									【NPhA】コロナ薬が廃棄リスクに‐1薬局当たり平均12.5万円
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1706,14 +1704,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143062.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143110.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143062.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト：新製品　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143110.html" rel="noopener noreferrer">
++									【介護給付費分科会】訪問看護でも服薬状況確認‐薬剤師など医療者に周知
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1722,14 +1720,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143060.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143103.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143060.html" rel="noopener noreferrer">
+-									プレスリリース・タイトルリスト　2026/12/15
++								<a href="https://www.yakuji.co.jp/entry143103.html" rel="noopener noreferrer">
++									【新製品】緊急避妊薬を発売　第一三共エスファ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1738,14 +1736,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143102.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143072.html" rel="noopener noreferrer">
+-									京都薬科大学　研修会　2027/02
++								<a href="https://www.yakuji.co.jp/entry143102.html" rel="noopener noreferrer">
++									【新製品】血液浄化療法の専用液剤‐「シービーパック」発売　ニプロ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1754,14 +1752,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143100.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_11-02-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143068.html" rel="noopener noreferrer">
+-									京都薬科大学　研修会　2027/01
++								<a href="https://www.yakuji.co.jp/entry143100.html" rel="noopener noreferrer">
++									【新製品】「サークリサ」を自動投与‐専用デバイス発売　サノフィ日本法人
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1770,14 +1769,15 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143098.html" rel="noopener noreferrer">
++									<img alt="" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/y13254_11-01-100x100.jpg" width="100">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142973.html" rel="noopener noreferrer">
+-									【26年度薬価調査】最小乖離率に評価割れる‐薬剤師会「現場が持たない」
++								<a href="https://www.yakuji.co.jp/entry143098.html" rel="noopener noreferrer">
++									新社長にカルヴァーリョ氏‐本社で中枢神経領域など統括　ノバルティスファーマ
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1786,14 +1786,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
++								<a href="https://www.yakuji.co.jp/entry143096.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry142976.html" rel="noopener noreferrer">
+-									【JACDS】ベア評価料の補填不十分‐26年度調剤報酬改定で影響
++								<a href="https://www.yakuji.co.jp/entry143096.html" rel="noopener noreferrer">
++									来年2月14日に「アンチ・ドーピング講習会」　東京都薬剤師会
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1802,15 +1802,14 @@
+ 						</li>
+ 						<li>
+ 							<div>
+-								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
+-									<img alt="会場" height="100" src="https://www.yakuji.co.jp/wpyj-002/wp-content/uploads/2026/12/01c85253d762b1b6af26ece7daf7961d-100x100.jpg" width="100">
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
+ 								</a>
+-								<a href="https://www.yakuji.co.jp/entry143035.html" rel="noopener noreferrer">
+-									【医機連】メディアセミナー開催、山本会長が講演
++								<a href="https://www.yakuji.co.jp/entry143095.html" rel="noopener noreferrer">
++									私大再編と薬大の使命
+ 								</a>
+ 								<br>
+ 								<span>
+-									2026年12月15日 (火)
++									2026年12月16日 (水)
+ 								</span>
+ 							</div>
+ 							<div>
+@@ -1830,7 +1829,7 @@
+ 					</div>
+ 					<div>
+ 						年月別 全記事一覧
+-		 2026年12月  (220)
++		 2026年12月  (229)
+ 	 2026年11月  (337)
+ 	 2026年10月  (380)
+ 	 2026年9月  (341)

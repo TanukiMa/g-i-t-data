@@ -1,0 +1,55 @@
+diff --git a/sites/ajhaorjp/jp/or/ajha/index.html b/sites/ajhaorjp/jp/or/ajha/index.html
+index 2f4215e39..ecebd5de3 100644
+--- a/sites/ajhaorjp/jp/or/ajha/index.html
++++ b/sites/ajhaorjp/jp/or/ajha/index.html
+@@ -1875,20 +1875,7 @@
+ 				<div>
+ 					<dl>
+ 						<dt>
+-							2026/12/08
+-						</dt>
+-						<dd>
+-							<a href="/member_info/" rel="noopener noreferrer">
+-								よもやま情報館
+-							</a>
+-							<p>
+-								<a href="/member_info/column/" rel="noopener noreferrer">
+-									全日病会員からの寄稿コーナーを更新しました
+-								</a>
+-							</p>
+-						</dd>
+-						<dt>
+-							2026/12/08
++							2026/12/10
+ 						</dt>
+ 						<dd>
+ 							<a href="/topics/admininfo/" rel="noopener noreferrer">
+@@ -1901,7 +1888,7 @@
+ 							</p>
+ 						</dd>
+ 						<dt>
+-							2026/12/02
++							2026/12/10
+ 						</dt>
+ 						<dd>
+ 							<a href="/seminar/" rel="noopener noreferrer">
+@@ -1913,6 +1900,19 @@
+ 								</a>
+ 							</p>
+ 						</dd>
++						<dt>
++							2026/12/08
++						</dt>
++						<dd>
++							<a href="/member_info/" rel="noopener noreferrer">
++								よもやま情報館
++							</a>
++							<p>
++								<a href="/member_info/column/" rel="noopener noreferrer">
++									全日病会員からの寄稿コーナーを更新しました
++								</a>
++							</p>
++						</dd>
+ 						<dt>
+ 							2026/11/12
+ 						</dt>

@@ -1,0 +1,28 @@
+diff --git a/sites/ueharazaidan-grants/jp/or/ueharazaidan/grant-varius-grants-detail-html.html b/sites/ueharazaidan-grants/jp/or/ueharazaidan/grant-varius-grants-detail-html.html
+index c61935513..66804a9e7 100644
+--- a/sites/ueharazaidan-grants/jp/or/ueharazaidan/grant-varius-grants-detail-html.html
++++ b/sites/ueharazaidan-grants/jp/or/ueharazaidan/grant-varius-grants-detail-html.html
+@@ -62,6 +62,11 @@
+ 										財団紹介ムービー
+ 									</a>
+ 								</li>
++								<li>
++									<a href="https://www.ueharazaidan.or.jp/include/img/2026/12/selection2026.pdf" rel="noopener noreferrer">
++										選考委員
++									</a>
++								</li>
+ 							</ul>
+ 						</li>
+ 						<li>
+@@ -223,6 +228,11 @@
+ 											財団紹介ムービー
+ 										</a>
+ 									</li>
++									<li>
++										<a href="https://www.ueharazaidan.or.jp/include/img/2026/12/selection2026.pdf" rel="noopener noreferrer">
++											選考委員
++										</a>
++									</li>
+ 								</ul>
+ 							</div>
+ 						</li>

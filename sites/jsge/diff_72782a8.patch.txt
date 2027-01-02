@@ -1,0 +1,91 @@
+diff --git a/sites/jsge/jp/or/jsge/index.html b/sites/jsge/jp/or/jsge/index.html
+index b59c95ffc..e945e57cd 100644
+--- a/sites/jsge/jp/or/jsge/index.html
++++ b/sites/jsge/jp/or/jsge/index.html
+@@ -1533,6 +1533,19 @@
+ 																			</ul>
+ 																		</div>
+ 																		<ul>
++																			<li>
++																				<a href="https://www.jsge.or.jp/news/20261221/" rel="noopener noreferrer">
++																					<time>
++																						2026年12月21日
++																					</time>
++																					<span>
++																						学会より
++																					</span>
++																					<h3>
++																						会員管理システム メンテナンス実施のお知らせ（2027年1月16日(土) 終日）
++																					</h3>
++																				</a>
++																			</li>
+ 																			<li>
+ 																				<a href="https://www.jsge.or.jp/news/20261218-2/" rel="noopener noreferrer">
+ 																					<time>
+@@ -1573,7 +1586,7 @@
+ 																				</a>
+ 																			</li>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/j-osler-g%e3%83%98%e3%83%ab%e3%83%97%e3%83%87%e3%82%b9%e3%82%af%e3%81%ae%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261217-2/" rel="noopener noreferrer">
+ 																					<time>
+ 																						2026年12月17日
+ 																					</time>
+@@ -1585,21 +1598,18 @@
+ 																					</h3>
+ 																				</a>
+ 																			</li>
++																		</ul>
++																		<ul>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261215/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261221/" rel="noopener noreferrer">
+ 																					<time>
+-																						2026年12月15日
++																						2026年12月21日
+ 																					</time>
+-																					<span>
+-																						専門医関連
+-																					</span>
+ 																					<h3>
+-																						2026年 各種認定証の発送について
++																						会員管理システム メンテナンス実施のお知らせ（2027年1月16日(土) 終日）
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+-																		</ul>
+-																		<ul>
+ 																			<li>
+ 																				<a href="https://www.jsge.or.jp/news/20261218/" rel="noopener noreferrer">
+ 																					<time>
+@@ -1640,20 +1650,10 @@
+ 																					</h3>
+ 																				</a>
+ 																			</li>
+-																			<li>
+-																				<a href="https://www.jsge.or.jp/news/20261203-3/" rel="noopener noreferrer">
+-																					<time>
+-																						2026年12月03日
+-																					</time>
+-																					<h3>
+-																						診療ガイドライン パブリックコメント募集のお知らせ
+-																					</h3>
+-																				</a>
+-																			</li>
+ 																		</ul>
+ 																		<ul>
+ 																			<li>
+-																				<a href="https://www.jsge.or.jp/news/j-osler-g%e3%83%98%e3%83%ab%e3%83%97%e3%83%87%e3%82%b9%e3%82%af%e3%81%ae%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e5%af%be%e5%bf%9c%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2/" rel="noopener noreferrer">
++																				<a href="https://www.jsge.or.jp/news/20261217-2/" rel="noopener noreferrer">
+ 																					<time>
+ 																						2026年12月17日
+ 																					</time>
+@@ -1740,7 +1740,7 @@
+ 																						2026年12月11日
+ 																					</time>
+ 																					<h3>
+-																						日本医学会特別シンポジウム～第32回日本医学会総会2027関西プレイベント～医学のレジ...
++																						「日本医学会特別シンポジウム～第32回日本医学会総会2027関西プレイベント～医学のレ...
+ 																					</h3>
+ 																				</a>
+ 																			</li>

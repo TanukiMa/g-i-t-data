@@ -1,0 +1,16 @@
+diff --git a/sites/jsprs/jp/or/jsprs/index.html b/sites/jsprs/jp/or/jsprs/index.html
+index 035b18414..1b828352f 100644
+--- a/sites/jsprs/jp/or/jsprs/index.html
++++ b/sites/jsprs/jp/or/jsprs/index.html
+@@ -742,6 +742,11 @@
+ 							<img alt="第29回日本褥瘡学会学術集会" height="51" src="banner/meeting/jspu29.jpg" width="306">
+ 						</a>
+ 					</li>
++					<li>
++						<a href="https://cs-oto3.com/jscs43/" rel="noopener noreferrer">
++							<img alt="第43回日本皮膚悪性腫瘍学会学術大会" height="51" src="banner/meeting/jscs43.jpg" width="306">
++						</a>
++					</li>
+ 					<li>
+ 						<a href="https://isoukai2027.jp/" rel="noopener noreferrer">
+ 							<img alt="第32回日本医学会総会2027" height="51" src="banner/meeting/isoukai2027.png" width="306">

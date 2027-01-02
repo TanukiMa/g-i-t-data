@@ -1,0 +1,23 @@
+diff --git a/sites/jslm-2/org/jslm/index.html b/sites/jslm-2/org/jslm/index.html
+index 583b23001..b41ba06f2 100644
+--- a/sites/jslm-2/org/jslm/index.html
++++ b/sites/jslm-2/org/jslm/index.html
+@@ -996,6 +996,18 @@
+ 											</span>
+ 										</a>
+ 									</li>
++									<li>
++										<a href="/others/news/20261229.html" rel="noopener noreferrer">
++											<span>
++												<img alt="" height="54" src="common/images/top_ic_zyuyou.gif" width="90">
++											</span>
++											<span>
++												<h3>
++													日本専門医機構における個人情報漏えいに関するお知らせ
++												</h3>
++											</span>
++										</a>
++									</li>
+ 									<li>
+ 										<a href="/books/journal/journal_en.html" rel="noopener noreferrer">
+ 											<span>

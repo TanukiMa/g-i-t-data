@@ -1,0 +1,80 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index f6d5aa52a..e634831bc 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -697,7 +697,7 @@
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月15日
++												令和8年12月16日
+ 											</span>
+ 											<div>
+ 												<span>
+@@ -705,29 +705,29 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/20270112.html" rel="noopener noreferrer">
+-											（令和9年1月12日開催）「AMEDヘルスケアサービス社会実装プログラム in 名古屋」開催のお知らせ
++										<a href="/news/event/saisei_sympo2026.html" rel="noopener noreferrer">
++											（令和9年1月30日開催）令和8年度「AMED再生・細胞医療・遺伝子治療公開シンポジウム」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月14日
++												令和8年12月15日
+ 											</span>
+ 											<div>
+ 												<span>
+-													トピックス
++													イベント
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
+-											（情報更新）「公募カレンダー」最新情報を掲載しました
++										<a href="/news/event/20270112.html" rel="noopener noreferrer">
++											（令和9年1月12日開催）「AMEDヘルスケアサービス社会実装プログラム in 名古屋」開催のお知らせ
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月11日
++												令和8年12月14日
+ 											</span>
+ 											<div>
+ 												<span>
+@@ -735,23 +735,23 @@
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/topics/pickup.html" rel="noopener noreferrer">
+-											広報ウェブマガジン「AMED Pickup」で「若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装」を公開し...
++										<a href="/news/topics/kobo_calendar_update.html" rel="noopener noreferrer">
++											（情報更新）「公募カレンダー」最新情報を掲載しました
+ 										</a>
+ 									</li>
+ 									<li>
+ 										<div>
+ 											<span>
+-												令和8年12月7日
++												令和8年12月11日
+ 											</span>
+ 											<div>
+ 												<span>
+-													イベント
++													トピックス
+ 												</span>
+ 											</div>
+ 										</div>
+-										<a href="/news/event/saisei_sympo2026.html" rel="noopener noreferrer">
+-											（令和9年1月30日開催）令和8年度「AMED再生・細胞医療・遺伝子治療公開シンポジウム」開催のお知らせ
++										<a href="/news/topics/pickup.html" rel="noopener noreferrer">
++											広報ウェブマガジン「AMED Pickup」で「若手研究者が優秀シーズとともに挑む、核酸医薬の社会実装」を公開し...
+ 										</a>
+ 									</li>
+ 									<li>

@@ -1,0 +1,28 @@
+diff --git a/sites/jsph/jp/jsph/index.html b/sites/jsph/jp/jsph/index.html
+index 128bc56f7..e1b3663fd 100644
+--- a/sites/jsph/jp/jsph/index.html
++++ b/sites/jsph/jp/jsph/index.html
+@@ -434,6 +434,11 @@
+ 									<img alt="" src="https://www.jsph.jp/files/banner/logo_ol.jpeg">
+ 								</a>
+ 							</li>
++							<li>
++								<a href="https://note.com/kenkounippon21" rel="noopener noreferrer">
++									<img alt="" src="https://www.jsph.jp/files/banner/kenkounippon21.jpg">
++								</a>
++							</li>
+ 						</ul>
+ 					</aside>
+ 				</div>
+@@ -816,6 +821,11 @@
+ 								<img alt="" src="https://www.jsph.jp/files/banner/logo_ol.jpeg">
+ 							</a>
+ 						</li>
++						<li>
++							<a href="https://note.com/kenkounippon21" rel="noopener noreferrer">
++								<img alt="" src="https://www.jsph.jp/files/banner/kenkounippon21.jpg">
++							</a>
++						</li>
+ 					</ul>
+ 				</aside>
+ 				<div>

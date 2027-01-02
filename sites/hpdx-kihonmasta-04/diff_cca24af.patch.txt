@@ -1,0 +1,62 @@
+diff --git a/sites/hpdx-kihonmasta-04/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-04-html.html b/sites/hpdx-kihonmasta-04/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-04-html.html
+index e95201fcd..f5f32e874 100644
+--- a/sites/hpdx-kihonmasta-04/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-04-html.html
++++ b/sites/hpdx-kihonmasta-04/jp/or/hpdx/seikyushiharai-tensuhyo-kihonmasta-kihonmasta-04-html.html
+@@ -155,7 +155,7 @@
+ 					</div>
+ 					<div>
+ 						<p>
+-							最終更新日：2026年12月3日
++							最終更新日：2026年12月14日
+ 						</p>
+ 					</div>
+ 					<ul>
+@@ -196,18 +196,18 @@
+ 								<tr>
+ 									<td colspan="1" rowspan="1">
+ 										<p>
+-											2026年12月3日
++											2026年12月14日
+ 										</p>
+ 									</td>
+ 									<td>
+ 										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
+-										<a href="kihonmasta_04.files/y_ALL20261203.zip" rel="noopener noreferrer">
++										<a href="kihonmasta_04.files/y_ALL20261214.zip" rel="noopener noreferrer">
+ 											全件ファイル(ZIP:844KB)
+ 										</a>
+ 									</td>
+ 									<td>
+ 										<p>
+-											19,464件
++											19,466件
+ 										</p>
+ 									</td>
+ 								</tr>
+@@ -240,6 +240,26 @@
+ 										お知らせ
+ 									</th>
+ 								</tr>
++								<tr>
++									<td colspan="1">
++										2026年12月14日
++									</td>
++									<td colspan="1">
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_04.files/y_20261214.csv" rel="noopener noreferrer">
++											改定分ファイル(CSV:565bytes)
++										</a>
++									</td>
++									<td colspan="1">
++										2件
++									</td>
++									<td colspan="1">
++										<img alt="ダウンロードのリンク　新規ウインドウで開きます。" height="1" src="/images/spacer.gif" width="1">
++										<a href="kihonmasta_04.files/r08kaitei_20261214y.pdf" rel="noopener noreferrer">
++											改定分内容(PDF:49KB)
++										</a>
++									</td>
++								</tr>
+ 								<tr>
+ 									<td colspan="1">
+ 										2026年12月3日

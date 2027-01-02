@@ -1,0 +1,1739 @@
+diff --git a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+index ac5a3919f..c539a6fe4 100644
+--- a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
++++ b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+@@ -2,512 +2,1311 @@
+ 	<head>
+ 	</head>
+ 	<body>
+-		<div>
+-			<header>
+-				<h1>
+-					<a href="index.htm" rel="noopener noreferrer">
+-						<img alt="日本体力医学会" src="common/jspfsm_logo.jpg">
++		<header>
++			<div>
++				<div>
++					<a href="https://www.jspfsm.org/index.html" rel="noopener noreferrer">
++						<img alt="一般社団法人日本体力医学会" height="64" src="/files/img/jspfsm_logo.png" width="300">
+ 					</a>
+-				</h1>
++				</div>
+ 				<div>
+-					<div>
+-						<a href="en/index.htm" rel="noopener noreferrer">
+-							English
++					<h1>
++						<a href="https://www.jspfsm.org/index.html" rel="noopener noreferrer">
++							<img alt="一般社団法人日本体力医学会" height="64" src="/files/img/jspfsm_logo.png" width="300">
+ 						</a>
+-					</div>
++					</h1>
+ 					<div>
+-						<a href="information/contact.htm" rel="noopener noreferrer">
+-							お問合せ
++						<div>
++						</div>
++						<p>
++							英語版ページは自動翻訳機能を
+ 							<br>
++							利用しております
++						</p>
++					</div>
++					<div>
++						<div>
+ 							<span>
+-								Contact Us
++								サイト内検索フォーム
+ 							</span>
+-						</a>
++							<span>
++							</span>
++						</div>
+ 					</div>
+-				</div>
+-			</header>
+-			<div>
+-				<img alt="新着情報" height="200" src="viewer_img/photo01.jpg" width="960">
+-				<img alt="学会の概要" height="200" src="viewer_img/photo02.jpg" width="960">
+-				<img alt="学会大会" height="200" src="viewer_img/photo0202.jpg" width="960">
+-				<img alt="学会誌" height="200" src="viewer_img/photo03.jpg" width="960">
+-				<img alt="地方会" height="200" src="viewer_img/photo04_2.jpg" width="960">
+-				<img alt="入会・会員向け情報" height="200" src="viewer_img/photo05.jpg" width="960">
+-				<img alt="ガイドライン" height="200" src="viewer_img/photo06.jpg" width="960">
+-			</div>
+-			<nav>
+-				<ul>
+-					<li>
+-						<a href="index.htm" rel="noopener noreferrer" title="新着情報">
+-							新着情報
+-						</a>
+-					</li>
+-					<li>
+-						<a href="about/index.htm" rel="noopener noreferrer" title="学会の概要">
+-							学会の概要
++					<div>
++						<a href="https://asas-sys.jp/member/login/681a3f4e42c6439e8056e51aaa7b941350944c6d" rel="noopener noreferrer">
++							会員ログイン
+ 						</a>
++					</div>
++					<nav>
+ 						<ul>
+ 							<li>
+-								<a href="about/history.htm" rel="noopener noreferrer" title="学会の歴史">
+-									学会の歴史
++								<a href="https://www.jspfsm.org/index.html" rel="noopener noreferrer">
++									Home
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="about/articles.htm" rel="noopener noreferrer" title="定款">
+-									定款
++								<a href="https://www.jspfsm.org/about/index.html" rel="noopener noreferrer">
++									日本体力医学会について
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/about/overview/index.html" rel="noopener noreferrer">
++													学会概要
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/history/index.html" rel="noopener noreferrer">
++													学会の歴史
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/statistics/index.html" rel="noopener noreferrer">
++													数字で見る学会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/officers/index.html" rel="noopener noreferrer">
++													役員一覧
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/committee/index.html" rel="noopener noreferrer">
++													委員会一覧
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/regulations/index.html" rel="noopener noreferrer">
++													定款／規程
++												</a>
++												<ul>
++													<li>
++														<a href="https://www.jspfsm.org/about/regulations/articles/index.html" rel="noopener noreferrer">
++															日本体力医学会 定款
++														</a>
++													</li>
++													<li>
++														<a href="https://www.jspfsm.org/about/regulations/bylaws/index.html" rel="noopener noreferrer">
++															日本体力医学会 定款施行細則
++														</a>
++													</li>
++													<li>
++														<a href="https://www.jspfsm.org/about/regulations/councilor_selection/index.html" rel="noopener noreferrer">
++															評議員選考内規
++														</a>
++													</li>
++												</ul>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/ethics/index.html" rel="noopener noreferrer">
++													倫理／利益相反（COI）
++												</a>
++												<ul>
++													<li>
++														<a href="https://www.jspfsm.org/about/ethics/research_ethics_review/index.html" rel="noopener noreferrer">
++															研究倫理審査
++														</a>
++													</li>
++												</ul>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/board_minutes/index.html" rel="noopener noreferrer">
++													理事会議事録
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/logo/index.html" rel="noopener noreferrer">
++													学会ロゴマーク
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/associate/index.html" rel="noopener noreferrer">
++													関連団体
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="about/detailed.htm" rel="noopener noreferrer" title="定款施行細則">
+-									定款施行細則
++								<a href="https://www.jspfsm.org/meeting/index.html" rel="noopener noreferrer">
++									学会大会
+ 								</a>
+ 							</li>
+ 							<li>
+-								<a href="about/directors.htm" rel="noopener noreferrer" title="役員">
+-									役員
++								<a href="https://www.jspfsm.org/publication/index.html" rel="noopener noreferrer">
++									学会誌／研究
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/publication/journals/index.html" rel="noopener noreferrer">
++													学会誌
++												</a>
++												<ul>
++													<li>
++														<a href="https://www.jspfsm.org/publication/journals/updates/index.html" rel="noopener noreferrer">
++															編集委員会お知らせ
++														</a>
++													</li>
++												</ul>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/publication/topics/index.html" rel="noopener noreferrer">
++													体力医科学に関する最近のトピック
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/publication/publications/index.html" rel="noopener noreferrer">
++													二次利用／著作権に関して
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="about/rule.htm" rel="noopener noreferrer" title="学会規程等一覧">
+-									学会規程等一覧
++								<a href="https://www.jspfsm.org/awards_honors/index.html" rel="noopener noreferrer">
++									受賞／表彰
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/awards_honors/bpa/index.html" rel="noopener noreferrer">
++													学会賞
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/awards_honors/ecepa/index.html" rel="noopener noreferrer">
++													奨励賞
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/awards_honors/young_investigators_awards/index.html" rel="noopener noreferrer">
++													若手研究奨励賞（国際学術交流）
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="about/minutes.html" rel="noopener noreferrer" title="理事会議事録">
+-									理事会議事録
++								<a href="https://www.jspfsm.org/regional_branches/index.html" rel="noopener noreferrer">
++									地方会
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/hokkaido/index.html" rel="noopener noreferrer">
++													北海道地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/tohoku/index.html" rel="noopener noreferrer">
++													東北地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/hokuriku/index.html" rel="noopener noreferrer">
++													北陸地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kanto/index.html" rel="noopener noreferrer">
++													関東地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/tokai/index.html" rel="noopener noreferrer">
++													東海地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kinki/index.html" rel="noopener noreferrer">
++													近畿地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/chugoku_shikoku/index.html" rel="noopener noreferrer">
++													中国・四国地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kitakyushu/index.html" rel="noopener noreferrer">
++													北九州地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/minamikyushu/index.html" rel="noopener noreferrer">
++													南九州地方会
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+-						</ul>
+-					</li>
+-					<li>
+-						<a href="annual_meeting/index.htm" rel="noopener noreferrer">
+-							学会大会
+-						</a>
+-					</li>
+-					<li>
+-						<a href="journal/index.htm" rel="noopener noreferrer" title="体力科学">
+-							体力科学
+-							<span>
+-								Journal
+-							</span>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="JPFSM/index.html" rel="noopener noreferrer" title="JPFSM">
+-							JPFSM
+-							<span>
+-								Journal
+-							</span>
+-						</a>
+-					</li>
+-					<li>
+-						<a href="region/index.htm" rel="noopener noreferrer" title="地方会">
+-							地方会
+-							<br>
+-							部会・若手の会
+-						</a>
+-						<ul>
+ 							<li>
+-								<a href="region/index.htm" rel="noopener noreferrer" title="地方会">
+-									地方会 開催予定
++								<a href="https://www.jspfsm.org/groups/index.html" rel="noopener noreferrer">
++									部会／若手の会
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/groups/doctor/index.html" rel="noopener noreferrer">
++													医師部会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/groups/health_fitness/index.html" rel="noopener noreferrer">
++													健康運動指導士部会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/groups/physical_therapist/index.html" rel="noopener noreferrer">
++													理学療法士部会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/groups/jspo/index.html" rel="noopener noreferrer">
++													JSPO-AT部会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/groups/youth/index.html" rel="noopener noreferrer">
++													若手の会
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="region/office.htm" rel="noopener noreferrer">
+-									地方会事務局
++								<a href="https://www.jspfsm.org/procedures/index.html" rel="noopener noreferrer">
++									各種手続き
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/procedures/how_to_join/index.html" rel="noopener noreferrer">
++													入会手続き
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/procedures/suspension/index.html" rel="noopener noreferrer">
++													休会手続き
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/procedures/withdrawal/index.html" rel="noopener noreferrer">
++													退会手続き
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/procedures/faq/index.html" rel="noopener noreferrer">
++													よくある質問
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="region/past.htm" rel="noopener noreferrer">
+-									地方会 開催実績
++								<a href="https://www.jspfsm.org/members/index.html" rel="noopener noreferrer">
++									会員の方へ
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/members/councilor_application/index.html" rel="noopener noreferrer">
++													評議員申請
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/members/seminar/index.html" rel="noopener noreferrer">
++													スポーツ医学研修会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/members/advisor/index.html" rel="noopener noreferrer">
++													健康科学アドバイザー®
++												</a>
++												<ul>
++													<li>
++														<a href="https://www.jspfsm.org/members/advisor/list_g/index.html" rel="noopener noreferrer">
++															日本体力医学会健康科学アドバイザー® 称号授与者及び登録番号
++														</a>
++													</li>
++													<li>
++														<a href="https://www.jspfsm.org/members/advisor/list_l/index.html" rel="noopener noreferrer">
++															日本体力医学会健康科学アドバイザー® 終身称号授与者及び登録番号
++														</a>
++													</li>
++													<li>
++														<a href="https://www.jspfsm.org/members/advisor/list_h/index.html" rel="noopener noreferrer">
++															日本体力医学会名誉健康科学アドバイザー® 称号贈呈者及び登録番号
++														</a>
++													</li>
++												</ul>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 							<li>
+-								<a href="region/early-career-nw.htm" rel="noopener noreferrer">
+-									部会・若手の会
++								<a href="https://www.jspfsm.org/news/index.html" rel="noopener noreferrer">
++									お知らせ
+ 								</a>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/news/jspfsm/index.html" rel="noopener noreferrer">
++													学会からのお知らせ
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/news/jams/index.html" rel="noopener noreferrer">
++													日本医学会お知らせ
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/news/other_organization/index.html" rel="noopener noreferrer">
++													その他関連団体お知らせ
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
+ 							</li>
+ 						</ul>
+-					</li>
+-					<li>
+-						<a href="information/index.htm" rel="noopener noreferrer" title="入会のご案内">
+-							入会のご案内
+-						</a>
+-					</li>
+-					<li>
+-						<a href="guideline/index.htm" rel="noopener noreferrer" title="ガイドライン">
+-							ガイドライン
+-						</a>
+-					</li>
+-				</ul>
+-			</nav>
+-			<ul>
+-				<li>
+-					<a href="index.htm" rel="noopener noreferrer">
+-						HOME
++					</nav>
++				</div>
++				<span>
++					<span>
++					</span>
++				</span>
++			</div>
++		</header>
++		<div>
++			<div>
++				<a href="https://www.jspfsm.org/" rel="noopener noreferrer">
++					<img alt="体力を科学し健康とパフォーマンスの未来を切り拓く 日本体力医学会は、体力およびスポーツ医科学に関する研究の発展を促進し、研究者・実践者の連携を通じて、その成果を社会へ還元することで、学術の発展と健康社会の実現に貢献します" src="https://www.jspfsm.org/files/img/kv_sp.jpg">
++				</a>
++				<a href="https://www.jspfsm.org/japanese_journal/" rel="noopener noreferrer">
++					<img alt="体力科学　日本体力医学会　公式学会誌" src="https://www.jspfsm.org/files/img/kv_jj_sp.jpg">
++				</a>
++				<a href="https://journal.jspfsm.org/" rel="noopener noreferrer">
++					<img alt="The Journal of Physical Fitness and Sports Medicine" src="https://www.jspfsm.org/files/img/kv_jpfsm_sp.jpg">
++				</a>
++				<a href="https://site2.convention.co.jp/tairyoku81/" rel="noopener noreferrer">
++					<img alt="第81回日本体力医学会大会（宮崎）" src="https://www.jspfsm.org/files/meeting/2027miyazaki_sp.png">
++				</a>
++			</div>
++			<div>
++				<div>
++				</div>
++				<div>
++					<a rel="noopener noreferrer">
+ 					</a>
+-				</li>
+-			</ul>
++				</div>
++				<div>
++				</div>
++			</div>
++		</div>
++		<div>
+ 			<div>
+ 				<div>
+ 					<div>
+-						<ul>
+-							<li>
+-								<a href="index/kankoubutsu.htm" rel="noopener noreferrer">
+-									刊行物紹介
+-								</a>
+-							</li>
+-							<li>
+-								<a href="https://plaza.umin.ac.jp/jspfsm/guideline/marathon_10.pdf" rel="noopener noreferrer">
+-									マラソンに取り組む
+-									<br>
++						<div>
++							<div>
++								<h2>
+ 									<span>
+-										市民ランナーの安全10ヵ条
++										News from JSPFSM
+ 									</span>
+-								</a>
+-							</li>
+-							<li>
+-								<a href="http://www.scj.go.jp/ja/other/news/" rel="noopener noreferrer">
+-									日本学術会議
+-									<br>
+-									ニュース・メール
+-								</a>
+-							</li>
+-							<li>
+-								<a href="recent-topics/index.htm" rel="noopener noreferrer">
+-									体力医科学に関する
+-									<br>
+-									最近のトピック
+-								</a>
+-							</li>
+-						</ul>
++									最新学会情報
++								</h2>
++								<div>
++									<div>
++										<div>
++											<article>
++												<time>
++													2026.12.15
++												</time>
++												<span>
++													中国・四国地方会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/regional_branches/chugoku_shikoku/individual.html?entry_id=253" rel="noopener noreferrer" title="「第98回日本体力医学会中国・四国地方会」のご案内">
++														「第98回日本体力医学会中国・四国地方会」のご案内
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.12
++												</time>
++												<span>
++													中国・四国地方会
++												</span>
++												<h3>
++													<a href="https://3f930b2c-4253-41e7-bc04-810f07aacc3b.filesusr.com/ugd/867743_222b5baeee564a5aa19d21010d0f95dd.pdf" rel="noopener noreferrer" title="「第97回日本体力医学会中国・四国地方会」　第2報">
++														「第97回日本体力医学会中国・四国地方会」　第2報
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.11
++												</time>
++												<span>
++													近畿地方会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/regional_branches/kinki/individual.html?entry_id=118" rel="noopener noreferrer" title="「第41回日本体力医学会近畿地方会 」 開催案内・一般演題募集のご案内">
++														「第41回日本体力医学会近畿地方会 」 開催案内・一般演題募集のご案内
++													</a>
++												</h3>
++												<p>
++													一般演題募集延長のご案内
++												</p>
++											</article>
++											<article>
++												<time>
++													2026.12.08
++												</time>
++												<span>
++													関東地方会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/regional_branches/kanto/kantou_178.pdf" rel="noopener noreferrer" title="「第178回日本体力医学会関東地方会」のご案内">
++														「第178回日本体力医学会関東地方会」のご案内
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.27
++												</time>
++												<span>
++													学会大会
++												</span>
++												<h3>
++													<a href="https://site2.convention.co.jp/tairyoku81/" rel="noopener noreferrer" title="第81回 日本体力医学会大会（宮崎）">
++														第81回 日本体力医学会大会（宮崎）
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.17
++												</time>
++												<span>
++													学会からのお知らせ
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/news/jspfsm/individual.html?entry_id=228" rel="noopener noreferrer" title="日本医学会連合　領域横断的連携活動事業（TEAM事業）に採択されました！">
++														日本医学会連合　領域横断的連携活動事業（TEAM事業）に採択されました！
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.16
++												</time>
++												<span>
++													学会からのお知らせ
++												</span>
++												<h3>
++													<a href="https://www.jstage.jst.go.jp/browse/jpfsm/" rel="noopener noreferrer" title="「The Journal of Physical Fitness and Sports Medicine」Vol.15, No.6を公開しました。">
++														「The Journal of Physical Fitness and Sports Medicine」Vol.15, No.6を公開しました。
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.16
++												</time>
++												<span>
++													学会からのお知らせ
++												</span>
++												<h3>
++													<a href="https://www.jstage.jst.go.jp/browse/jspfsm/-char/ja/" rel="noopener noreferrer" title="「体力科学」Vol.75, No.6を公開しました。">
++														「体力科学」Vol.75, No.6を公開しました。
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.11
++												</time>
++												<span>
++													学会からのお知らせ
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/news/jspfsm/individual.html?entry_id=213" rel="noopener noreferrer" title="韓国運動生理学会でのジョイントシンポジウム：シンポジスト募集2027">
++														韓国運動生理学会でのジョイントシンポジウム：シンポジスト募集2027
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.05
++												</time>
++												<span>
++													若手の会報告
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/groups/youth_report2026.pdf" rel="noopener noreferrer" title="若手の会 年次報告書および次年度活動計画書2026">
++														若手の会 年次報告書および次年度活動計画書2026
++													</a>
++												</h3>
++											</article>
++										</div>
++									</div>
++									<div>
++										<a href="https://www.jspfsm.org/pickup.html" rel="noopener noreferrer">
++											すべての学会情報一覧
++										</a>
++									</div>
++									<div>
++										<a href="https://www.jspfsm.org/news/" rel="noopener noreferrer">
++											部門別で絞り込む
++										</a>
++									</div>
++								</div>
++							</div>
++							<div>
++								<h2>
++									<span>
++										News from Related Organizations
++									</span>
++									関連団体情報
++								</h2>
++								<div>
++									<div>
++										<div>
++											<article>
++												<time>
++													2026.12.22
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261222_3.pdf" rel="noopener noreferrer" title="アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて (周知依頼)">
++														アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.22
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261222_2.pdf" rel="noopener noreferrer" title="ペムブロリズマブ製剤及びペムブロリズマブ・ベラヒアルロニダーゼ アルファ製剤の最適使用推進ガイドラインの一部改正について (周知依頼)">
++														ペムブロリズマブ製剤及びペムブロリズマブ・ベラヒアルロニダーゼ アルファ製剤の最適使用推進ガイドラインの一部改正について (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.22
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261222_1.pdf" rel="noopener noreferrer" title="アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について (周知依頼)">
++														アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.21
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261221.pdf" rel="noopener noreferrer" title="臨床研究法、再生医療等の安全性の確保等に関する法律等に関連する各種申請及び公開に関するオンライン手続サイトの一時的停止に伴う取扱いについて (周知依頼)（2026/12/21）">
++														臨床研究法、再生医療等の安全性の確保等に関する法律等に関連する各種申請及び公開に関するオンライン手続サイトの一時的停止に伴う取扱いについて (周知依頼)（2026/12/21）
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.08
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261208.pdf" rel="noopener noreferrer" title="デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息）の一部改正について (周知依頼)">
++														デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息）の一部改正について (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.04
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261204.pdf" rel="noopener noreferrer" title="医学・医療におけるAIの活用と倫理に関するステートメントについて">
++														医学・医療におけるAIの活用と倫理に関するステートメントについて
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.04
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.nistep.go.jp/wellbeing-research-culture-survey/" rel="noopener noreferrer" title="「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い (周知依頼)">
++														「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.12.02
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261202.pdf" rel="noopener noreferrer" title="「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について (周知依頼)">
++														「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.30
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261130.pdf" rel="noopener noreferrer" title="再生医療等安全性確保法に基づきウイルスベクターを製造する施設における作業者の健康管理等について (周知依頼)">
++														再生医療等安全性確保法に基づきウイルスベクターを製造する施設における作業者の健康管理等について (周知依頼)
++													</a>
++												</h3>
++											</article>
++											<article>
++												<time>
++													2026.11.26
++												</time>
++												<span>
++													日本医学会
++												</span>
++												<h3>
++													<a href="https://www.jspfsm.org/files/jams/20261126.pdf" rel="noopener noreferrer" title="第32回日本医学会総会　産業医セッションの受講申込開始の周知および登録推進への協力のお願いについて">
++														第32回日本医学会総会　産業医セッションの受講申込開始の周知および登録推進への協力のお願いについて
++													</a>
++												</h3>
++											</article>
++										</div>
++									</div>
++									<div>
++										<a href="https://www.jspfsm.org/news/jams/" rel="noopener noreferrer">
++											日本医学会お知らせ一覧
++										</a>
++									</div>
++									<div>
++										<a href="https://www.jspfsm.org/news/other_organization/" rel="noopener noreferrer">
++											その他関連団体お知らせ一覧
++										</a>
++									</div>
++								</div>
++							</div>
++						</div>
+ 					</div>
+ 				</div>
+ 				<div>
+ 					<div>
+ 						<h2>
+-							新着情報
++							<span>
++								Recent Topics
++							</span>
++							体力医科学に関する最近のトピック
+ 						</h2>
+-						<ul>
+-							<li>
+-								<a href="recent-topics/index.htm" rel="noopener noreferrer">
+-									体力医科学に関する最近のトピック
++						<div>
++							<div>
++								<article>
++									<a href="https://www.jspfsm.org/publication/topics/individual.html?entry_id=258" rel="noopener noreferrer" title="No.27： 見過ごされたマイクロプロテインから考える体力医科学研究">
++										<figure>
++											<img alt="No.27： 見過ごされたマイクロプロテインから考える体力医科学研究" height="400" src="https://www.jspfsm.org/files/topics/27_thumb.png" width="599">
++										</figure>
++										<time>
++											2026.12.24
++										</time>
++										<h3>
++											No.27： 見過ごされたマイクロプロテインから考える体力医科学研究
++										</h3>
++									</a>
++								</article>
++								<article>
++									<a href="https://www.jspfsm.org/publication/topics/individual.html?entry_id=230" rel="noopener noreferrer" title="No.26： 月経と女性アスリートのパフォーマンス">
++										<figure>
++											<img alt="No.26： 月経と女性アスリートのパフォーマンス" height="333" src="https://www.jspfsm.org/files/topics/26.png" width="500">
++										</figure>
++										<time>
++											2026.12.01
++										</time>
++										<h3>
++											No.26： 月経と女性アスリートのパフォーマンス
++										</h3>
++									</a>
++								</article>
++								<article>
++									<a href="https://www.jspfsm.org/publication/topics/individual.html?entry_id=211" rel="noopener noreferrer" title="No.25： 脳卒中後の運動回復―「できるようになる」だけで十分か？">
++										<figure>
++											<img alt="No.25： 脳卒中後の運動回復―「できるようになる」だけで十分か？" height="400" src="https://www.jspfsm.org/files/topics/25_thumb2.png" width="600">
++										</figure>
++										<time>
++											2026.11.01
++										</time>
++										<h3>
++											No.25： 脳卒中後の運動回復―「できるようになる」だけで十分か？
++										</h3>
++									</a>
++								</article>
++							</div>
++						</div>
++						<div>
++							<a href="https://www.jspfsm.org/publication/topics/" rel="noopener noreferrer">
++								体力医科学に関する最近のトピック一覧
++							</a>
++						</div>
++					</div>
++				</div>
++				<div>
++					<div>
++						<h2>
++							<span>
++								Society Activities
++							</span>
++							学会の活動
++						</h2>
++						<div>
++							<div>
++								<div>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_regional_pc.png" width="">
++									<div>
++										<h3>
++											<a href="https://www.jspfsm.org/regional_branches/" rel="noopener noreferrer">
++												地方会
++											</a>
++										</h3>
++										<img alt="" height="" src="https://www.jspfsm.org/files/img/img_regional_sp.png" width="">
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/hokkaido/" rel="noopener noreferrer">
++													北海道地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/tohoku/" rel="noopener noreferrer">
++													東北地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/hokuriku/" rel="noopener noreferrer">
++													北陸地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kanto/" rel="noopener noreferrer">
++													関東地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/tokai/" rel="noopener noreferrer">
++													東海地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kinki/" rel="noopener noreferrer">
++													近畿地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/chugoku_shikoku/" rel="noopener noreferrer">
++													中国・四国地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/kitakyushu/" rel="noopener noreferrer">
++													北九州地方会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/regional_branches/minamikyushu/" rel="noopener noreferrer">
++													南九州地方会
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
++							</div>
++						</div>
++						<div>
++							<div>
++								<div>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_groups_pc.png" width="">
++									<h3>
++										<a href="https://www.jspfsm.org/groups/" rel="noopener noreferrer">
++											部会／若手の会
++										</a>
++									</h3>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_groups_sp.png" width="">
++									<ul>
++										<li>
++											<a href="https://www.jspfsm.org/groups/doctor/" rel="noopener noreferrer">
++												医師部会
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/groups/health_fitness/" rel="noopener noreferrer">
++												健康運動指導士部会
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/groups/physical_therapist/" rel="noopener noreferrer">
++												理学療法士部会
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/groups/jspo/" rel="noopener noreferrer">
++												JSPO-AT部会
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/groups/youth/" rel="noopener noreferrer">
++												若手の会
++											</a>
++										</li>
++									</ul>
++								</div>
++							</div>
++							<div>
++								<div>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_publication_pc.png" width="">
++									<h3>
++										<a href="https://www.jspfsm.org/publication/" rel="noopener noreferrer">
++											学会誌／研究
++										</a>
++									</h3>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_publication_sp.png" width="">
++									<ul>
++										<li>
++											<a href="https://www.jspfsm.org/publication/journals/" rel="noopener noreferrer">
++												学会誌
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/publication/topics/" rel="noopener noreferrer">
++												体力医科学に関する最近のトピック
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/publication/publications/" rel="noopener noreferrer">
++												二次利用／著作権に関して
++											</a>
++										</li>
++									</ul>
++								</div>
++							</div>
++							<div>
++								<div>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_awards_pc.png" width="">
++									<h3>
++										<a href="https://www.jspfsm.org/awards_honors/" rel="noopener noreferrer">
++											受賞／表彰
++										</a>
++									</h3>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_awards_sp.png" width="">
++									<ul>
++										<li>
++											<a href="https://www.jspfsm.org/awards_honors/bpa/" rel="noopener noreferrer">
++												学会賞
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/awards_honors/ecepa/" rel="noopener noreferrer">
++												奨励賞
++											</a>
++										</li>
++										<li>
++											<a href="https://www.jspfsm.org/awards_honors/young_investigators_awards/" rel="noopener noreferrer">
++												若手研究奨励賞（国際学術交流）
++											</a>
++										</li>
++									</ul>
++								</div>
++							</div>
++						</div>
++						<div>
++							<div>
++								<div>
++									<img alt="" height="" src="https://www.jspfsm.org/files/img/img_members_pc.png" width="">
++									<div>
++										<h3>
++											<a href="https://www.jspfsm.org/members/" rel="noopener noreferrer">
++												会員の方へ
++											</a>
++										</h3>
++										<img alt="" height="" src="https://www.jspfsm.org/files/img/img_members_sp.png" width="">
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/members/councilor_application/" rel="noopener noreferrer">
++													評議員申請
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/members/seminar/" rel="noopener noreferrer">
++													スポーツ医学研修会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/members/advisor/" rel="noopener noreferrer">
++													健康科学アドバイザー®
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
++							</div>
++						</div>
++						<div>
++							<a href="https://asas-sys.jp/member/login/681a3f4e42c6439e8056e51aaa7b941350944c6d" rel="noopener noreferrer">
++								<img alt="" height="57" src="https://www.jspfsm.org/files/img/asas.png" width="116">
++								会員ログイン
++							</a>
++						</div>
++					</div>
++					<div>
++						<img alt="" height="355" src="https://www.jspfsm.org/files/img/img_activities_pc.png" width="1297">
++						<img alt="" height="163" src="https://www.jspfsm.org/files/img/img_activities_sp.png" width="361">
++					</div>
++					<div>
++						<h2>
++							<span>
++								About
++							</span>
++							学会について
++						</h2>
++						<div>
++							<div>
++								<div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/about/#pfsn" rel="noopener noreferrer">
++													体力科学とは
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/#message" rel="noopener noreferrer">
++													理事長挨拶
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/overview/" rel="noopener noreferrer">
++													学会概要
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/history/" rel="noopener noreferrer">
++													学会の歴史
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/statistics/" rel="noopener noreferrer">
++													数字で見る学会
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/officers/" rel="noopener noreferrer">
++													役員一覧
++												</a>
++											</li>
++										</ul>
++									</div>
++									<div>
++										<ul>
++											<li>
++												<a href="https://www.jspfsm.org/about/committee/" rel="noopener noreferrer">
++													委員会一覧
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/regulations/" rel="noopener noreferrer">
++													定款／規程
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/ethics/" rel="noopener noreferrer">
++													倫理／利益相反（COI）
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/board_minutes/" rel="noopener noreferrer">
++													理事会議事録
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/logo/" rel="noopener noreferrer">
++													学会ロゴマーク
++												</a>
++											</li>
++											<li>
++												<a href="https://www.jspfsm.org/about/associate/" rel="noopener noreferrer">
++													関連団体
++												</a>
++											</li>
++										</ul>
++									</div>
++								</div>
++							</div>
++						</div>
++					</div>
++					<div>
++						<h2>
++							<span>
++								Journals
++							</span>
++							公式学会誌
++						</h2>
++						<div>
++							<div>
++								<div>
++									<h3>
++										和文誌「体力科学」
++									</h3>
++									<div>
++										<div>
++											<a href="https://www.jspfsm.org/japanese_journal/" rel="noopener noreferrer">
++												<img alt="日本体力医学会 和文誌体力科学" height="" src="https://www.jspfsm.org/files/img/bnr_jj_l.jpg" width="">
++											</a>
++										</div>
++									</div>
++								</div>
++								<div>
++									<h3>
++										英文誌「The Journal of Physical Fitness and Sports Medicine」
++									</h3>
++									<div>
++										<div>
++											<a href="https://journal.jspfsm.org/" rel="noopener noreferrer">
++												<img alt="The Journal of Physical Fitness and Sports Medicine" height="" src="https://www.jspfsm.org/files/img/bnr_jpfsm_l.jpg" width="">
++											</a>
++										</div>
++									</div>
++								</div>
++							</div>
++						</div>
++					</div>
++					<div>
++						<h2>
++							<span>
++								Links
++							</span>
++							リンク
++						</h2>
++						<h3>
++							公共機関
++						</h3>
++						<div>
++							<div>
++								<a href="https://www.scj.go.jp/" rel="noopener noreferrer">
++									<img alt="日本学術会議" height="75" src="https://www.jspfsm.org/files/img/bnr-scj_2.jpg" width="">
+ 								</a>
+-								を掲載しました。（2026/12/17）
+-							</li>
+-							<li>
+-								「
+-								<a href="region/program/chushikoku_98_1.htm" rel="noopener noreferrer">
+-									第98回日本体力医学会中国・四国地方会
++							</div>
++							<div>
++								<a href="https://www.jsps.go.jp/" rel="noopener noreferrer">
++									<img alt="日本学術振興会" height="75" src="https://www.jspfsm.org/files/img/bnr-jsps.jpg" width="300">
+ 								</a>
+-								」のご案内（2026/12/15）
+-							</li>
+-							<li>
+-								「
+-								<a href="region/program/kinki_41.htm" rel="noopener noreferrer">
+-									第41回日本体力医学会近畿地方会
++							</div>
++							<div>
++								<a href="https://www.amed.go.jp/" rel="noopener noreferrer">
++									<img alt="日本医療研究開発機構" height="75" src="https://www.jspfsm.org/files/img/bnr-amed.jpg" width="300">
+ 								</a>
+-								」一般演題募集延長のご案内（2026/12/11）
+-							</li>
+-							<li>
+-								「
+-								<a href="region/program/kantou_178.pdf" rel="noopener noreferrer">
+-									第178回日本体力医学会関東地方会
++							</div>
++							<div>
++								<a href="https://www.jst.go.jp/index.html" rel="noopener noreferrer">
++									<img alt="科学技術振興機構" height="75" src="https://www.jspfsm.org/files/img/bnr-jst.jpg" width="300">
+ 								</a>
+-								」のご案内（2026/12/8）
+-							</li>
+-							<li>
+-								<a href="https://site2.convention.co.jp/tairyoku81/" rel="noopener noreferrer">
+-									第81回 日本体力医学会大会（宮崎）
++							</div>
++						</div>
++						<h3>
++							学会
++						</h3>
++						<div>
++							<div>
++								<a href="https://sport-science.org/" rel="noopener noreferrer">
++									ヨーロッパスポーツ科学学会
+ 								</a>
+-								（2026/11/27）
+-							</li>
+-							<li>
+-								<a href="topic/20261117.htm" rel="noopener noreferrer">
+-									日本医学会連合　領域横断的連携活動事業（TEAM事業）に採択されました！
++							</div>
++							<div>
++								<a href="https://www.ksep-es.org/about/" rel="noopener noreferrer">
++									<img alt="韓国運動生理学会" height="75" src="https://www.jspfsm.org/files/img/bnr-ksep.jpg" width="300">
+ 								</a>
+-								（2026/11/17）
+-							</li>
+-							<li>
+-								<a href="https://www.health-net.or.jp/grant/" rel="noopener noreferrer">
+-									令和9年度　健康・体力づくり事業財団　健康運動指導研究助成
++							</div>
++							<div>
++								<a href="https://jsoa.or.jp/" rel="noopener noreferrer">
++									<img alt="日本スポーツ整形外科学会" height="75" src="https://www.jspfsm.org/files/img/bnr-jsoa.jpg" width="300">
+ 								</a>
+-								（2026/11/12）
+-							</li>
+-							<li>
+-								<a href="topic/20261111.htm" rel="noopener noreferrer">
+-									韓国運動生理学会でのジョイントシンポジウム：シンポジスト募集2027
++							</div>
++							<div>
++								<a href="https://www.physiology.jp/" rel="noopener noreferrer">
++									一般社団法人日本生理学会
+ 								</a>
+-								（2026/11/11）
+-							</li>
+-							<li>
+-								<a href="topic/20261019.htm" rel="noopener noreferrer">
+-									被災地支援WGの発足について
++							</div>
++							<div>
++								<a href="https://www.jsnfs.or.jp/" rel="noopener noreferrer">
++									<img alt="日本栄養・食糧学会" height="75" src="https://www.jspfsm.org/files/img/bnr-jsnfs.jpg" width="300">
+ 								</a>
+-								（2026/10/19）
+-							</li>
+-							<li>
+-								<a href="topic/20261016.htm" rel="noopener noreferrer">
+-									第41回日本体力医学会近畿地方会【演題応募先メールアドレス変更のお知らせ】
++							</div>
++							<div>
++								<a href="https://jams.med.or.jp/" rel="noopener noreferrer">
++									<img alt="日本医学会" height="75" src="https://www.jspfsm.org/files/img/bnr-jams_2.jpg" width="300">
+ 								</a>
+-								（2026/10/16）
+-							</li>
+-							<li>
+-								JPFSMサイトがリニューアルされました。新しいサイトのURLは
+-								<a href="https://journal.jspfsm.org/" rel="noopener noreferrer">
+-									https://journal.jspfsm.org/
++							</div>
++						</div>
++						<h3>
++							健康関連情報／その他
++						</h3>
++						<div>
++							<div>
++								<a href="https://www.health-net.or.jp" rel="noopener noreferrer">
++									<img alt="健康ネット（公益財団法人健康・体力づくり事業財団公式サイト）" height="75" src="https://www.jspfsm.org/files/img/bnr-hn.jpg" width="300">
+ 								</a>
+-								です。Bookmarkの変更をお願いします。（2026/9/30）
+-							</li>
+-							<li>
+-								<a href="topic/20260910.pdf" rel="noopener noreferrer">
+-									第104回日本生理学会大会　開催のご案内
++							</div>
++							<div>
++								<a href="https://note.com/kenkounippon21" rel="noopener noreferrer">
++									健康日本21推進全国連絡協議会
+ 								</a>
+-								（2026/9/10）
+-							</li>
+-							<li>
+-								<a href="topic/kensyu32.pdf" rel="noopener noreferrer">
+-									第32回日本体力医学会スポーツ医学研修会のご案内
++							</div>
++							<div>
++								<a href="https://djrenrakukai.org/" rel="noopener noreferrer">
++									<img alt="男女共同参画学協会連絡会" height="75" src="https://www.jspfsm.org/files/img/bnr-djrenrakukai.jpg" width="300">
+ 								</a>
+-								（2026/8/28）
+-							</li>
+-							<li>
+-								<a href="https://www.jmsf.or.jp/initiative_page/forum" rel="noopener noreferrer">
+-									日本医学会連合 加盟学会連携フォーラム共催事業についてのご案内
++							</div>
++						</div>
++					</div>
++				</div>
++			</div>
++		</div>
++		<footer>
++			<div>
++				<a href="#body" rel="noopener noreferrer">
++					<span>
++					</span>
++				</a>
++			</div>
++			<div>
++				<div>
++					<div>
++						<a href="https://www.jspfsm.org/index.html" rel="noopener noreferrer">
++							<img alt="一般社団法人日本体力医学会" height="64" src="/files/img/jspfsm_logo_footer.png" width="300">
++						</a>
++					</div>
++					<div>
++						<div>
++							<div>
++								<div>
++									一般社団法人日本体力医学会事務局
++								</div>
++								<span>
++									〒112-0012
++								</span>
++								東京都文京区大塚5-3-13 3階 学会支援機構内
++								<br>
++								<span>
++									Tel：03-5981-6015
++								</span>
++								（学会専用）
++								<br>
++								<span>
++									Fax：03-5981-6012
++								</span>
++								（学会支援機構）
++								<br>
++								E-mail:
++								<a href="mailto:jspfsm@asas-mail.jp" rel="noopener noreferrer">
++									jspfsm@asas-mail.jp
+ 								</a>
+-								（2026/8/24）
+-							</li>
+-							<li>
+-								<a href="topic/20260805.htm" rel="noopener noreferrer">
+-									熊本地震で被災された方々へのお見舞い
++							</div>
++						</div>
++					</div>
++					<div>
++						<div>
++							<div>
++								<a href="https://www.jspfsm.org/japanese_journal/" rel="noopener noreferrer">
++									<img alt="日本体力医学会 和文誌体力科学" height="60" src="https://www.jspfsm.org/static-files/jspfsm-v3/theme001/img/bnr_jj.jpg" width="234">
+ 								</a>
+-								（2026/8/5）
+-							</li>
++							</div>
++							<div>
++								<a href="https://journal.jspfsm.org/" rel="noopener noreferrer">
++									<img alt="The Journal of Physical Fitness and Sports Medicine" height="60" src="https://www.jspfsm.org/static-files/jspfsm-v3/theme001/img/bnr_jpfsm.jpg" width="234">
++								</a>
++							</div>
++						</div>
++					</div>
++				</div>
++				<div>
++					<div>
++						<div>
++							<small>
++								© Japanese Society of Physical Fitness and Sports Medicine
++							</small>
++						</div>
++					</div>
++					<div>
++						<ul>
+ 							<li>
+-								<a href="topic/20260413.pdf" rel="noopener noreferrer">
+-									日本体力医学会若手の会からのお知らせ
++								<a href="https://www.jspfsm.org/privacypolicy/index.html" rel="noopener noreferrer" title="プライバシーポリシー">
++									プライバシーポリシー
+ 								</a>
+-								（2026/4/13）
+ 							</li>
+ 							<li>
+-								<a href="https://jstagedata.jst.go.jp/" rel="noopener noreferrer">
+-									JPFSM J-STAGE Dataの利用を開始しました
++								<a href="https://www.jspfsm.org/sitepolicy/index.html" rel="noopener noreferrer" title="サイトポリシー">
++									サイトポリシー
+ 								</a>
+-								（2022/9/22）
+ 							</li>
+ 							<li>
+-								<a href="https://jams.med.or.jp/reg/mdic_login_group.php" rel="noopener noreferrer">
+-									日本医学会発行の医学用語辞典電子版がHPで閲覧できます。
+-								</a>
+-								<br>
+-								※閲覧にはIDとパスワードが必要です。閲覧を希望される会員は学会事務局（
+-								<a href="mailto:jspfsm@asas-mail.jp" rel="noopener noreferrer">
+-									jspfsm@asas-mail.jp
++								<a href="https://www.jspfsm.org/sitemap/index.html" rel="noopener noreferrer" title="サイトマップ">
++									サイトマップ
+ 								</a>
+-								）までお問い合わせ下さい。（2022/2/21）
+ 							</li>
+ 							<li>
+-								The Journal of Physical Fitness and Sports Medicineが
+-								<a href="https://doaj.org/toc/2186-8123?source=%7B%22query%22%3A%7B%22filtered%22%3A%7B%22filter%22%3A%7B%22bool%22%3A%7B%22must%22%3A%5B%7B%22terms%22%3A%7B%22index.issn.exact%22%3A%5B%222186-8131%22%2C%222186-8123%22%5D%7D%7D%5D%7D%7D%2C%22query%22%3A%7B%22match_all%22%3A%7B%7D%7D%7D%7D%2C%22size%22%3A100%2C%22sort%22%3A%5B%7B%22created_date%22%3A%7B%22order%22%3A%22desc%22%7D%7D%5D%2C%22_source%22%3A%7B%7D%7D" rel="noopener noreferrer">
+-									DOAJ （Directory of Open Access Journals）
++								<a href="https://www.jspfsm.org/contact/index.html" rel="noopener noreferrer" title="お問い合わせ">
++									お問い合わせ
+ 								</a>
+-								に収載されました。（2021/1/7）
+ 							</li>
+ 						</ul>
+-						<div>
+-							<a href="record.htm" rel="noopener noreferrer">
+-								>>更新履歴
+-							</a>
+-						</div>
+-						<div>
+-							<h2>
+-								学会からのお知らせ
+-							</h2>
+-							<ul>
+-								<li>
+-									「
+-									<a href="https://www.jstage.jst.go.jp/browse/jpfsm/" rel="noopener noreferrer">
+-										The Journal of Physical Fitness and Sports Medicine」Vol.15, No.6を公開しました。
+-									</a>
+-									（2026/11/16）
+-								</li>
+-								<li>
+-									「
+-									<a href="https://www.jstage.jst.go.jp/browse/jspfsm/-char/ja/" rel="noopener noreferrer">
+-										体力科学」Vol.75, No.6を公開しました。
+-									</a>
+-									（2026/11/16）
+-								</li>
+-								<li>
+-									<a href="journal/award.htm" rel="noopener noreferrer">
+-										令和8年度の学会賞受賞論文
+-									</a>
+-									を掲載しました。（2026/10/9）
+-								</li>
+-								<li>
+-									<a href="topic/20251010.htm" rel="noopener noreferrer">
+-										『体力科学』誌、『JPFSM』誌の投稿規定改訂のお知らせ
+-									</a>
+-									（2025/10/10）
+-								</li>
+-								<li>
+-									<a href="topic/coi20251010.pdf" rel="noopener noreferrer">
+-										日本体力医学会利益相反（COI）に関する運用指針改定のお知らせ
+-									</a>
+-									（2025/10/10）
+-								</li>
+-								<li>
+-									「
+-									<a href="journal/20230405_jiko.pdf" rel="noopener noreferrer">
+-										自己剽窃（自己盗用）」ならびに「サラミ出版」の禁止について
+-									</a>
+-									（2023/4/5）
+-								</li>
+-								<li>
+-									「
+-									<a href="journal/20220722_SP.pdf" rel="noopener noreferrer">
+-										二次出版について
+-									</a>
+-									」（2022/7/22）
+-								</li>
+-								<li>
+-									<a href="rinrisinsa/indexRinri.htm" rel="noopener noreferrer">
+-										研究倫理審査の開始について
+-									</a>
+-									（2017/8/21）
+-								</li>
+-								<li>
+-									「
+-									<a href="journal/20160301b.pdf" rel="noopener noreferrer">
+-										重複（二重）掲載の禁止について
+-									</a>
+-									」（2016/3/1）
+-								</li>
+-							</ul>
+-						</div>
+-						<div>
+-							<h2>
+-								<a href="https://jams.med.or.jp/index.html" rel="noopener noreferrer">
+-									日本医学会
+-								</a>
+-								からのお知らせ
+-							</h2>
+-							<ul>
+-								<li>
+-									<a href="topic/20261222_3.pdf" rel="noopener noreferrer">
+-										アベルマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（腎細胞癌及び尿路上皮癌）の簡略版への切替えについて (周知依頼)
+-									</a>
+-									（2026/12/22）
+-								</li>
+-								<li>
+-									<a href="topic/20261222_2.pdf" rel="noopener noreferrer">
+-										ペムブロリズマブ（遺伝子組換え）製剤及びペムブロリズマブ（遺伝子組換え）・ベラヒアルロニダーゼ アルファ（遺伝子組換え）製剤の最適使用推進ガイドライン（尿路上皮癌）の一部改正について (周知依頼)
+-									</a>
+-									（2026/12/22）
+-								</li>
+-								<li>
+-									<a href="topic/20261222_1.pdf" rel="noopener noreferrer">
+-										アテゾリズマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（膀胱癌）について (周知依頼)
+-									</a>
+-									（2026/12/22）
+-								</li>
+-								<li>
+-									<a href="topic/20261221.pdf" rel="noopener noreferrer">
+-										臨床研究法、再生医療等の安全性の確保等に関する法律等に関連する各種申請及び公開に関するオンライン手続サイトの一時的停止に伴う取扱いについて (周知依頼)
+-									</a>
+-									（2026/12/21）
+-								</li>
+-								<li>
+-									<a href="topic/20261208.pdf" rel="noopener noreferrer">
+-										デペモキマブ（遺伝子組換え）製剤の最適使用推進ガイドライン（気管支喘息）の一部改正について (周知依頼)
+-									</a>
+-									（2026/12/8）
+-								</li>
+-							</ul>
+-						</div>
+-					</div>
+-					<div>
+-						<div>
+-							<a href="information/index.htm" rel="noopener noreferrer">
+-								会員向け情報
+-								<span>
+-									for members
+-								</span>
+-							</a>
+-						</div>
+-						<h2>
+-							お知らせ
+-						</h2>
+-						<nav>
+-							<ul>
+-								<li>
+-									<a href="councilor/index.htm" rel="noopener noreferrer">
+-										評議員申請
+-									</a>
+-								</li>
+-								<li>
+-									<a href="topic/kensyu32.pdf" rel="noopener noreferrer">
+-										スポーツ医学研修会
+-									</a>
+-								</li>
+-								<li>
+-									<a href="adviser/index.htm" rel="noopener noreferrer">
+-										<span>
+-											日本体力医学会
+-										</span>
+-										健康科学アドバイザーR
+-									</a>
+-								</li>
+-								<li>
+-									<a href="coi/index.htm" rel="noopener noreferrer">
+-										倫理・利益相反（COI）
+-									</a>
+-								</li>
+-								<li>
+-									<a href="coi/coi_guideline.htm" rel="noopener noreferrer">
+-										利益相反（COI）に関する
+-										<br>
+-										運用指針
+-									</a>
+-								</li>
+-								<li>
+-									<a href="logo/index.htm" rel="noopener noreferrer">
+-										日本体力医学会ロゴマーク
+-									</a>
+-								</li>
+-								<li>
+-									<a href="rinrisinsa/indexRinri.htm" rel="noopener noreferrer">
+-										研究倫理審査
+-									</a>
+-								</li>
+-								<li>
+-									<a href="privacyPolicy/index.htm" rel="noopener noreferrer" title="プライバシーポリシー">
+-										プライバシーポリシー
+-									</a>
+-								</li>
+-								<li>
+-									<a href="link/index.htm" rel="noopener noreferrer">
+-										リンク
+-									</a>
+-								</li>
+-								<p>
+-								</p>
+-							</ul>
+-						</nav>
+ 					</div>
+ 				</div>
+ 			</div>
+-			<footer>
+-				<div>
+-					Copyright © Japanese Society of
+-	Physical Fitness and Sports Medicine. All Rights Reserved.
+-				</div>
+-				<div>
+-					<a href="#" rel="noopener noreferrer">
+-						↑
+-					</a>
+-				</div>
+-			</footer>
+-		</div>
++		</footer>
+ 	</body>
+ </html>

@@ -1,0 +1,49 @@
+diff --git a/sites/sanei/jp/or/sanei/index.html b/sites/sanei/jp/or/sanei/index.html
+index 6cbffadc4..a5f8d2f87 100644
+--- a/sites/sanei/jp/or/sanei/index.html
++++ b/sites/sanei/jp/or/sanei/index.html
+@@ -678,6 +678,24 @@
+ 							</div>
+ 						</div>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026.12.25
++									</time>
++									<span>
++										他の行事
++									</span>
++									<a href="https://chiryoutoshigoto.mhlw.go.jp/symposium/2026/" rel="noopener noreferrer" title="2026年度治療と仕事の両立支援シンポジウム">
++										2026年度治療と仕事の両立支援シンポジウム
++									</a>
++								</h3>
++								<p>
++									主催：厚生労働省
++									<br>
++									会期：2027年2月2日 午後2時配信開始
++								</p>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -813,19 +831,6 @@
+ 									</a>
+ 								</h3>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026.07.27
+-									</time>
+-									<span>
+-										会員向け
+-									</span>
+-									<a href="https://www.sanei.or.jp/news/member/individual.html?entry_id=1601" rel="noopener noreferrer" title="学会メールマガジン第48号（Jul.2026）を発行しました">
+-										学会メールマガジン第48号（Jul.2026）を発行しました
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 					</div>
+ 					<div>

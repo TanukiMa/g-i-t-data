@@ -1,0 +1,245 @@
+diff --git a/sites/gemmed/com/ghc-j/gemmed/index.html b/sites/gemmed/com/ghc-j/gemmed/index.html
+index 194b6b3fd..49019df07 100644
+--- a/sites/gemmed/com/ghc-j/gemmed/index.html
++++ b/sites/gemmed/com/ghc-j/gemmed/index.html
+@@ -297,6 +297,40 @@
+ 				</div>
+ 				<img alt="" src="">
+ 			</header>
++			<div>
++				<figure>
++					<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++						<img alt="" height="500" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/5621deba8a18b839c7a4321764bb05e8-49-960x600.png" width="800">
++					</a>
++				</figure>
++				<h2>
++					<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++						前立腺がんは、体内のエネルギー産生の源である「ミトコンドリア」を巧みに利用して難治化する—都健康長寿医療センター研究所
++					</a>
++				</h2>
++				<p>
++					2026.12.30.（水）
++				</p>
++				<div>
++					<ul>
++						<li>
++							<a href="https://gemmed.ghc-j.com/?cat=26" rel="noopener noreferrer">
++								がん対策
++							</a>
++						</li>
++						<li>
++							<a href="https://gemmed.ghc-j.com/?cat=9" rel="noopener noreferrer">
++								医療現場から
++							</a>
++						</li>
++						<li>
++							<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
++								ピックアップ
++							</a>
++						</li>
++					</ul>
++				</div>
++			</div>
+ 			<div>
+ 				<figure>
+ 					<a href="https://gemmed.ghc-j.com/?p=78711" rel="noopener noreferrer">
+@@ -418,40 +452,6 @@
+ 					</ul>
+ 				</div>
+ 			</div>
+-			<div>
+-				<figure>
+-					<a href="https://gemmed.ghc-j.com/?p=78658" rel="noopener noreferrer">
+-						<img alt="" height="500" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/iryo-bukai-P-261224-960x600.jpg" width="800">
+-					</a>
+-				</figure>
+-				<h2>
+-					<a href="https://gemmed.ghc-j.com/?p=78658" rel="noopener noreferrer">
+-						病床過剰地域でも「最先端医療提供病床」整備を特例的に認める、医療関係職種の養成・確保を「地域の協議会」で検討—社保審・医療部会（2）
+-					</a>
+-				</h2>
+-				<p>
+-					2026.12.28.（月）
+-				</p>
+-				<div>
+-					<ul>
+-						<li>
+-							<a href="https://gemmed.ghc-j.com/?cat=36" rel="noopener noreferrer">
+-								医療提供体制改革
+-							</a>
+-						</li>
+-						<li>
+-							<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
+-								ピックアップ
+-							</a>
+-						</li>
+-						<li>
+-							<a href="https://gemmed.ghc-j.com/?cat=23" rel="noopener noreferrer">
+-								医療計画・地域医療構想
+-							</a>
+-						</li>
+-					</ul>
+-				</div>
+-			</div>
+ 			<aside>
+ 				<div>
+ 					<figure>
+@@ -512,6 +512,40 @@
+ 			</h2>
+ 			<div>
+ 				<div>
++					<div>
++						<figure>
++							<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++								<img alt="" height="300" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/5621deba8a18b839c7a4321764bb05e8-49-300x300.png" width="300">
++							</a>
++						</figure>
++						<h3>
++							<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++								前立腺がんは、体内のエネルギー産生の源である「ミトコンドリア」を巧みに利用して難治化する—都健康長寿医療センター研究所
++							</a>
++						</h3>
++						<p>
++							2026.12.30.（水）
++						</p>
++						<div>
++							<ul>
++								<li>
++									<a href="https://gemmed.ghc-j.com/?cat=26" rel="noopener noreferrer">
++										がん対策
++									</a>
++								</li>
++								<li>
++									<a href="https://gemmed.ghc-j.com/?cat=9" rel="noopener noreferrer">
++										医療現場から
++									</a>
++								</li>
++								<li>
++									<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
++										ピックアップ
++									</a>
++								</li>
++							</ul>
++						</div>
++					</div>
+ 					<div>
+ 						<figure>
+ 							<a href="https://gemmed.ghc-j.com/?p=78711" rel="noopener noreferrer">
+@@ -841,35 +875,6 @@
+ 							</ul>
+ 						</div>
+ 					</div>
+-					<div>
+-						<figure>
+-							<a href="https://gemmed.ghc-j.com/?p=78577" rel="noopener noreferrer">
+-								<img alt="" height="300" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/5621deba8a18b839c7a4321764bb05e8-40-300x300.png" width="300">
+-							</a>
+-						</figure>
+-						<h3>
+-							<a href="https://gemmed.ghc-j.com/?p=78577" rel="noopener noreferrer">
+-								2027年度に【電子的診療情報連携体制整備加算】を1点増点し、OTC類似薬の患者特別負担説明やサイバー攻撃対策強化要件を付加―中医協（1）
+-							</a>
+-						</h3>
+-						<p>
+-							2026.12.24.（木）
+-						</p>
+-						<div>
+-							<ul>
+-								<li>
+-									<a href="https://gemmed.ghc-j.com/?cat=82" rel="noopener noreferrer">
+-										2026診療報酬改定
+-									</a>
+-								</li>
+-								<li>
+-									<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
+-										ピックアップ
+-									</a>
+-								</li>
+-							</ul>
+-						</div>
+-					</div>
+ 				</div>
+ 			</div>
+ 			<div>
+@@ -904,6 +909,40 @@
+ 					</span>
+ 					SSUES
+ 				</h2>
++				<div>
++					<figure>
++						<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++							<img alt="" height="500" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/5621deba8a18b839c7a4321764bb05e8-49-960x600.png" width="800">
++						</a>
++					</figure>
++					<h3>
++						<a href="https://gemmed.ghc-j.com/?p=78716" rel="noopener noreferrer">
++							前立腺がんは、体内のエネルギー産生の源である「ミトコンドリア」を巧みに利用して難治化する—都健康長寿医療センター研究所
++						</a>
++					</h3>
++					<p>
++						2026.12.30.（水）
++					</p>
++					<div>
++						<ul>
++							<li>
++								<a href="https://gemmed.ghc-j.com/?cat=26" rel="noopener noreferrer">
++									がん対策
++								</a>
++							</li>
++							<li>
++								<a href="https://gemmed.ghc-j.com/?cat=9" rel="noopener noreferrer">
++									医療現場から
++								</a>
++							</li>
++							<li>
++								<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
++									ピックアップ
++								</a>
++							</li>
++						</ul>
++					</div>
++				</div>
+ 				<div>
+ 					<figure>
+ 						<a href="https://gemmed.ghc-j.com/?p=78711" rel="noopener noreferrer">
+@@ -1025,40 +1064,6 @@
+ 						</ul>
+ 					</div>
+ 				</div>
+-				<div>
+-					<figure>
+-						<a href="https://gemmed.ghc-j.com/?p=78658" rel="noopener noreferrer">
+-							<img alt="" height="500" src="https://gemmed.ghc-j.com/wp-content/uploads/2026/12/iryo-bukai-P-261224-960x600.jpg" width="800">
+-						</a>
+-					</figure>
+-					<h3>
+-						<a href="https://gemmed.ghc-j.com/?p=78658" rel="noopener noreferrer">
+-							病床過剰地域でも「最先端医療提供病床」整備を特例的に認める、医療関係職種の養成・確保を「地域の協議会」で検討—社保審・医療部会（2）
+-						</a>
+-					</h3>
+-					<p>
+-						2026.12.28.（月）
+-					</p>
+-					<div>
+-						<ul>
+-							<li>
+-								<a href="https://gemmed.ghc-j.com/?cat=36" rel="noopener noreferrer">
+-									医療提供体制改革
+-								</a>
+-							</li>
+-							<li>
+-								<a href="https://gemmed.ghc-j.com/?cat=40" rel="noopener noreferrer">
+-									ピックアップ
+-								</a>
+-							</li>
+-							<li>
+-								<a href="https://gemmed.ghc-j.com/?cat=23" rel="noopener noreferrer">
+-									医療計画・地域医療構想
+-								</a>
+-							</li>
+-						</ul>
+-					</div>
+-				</div>
+ 				<div>
+ 					<a href="https://gemmed.ghc-j.com?cat=40" rel="noopener noreferrer">
+ 						もっと見る

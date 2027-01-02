@@ -1,0 +1,166 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index a6af4519e..196d6f680 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -771,6 +771,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015765" rel="noopener noreferrer">
++							高知大学 高知大学医学部　医療学（予防医学・地域医療学分野）講座（公衆衛生学） 教授公募
++						</a>
++					</li>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015764" rel="noopener noreferrer">
++							高知大学 高知大学医学部医学科　老年病・循環器内科学講座 教授公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015788" rel="noopener noreferrer">
+@@ -809,26 +821,14 @@
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015780" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 教授公募
+-						</a>
+-					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015783" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 助教公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015779" rel="noopener noreferrer">
++							鹿児島大学病院 口腔顎顔面外科 非常勤医師公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015782" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 講師公募
+-						</a>
+-					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015781" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 准教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015777" rel="noopener noreferrer">
++							北海道公立大学法人　札幌医科大学 医学部医学科病理診断学国座 助教公募
+ 						</a>
+ 					</li>
+ 				</ul>
+@@ -984,63 +984,81 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						Department of Exercise Physiology, Faculty of Physical Education and Sport Sciences, Shahrood University of Technology, Semnan, Iran：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000066825" rel="noopener noreferrer">
+-							Aerobic training and Thyme supplementation on dysmenorrhea and Premenstrual Syndrome
++						九州大学森林圏環境資源科学研究室：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072445" rel="noopener noreferrer">
++							スギ無垢内装材の導入が高齢者の心理・認知機能に及ぼす影響
++						</a>
++					</li>
++					<li>
++						九州共立大学スポーツ学部：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073008" rel="noopener noreferrer">
++							酢酸を含む飲料の摂取が安静時のエネルギー代謝と短時間の全力運動のパフォーマンスに与える影響
++						</a>
++					</li>
++					<li>
++						岐阜大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073130" rel="noopener noreferrer">
++							リンザゴリクスQOL研究
++						</a>
++					</li>
++					<li>
++						神奈川歯科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073107" rel="noopener noreferrer">
++							歯痛様疼痛の診断・治療歴調査
+ 						</a>
+ 					</li>
+ 					<li>
+-						Shahrood University of Technology：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000067492" rel="noopener noreferrer">
+-							HeSSWell
++						島根大学医学部附属病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073249" rel="noopener noreferrer">
++							外傷による頸髄損傷患者における気管切開の実施状況と実施時期に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						九州共立大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069203" rel="noopener noreferrer">
+-							学生アスリートにおける魚製品摂取による体組成の変化とスポーツパフォーマンスの関連性に関する研究
++						佐世保共済病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073290" rel="noopener noreferrer">
++							NAPOLEON 3 研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						神戸大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073302" rel="noopener noreferrer">
+-							HCU入室患者におけるパイプを用いた簡易エルゴメーターの効果：前後比較研究
++						済生会松阪市民病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073206" rel="noopener noreferrer">
++							エクソソーム解析による肺癌術後再発の後ろ向き観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人同信会福岡整形外科病院（臨床研究センター）：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073308" rel="noopener noreferrer">
+-							人工膝関節術後慢性疼痛リハビリテーション研究
++						東北大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073295" rel="noopener noreferrer">
++							サーキットトレーニングが認知機能とマイオカインに与える影響に関する研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						CPCC株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000068736" rel="noopener noreferrer">
+-							試験食品摂取による肌質改善効果確認試験
++						広島大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073301" rel="noopener noreferrer">
++							鋸歯状腺腫症の遺伝学的背景を明らかにする研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						ベトナム　国立栄養研究所：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073187" rel="noopener noreferrer">
+-							ベトナム人対象者における米飯摂取前の野菜摂取が食後血糖値に及ぼす影響
++						兵庫医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073304" rel="noopener noreferrer">
++							HARMONY
+ 						</a>
+ 					</li>
+ 					<li>
+-						聖隷クリストファー大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000071681" rel="noopener noreferrer">
+-							排便日誌を活用したナラティブ・メディスン教育研究
++						日本ベーリンガーインゲルハイム株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073241" rel="noopener noreferrer">
++							気管支拡張症患者の声と体験に関する研究（Voice-BE study）
+ 						</a>
+ 					</li>
+ 					<li>
+-						丸善製薬株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073294" rel="noopener noreferrer">
+-							試験品の有効性評価
++						株式会社バイオシスラボ：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073319" rel="noopener noreferrer">
++							腸活製品の継続摂取が運動習慣を有する成人（アスリート）の腸内環境および主観的コンディションに及ぼす影響 ― オープンラベル単群前後比較試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟医療福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073299" rel="noopener noreferrer">
+-							踵部パッドが着地・踏み出し動作に及ぼす影響
++						東京女子医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072640" rel="noopener noreferrer">
++							学校での住血吸虫症予防教育介入の効果検証
+ 						</a>
+ 					</li>
+ 				</ul>

@@ -1,0 +1,54 @@
+diff --git a/sites/ueharazaidan-news/jp/or/ueharazaidan/newslist.html b/sites/ueharazaidan-news/jp/or/ueharazaidan/newslist.html
+index 6c21b77f3..f04cebc38 100644
+--- a/sites/ueharazaidan-news/jp/or/ueharazaidan/newslist.html
++++ b/sites/ueharazaidan-news/jp/or/ueharazaidan/newslist.html
+@@ -330,6 +330,24 @@
+ 		<div>
+ 			<div>
+ 				<ul>
++					<li>
++						<div>
++							<img alt="" src="https://www.ueharazaidan.or.jp/include/images/thum_uehara.png">
++						</div>
++						<div>
++							<div>
++								2026.12.28
++							</div>
++							<div>
++								年末年始休暇のお知らせ
++							</div>
++							<div>
++								12月30日から1月4日まで年末年始の休暇とさせていただきます。
++								<br>
++								休暇中のお問い合わせ等につきましては、5日以降に対応させていただきます。
++							</div>
++						</div>
++					</li>
+ 					<li>
+ 						<div>
+ 							<img alt="" src="https://www.ueharazaidan.or.jp/include/images/thum_grants.png">
+@@ -494,24 +512,6 @@
+ 							</div>
+ 						</div>
+ 					</li>
+-					<li>
+-						<div>
+-							<img alt="" src="https://www.ueharazaidan.or.jp/include/images/thum_uehara.png">
+-						</div>
+-						<div>
+-							<div>
+-								2026.01.08
+-							</div>
+-							<div>
+-								「上原記念生命科学財団４０年史」を刊行いたしました
+-							</div>
+-							<div>
+-								<a href="https://www.ueharazaidan.or.jp/ebook/anniversary/contents/40th/" rel="noopener noreferrer">
+-									こちらからご覧ください。
+-								</a>
+-							</div>
+-						</div>
+-					</li>
+ 				</ul>
+ 				<div>
+ 					<nav>

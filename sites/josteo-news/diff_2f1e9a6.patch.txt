@@ -1,0 +1,16 @@
+diff --git a/sites/josteo-news/com/josteo/data-cms-news-json.json b/sites/josteo-news/com/josteo/data-cms-news-json.json
+index a5541601e..aa4ac2300 100644
+--- a/sites/josteo-news/com/josteo/data-cms-news-json.json
++++ b/sites/josteo-news/com/josteo/data-cms-news-json.json
+@@ -1,4 +1,11 @@
+ [
++	{
++		"disp_date": "2026年12月1日（火）",
++		"link": "",
++		"link_target": "_self",
++		"title": "骨粗鬆症マネージャー認定試験合格発表",
++		"url": "/news/20261201.html"
++	},
+ 	{
+ 		"disp_date": "2026年10月7日（水）",
+ 		"link": "",

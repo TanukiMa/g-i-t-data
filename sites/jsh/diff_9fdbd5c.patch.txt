@@ -1,0 +1,170 @@
+diff --git a/sites/jsh/jp/or/jsh/medical.html b/sites/jsh/jp/or/jsh/medical.html
+index 463585ebc..8a1389188 100644
+--- a/sites/jsh/jp/or/jsh/medical.html
++++ b/sites/jsh/jp/or/jsh/medical.html
+@@ -681,29 +681,6 @@
+ 					<div>
+ 						<div>
+ 							<dl>
+-								<dt>
+-									2026/12/11
+-								</dt>
+-								<dd>
+-									<p>
+-										<span>
+-											<strong>
+-												【マイページ緊急メンテナンスのお知らせ】
+-											</strong>
+-										</span>
+-									</p>
+-									<p>
+-										<span>
+-											停止期間：12
+-										</span>
+-										<span>
+-											月11日（金）19:00 ～ 22:00
+-										</span>
+-									</p>
+-									<p>
+-										上記の時間内は、マイページはご利用頂けませんので、何卒ご理解の程よろしくお願いいたします。
+-									</p>
+-								</dd>
+ 								<dt>
+ 									2026/12/11
+ 								</dt>
+@@ -725,29 +702,6 @@
+ 										現地学会事務局受付：パシフィコ横浜ノース3階（学術集会担当：黒崎が常駐しています。）
+ 									</p>
+ 								</dd>
+-								<dt>
+-									2026/12/11
+-								</dt>
+-								<dd>
+-									<p>
+-										<span>
+-											<strong>
+-												【第2期eラーニング緊急メンテナンスのお知らせ】
+-											</strong>
+-										</span>
+-									</p>
+-									<p>
+-										<span>
+-											停止期間：12
+-										</span>
+-										<span>
+-											月11日（金）19:00 ～ 22:00
+-										</span>
+-									</p>
+-									<p>
+-										上記の時間内は、受講サイトがご利用頂けませんので、何卒ご理解の程よろしくお願いいたします。
+-									</p>
+-								</dd>
+ 								<dt>
+ 									2026/12/07
+ 								</dt>
+@@ -884,6 +838,22 @@
+ 										PHPの脆弱性に関する本学会ホームページ・マイページの対応状況について
+ 									</a>
+ 								</dd>
++								<dt>
++									2026/10/14
++								</dt>
++								<dd>
++									<a href="news/archive.php?id=1687&amp;type=news-request" rel="noopener noreferrer">
++										JDDW 2026 特設ページのお知らせ
++									</a>
++								</dd>
++								<dt>
++									2026/10/05
++								</dt>
++								<dd>
++									<a href="news/archive.php?id=1682&amp;type=news-request" rel="noopener noreferrer">
++										エボロクマブ（遺伝子組換え）製剤の最適使用推進ガイドラインの簡略版への切替えについて
++									</a>
++								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="/medical/news/" rel="noopener noreferrer">
+@@ -893,29 +863,6 @@
+ 						</div>
+ 						<div>
+ 							<dl>
+-								<dt>
+-									2026/12/11
+-								</dt>
+-								<dd>
+-									<p>
+-										<span>
+-											<strong>
+-												【マイページ緊急メンテナンスのお知らせ】
+-											</strong>
+-										</span>
+-									</p>
+-									<p>
+-										<span>
+-											停止期間：12
+-										</span>
+-										<span>
+-											月11日（金）19:00 ～ 22:00
+-										</span>
+-									</p>
+-									<p>
+-										上記の時間内は、マイページはご利用頂けませんので、何卒ご理解の程よろしくお願いいたします。
+-									</p>
+-								</dd>
+ 								<dt>
+ 									2026/12/11
+ 								</dt>
+@@ -937,29 +884,6 @@
+ 										現地学会事務局受付：パシフィコ横浜ノース3階（学術集会担当：黒崎が常駐しています。）
+ 									</p>
+ 								</dd>
+-								<dt>
+-									2026/12/11
+-								</dt>
+-								<dd>
+-									<p>
+-										<span>
+-											<strong>
+-												【第2期eラーニング緊急メンテナンスのお知らせ】
+-											</strong>
+-										</span>
+-									</p>
+-									<p>
+-										<span>
+-											停止期間：12
+-										</span>
+-										<span>
+-											月11日（金）19:00 ～ 22:00
+-										</span>
+-									</p>
+-									<p>
+-										上記の時間内は、受講サイトがご利用頂けませんので、何卒ご理解の程よろしくお願いいたします。
+-									</p>
+-								</dd>
+ 								<dt>
+ 									2026/11/25
+ 								</dt>
+@@ -1116,6 +1040,22 @@
+ 										2026年度一般社団法人日本肝臓学会　定時総会報告
+ 									</a>
+ 								</dd>
++								<dt>
++									2026/06/30
++								</dt>
++								<dd>
++									<a href="news/archive.php?id=1494&amp;type=news-info" rel="noopener noreferrer">
++										第46回日本肝臓学会東部会 演題募集期間延長のお知らせ⇒7月14日（火）正午　（入会期限：7月31日（金）迄）
++									</a>
++								</dd>
++								<dt>
++									2026/06/29
++								</dt>
++								<dd>
++									<a href="news/archive.php?id=1490&amp;type=news-info" rel="noopener noreferrer">
++										理事長交代のお知らせ
++									</a>
++								</dd>
+ 							</dl>
+ 							<p>
+ 								<a href="/medical/news/info.php" rel="noopener noreferrer">

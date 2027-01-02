@@ -1,0 +1,38 @@
+diff --git a/sites/medisdc/jp/or/medis/index.html b/sites/medisdc/jp/or/medis/index.html
+index e3c95af84..34f7b04f7 100644
+--- a/sites/medisdc/jp/or/medis/index.html
++++ b/sites/medisdc/jp/or/medis/index.html
+@@ -72,6 +72,16 @@
+ 								新着情報
+ 							</td>
+ 						</tr>
++						<tr>
++							<td>
++								2026.12.14
++							</td>
++							<td>
++								<a href="https://www2.medis.or.jp/master/sika/shishiki/index.html" rel="noopener noreferrer">
++									標準歯式コード仕様Ver.1.2を公開しました
++								</a>
++							</td>
++						</tr>
+ 						<tr>
+ 							<td>
+ 								2026.12.11
+@@ -140,16 +150,6 @@
+ 								</a>
+ 							</td>
+ 						</tr>
+-						<tr>
+-							<td>
+-								2026.03.31
+-							</td>
+-							<td>
+-								<a href="https://www2.medis.or.jp/master/sika/shishiki/index.html" rel="noopener noreferrer">
+-									標準歯式コード仕様Ver1.1を公開しました
+-								</a>
+-							</td>
+-						</tr>
+ 						<tr>
+ 							<td colspan="2">
+ 								<a href="backnumber-n.html" rel="noopener noreferrer">

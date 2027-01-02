@@ -1,0 +1,116 @@
+diff --git a/sites/sanei/jp/or/sanei/index.html b/sites/sanei/jp/or/sanei/index.html
+index 4897d61b4..4bb475625 100644
+--- a/sites/sanei/jp/or/sanei/index.html
++++ b/sites/sanei/jp/or/sanei/index.html
+@@ -654,6 +654,19 @@
+ 							</div>
+ 						</div>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026.11.30
++									</time>
++									<span>
++										会員向け
++									</span>
++									<a href="https://www.sanei.or.jp/news/member/individual.html?entry_id=1652" rel="noopener noreferrer" title="学会メールマガジン第50号（Nov.2026）を発行しました">
++										学会メールマガジン第50号（Nov.2026）を発行しました
++									</a>
++								</h3>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -786,19 +799,6 @@
+ 									</a>
+ 								</h3>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026.07.01
+-									</time>
+-									<span>
+-										会員向け
+-									</span>
+-									<a href="https://www.sanei.or.jp/member/info/individual.html?entry_id=1588" rel="noopener noreferrer" title="役員選挙の公示を会員へのお知らせのページに掲載しました（会員専用）">
+-										役員選挙の公示を会員へのお知らせのページに掲載しました（会員専用）
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 					</div>
+ 					<div>
+@@ -820,6 +820,38 @@
+ 							</div>
+ 						</div>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026.11.30
++									</time>
++									<span>
++										研究紹介と募集
++									</span>
++									<a href="https://www.sanei.or.jp/topics/collaboration/individual.html?entry_id=1656" rel="noopener noreferrer" title="多目的コホート研究 JPHC Study">
++										多目的コホート研究 JPHC Study
++									</a>
++								</h3>
++								<p>
++									Japan Public Health Center-based Prospective Study
++								</p>
++							</article>
++							<article>
++								<h3>
++									<time>
++										2026.11.30
++									</time>
++									<span>
++										研究紹介と募集
++									</span>
++									<a href="https://www.sanei.or.jp/topics/collaboration/individual.html?entry_id=1655" rel="noopener noreferrer" title="JACC Study">
++										JACC Study
++									</a>
++								</h3>
++								<p>
++									The Japan Collaborative Cohort Study for Evaluation of Cancer Risk sponsored by the Ministry of Education, Culture, Sports, Science and Technology of Japan
++								</p>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -942,32 +974,6 @@
+ 									厚生労働省
+ 								</p>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026.07.06
+-									</time>
+-									<span>
+-										許容濃度・OELs関係
+-									</span>
+-									<a href="https://www.sanei.or.jp/topics/oels/index.html" rel="noopener noreferrer" title="「許容濃度の勧告」に関する2026年度総会資料を公開しました（要会員ログイン）">
+-										「許容濃度の勧告」に関する2026年度総会資料を公開しました（要会員ログイン）
+-									</a>
+-								</h3>
+-							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026.06.16
+-									</time>
+-									<span>
+-										声明・見解・報告
+-									</span>
+-									<a href="https://www.sanei.or.jp/topics/statement/individual.html?entry_id=1584" rel="noopener noreferrer" title="本学会およびその関連組織が発出する声明・見解・提言などの様式">
+-										本学会およびその関連組織が発出する声明・見解・提言などの様式
+-									</a>
+-								</h3>
+-							</article>
+ 						</div>
+ 					</div>
+ 				</div>

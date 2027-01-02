@@ -1,0 +1,50 @@
+diff --git a/sites/sanei/jp/or/sanei/index.html b/sites/sanei/jp/or/sanei/index.html
+index 96f1c48be..fef8154ad 100644
+--- a/sites/sanei/jp/or/sanei/index.html
++++ b/sites/sanei/jp/or/sanei/index.html
+@@ -820,6 +820,22 @@
+ 							</div>
+ 						</div>
+ 						<div>
++							<article>
++								<h3>
++									<time>
++										2026.12.14
++									</time>
++									<span>
++										関連学会・行政の情報
++									</span>
++									<a href="https://www.mhlw.go.jp/content/001774160.pdf" rel="noopener noreferrer" title="「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について">
++										「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
++									</a>
++								</h3>
++								<p>
++									厚生労働省
++								</p>
++							</article>
+ 							<article>
+ 								<h3>
+ 									<time>
+@@ -958,22 +974,6 @@
+ 									厚生労働省
+ 								</p>
+ 							</article>
+-							<article>
+-								<h3>
+-									<time>
+-										2026.07.10
+-									</time>
+-									<span>
+-										関連学会・行政の情報
+-									</span>
+-									<a href="https://www.mhlw.go.jp/stf/newpage_73330.html" rel="noopener noreferrer" title="令和７年「職場における熱中症による死傷災害の発生状況」(確定値)等について">
+-										令和７年「職場における熱中症による死傷災害の発生状況」(確定値)等について
+-									</a>
+-								</h3>
+-								<p>
+-									厚生労働省
+-								</p>
+-							</article>
+ 						</div>
+ 					</div>
+ 				</div>

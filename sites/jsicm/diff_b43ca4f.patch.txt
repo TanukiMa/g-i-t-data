@@ -1,0 +1,291 @@
+diff --git a/sites/jsicm/org/jsicm/index.html b/sites/jsicm/org/jsicm/index.html
+index c09edd5b7..3b38df2c2 100644
+--- a/sites/jsicm/org/jsicm/index.html
++++ b/sites/jsicm/org/jsicm/index.html
+@@ -1425,6 +1425,40 @@
+ 						<div>
+ 							<div>
+ 								<ul>
++									<li>
++										<a href="https://www.jsicm.org/news/news261210_2.html" rel="noopener noreferrer">
++										</a>
++										<div>
++											<div>
++												2026年12月10日
++											</div>
++											<div>
++												公募/公示
++											</div>
++										</div>
++										<div>
++											<div>
++												2027年度ワーキンググループメンバー公募のお知らせ
++											</div>
++										</div>
++									</li>
++									<li>
++										<a href="https://www.jsicm.org/news/news261210.html" rel="noopener noreferrer">
++										</a>
++										<div>
++											<div>
++												2026年12月10日
++											</div>
++											<div>
++												公募/公示
++											</div>
++										</div>
++										<div>
++											<div>
++												2027年度委員会委員公募のお知らせ
++											</div>
++										</div>
++									</li>
+ 									<li>
+ 										<a href="https://www.jsicm.org/news/news261207.html" rel="noopener noreferrer">
+ 										</a>
+@@ -1561,40 +1595,6 @@
+ 											</div>
+ 										</div>
+ 									</li>
+-									<li>
+-										<a href="https://www.jsicm.org/news/news261113.html" rel="noopener noreferrer">
+-										</a>
+-										<div>
+-											<div>
+-												2026年11月13日
+-											</div>
+-											<div>
+-												学会より
+-											</div>
+-										</div>
+-										<div>
+-											<div>
+-												本学会メールの障害について（Microsoft 365大規模障害）
+-											</div>
+-										</div>
+-									</li>
+-									<li>
+-										<a href="https://www.jsicm.org/news/news261110.html" rel="noopener noreferrer">
+-										</a>
+-										<div>
+-											<div>
+-												2026年11月10日
+-											</div>
+-											<div>
+-												学会より
+-											</div>
+-										</div>
+-										<div>
+-											<div>
+-												2027年会費納入のお願い
+-											</div>
+-										</div>
+-									</li>
+ 								</ul>
+ 								<span>
+ 								</span>
+@@ -2316,11 +2316,11 @@
+ 							<div>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.jsicm.org/commitee/U45/news/news261106.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261210_2.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年12月3日
++												2026年12月10日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2328,16 +2328,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												NEXT WAVE from U45 新メンバー募集のお知らせ
++												2027年度ワーキンググループメンバー公募のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260909.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news261210.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年9月9日
++												2026年12月10日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2345,16 +2345,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												2027年度～2028年度支部長選出について（公示）
++												2027年度委員会委員公募のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260803.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/commitee/U45/news/news261106.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年8月3日
++												2026年12月3日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2362,16 +2362,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												第58回学術集会会長選出について（公示）
++												NEXT WAVE from U45 新メンバー募集のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260421.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260909.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年4月21日
++												2026年9月9日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2379,16 +2379,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												「Rapid Response System 運用指針 小児領域を追加した改訂版」パブリックコメント募集のお知らせ
++												2027年度～2028年度支部長選出について（公示）
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260415.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260803.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年4月15日
++												2026年8月3日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2396,16 +2396,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												「日本版敗血症診療ガイドライン2028」　パブリックコメント募集
++												第58回学術集会会長選出について（公示）
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260227.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260421.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年2月27日
++												2026年4月21日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2413,16 +2413,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												「救急・集中治療における生命維持治療の終了／差し控えに関する4学会合同ガイドライン」パブリックコメント募集のお知らせ
++												「Rapid Response System 運用指針 小児領域を追加した改訂版」パブリックコメント募集のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260120.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260415.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年1月20日
++												2026年4月15日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2430,16 +2430,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												「ARDS診療ガイドライン2026」パブリックコメント募集のお知らせ
++												「日本版敗血症診療ガイドライン2028」　パブリックコメント募集
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news260116.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260227.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2026年1月16日
++												2026年2月27日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2447,16 +2447,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												公募案内：日本版敗血症診療ガイドラインにおけるAI活用のための技術提供企業の募集
++												「救急・集中治療における生命維持治療の終了／差し控えに関する4学会合同ガイドライン」パブリックコメント募集のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news251114.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260120.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2025年11月28日
++												2026年1月20日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2464,18 +2464,16 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												パブリックコメント募集
+-												<br>
+-												神経集中治療診療ガイドライン2024
++												「ARDS診療ガイドライン2026」パブリックコメント募集のお知らせ
+ 											</div>
+ 										</div>
+ 									</li>
+ 									<li>
+-										<a href="https://www.jsicm.org/news/news251112.html" rel="noopener noreferrer">
++										<a href="https://www.jsicm.org/news/news260116.html" rel="noopener noreferrer">
+ 										</a>
+ 										<div>
+ 											<div>
+-												2025年11月12日
++												2026年1月16日
+ 											</div>
+ 											<div>
+ 												公募/公示
+@@ -2483,7 +2481,7 @@
+ 										</div>
+ 										<div>
+ 											<div>
+-												評議員「女性枠」募集のお知らせ　（公示）
++												公募案内：日本版敗血症診療ガイドラインにおけるAI活用のための技術提供企業の募集
+ 											</div>
+ 										</div>
+ 									</li>

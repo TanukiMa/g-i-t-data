@@ -1,0 +1,64 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 67a5f46b8..9ad88d277 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -3023,9 +3023,6 @@
+ 												<p>
+ 													体外診
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													2月の簡易相談実施予定を掲載しました（医療機器等）
+ 												</p>
+@@ -3039,9 +3036,6 @@
+ 												<p>
+ 													全製品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													外国製造業者認定・登録番号を掲載しました
+ 												</p>
+@@ -3166,9 +3160,6 @@
+ 												<p>
+ 													イベント
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													MID-NET Update 2027の受付を開始しました
+ 												</p>
+@@ -3265,19 +3256,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/mid-net/0010.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月15日
+-												</p>
+-												<p>
+-													医薬品
+-												</p>
+-												<p>
+-													［MID-NET］MID-NETの利活用状況を更新しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -3433,9 +3411,6 @@
+ 												<p>
+ 													全製品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													PMDA Updates（2026 No.4）を掲載しました
+ 												</p>

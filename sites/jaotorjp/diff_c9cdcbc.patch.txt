@@ -1,0 +1,75 @@
+diff --git a/sites/jaotorjp/jp/or/jaot/index.html b/sites/jaotorjp/jp/or/jaot/index.html
+index 8ad28fb5a..792618e36 100644
+--- a/sites/jaotorjp/jp/or/jaot/index.html
++++ b/sites/jaotorjp/jp/or/jaot/index.html
+@@ -406,6 +406,11 @@
+ 									<div>
+ 										<div>
+ 											<div>
++												<div>
++													<div>
++														<img alt="" src="/files/banner/kaiinnmente.jpg">
++													</div>
++												</div>
+ 												<div>
+ 													<a href="/member/pickup/detail/1373/" rel="noopener noreferrer">
+ 														<div>
+@@ -637,6 +642,29 @@
+ 										<div>
+ 											<div>
+ 												<ul>
++													<li>
++														<a href="/member/from_assoc/detail/1515/" rel="noopener noreferrer">
++															<div>
++																<div>
++																	<div>
++																		<span>
++																			お知らせ
++																		</span>
++																	</div>
++																</div>
++																<div>
++																	<h3>
++																		<span>
++																			会員ポータルサイト メンテナンスのお知らせ
++																		</span>
++																	</h3>
++																</div>
++																<p>
++																	2026年12月23日（水）18：00～21：00
++																</p>
++															</div>
++														</a>
++													</li>
+ 													<li>
+ 														<a href="/member/from_assoc/detail/1514/" rel="noopener noreferrer">
+ 															<div>
+@@ -736,28 +764,6 @@
+ 															</div>
+ 														</a>
+ 													</li>
+-													<li>
+-														<a href="/member/from_assoc/detail/1501/" rel="noopener noreferrer">
+-															<div>
+-																<div>
+-																	<div>
+-																		<span>
+-																			報告
+-																		</span>
+-																	</div>
+-																</div>
+-																<div>
+-																	<h3>
+-																		<span>
+-																			第１回リハビリテーションの推進に係る関係府省庁連携会議が開催されました
+-																		</span>
+-																	</h3>
+-																</div>
+-																<p>
+-																</p>
+-															</div>
+-														</a>
+-													</li>
+ 												</ul>
+ 											</div>
+ 										</div>

@@ -1,0 +1,70 @@
+diff --git a/sites/jsnmedic/jp/or/jsn/medic.html b/sites/jsnmedic/jp/or/jsn/medic.html
+index 9dcf8e9fe..6a6ae11f9 100644
+--- a/sites/jsnmedic/jp/or/jsn/medic.html
++++ b/sites/jsnmedic/jp/or/jsn/medic.html
+@@ -1106,16 +1106,6 @@
+ 		<div>
+ 			<div>
+ 				<ul>
+-					<li>
+-						<a href="https://www.m-toyou.com/jsneast56/" rel="noopener noreferrer">
+-							<img alt="日本腎臓学会東部学術大会" src="/images/main-slider/2023/img-slider16.jpg">
+-						</a>
+-					</li>
+-					<li>
+-						<a href="https://www.m-toyou.com/jsnwest56/" rel="noopener noreferrer">
+-							<img alt="日本腎臓学会西部学術大会" src="/images/main-slider/2023/img-slider17.jpg">
+-						</a>
+-					</li>
+ 					<li>
+ 						<a href="https://www.m-toyou.com/jsnkiso/" rel="noopener noreferrer">
+ 							<img alt="若手基礎研究フォーラム" src="/images/main-slider/2023/img-slider18.jpg">
+@@ -1136,11 +1126,6 @@
+ 							<img alt="専門医制度" src="/images/main-slider/2023/img-slider01.png">
+ 						</a>
+ 					</li>
+-					<li>
+-						<a href="/medic/newstopics/fromjsn/2025-mv.php" rel="noopener noreferrer">
+-							<img alt="日本腎臓学会紹介動画" src="/images/main-slider/jsn2025-mv-banner.jpg">
+-						</a>
+-					</li>
+ 				</ul>
+ 				<div>
+ 				</div>
+@@ -1366,8 +1351,8 @@
+ 					</div>
+ 				</div>
+ 				<figure>
+-					<a href="https://www.m-toyou.com/jsneast56/" rel="noopener noreferrer">
+-						<img alt="" src="/images/main_img-2026_east.jpg">
++					<a href="https://square.umin.ac.jp/jsn70/" rel="noopener noreferrer">
++						<img alt="" src="/images/main_img-2027.jpg">
+ 					</a>
+ 				</figure>
+ 			</div>
+@@ -1516,12 +1501,6 @@
+ 					学術集会情報
+ 				</h3>
+ 			</a>
+-			<a href="/medic/congress/seminar/" rel="noopener noreferrer">
+-				<img alt="" src="/images/medical/2023/bg-pickup02.png">
+-				<h3>
+-					関連学会・研究会・セミナー
+-				</h3>
+-			</a>
+ 			<a href="/medic/specialistsystem/" rel="noopener noreferrer">
+ 				<img alt="" src="/images/medical/2023/bg-pickup03.png">
+ 				<h3>
+@@ -1534,6 +1513,12 @@
+ 					Journal（学会誌）
+ 				</h3>
+ 			</a>
++			<a href="/medic/congress/seminar/" rel="noopener noreferrer">
++				<img alt="" src="/images/medical/2023/bg-pickup02.png">
++				<h3>
++					関連学会・研究会・セミナー
++				</h3>
++			</a>
+ 		</div>
+ 		<footer>
+ 			<div>

@@ -1,0 +1,954 @@
+diff --git a/sites/jbsoc/jp/or/jbsoc/index.html b/sites/jbsoc/jp/or/jbsoc/index.html
+index bddb7df0a..10946579a 100644
+--- a/sites/jbsoc/jp/or/jbsoc/index.html
++++ b/sites/jbsoc/jp/or/jbsoc/index.html
+@@ -366,6 +366,28 @@
+ 								</li>
+ 							</ul>
+ 							<div>
++								<ul>
++									<li>
++										<small>
++											2026.12.14
++										</small>
++										<h3>
++											<a href="https://www.jbsoc.or.jp/notice/the-journal-of-biochemistry-table-of-contents-for-december-2026.html" rel="noopener noreferrer" title="The Journal of Biochemistry Table of Contents for December 2026">
++												The Journal of Biochemistry Table of Contents for December 2026
++											</a>
++											<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
++										</h3>
++										<p>
++										</p>
++										<aside>
++											<a href="https://www.jbsoc.or.jp/notice/the-journal-of-biochemistry-table-of-contents-for-december-2026.html" rel="noopener noreferrer">
++												続きを読む
++											</a>
++										</aside>
++										<p>
++										</p>
++									</li>
++								</ul>
+ 								<ul>
+ 									<li>
+ 										<small>
+@@ -556,27 +578,6 @@
+ 										</p>
+ 									</li>
+ 								</ul>
+-								<ul>
+-									<li>
+-										<small>
+-											2026.09.28
+-										</small>
+-										<h3>
+-											<a href="https://www.jbsoc.or.jp/notice/the-journal-of-biochemistry-table-of-contents-for-october-2026.html" rel="noopener noreferrer" title="The Journal of Biochemistry Table of Contents for October 2026">
+-												The Journal of Biochemistry Table of Contents for October 2026
+-											</a>
+-										</h3>
+-										<p>
+-										</p>
+-										<aside>
+-											<a href="https://www.jbsoc.or.jp/notice/the-journal-of-biochemistry-table-of-contents-for-october-2026.html" rel="noopener noreferrer">
+-												続きを読む
+-											</a>
+-										</aside>
+-										<p>
+-										</p>
+-									</li>
+-								</ul>
+ 							</div>
+ 						</div>
+ 						<div>
+@@ -619,22 +620,22 @@
+ 										<li>
+ 											<small>
+ 												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
+-														賞助成
++													<a href="https://www.jbsoc.or.jp/category/news/news4" rel="noopener noreferrer">
++														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.17
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news2/ando-zaidan-fellowship2027.html" rel="noopener noreferrer" title="2027年度 安藤百福国際奨学金～食科学フェローシップ～　（公財）安藤スポーツ・食文化振興財団">
+-													2027年度 安藤百福国際奨学金～食科学フェローシップ～　（公財）安藤スポーツ・食文化振興財団
++												<a href="https://www.jbsoc.or.jp/news/news4/nbrp-10th.html" rel="noopener noreferrer" title="NBRP加齢マウス供給事業 第10回加齢マウス供給課題申請受付開始　公益財団法人 神戸医療産業都市推進機構">
++													NBRP加齢マウス供給事業 第10回加齢マウス供給課題申請受付開始　公益財団法人 神戸医療産業都市推進機構
+ 												</a>
+ 												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news2/ando-zaidan-fellowship2027.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/nbrp-10th.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -650,17 +651,18 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.12
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer" title="内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】">
+-													内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews989.html" rel="noopener noreferrer" title="日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等">
++													日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews989.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -676,17 +678,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.11
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer" title="広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）">
+-													広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-3#new_tab" rel="noopener noreferrer" title="群馬大学大学院医学系研究科 生化学分野　助教（若手・女性対象）">
++													群馬大学大学院医学系研究科 生化学分野　助教（若手・女性対象）
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-3#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -698,21 +701,22 @@
+ 										<li>
+ 											<small>
+ 												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
+-														賞助成
++													<a href="https://www.jbsoc.or.jp/category/news/news3" rel="noopener noreferrer">
++														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.10
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news2/jst-aspire-2026-2.html" rel="noopener noreferrer" title="JST先端国際共同研究推進事業（ASPIRE） 2026年度日独エネルギー分野共同研究提案">
+-													JST先端国際共同研究推進事業（ASPIRE） 2026年度日独エネルギー分野共同研究提案
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-2#new_tab" rel="noopener noreferrer" title="群馬大学大学院医学系研究科 生化学分野　講師">
++													群馬大学大学院医学系研究科 生化学分野　講師
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news2/jst-aspire-2026-2.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-2#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -728,17 +732,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer" title="令和8年度秋田県職員（総合食品研究センター）　研究員">
+-													令和8年度秋田県職員（総合食品研究センター）　研究員
++												<a href="https://www.jbsoc.or.jp/job_info/gunma#new_tab" rel="noopener noreferrer" title="群馬大学大学院理工学府物質・環境部門（応用化学プログラム）　教授">
++													群馬大学大学院理工学府物質・環境部門（応用化学プログラム）　教授
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -754,17 +759,72 @@
+ 														学術集会
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/orthomedico-2nd-international-symposium#new_tab" rel="noopener noreferrer" title="【第2回国際シンポジウム】ノルウェーの機能性素材と日本市場の可能性（株式会社オルトメディコ）">
+-													【第2回国際シンポジウム】ノルウェーの機能性素材と日本市場の可能性（株式会社オルトメディコ）
++												<a href="https://www.jbsoc.or.jp/calendar_list/18th-glycoscience-frontier-seminar#new_tab" rel="noopener noreferrer" title="第18回Glycoscience Frontier Seminar「糖鎖ｘ構造生物」">
++													第18回Glycoscience Frontier Seminar「糖鎖ｘ構造生物」
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/orthomedico-2nd-international-symposium#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/calendar_list/18th-glycoscience-frontier-seminar#new_tab" rel="noopener noreferrer">
++													続きを読む
++												</a>
++											</aside>
++											<p>
++											</p>
++										</li>
++									</ul>
++									<ul>
++										<li>
++											<small>
++												<span>
++													<a href="https://www.jbsoc.or.jp/category/news/news3" rel="noopener noreferrer">
++														求人情報
++													</a>
++												</span>
++												2026.12.14
++											</small>
++											<h3>
++												<a href="https://www.jbsoc.or.jp/job_info/tohoku-7#new_tab" rel="noopener noreferrer" title="東北大学大学院工学研究科バイオ工学専攻応用生命化学講座　助教">
++													東北大学大学院工学研究科バイオ工学専攻応用生命化学講座　助教
++												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
++											</h3>
++											<p>
++											</p>
++											<aside>
++												<a href="https://www.jbsoc.or.jp/job_info/tohoku-7#new_tab" rel="noopener noreferrer">
++													続きを読む
++												</a>
++											</aside>
++											<p>
++											</p>
++										</li>
++									</ul>
++									<ul>
++										<li>
++											<small>
++												<span>
++													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
++														賞助成
++													</a>
++												</span>
++												2026.12.14
++											</small>
++											<h3>
++												<a href="https://www.jbsoc.or.jp/news/news2/loreal-2027-22nd.html" rel="noopener noreferrer" title="2027年度第22回「ロレアル－ユネスコ女性科学者 日本奨励賞」　日本ロレアル（株）">
++													2027年度第22回「ロレアル－ユネスコ女性科学者 日本奨励賞」　日本ロレアル（株）
++												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
++											</h3>
++											<p>
++											</p>
++											<aside>
++												<a href="https://www.jbsoc.or.jp/news/news2/loreal-2027-22nd.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -780,17 +840,18 @@
+ 														学術集会
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news1/orthomedico-webinar-2026-3.html" rel="noopener noreferrer" title="「オルトライブ」開催ご案内　株式会社オルトメディコ">
+-													「オルトライブ」開催ご案内　株式会社オルトメディコ
++												<a href="https://www.jbsoc.or.jp/calendar_list/riken-agis-bdr-r-ccs#new_tab" rel="noopener noreferrer" title="RIKEN AGIS-BDR-R-CCS International Symposium “AI for Science”">
++													RIKEN AGIS-BDR-R-CCS International Symposium “AI for Science”
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news1/orthomedico-webinar-2026-3.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/calendar_list/riken-agis-bdr-r-ccs#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -806,17 +867,18 @@
+ 														賞助成
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news2/sapporoholdings-2027.html" rel="noopener noreferrer" title="サッポロ生物科学振興財団2027年度研究助成の募集">
+-													サッポロ生物科学振興財団2027年度研究助成の募集
++												<a href="https://www.jbsoc.or.jp/news/news2/mitsubishi-zaidan-58th-shizenkagaku.html" rel="noopener noreferrer" title="第58回（2027年度）自然科学研究助成（一般助成、若手助成）　公益財団法人三菱財団">
++													第58回（2027年度）自然科学研究助成（一般助成、若手助成）　公益財団法人三菱財団
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news2/sapporoholdings-2027.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news2/mitsubishi-zaidan-58th-shizenkagaku.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -824,6 +886,8 @@
+ 											</p>
+ 										</li>
+ 									</ul>
++								</div>
++								<div>
+ 									<ul>
+ 										<li>
+ 											<small>
+@@ -832,17 +896,18 @@
+ 														学術集会
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/21st-jscb#new_tab" rel="noopener noreferrer" title="【後援】日本ケミカルバイオロジー学会　第21回年会">
+-													【後援】日本ケミカルバイオロジー学会　第21回年会
++												<a href="https://www.jbsoc.or.jp/calendar_list/18th-glycoscience-frontier-seminar#new_tab" rel="noopener noreferrer" title="第18回Glycoscience Frontier Seminar「糖鎖ｘ構造生物」">
++													第18回Glycoscience Frontier Seminar「糖鎖ｘ構造生物」
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/21st-jscb#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/calendar_list/18th-glycoscience-frontier-seminar#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -858,17 +923,18 @@
+ 														学術集会
+ 													</a>
+ 												</span>
+-												2026.11.06
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/ifrec-16th-sympo2026#new_tab" rel="noopener noreferrer" title="第16回 IFReC国際シンポジウム（International Symposium on Advanced Immunology）">
+-													第16回 IFReC国際シンポジウム（International Symposium on Advanced Immunology）
++												<a href="https://www.jbsoc.or.jp/calendar_list/riken-agis-bdr-r-ccs#new_tab" rel="noopener noreferrer" title="RIKEN AGIS-BDR-R-CCS International Symposium “AI for Science”">
++													RIKEN AGIS-BDR-R-CCS International Symposium “AI for Science”
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/ifrec-16th-sympo2026#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/calendar_list/riken-agis-bdr-r-ccs#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -876,8 +942,6 @@
+ 											</p>
+ 										</li>
+ 									</ul>
+-								</div>
+-								<div>
+ 									<ul>
+ 										<li>
+ 											<small>
+@@ -1086,25 +1150,28 @@
+ 											</p>
+ 										</li>
+ 									</ul>
++								</div>
++								<div>
+ 									<ul>
+ 										<li>
+ 											<small>
+ 												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news1" rel="noopener noreferrer">
+-														学術集会
++													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
++														賞助成
+ 													</a>
+ 												</span>
+-												2026.10.21
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/senri-life-y5#new_tab" rel="noopener noreferrer" title="千里ライフサイエンスセミナーY5「精神・神経疾患のバイオマーカー研究」">
+-													千里ライフサイエンスセミナーY5「精神・神経疾患のバイオマーカー研究」
++												<a href="https://www.jbsoc.or.jp/news/news2/loreal-2027-22nd.html" rel="noopener noreferrer" title="2027年度第22回「ロレアル－ユネスコ女性科学者 日本奨励賞」　日本ロレアル（株）">
++													2027年度第22回「ロレアル－ユネスコ女性科学者 日本奨励賞」　日本ロレアル（株）
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/senri-life-y5#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news2/loreal-2027-22nd.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1116,21 +1183,22 @@
+ 										<li>
+ 											<small>
+ 												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news1" rel="noopener noreferrer">
+-														学術集会
++													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
++														賞助成
+ 													</a>
+ 												</span>
+-												2026.10.16
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/scj-symposium#new_tab" rel="noopener noreferrer" title="日本学術会議　公開シンポジウム「動物を用いた研究と教育の新たな地平 ―「動物実験の2006年体制」発足から20年、動物福祉を踏まえて拓く未来―」">
+-													日本学術会議　公開シンポジウム「動物を用いた研究と教育の新たな地平 ―「動物実験の2006年体制」発足から20年、動物福祉を踏まえて拓く未来―」
++												<a href="https://www.jbsoc.or.jp/news/news2/mitsubishi-zaidan-58th-shizenkagaku.html" rel="noopener noreferrer" title="第58回（2027年度）自然科学研究助成（一般助成、若手助成）　公益財団法人三菱財団">
++													第58回（2027年度）自然科学研究助成（一般助成、若手助成）　公益財団法人三菱財団
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/calendar_list/scj-symposium#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news2/mitsubishi-zaidan-58th-shizenkagaku.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1138,8 +1206,6 @@
+ 											</p>
+ 										</li>
+ 									</ul>
+-								</div>
+-								<div>
+ 									<ul>
+ 										<li>
+ 											<small>
+@@ -1349,58 +1415,6 @@
+ 											</p>
+ 										</li>
+ 									</ul>
+-									<ul>
+-										<li>
+-											<small>
+-												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
+-														賞助成
+-													</a>
+-												</span>
+-												2026.10.05
+-											</small>
+-											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news2/2027-ds-fdn.html" rel="noopener noreferrer" title="2027年度（第25回）高峰記念第一三共賞　（公財）第一三共生命科学研究振興財団">
+-													2027年度（第25回）高峰記念第一三共賞　（公財）第一三共生命科学研究振興財団
+-												</a>
+-											</h3>
+-											<p>
+-											</p>
+-											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news2/2027-ds-fdn.html" rel="noopener noreferrer">
+-													続きを読む
+-												</a>
+-											</aside>
+-											<p>
+-											</p>
+-										</li>
+-									</ul>
+-									<ul>
+-										<li>
+-											<small>
+-												<span>
+-													<a href="https://www.jbsoc.or.jp/category/news/news2" rel="noopener noreferrer">
+-														賞助成
+-													</a>
+-												</span>
+-												2026.10.05
+-											</small>
+-											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news2/2026-kanehara-zaidan-boshuyoko.html" rel="noopener noreferrer" title="第11回生体の科学賞・第41回研究交流助成金・第41回留学生受入助成金・第40回研究出版助成金　（公財）金原一郎記念医学医療振興財団">
+-													第11回生体の科学賞・第41回研究交流助成金・第41回留学生受入助成金・第40回研究出版助成金　（公財）金原一郎記念医学医療振興財団
+-												</a>
+-											</h3>
+-											<p>
+-											</p>
+-											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news2/2026-kanehara-zaidan-boshuyoko.html" rel="noopener noreferrer">
+-													続きを読む
+-												</a>
+-											</aside>
+-											<p>
+-											</p>
+-										</li>
+-									</ul>
+ 								</div>
+ 								<div>
+ 									<ul>
+@@ -1411,17 +1425,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.11
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer" title="広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）">
+-													広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-3#new_tab" rel="noopener noreferrer" title="群馬大学大学院医学系研究科 生化学分野　助教（若手・女性対象）">
++													群馬大学大学院医学系研究科 生化学分野　助教（若手・女性対象）
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-3#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1437,17 +1452,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.09
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer" title="令和8年度秋田県職員（総合食品研究センター）　研究員">
+-													令和8年度秋田県職員（総合食品研究センター）　研究員
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-2#new_tab" rel="noopener noreferrer" title="群馬大学大学院医学系研究科 生化学分野　講師">
++													群馬大学大学院医学系研究科 生化学分野　講師
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma-2#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1463,17 +1479,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.06
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/ifrec-advanced-postdoc-program-2#new_tab" rel="noopener noreferrer" title="IFReC（大阪大学免疫学フロンティア研究センター） Advanced Postdoc Program　博士研究員">
+-													IFReC（大阪大学免疫学フロンティア研究センター） Advanced Postdoc Program　博士研究員
++												<a href="https://www.jbsoc.or.jp/job_info/gunma#new_tab" rel="noopener noreferrer" title="群馬大学大学院理工学府物質・環境部門（応用化学プログラム）　教授">
++													群馬大学大学院理工学府物質・環境部門（応用化学プログラム）　教授
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/ifrec-advanced-postdoc-program-2#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/gunma#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1489,17 +1506,18 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.05
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-3#new_tab" rel="noopener noreferrer" title="岩手医科大学 医学部 生化学講座 分子医化学分野　助教">
+-													岩手医科大学 医学部 生化学講座 分子医化学分野　助教
++												<a href="https://www.jbsoc.or.jp/job_info/tohoku-7#new_tab" rel="noopener noreferrer" title="東北大学大学院工学研究科バイオ工学専攻応用生命化学講座　助教">
++													東北大学大学院工学研究科バイオ工学専攻応用生命化学講座　助教
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-3#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/tohoku-7#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1515,17 +1533,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.11.05
++												2026.11.11
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-2#new_tab" rel="noopener noreferrer" title="岩手医科大学 医学部 生化学講座 分子医化学分野　准教授">
+-													岩手医科大学 医学部 生化学講座 分子医化学分野　准教授
++												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer" title="広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）">
++													広島大学学術院（大学院医系科学研究科） 医系薬理学　教授（テニュア）
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-2#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/hiroshima-6#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1541,17 +1559,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.10.20
++												2026.11.09
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/tmig#new_tab" rel="noopener noreferrer" title="東京都健康長寿医療センター　老化制御研究、老化脳神経科学研究、老年病理学研究チームのいずれかに属するテーマリーダー　研究副部長、または研究部長">
+-													東京都健康長寿医療センター　老化制御研究、老化脳神経科学研究、老年病理学研究チームのいずれかに属するテーマリーダー　研究副部長、または研究部長
++												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer" title="令和8年度秋田県職員（総合食品研究センター）　研究員">
++													令和8年度秋田県職員（総合食品研究センター）　研究員
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/tmig#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/pref-akita-2026-2#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1567,17 +1585,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.10.15
++												2026.11.06
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/kyoto-13#new_tab" rel="noopener noreferrer" title="京都大学自然科学域統合化学系：化学研究所 生体機能化学研究系 生体機能設計化学研究領域　准教授">
+-													京都大学自然科学域統合化学系：化学研究所 生体機能化学研究系 生体機能設計化学研究領域　准教授
++												<a href="https://www.jbsoc.or.jp/job_info/ifrec-advanced-postdoc-program-2#new_tab" rel="noopener noreferrer" title="IFReC（大阪大学免疫学フロンティア研究センター） Advanced Postdoc Program　博士研究員">
++													IFReC（大阪大学免疫学フロンティア研究センター） Advanced Postdoc Program　博士研究員
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/kyoto-13#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/ifrec-advanced-postdoc-program-2#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1593,17 +1611,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.10.13
++												2026.11.05
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/med-osaka-2#new_tab" rel="noopener noreferrer" title="大阪大学大学院医学系研究科・薬理学講座・統合薬理学（日比野浩研究室）　特任助教（常勤）">
+-													大阪大学大学院医学系研究科・薬理学講座・統合薬理学（日比野浩研究室）　特任助教（常勤）
++												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-3#new_tab" rel="noopener noreferrer" title="岩手医科大学 医学部 生化学講座 分子医化学分野　助教">
++													岩手医科大学 医学部 生化学講座 分子医化学分野　助教
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/med-osaka-2#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-3#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1619,17 +1637,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.10.09
++												2026.11.05
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med#new_tab" rel="noopener noreferrer" title="岩手医科大学 教養教育センター 化学科　助教">
+-													岩手医科大学 教養教育センター 化学科　助教
++												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-2#new_tab" rel="noopener noreferrer" title="岩手医科大学 医学部 生化学講座 分子医化学分野　准教授">
++													岩手医科大学 医学部 生化学講座 分子医化学分野　准教授
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/iwate-med#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/iwate-med-2#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1645,17 +1663,17 @@
+ 														求人情報
+ 													</a>
+ 												</span>
+-												2026.10.02
++												2026.10.20
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/job_info/riken-25#new_tab" rel="noopener noreferrer" title="理化学研究所 開拓研究所 渡邉分子生理学研究室　研究員および特別研究員">
+-													理化学研究所 開拓研究所 渡邉分子生理学研究室　研究員および特別研究員
++												<a href="https://www.jbsoc.or.jp/job_info/tmig#new_tab" rel="noopener noreferrer" title="東京都健康長寿医療センター　老化制御研究、老化脳神経科学研究、老年病理学研究チームのいずれかに属するテーマリーダー　研究副部長、または研究部長">
++													東京都健康長寿医療センター　老化制御研究、老化脳神経科学研究、老年病理学研究チームのいずれかに属するテーマリーダー　研究副部長、または研究部長
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/job_info/riken-25#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/job_info/tmig#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1673,17 +1691,18 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.12
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer" title="内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】">
+-													内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】
++												<a href="https://www.jbsoc.or.jp/news/news4/nbrp-10th.html" rel="noopener noreferrer" title="NBRP加齢マウス供給事業 第10回加齢マウス供給課題申請受付開始　公益財団法人 神戸医療産業都市推進機構">
++													NBRP加齢マウス供給事業 第10回加齢マウス供給課題申請受付開始　公益財団法人 神戸医療産業都市推進機構
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/nbrp-10th.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1699,17 +1718,18 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.06
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews987.html" rel="noopener noreferrer" title="日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等">
+-													日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews989.html" rel="noopener noreferrer" title="日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等">
++													日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews987.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews989.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1725,17 +1745,18 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.06
++												2026.12.14
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-3.html" rel="noopener noreferrer" title="リマインド【ご協力のお願い・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）">
+-													リマインド【ご協力のお願い・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews988.html" rel="noopener noreferrer" title="日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等">
++													日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等
+ 												</a>
++												<img src="https://www.jbsoc.or.jp/seika/wp-content/themes/seika/images/new.gif">
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-3.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews988.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1751,17 +1772,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.05
++												2026.11.12
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews986.html" rel="noopener noreferrer" title="日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等">
+-													日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer" title="内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】">
++													内閣府男女共同参画局総務課からのお知らせ【連携会議・オープン参加団体募集】
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews986.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo-13.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1777,17 +1798,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.05
++												2026.11.06
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/brain-2.html" rel="noopener noreferrer" title="生研支援センターの委託研究事業に関する令和９年度予算概算要求に基づく応募前説明及び個別相談のご案内">
+-													生研支援センターの委託研究事業に関する令和９年度予算概算要求に基づく応募前説明及び個別相談のご案内
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews987.html" rel="noopener noreferrer" title="日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等">
++													日本学術会議ニュース　【開催案内】北海道地区会議学術講演会「日本の教育制度のアップデートを考える」 等
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/brain-2.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews987.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1803,17 +1824,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.11.05
++												2026.11.06
+ 											</small>
+ 											<h3>
+-												<a href="http://www.jbsoc.or.jp/seika/wp-content/uploads/2026/11/The-27th-IUBMB-FASBMB-SASBMB-Congress-2027-Registration-YSP-Applications-Now-Open.pdf#new_tab" rel="noopener noreferrer" title="The 27th IUBMB/FASBMB/SASBMB Congress 2027: Registration &amp; YSP Applications Now Open">
+-													The 27th IUBMB/FASBMB/SASBMB Congress 2027: Registration & YSP Applications Now Open
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-3.html" rel="noopener noreferrer" title="リマインド【ご協力のお願い・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）">
++													リマインド【ご協力のお願い・11/30まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="http://www.jbsoc.or.jp/seika/wp-content/uploads/2026/11/The-27th-IUBMB-FASBMB-SASBMB-Congress-2027-Registration-YSP-Applications-Now-Open.pdf#new_tab" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-3.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1829,17 +1850,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.10.20
++												2026.11.05
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-2.html" rel="noopener noreferrer" title="リマインド【ご回答のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）">
+-													リマインド【ご回答のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews986.html" rel="noopener noreferrer" title="日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等">
++													日本学術会議ニュース　【お知らせ】連携会員の委嘱について 等
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-2.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/scjnews986.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1855,17 +1876,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.10.13
++												2026.11.05
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey.html" rel="noopener noreferrer" title="【ご協力のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）">
+-													【ご協力のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）
++												<a href="https://www.jbsoc.or.jp/news/news4/brain-2.html" rel="noopener noreferrer" title="生研支援センターの委託研究事業に関する令和９年度予算概算要求に基づく応募前説明及び個別相談のご案内">
++													生研支援センターの委託研究事業に関する令和９年度予算概算要求に基づく応募前説明及び個別相談のご案内
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/brain-2.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1881,17 +1902,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.10.13
++												2026.11.05
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews984.html" rel="noopener noreferrer" title="日本学術会議ニュース　【日本学術会議会長談話】硤合憲三先生のノーベル化学賞受賞を祝して 等">
+-													日本学術会議ニュース　【日本学術会議会長談話】硤合憲三先生のノーベル化学賞受賞を祝して 等
++												<a href="http://www.jbsoc.or.jp/seika/wp-content/uploads/2026/11/The-27th-IUBMB-FASBMB-SASBMB-Congress-2027-Registration-YSP-Applications-Now-Open.pdf#new_tab" rel="noopener noreferrer" title="The 27th IUBMB/FASBMB/SASBMB Congress 2027: Registration &amp; YSP Applications Now Open">
++													The 27th IUBMB/FASBMB/SASBMB Congress 2027: Registration & YSP Applications Now Open
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews984.html" rel="noopener noreferrer">
++												<a href="http://www.jbsoc.or.jp/seika/wp-content/uploads/2026/11/The-27th-IUBMB-FASBMB-SASBMB-Congress-2027-Registration-YSP-Applications-Now-Open.pdf#new_tab" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>
+@@ -1907,17 +1928,17 @@
+ 														ニュース
+ 													</a>
+ 												</span>
+-												2026.10.05
++												2026.10.20
+ 											</small>
+ 											<h3>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews983.html" rel="noopener noreferrer" title="日本学術会議ニュース　【お知らせ】日本学術会議法人化、新会長・新副会長の選任について 等">
+-													日本学術会議ニュース　【お知らせ】日本学術会議法人化、新会長・新副会長の選任について 等
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-2.html" rel="noopener noreferrer" title="リマインド【ご回答のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）">
++													リマインド【ご回答のお願い】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）
+ 												</a>
+ 											</h3>
+ 											<p>
+ 											</p>
+ 											<aside>
+-												<a href="https://www.jbsoc.or.jp/news/news4/scjnews983.html" rel="noopener noreferrer">
++												<a href="https://www.jbsoc.or.jp/news/news4/danjo_6th-survey-2.html" rel="noopener noreferrer">
+ 													続きを読む
+ 												</a>
+ 											</aside>

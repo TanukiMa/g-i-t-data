@@ -1,0 +1,13 @@
+diff --git a/sites/radiology-guideline/jp/radiology/guideline.html b/sites/radiology-guideline/jp/radiology/guideline.html
+index 1a75b6196..5d04d60db 100644
+--- a/sites/radiology-guideline/jp/radiology/guideline.html
++++ b/sites/radiology-guideline/jp/radiology/guideline.html
+@@ -295,7 +295,7 @@
+ 					</li>
+ 					<li>
+ 						<a href="guideline" rel="noopener noreferrer">
+-							ガイドライン等
++							ガイドライン
+ 						</a>
+ 						<ul>
+ 							<li>

@@ -1,0 +1,475 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 7e9020a5a..105976c58 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -111,7 +111,7 @@
+ 																</div>
+ 																<div>
+ 																	<li>
+-																		<a href="/all.html?tab=news&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++																		<a href="/all.html?tab=news&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 																			<div>
+ 																				新着ニュース一覧
+ 																			</div>
+@@ -289,7 +289,7 @@
+ 																	<li>
+ 																	</li>
+ 																	<li>
+-																		<a href="/all.html?tab=rensai&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++																		<a href="/all.html?tab=rensai&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 																		</a>
+ 																	</li>
+ 																</div>
+@@ -697,7 +697,7 @@
+ 					<ul>
+ 						<div>
+ 							<li>
+-								<a href="/all.html?tab=all&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++								<a href="/all.html?tab=all&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 									<p>
+ 										<span>
+ 											<span>
+@@ -776,7 +776,7 @@
+ 												</a>
+ 											</li>
+ 											<li>
+-												<a href="/all.html?tab=news&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++												<a href="/all.html?tab=news&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 													<p>
+ 														新着ニュース一覧
+ 														<span>
+@@ -1514,7 +1514,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月31日の新着ニュース
++															1月1日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1531,20 +1531,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【糖尿病・山田悟】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/22172441/com_ceupdate_yamada_thum_w440h275.jpg">
++																<img alt="新年のごあいさつ" src="https://asset.mtweb.jp/media/2026/12/25163052/com_life_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
+-																			【糖尿病・山田悟】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627495" rel="noopener noreferrer">
++																			新年のごあいさつ
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-31
++																			2027-01-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1580,13 +1580,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="JDDW2026_コンテンツページ" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
++																<img alt="【救急医療・丹保亜希仁】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/15164008/com_ceupdate_tanpoph_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=608771" rel="noopener noreferrer">
+-																			JDDW2026_コンテンツページ
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625727" rel="noopener noreferrer">
++																			【救急医療・丹保亜希仁】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1629,13 +1629,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【整形外科・齋田良知】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/22172629/com_ceupdate_saita_thum_w440h275.jpg">
++																<img alt="【糖尿病・山田悟】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/22172441/com_ceupdate_yamada_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
+-																			【整形外科・齋田良知】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
++																			【糖尿病・山田悟】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1678,20 +1678,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【呼吸器・倉原優】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11124530/com_ceupdate_drkurahara_thum_w440h275.jpg">
++																<img alt="JDDW2026_コンテンツページ" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
+-																			【呼吸器・倉原優】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=608771" rel="noopener noreferrer">
++																			JDDW2026_コンテンツページ
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-30
++																			2026-12-31
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1727,20 +1727,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【眼科・柳 靖雄】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11112928/com_ceupdate_yanagiph_thum_w440h275.jpg">
++																<img alt="【整形外科・齋田良知】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/22172629/com_ceupdate_saita_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
+-																			【眼科・柳 靖雄】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
++																			【整形外科・齋田良知】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-30
++																			2026-12-31
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1776,13 +1776,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【感染症科・渡辺彰】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/18120457/com_ceupdate_watanabe_thum_w440h275.jpg">
++																<img alt="【呼吸器・倉原優】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11124530/com_ceupdate_drkurahara_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626278" rel="noopener noreferrer">
+-																			【感染症科・渡辺彰】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
++																			【呼吸器・倉原優】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1825,20 +1825,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【神経内科・橋本洋一郎】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/28150125/com_ceupdate_hashimoto_thum_w440h275.jpg">
++																<img alt="【眼科・柳 靖雄】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11112928/com_ceupdate_yanagiph_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625679" rel="noopener noreferrer">
+-																			【神経内科・橋本洋一郎】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
++																			【眼科・柳 靖雄】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-29
++																			2026-12-30
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1863,7 +1863,7 @@
+ 														</div>
+ 													</div>
+ 													<div>
+-														<a href="/all.html?tab=news&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++														<a href="/all.html?tab=news&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 															医学・医療ニュース一覧へ
+ 														</a>
+ 													</div>
+@@ -1871,7 +1871,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月31日の新着連載
++															1月1日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1891,19 +1891,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
+-																					<img alt="【糖尿病・山田悟】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625727" rel="noopener noreferrer">
++																					<img alt="【救急医療・丹保亜希仁】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625727" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-31
+ 																						</time>
+ 																						<h2>
+-																							【糖尿病・山田悟】が読み解く重要論文3選
++																							【救急医療・丹保亜希仁】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																							北里研究所病院糖尿病センター長
++																							旭川医科大学 救急医学講座 准教授
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1922,10 +1922,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									12
+ 																								</span>
+ 																								<span>
+-																									5件「いいね！」されています
++																									12件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1942,19 +1942,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
+-																					<img alt="【整形外科・齋田良知】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
++																					<img alt="【糖尿病・山田悟】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625695" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-31
+ 																						</time>
+ 																						<h2>
+-																							【整形外科・齋田良知】が読み解く重要論文3選
++																							【糖尿病・山田悟】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																							順天堂大学整形外科・スポーツ診療科准教授（運動器再生医学講座特任教授）
++																							北里研究所病院糖尿病センター長
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1963,20 +1963,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									5
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									15
++																									16
+ 																								</span>
+ 																								<span>
+-																									15件「いいね！」されています
++																									16件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1993,19 +1993,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
+-																					<img alt="【呼吸器・倉原優】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
++																					<img alt="【整形外科・齋田良知】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625355" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-30
++																							2026-12-31
+ 																						</time>
+ 																						<h2>
+-																							【呼吸器・倉原優】が読み解く重要論文3選
++																							【整形外科・齋田良知】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																							国立病院機構 近畿中央呼吸器センター内科
++																							順天堂大学整形外科・スポーツ診療科准教授（運動器再生医学講座特任教授）
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2024,10 +2024,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									23
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									23件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2044,19 +2044,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
+-																					<img alt="【眼科・柳 靖雄】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
++																					<img alt="【呼吸器・倉原優】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624809" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-30
+ 																						</time>
+ 																						<h2>
+-																							【眼科・柳 靖雄】が読み解く重要論文3選
++																							【呼吸器・倉原優】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																							横浜市立大学 客員教授／お花茶屋眼科 院長
++																							国立病院機構 近畿中央呼吸器センター内科
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2065,20 +2065,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									4
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									21
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2095,25 +2095,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626278" rel="noopener noreferrer">
+-																					<img alt="【感染症科・渡辺彰】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
++																					<img alt="【眼科・柳 靖雄】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626278" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625193" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-30
+ 																						</time>
+ 																						<h2>
+-																							【感染症科・渡辺彰】が読み解く重要論文3選
++																							【眼科・柳 靖雄】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																						</p>
+-																						<p>
+-																							公益財団法人宮城県結核予防会 理事長／
+-																							<br>
+-																							元・東北文化学園大学 特任教授／元・東北大学加齢医学研究所 教授　渡辺 彰
+-																						</p>
+-																						<p>
++																							横浜市立大学 客員教授／お花茶屋眼科 院長
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2122,20 +2116,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									3
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									25
++																									17
+ 																								</span>
+ 																								<span>
+-																									25件「いいね！」されています
++																									17件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2802,12 +2796,12 @@
+ 								</span>
+ 								<ul>
+ 									<li>
+-										<a href="/all.html?tab=all&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++										<a href="/all.html?tab=all&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 											医学・医療ニュース（一覧）
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/all.html?tab=rensai&amp;year=2026&amp;pointer=1" rel="noopener noreferrer">
++										<a href="/all.html?tab=rensai&amp;year=2027&amp;pointer=1" rel="noopener noreferrer">
+ 											人気の医師連載・医療コラム
+ 										</a>
+ 									</li>
+@@ -3125,7 +3119,7 @@
+ 						</div>
+ 						<div>
+ 							<span>
+-								Copyright © 2026 Medical Tribune, Inc. All rights reserved.
++								Copyright © 2027 Medical Tribune, Inc. All rights reserved.
+ 							</span>
+ 						</div>
+ 					</div>

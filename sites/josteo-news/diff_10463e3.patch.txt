@@ -1,0 +1,16 @@
+diff --git a/sites/josteo-news/com/josteo/data-cms-news-json.json b/sites/josteo-news/com/josteo/data-cms-news-json.json
+index ce278a029..094929c2c 100644
+--- a/sites/josteo-news/com/josteo/data-cms-news-json.json
++++ b/sites/josteo-news/com/josteo/data-cms-news-json.json
+@@ -1,4 +1,11 @@
+ [
++	{
++		"disp_date": "2026年12月16日（水）",
++		"link": "",
++		"link_target": "_self",
++		"title": "「バゼドキシフェン錠20mg『サワイ』」の限定出荷について",
++		"url": "/news/20261216.html"
++	},
+ 	{
+ 		"disp_date": "2026年12月11日（金）",
+ 		"link": "",

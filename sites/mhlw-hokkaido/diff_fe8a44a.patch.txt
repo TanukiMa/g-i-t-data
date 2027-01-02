@@ -1,0 +1,128 @@
+diff --git a/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html b/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
+index 2b178c46a..edeb7ef47 100644
+--- a/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
++++ b/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
+@@ -693,6 +693,9 @@
+ 								<a href="https://x.com/kousei_hokkaido" rel="noopener noreferrer">
+ 									【北海道厚生局公式X】当局の取組や関連情報を発信しています。ぜひフォローしてください！
+ 								</a>
++								<a href="https://kouseikyoku.mhlw.go.jp/hokkaido/newpage_00796.html" rel="noopener noreferrer">
++									厚生局になりすました不審メールにご注意ください。
++								</a>
+ 								<p>
+ 									<a href="https://kouseikyoku.mhlw.go.jp/hokkaido/shinsei/shido_kansa/hoken_shitei/index.html" rel="noopener noreferrer">
+ 										<span>
+@@ -793,29 +796,29 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
++										<a href="/hokkaido/newpage_00796.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月15日
++													2026年12月21日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
++													厚生局になりすました不審メールにご注意ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月15日
+@@ -831,38 +834,38 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
++													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/r08kaitei.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月9日
++													2026年12月15日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													施設基準の経過措置に関する届出等についての通知を掲載しました
++													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/newpage_00770.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/r08kaitei.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月1日
++													2026年12月9日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -875,13 +878,13 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局等の皆様へ
++													施設基準の経過措置に関する届出等についての通知を掲載しました
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/shinsei/shido_kansa/hoken_shitei/index.html" rel="noopener noreferrer">
++										<a href="/hokkaido/newpage_00770.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月1日
+@@ -890,14 +893,14 @@
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の指定等に関する申請・届出
++													保険医療機関・保険薬局等の皆様へ
+ 												</span>
+ 											</div>
+ 										</a>

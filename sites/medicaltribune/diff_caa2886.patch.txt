@@ -1,0 +1,217 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index e553e53e0..c3da7b145 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月20日の新着ニュース
++															12月21日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="家庭高血圧の発症確率を予測するウェブツール公開" src="https://asset.mtweb.jp/media/2026/12/18120928/ChatGPT-Image-20261218_Home-Hypertention.jpg">
++																<img alt="2型糖尿病、死亡の最大の予測因子は腎機能低下" src="https://asset.mtweb.jp/media/2026/12/17185733/T2DM-Survival_TOP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626289" rel="noopener noreferrer">
+-																			家庭高血圧の発症確率を予測するウェブツール公開
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626134" rel="noopener noreferrer">
++																			2型糖尿病、死亡の最大の予測因子は腎機能低下
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-20
++																			2026-12-21
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,20 +1513,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="https://asset.mtweb.jp/media/2026/12/07174711/com_mizohiro_thum_w440h275.jpg">
++																<img alt="家庭高血圧の発症確率を予測するウェブツール公開" src="https://asset.mtweb.jp/media/2026/12/18120928/ChatGPT-Image-20261218_Home-Hypertention.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+-																			指南㉕なぜ、何人採用しても「人が足りない」のか？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626289" rel="noopener noreferrer">
++																			家庭高血圧の発症確率を予測するウェブツール公開
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-19
++																			2026-12-20
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1562,20 +1562,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="重症インフルへのタミフルで死亡増、有害性の懸念" src="https://asset.mtweb.jp/media/2026/12/18112853/ChatGPT-Image-20261218_Oseltamivir.jpg.jpg">
++																<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="https://asset.mtweb.jp/media/2026/12/07174711/com_mizohiro_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626276" rel="noopener noreferrer">
+-																			重症インフルへのタミフルで死亡増、有害性の懸念
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																			指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-18
++																			2026-12-19
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ファリシマブ、投与間隔延長しても視力改善が維持" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
++																<img alt="重症インフルへのタミフルで死亡増、有害性の懸念" src="https://asset.mtweb.jp/media/2026/12/18112853/ChatGPT-Image-20261218_Oseltamivir.jpg.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626268" rel="noopener noreferrer">
+-																			ファリシマブ、投与間隔延長しても視力改善が維持
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626276" rel="noopener noreferrer">
++																			重症インフルへのタミフルで死亡増、有害性の懸念
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,13 +1660,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="腰痛診療に「機能的レジリエンス」の新視点" src="https://asset.mtweb.jp/media/2026/12/10094207/com_swj2026_thum_w440h275.png">
++																<img alt="ファリシマブ、投与間隔延長しても視力改善が維持" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626102" rel="noopener noreferrer">
+-																			腰痛診療に「機能的レジリエンス」の新視点
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626268" rel="noopener noreferrer">
++																			ファリシマブ、投与間隔延長しても視力改善が維持
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1709,13 +1709,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
++																<img alt="腰痛診療に「機能的レジリエンス」の新視点" src="https://asset.mtweb.jp/media/2026/12/10094207/com_swj2026_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+-																			心不全も高血圧も、絶対リスクでこそ見える治療像
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626102" rel="noopener noreferrer">
++																			腰痛診療に「機能的レジリエンス」の新視点
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1758,13 +1758,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="マンモグラフィが冠動脈疾患の早期発見の手がかりに" src="https://asset.mtweb.jp/media/2026/12/18115532/000796_ft.jpeg">
++																<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626282" rel="noopener noreferrer">
+-																			マンモグラフィが冠動脈疾患の早期発見の手がかりに
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																			心不全も高血圧も、絶対リスクでこそ見える治療像
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月20日の新着連載
++															12月21日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1855,10 +1855,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									27
++																									28
+ 																								</span>
+ 																								<span>
+-																									27件「いいね！」されています
++																									28件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1906,10 +1906,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									18
++																									21
+ 																								</span>
+ 																								<span>
+-																									18件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1957,10 +1957,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									18
++																									21
+ 																								</span>
+ 																								<span>
+-																									18件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2008,10 +2008,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									20
++																									22
+ 																								</span>
+ 																								<span>
+-																									20件「いいね！」されています
++																									22件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

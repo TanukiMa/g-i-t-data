@@ -1,0 +1,211 @@
+diff --git a/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html b/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
+index af8ad038e..1c093848c 100644
+--- a/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
++++ b/sites/mhlw-chugokushikoku/jp/go/mhlw/kouseikyoku/chugokushikoku.html
+@@ -810,7 +810,7 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/chugokushikoku/chousaka/kijunjuriichiran_shinkihenkou_shikkou_00001.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/news/2012/r08shinryouhousyuukaitei-keikasochi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月8日
+@@ -819,67 +819,67 @@
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」（直近届出分）のページを更新しました。
++													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/info/200911/05.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/chousaka/kijunjuriichiran_shinkihenkou_shikkou_00001.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年10月26日
++													2026年12月8日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															行政処分等
++															医療機関等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「保険診療等において不正診療や不正請求が行われた場合の取扱いについて」のページを更新しました。
++													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」（直近届出分）のページを更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/news/2012/daketuritu/daketuritu.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/info/200911/05.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年10月1日
++													2026年10月26日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															行政処分等
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													11月末日までに「妥結率等に係る報告書」の提出をお願いします。
++													「保険診療等において不正診療や不正請求が行われた場合の取扱いについて」のページを更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/news/2012/r08shinryouhousyuukaitei-keikasochi.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/news/2012/daketuritu/daketuritu.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年9月14日
++													2026年10月1日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -892,7 +892,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて掲載しました。
++													11月末日までに「妥結率等に係る報告書」の提出をお願いします。
+ 												</span>
+ 											</div>
+ 										</a>
+@@ -943,26 +943,26 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/chugokushikoku/chousaka/iryoukikanshitei.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/news/2012/r08shinryouhousyuukaitei-keikasochi.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月7日
++													2026年12月8日
+ 												</time>
+ 												<em>
+ 													<span>
+-														医療機関等
++														申請・届出
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「保険医療機関等・指定訪問看護事業所・はり、きゅう及びあん摩マッサージ指圧の受領委任取扱い施術所の指定状況等について」を更新しました。
++													令和8年度診療報酬改定において経過措置を設けた施設基準の取扱いについて掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/chousaka/hokenitouroku.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/chousaka/iryoukikanshitei.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月7日
+@@ -975,64 +975,64 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													「指定登録政令に基づく公示について」のページを更新しました。
++													「保険医療機関等・指定訪問看護事業所・はり、きゅう及びあん摩マッサージ指圧の受領委任取扱い施術所の指定状況等について」を更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/saiyo/joukinshokuin.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/chousaka/hokenitouroku.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月30日
++													2026年12月7日
+ 												</time>
+ 												<em>
+ 													<span>
+-														採用情報
++														医療機関等
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「国家公務員経験者採用試験(係長級(事務))の募集について」掲載しました
++													「指定登録政令に基づく公示について」のページを更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/chiiki/renkei.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/saiyo/joukinshokuin.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年11月30日
+ 												</time>
+ 												<em>
+ 													<span>
+-														その他
++														採用情報
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「省庁連携」のページを更新しました。（地域包括ケア推進課）
++													「国家公務員経験者採用試験(係長級(事務))の募集について」掲載しました
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/chugokushikoku/chiiki/seminar_20261203_00003.html" rel="noopener noreferrer">
++										<a href="/chugokushikoku/chiiki/renkei.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年11月27日
++													2026年11月30日
+ 												</time>
+ 												<em>
+ 													<span>
+-														開催案内
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													「令和8年度　中国ブロック地域づくり研修 」の資料を掲載しました。
++													「省庁連携」のページを更新しました。（地域包括ケア推進課）
+ 												</span>
+ 											</div>
+ 										</a>

@@ -1,0 +1,18 @@
+diff --git a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+index 8ce8f2b0c..931242a43 100644
+--- a/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
++++ b/sites/nichiyakuorjp/jp/or/nichiyaku/index.html
+@@ -277,13 +277,6 @@
+ 				<div>
+ 					<div>
+ 						<ul>
+-							<li>
+-								<div>
+-									<a href="/news/detail?id=1769&amp;is_top=yes" rel="noopener noreferrer">
+-										【重要】PHPの脆弱性対応に伴う緊急システムメンテナンス終了およびサービス再開のお知らせ（11/24更新）
+-									</a>
+-								</div>
+-							</li>
+ 							<li>
+ 								<div>
+ 									<a href="/news/detail?id=1749&amp;is_top=yes" rel="noopener noreferrer">

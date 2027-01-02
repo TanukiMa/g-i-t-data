@@ -1,0 +1,148 @@
+diff --git a/sites/kokuho/jp/or/kokuho/index.html b/sites/kokuho/jp/or/kokuho/index.html
+index aa0361e7b..02f2202ed 100644
+--- a/sites/kokuho/jp/or/kokuho/index.html
++++ b/sites/kokuho/jp/or/kokuho/index.html
+@@ -192,6 +192,19 @@
+ 			</h2>
+ 			<div>
+ 				<ul>
++					<li>
++						<p>
++							2026年12月10日
++						</p>
++						<p>
++							入札情報
++						</p>
++						<p>
++							<a href="bid/index.html" rel="noopener noreferrer">
++								入札情報「海外療養費に係る再翻訳及び現地照会等業務」を掲載いたしました。
++							</a>
++						</p>
++					</li>
+ 					<li>
+ 						<p>
+ 							2026年12月3日
+@@ -371,123 +384,6 @@
+ 							</a>
+ 						</p>
+ 					</li>
+-					<li>
+-						<p>
+-							2026年10月9日
+-						</p>
+-						<p>
+-							システム情報
+-						</p>
+-						<p>
+-							<a href="system/care/nursing_care.html" rel="noopener noreferrer">
+-								介護保険事務処理システム変更に係る参考資料（その１）（令和８年10月９日事務連絡）を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年9月30日
+-						</p>
+-						<p>
+-							保健事業情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/hoken/jirei/SearchCaseList.html?kbn=SRCH&amp;sch_fwd_str=&amp;sch_fwd_type=1&amp;sch_pref=&amp;sch_syutai=&amp;sch_jinko=&amp;sch_korei=&amp;sch_hihoken=&amp;sch_koki=&amp;sch_kenshin_val=&amp;sch_kenshin_range=1&amp;sch_shidou_val=&amp;sch_shidou_range=1&amp;sch_open=&amp;ord_type=42&amp;d_page=&amp;no=" rel="noopener noreferrer">
+-								鳥取県伯耆町の保健事業事例を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年9月30日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/statistics/iryouhi/2026-0729-0946-11.html" rel="noopener noreferrer">
+-								「医療費速報　令和8年6月診療分」等を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年8月31日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/statistics/iryouhi/2026-0729-0946-11.html" rel="noopener noreferrer">
+-								「医療費速報　令和8年5月診療分」等を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年08月27日
+-						</p>
+-						<p>
+-							統計情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/statistics/heikinjiritukikan.html" rel="noopener noreferrer">
+-								平均自立期間・平均余命（令和6年統計情報分）を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年08月27日
+-						</p>
+-						<p>
+-							システム情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/kaigosoft/jigyosho_ver10/verup/kani_10_9_2.html" rel="noopener noreferrer">
+-								簡易入力ソフトVer.10.9.2（更新プログラム）を掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年08月27日
+-						</p>
+-						<p>
+-							システム情報
+-						</p>
+-						<p>
+-							<a href="system/care/nursing_care.html#vendor_test" rel="noopener noreferrer">
+-								高額合算支給申請事務軽減対応（フェーズⅠ）に係るベンダテストのお知らせを掲載いたしました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2026年8月26日
+-						</p>
+-						<p>
+-							システム情報
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/system/care/nursing_care.html#vendor_test" rel="noopener noreferrer">
+-								医療機関ベンダテストの情報を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+-					<li>
+-						<p>
+-							2025年12月25日
+-						</p>
+-						<p>
+-							お知らせ
+-						</p>
+-						<p>
+-							<a href="https://www.kokuho.or.jp/whlw/notice/inf_10.html" rel="noopener noreferrer">
+-								「システム設計誤りによる新たに加入した保険者での健診結果データの閲覧について」を掲載しました。
+-							</a>
+-						</p>
+-					</li>
+ 				</ul>
+ 				<p>
+ 					もっと見る

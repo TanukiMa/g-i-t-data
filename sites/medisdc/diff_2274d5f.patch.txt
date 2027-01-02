@@ -1,0 +1,74 @@
+diff --git a/sites/medisdc/jp/or/medis/index.html b/sites/medisdc/jp/or/medis/index.html
+index 34f7b04f7..6a9d87ec4 100644
+--- a/sites/medisdc/jp/or/medis/index.html
++++ b/sites/medisdc/jp/or/medis/index.html
+@@ -72,6 +72,34 @@
+ 								新着情報
+ 							</td>
+ 						</tr>
++						<tr>
++							<td>
++								2026.12.21
++							</td>
++							<td>
++								<a href="https://www2.medis.or.jp/stdcd/byomei/index.html" rel="noopener noreferrer">
++									標準病名
++									<span>
++										マスター(Ver.5.19)
++									</span>
++									および標準病名履歴
++									<span>
++										マスター(Ver.5.19対応)
++									</span>
++									を公開しました
++								</a>
++							</td>
++						</tr>
++						<tr>
++							<td>
++								2026.12.21
++							</td>
++							<td>
++								<a href="https://www2.medis.or.jp/master/sika/byoumei/index.html" rel="noopener noreferrer">
++									標準歯科病名マスター（Ver.3.19）を公開しました
++								</a>
++							</td>
++						</tr>
+ 						<tr>
+ 							<td>
+ 								2026.12.14
+@@ -122,34 +150,6 @@
+ 								</a>
+ 							</td>
+ 						</tr>
+-						<tr>
+-							<td>
+-								2026.06.01
+-							</td>
+-							<td>
+-								<a href="https://www2.medis.or.jp/stdcd/byomei/index.html" rel="noopener noreferrer">
+-									標準病名
+-									<span>
+-										マスター(Ver.5.18)
+-									</span>
+-									および標準病名履歴
+-									<span>
+-										マスター(Ver.5.18対応)
+-									</span>
+-									を公開しました
+-								</a>
+-							</td>
+-						</tr>
+-						<tr>
+-							<td>
+-								2026.06.01
+-							</td>
+-							<td>
+-								<a href="https://www2.medis.or.jp/master/sika/byoumei/index.html" rel="noopener noreferrer">
+-									標準歯科病名マスター（Ver.3.18）を公開しました
+-								</a>
+-							</td>
+-						</tr>
+ 						<tr>
+ 							<td colspan="2">
+ 								<a href="backnumber-n.html" rel="noopener noreferrer">

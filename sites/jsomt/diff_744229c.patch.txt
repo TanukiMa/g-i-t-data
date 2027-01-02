@@ -1,0 +1,19 @@
+diff --git a/sites/jsomt/jp/jsomt/index.html b/sites/jsomt/jp/jsomt/index.html
+index ec6f4e168..c10cab510 100644
+--- a/sites/jsomt/jp/jsomt/index.html
++++ b/sites/jsomt/jp/jsomt/index.html
+@@ -113,6 +113,14 @@
+ 						</span>
+ 					</h1>
+ 					<ul>
++						<li>
++							【日本医学会からのお知らせ】
++							<br>
++							<a href="https://jams.med.or.jp/event/symposium.html" rel="noopener noreferrer">
++								第170回日本医学会シンポジウム 開催案内
++							</a>
++							（2026.12.15）
++						</li>
+ 						<li>
+ 							日本医学会からのお知らせ
+ 							<br>

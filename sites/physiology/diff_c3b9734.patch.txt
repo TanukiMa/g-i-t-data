@@ -1,0 +1,286 @@
+diff --git a/sites/physiology/jp/physiology/index.html b/sites/physiology/jp/physiology/index.html
+index 7174371ad..e76f5d72c 100644
+--- a/sites/physiology/jp/physiology/index.html
++++ b/sites/physiology/jp/physiology/index.html
+@@ -652,35 +652,35 @@
+ 								</h2>
+ 								<ul>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/guidance/34973/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/hold/34981/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+ 														<time>
+-															2026-12-01
++															2026-12-04
+ 														</time>
+ 													</p>
+ 													<div>
+ 														<p>
+-															お知らせ
++															セミナー情報
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														【日本生理学会】（重要）年会費改定および納入方法の一部変更について
++														第69回日本脂質生化学会
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34973/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+ 														<time>
+-															2026-11-30
++															2026-12-01
+ 														</time>
+ 													</p>
+ 													<div>
+@@ -691,37 +691,37 @@
+ 												</div>
+ 												<p>
+ 													<em>
+-														【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
++														【日本生理学会】（重要）年会費改定および納入方法の一部変更について
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34971/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+ 														<time>
+-															2026-11-26
++															2026-11-30
+ 														</time>
+ 													</p>
+ 													<div>
+ 														<p>
+-															セミナー情報
++															お知らせ
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
++														【回答期限延長・2027年1月29日まで】第6回 科学技術系専門職の男女共同参画実態調査（大規模アンケート）ご協力のお願い
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -731,20 +731,20 @@
+ 													</p>
+ 													<div>
+ 														<p>
+-															お知らせ
++															セミナー情報
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
++														2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/job-offer/34956/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/guidance/34958/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -754,20 +754,20 @@
+ 													</p>
+ 													<div>
+ 														<p>
+-															求人
++															お知らせ
+ 														</p>
+ 													</div>
+ 												</div>
+ 												<p>
+ 													<em>
+-														松山大学薬学部（薬理学研究室）　特別任用助教の公募について
++														「研究者を対象としたウェルビーイングと研究文化に関する全国調査」へのご協力のお願い（文部科学省科学技術・学術政策研究所）
+ 													</em>
+ 												</p>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="https://www.physiology.jp/mainnews/job-offer/34952/" rel="noopener noreferrer">
++										<a href="https://www.physiology.jp/mainnews/job-offer/34956/" rel="noopener noreferrer">
+ 											<div>
+ 												<div>
+ 													<p>
+@@ -783,7 +783,7 @@
+ 												</div>
+ 												<p>
+ 													<em>
+-														東京女子医科大学 医学部 生理学講座（主任教授：宮田麻理子）助教の募集
++														松山大学薬学部（薬理学研究室）　特別任用助教の公募について
+ 													</em>
+ 												</p>
+ 											</div>
+@@ -2077,12 +2077,12 @@
+ 									</h2>
+ 									<ul>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34981/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-11-26
++																2026-12-04
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2093,19 +2093,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
++															第69回日本脂質生化学会
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34915/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34960/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-10-29
++																2026-11-26
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2116,19 +2116,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															千里ライフサイエンスセミナーY5「精神・神経疾患のバイオマーカー研究」
++															2026年度 ダイバーシティシンポジウム「飛翔するニューリーダー～ネットワーク構築・心理的安全性・DE&I～」
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34879/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34915/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-10-15
++																2026-10-29
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2139,19 +2139,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															第8回生理学若手研究者フォーラム
++															千里ライフサイエンスセミナーY5「精神・神経疾患のバイオマーカー研究」
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34837/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34879/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-10-06
++																2026-10-15
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2162,19 +2162,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															第53回 自律神経生理研究会の参加募集のお知らせ
++															第8回生理学若手研究者フォーラム
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34829/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34837/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-10-05
++																2026-10-06
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2185,19 +2185,19 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															第7回 PSJオンラインセミナーのご案内
++															第53回 自律神経生理研究会の参加募集のお知らせ
+ 														</em>
+ 													</p>
+ 												</div>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.physiology.jp/mainnews/hold/34778/" rel="noopener noreferrer">
++											<a href="https://www.physiology.jp/mainnews/hold/34829/" rel="noopener noreferrer">
+ 												<div>
+ 													<div>
+ 														<p>
+ 															<time>
+-																2026-09-16
++																2026-10-05
+ 															</time>
+ 														</p>
+ 														<div>
+@@ -2208,7 +2208,7 @@
+ 													</div>
+ 													<p>
+ 														<em>
+-															【日本生理学会】ご案内_第2回日本生理学会ビーコンシンポジウムのお知らせ
++															第7回 PSJオンラインセミナーのご案内
+ 														</em>
+ 													</p>
+ 												</div>

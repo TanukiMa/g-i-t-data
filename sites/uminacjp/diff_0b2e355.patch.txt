@@ -1,0 +1,73 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 8c3ee22e1..aaf78d811 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -682,6 +682,11 @@
+ 						GENERAL（医学・医療系リンク集）
+ 					</h5>
+ 					<ul>
++						<li>
++							<a href="https://www.umin.ac.jp/hc/seminar2026/" rel="noopener noreferrer">
++								木内貴弘最終講義・第３回ヘルスコミュニケーション学記念セミナー（榊原圭子教授と大野直子教授の教授就任講演及び木内貴弘教授最終講義）
++							</a>
++						</li>
+ 						<li>
+ 							<a href="https://www.jsco.or.jp/news/detail.html?itemid=1201&amp;dispmid=767&amp;TabModule1220=0" rel="noopener noreferrer">
+ 								妊娠期がんシンポジウム2027
+@@ -712,11 +717,6 @@
+ 								第31回日本渡航医学会学術集会
+ 							</a>
+ 						</li>
+-						<li>
+-							<a href="https://www.umin.ac.jp/umin/libreclinica/" rel="noopener noreferrer">
+-								UMIN LibreClinica サービス説明会のご案内
+-							</a>
+-						</li>
+ 					</ul>
+ 					<h5>
+ 						Drug、Clinical Trial、Epidemiology、Statistics（医薬品、臨床試験、疫学、統計リンク集）
+@@ -1069,6 +1069,12 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						UMIN:
++						<a href="https://www.umin.ac.jp/hc/seminar2026/" rel="noopener noreferrer">
++							木内貴弘最終講義・第３回ヘルスコミュニケーション学記念セミナー（榊原圭子教授と大野直子教授の教授就任講演及び木内貴弘教授最終講義）
++						</a>
++					</li>
+ 					<li>
+ 						UMIN:
+ 						<a href="https://www.umin.ac.jp/umin/libreclinica/" rel="noopener noreferrer">
+@@ -1083,14 +1089,14 @@
+ 					</li>
+ 					<li>
+ 						UMIN:
+-						<a href="https://www.umin.ac.jp/umin/kyoiku/" rel="noopener noreferrer">
+-							UMIN教育研修支援向けサービス説明会
++						<a href="https://www.umin.ac.jp/umin/kenkyu/" rel="noopener noreferrer">
++							UMIN臨床・疫学研究支援向けサービス説明会
+ 						</a>
+ 					</li>
+ 					<li>
+ 						UMIN:
+-						<a href="https://www.umin.ac.jp/umin/kenkyu/" rel="noopener noreferrer">
+-							UMIN臨床・疫学研究支援向けサービス説明会
++						<a href="https://www.umin.ac.jp/umin/kyoiku/" rel="noopener noreferrer">
++							UMIN教育研修支援向けサービス説明会
+ 						</a>
+ 					</li>
+ 					<li>
+@@ -1111,12 +1117,6 @@
+ 							UMINソーシャルリサーチ
+ 						</a>
+ 					</li>
+-					<li>
+-						UMIN:
+-						<a href="https://www.umin.ac.jp/indice/LibreClinica.html" rel="noopener noreferrer">
+-							UMIN INDICE LibreClinica
+-						</a>
+-					</li>
+ 				</ul>
+ 			</div>
+ 		</div>

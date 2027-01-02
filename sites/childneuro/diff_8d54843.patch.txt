@@ -1,0 +1,40 @@
+diff --git a/sites/childneuro/jp/childneuro/index.html b/sites/childneuro/jp/childneuro/index.html
+index fe03a7c25..e7e356114 100644
+--- a/sites/childneuro/jp/childneuro/index.html
++++ b/sites/childneuro/jp/childneuro/index.html
+@@ -361,6 +361,17 @@
+ 							お知らせ
+ 						</span>
+ 					</h3>
++					<div>
++						会員専用
++					</div>
++					<div>
++						2026年12月23日
++					</div>
++					<div>
++						<a href="https://www.childneuro.jp/information/11041/" rel="noopener noreferrer">
++							「小児チック症診療ガイドライン 販売後モニタリングアンケート調査」ご協力のお願い
++						</a>
++					</div>
+ 					<div>
+ 						関連団体
+ 					</div>
+@@ -460,17 +471,6 @@
+ 							理事長挨拶ページ更新しました
+ 						</a>
+ 					</div>
+-					<div>
+-						会員専用
+-					</div>
+-					<div>
+-						2026年07月31日
+-					</div>
+-					<div>
+-						<a href="https://www.childneuro.jp/information/10626/" rel="noopener noreferrer">
+-							災害対策委員会：令和8年熊本地震に対する本学会の対応について
+-						</a>
+-					</div>
+ 					<div>
+ 						<a href="https://www.childneuro.jp/information/" rel="noopener noreferrer">
+ 							<img alt="" height="18" src="/themes/childneuro/img/ico_more.png" width="18">

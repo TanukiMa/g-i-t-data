@@ -1,0 +1,54 @@
+diff --git a/sites/hpgiorg/org/hgpi/index.html b/sites/hpgiorg/org/hgpi/index.html
+index 94a301d13..ad229997d 100644
+--- a/sites/hpgiorg/org/hgpi/index.html
++++ b/sites/hpgiorg/org/hgpi/index.html
+@@ -293,6 +293,24 @@
+ 			<h1>
+ 				最近の活動
+ 			</h1>
++			<div>
++				<a href="https://hgpi.org/research/copd-20261203.html" rel="noopener noreferrer">
++					<img alt="【調査報告】気流制限者数からみる慢性閉塞性肺疾患（COPD）の将来負担推計（2026年12月3日）" src="https://hgpi.org/wp-content/uploads/HGPI_202612_Cumulative-Smoking-History.jpg">
++				</a>
++				<div>
++					調査・提言
++				</div>
++				<div>
++					<div>
++						2026-12-03
++					</div>
++					<div>
++						<a href="https://hgpi.org/research/copd-20261203.html" rel="noopener noreferrer">
++							【調査報告】気流制限者数からみる慢性閉塞性肺疾患（COPD）の将来負担推計（2026年12月3日）
++						</a>
++					</div>
++				</div>
++			</div>
+ 			<div>
+ 				<a href="https://hgpi.org/events/mh-20261214.html" rel="noopener noreferrer">
+ 					<img alt="【申込受付中】HGPI共催・国際交流基金 公開イベント「東南アジアにおける若者のメンタルヘルス課題：地域に根差した実践と日本への示唆」（2026年12月14日）" src="https://hgpi.org/wp-content/uploads/HGPI_JF-ASEAN-Mental-Health_top.png">
+@@ -491,24 +509,6 @@
+ 					</div>
+ 				</div>
+ 			</div>
+-			<div>
+-				<a href="https://hgpi.org/lecture/ph-20261124.html" rel="noopener noreferrer">
+-					<img alt="【お知らせ】国連気候変動枠組条約（UNFCCC）のオブザーバー団体として認定（2026年11月）" src="https://hgpi.org/wp-content/uploads/eyecatch_HGPI_UNFCCC_Observer_20261124-3.png">
+-				</a>
+-				<div>
+-					記事・講演・報道
+-				</div>
+-				<div>
+-					<div>
+-						2026-11-24
+-					</div>
+-					<div>
+-						<a href="https://hgpi.org/lecture/ph-20261124.html" rel="noopener noreferrer">
+-							【お知らせ】国連気候変動枠組条約（UNFCCC）のオブザーバー団体として認定（2026年11月）
+-						</a>
+-					</div>
+-				</div>
+-			</div>
+ 		</div>
+ 		<div>
+ 		</div>

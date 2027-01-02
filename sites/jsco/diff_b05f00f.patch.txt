@@ -1,0 +1,229 @@
+diff --git a/sites/jsco/jp/or/jsco/index.html b/sites/jsco/jp/or/jsco/index.html
+index eb7af2e5d..9645ebb1c 100644
+--- a/sites/jsco/jp/or/jsco/index.html
++++ b/sites/jsco/jp/or/jsco/index.html
+@@ -1520,16 +1520,22 @@
+ 																<ul>
+ 																	<li>
+ 																		<div>
+-																			2026年12月10日
++																			2026年12月11日
+ 																		</div>
+ 																		<div>
++																			<span>
++																				重要
++																			</span>
++																			<span>
++																				学会
++																			</span>
+ 																			<span>
+ 																				関連団体
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1180&amp;dispmid=767" rel="noopener noreferrer">
+-																				日本医学会：第32回日本医学会総会 産業医セッションの受講申込開始および登録推進について
++																			<a href="/news/detail.html?itemid=1181&amp;dispmid=767" rel="noopener noreferrer">
++																				ASCO学術集会およびASCO Breakthrough発表者のためのTravel Grant Awardに関するご案内
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1539,12 +1545,15 @@
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				官公庁
++																				学会
++																			</span>
++																			<span>
++																				重要
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1179&amp;dispmid=767" rel="noopener noreferrer">
+-																				厚生労働省：治験エコシステム導入推進を目的とした情報発信協力機関への登録のお願い（追加募集）
++																			<a href="/news/detail.html?itemid=1182&amp;dispmid=767" rel="noopener noreferrer">
++																				「次世代シークエンサー等を用いた遺伝子パネル検査に基づく固形がん診療に関するブリーフィングレポート」に伴う関連資料アップデートのお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1554,12 +1563,12 @@
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				官公庁
++																				関連団体
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1178&amp;dispmid=767" rel="noopener noreferrer">
+-																				厚生労働省：肝炎治療特別促進事業実施要綱等の一部改正について
++																			<a href="/news/detail.html?itemid=1180&amp;dispmid=767" rel="noopener noreferrer">
++																				日本医学会：第32回日本医学会総会 産業医セッションの受講申込開始および登録推進について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1569,15 +1578,27 @@
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				学会
++																				官公庁
+ 																			</span>
++																		</div>
++																		<div>
++																			<a href="/news/detail.html?itemid=1179&amp;dispmid=767" rel="noopener noreferrer">
++																				厚生労働省：治験エコシステム導入推進を目的とした情報発信協力機関への登録のお願い（追加募集）
++																			</a>
++																		</div>
++																	</li>
++																	<li>
++																		<div>
++																			2026年12月10日
++																		</div>
++																		<div>
+ 																			<span>
+-																				重要
++																				官公庁
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1177&amp;dispmid=767" rel="noopener noreferrer">
+-																				お問い合わせフォームの一時閉鎖について
++																			<a href="/news/detail.html?itemid=1178&amp;dispmid=767" rel="noopener noreferrer">
++																				厚生労働省：肝炎治療特別促進事業実施要綱等の一部改正について
+ 																			</a>
+ 																		</div>
+ 																	</li>
+@@ -1602,60 +1623,79 @@
+ 																<ul>
+ 																	<li>
+ 																		<div>
+-																			2026年12月10日
++																			2026年12月11日
+ 																		</div>
+ 																		<div>
++																			<span>
++																				重要
++																			</span>
+ 																			<span>
+ 																				学会
+ 																			</span>
+ 																			<span>
+-																				重要
++																				関連団体
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1177&amp;dispmid=767" rel="noopener noreferrer">
+-																				お問い合わせフォームの一時閉鎖について
++																			<a href="/news/detail.html?itemid=1181&amp;dispmid=767" rel="noopener noreferrer">
++																				ASCO学術集会およびASCO Breakthrough発表者のためのTravel Grant Awardに関するご案内
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026年12月03日
++																			2026年12月10日
+ 																		</div>
+ 																		<div>
+ 																			<span>
+ 																				学会
+ 																			</span>
++																			<span>
++																				重要
++																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1176&amp;dispmid=767" rel="noopener noreferrer">
+-																				「Clarivate Highly Cited Researchers 2026」に選出された日本癌治療学会員のお知らせ
++																			<a href="/news/detail.html?itemid=1182&amp;dispmid=767" rel="noopener noreferrer">
++																				「次世代シークエンサー等を用いた遺伝子パネル検査に基づく固形がん診療に関するブリーフィングレポート」に伴う関連資料アップデートのお知らせ
+ 																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026年11月17日
++																			2026年12月10日
+ 																		</div>
+ 																		<div>
+ 																			<span>
+-																				重要
++																				学会
+ 																			</span>
+ 																			<span>
+-																				学会
++																				重要
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1168&amp;dispmid=767" rel="noopener noreferrer">
+-																				「がんチューブ動画の図書館」公開のお知らせ
++																			<a href="/news/detail.html?itemid=1177&amp;dispmid=767" rel="noopener noreferrer">
++																				お問い合わせフォームの一時閉鎖について
+ 																			</a>
+ 																		</div>
++																	</li>
++																	<li>
++																		<div>
++																			2026年12月03日
++																		</div>
++																		<div>
++																			<span>
++																				学会
++																			</span>
++																		</div>
+ 																		<div>
++																			<a href="/news/detail.html?itemid=1176&amp;dispmid=767" rel="noopener noreferrer">
++																				「Clarivate Highly Cited Researchers 2026」に選出された日本癌治療学会員のお知らせ
++																			</a>
+ 																		</div>
+ 																	</li>
+ 																	<li>
+ 																		<div>
+-																			2026年10月30日
++																			2026年11月17日
+ 																		</div>
+ 																		<div>
+ 																			<span>
+@@ -1666,8 +1706,8 @@
+ 																			</span>
+ 																		</div>
+ 																		<div>
+-																			<a href="/news/detail.html?itemid=1156&amp;dispmid=767" rel="noopener noreferrer">
+-																				【重要】myがんち等のサービス再開のお知らせ
++																			<a href="/news/detail.html?itemid=1168&amp;dispmid=767" rel="noopener noreferrer">
++																				「がんチューブ動画の図書館」公開のお知らせ
+ 																			</a>
+ 																		</div>
+ 																		<div>
+@@ -1792,6 +1832,27 @@
+ 														<div>
+ 															<div>
+ 																<ul>
++																	<li>
++																		<div>
++																			2026年12月11日
++																		</div>
++																		<div>
++																			<span>
++																				重要
++																			</span>
++																			<span>
++																				学会
++																			</span>
++																			<span>
++																				関連団体
++																			</span>
++																		</div>
++																		<div>
++																			<a href="/news/detail.html?itemid=1181&amp;dispmid=767" rel="noopener noreferrer">
++																				ASCO学術集会およびASCO Breakthrough発表者のためのTravel Grant Awardに関するご案内
++																			</a>
++																		</div>
++																	</li>
+ 																	<li>
+ 																		<div>
+ 																			2026年12月10日

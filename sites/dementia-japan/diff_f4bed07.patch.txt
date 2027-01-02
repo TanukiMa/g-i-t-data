@@ -1,0 +1,27 @@
+diff --git a/sites/dementia-japan/org/dementia-japan/index.html b/sites/dementia-japan/org/dementia-japan/index.html
+index ca7e8d8a3..d3b9e9c78 100644
+--- a/sites/dementia-japan/org/dementia-japan/index.html
++++ b/sites/dementia-japan/org/dementia-japan/index.html
+@@ -476,6 +476,8 @@
+ 		</div>
+ 		<div>
+ 			<div>
++				<div>
++				</div>
+ 				<h2>
+ 					News
+ 				</h2>
+@@ -991,13 +993,6 @@
+ 						</ul>
+ 					</div>
+ 				</div>
+-				<p>
+-					<br>
+-				</p>
+-				<div>
+-				</div>
+-				<p>
+-				</p>
+ 				<p>
+ 					© Japan Society for Dementia Research
+ 				</p>

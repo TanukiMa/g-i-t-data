@@ -1,0 +1,183 @@
+diff --git a/sites/jpeds/jp/or/jpeds/index.html b/sites/jpeds/jp/or/jpeds/index.html
+index c28ab0ade..8b56716e9 100644
+--- a/sites/jpeds/jp/or/jpeds/index.html
++++ b/sites/jpeds/jp/or/jpeds/index.html
+@@ -1186,6 +1186,57 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/18
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities" rel="noopener noreferrer">
++												学会の活動
++											</a>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160715.html" rel="noopener noreferrer">
++												小児（18歳未満）COVID-19 軽症から中等症の治療フローチャート（2026.12.14版）について
++											</a>
++										</td>
++									</tr>
++									<tr>
++										<td>
++											<time>
++												2026/12/18
++											</time>
++										</td>
++										<td>
++											<a href="/members-only/members-news" rel="noopener noreferrer">
++												会員限定のお知らせ
++											</a>
++										</td>
++										<td>
++											<a href="/members-only/" rel="noopener noreferrer">
++												会員専用ホームページに新しいお知らせを掲載しました
++											</a>
++										</td>
++									</tr>
++									<tr>
++										<td>
++											<time>
++												2026/12/18
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities" rel="noopener noreferrer">
++												学会の活動
++											</a>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160693.html" rel="noopener noreferrer">
++												学会誌掲載論文等のSNS等における取り扱いについて
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -1985,70 +2036,43 @@
+ 											</a>
+ 										</td>
+ 									</tr>
++								</tbody>
++							</table>
++							<div>
++								<div>
++									<a href="/news/" rel="noopener noreferrer">
++										全てのお知らせ
++									</a>
++								</div>
++							</div>
++						</div>
++						<div>
++							<table>
++								<tbody>
+ 									<tr>
+ 										<td>
+ 											<time>
+-												2026/10/07
+-											</time>
+-										</td>
+-										<td>
+-											<a href="/members-only/members-news" rel="noopener noreferrer">
+-												会員限定のお知らせ
+-											</a>
+-										</td>
+-										<td>
+-											<a href="/members-only/" rel="noopener noreferrer">
+-												会員専用ホームページに新しいお知らせを掲載しました
+-											</a>
+-										</td>
+-									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/10/02
++												2026/12/18
+ 											</time>
+ 										</td>
+ 										<td>
+-											<a href="/members-only/members-news" rel="noopener noreferrer">
+-												会員限定のお知らせ
+-											</a>
+-										</td>
+-										<td>
+-											<a href="/members-only/" rel="noopener noreferrer">
+-												会員専用ホームページに新しいお知らせを掲載しました
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160715.html" rel="noopener noreferrer">
++												小児（18歳未満）COVID-19 軽症から中等症の治療フローチャート（2026.12.14版）について
+ 											</a>
+ 										</td>
+ 									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+-												2026/10/02
++												2026/12/18
+ 											</time>
+ 										</td>
+ 										<td>
+-											<a href="/members-only/members-news" rel="noopener noreferrer">
+-												会員限定のお知らせ
+-											</a>
+-										</td>
+-										<td>
+-											<a href="/members-only/" rel="noopener noreferrer">
+-												会員専用ホームページに新しいお知らせを掲載しました
++											<a href="https://www.jpeds.or.jp/news/news-society-activities/post-160693.html" rel="noopener noreferrer">
++												学会誌掲載論文等のSNS等における取り扱いについて
+ 											</a>
+ 										</td>
+ 									</tr>
+-								</tbody>
+-							</table>
+-							<div>
+-								<div>
+-									<a href="/news/" rel="noopener noreferrer">
+-										全てのお知らせ
+-									</a>
+-								</div>
+-							</div>
+-						</div>
+-						<div>
+-							<table>
+-								<tbody>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2109,30 +2133,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/11/17
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/post-160394.html" rel="noopener noreferrer">
+-												電子書籍サービスKaLibのメール配信サービス「KaLib通信」の個人データ漏洩に関するお知らせ
+-											</a>
+-										</td>
+-									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/11/05
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/post-160195.html" rel="noopener noreferrer">
+-												「任意接種ワクチンの小児（15歳未満）への接種」について
+-											</a>
+-										</td>
+-									</tr>
+ 								</tbody>
+ 							</table>
+ 							<div>

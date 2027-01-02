@@ -1,0 +1,28 @@
+diff --git a/sites/jsts/jp/gr/jsts/index.html b/sites/jsts/jp/gr/jsts/index.html
+index c9a4a0494..d6a36a4e7 100644
+--- a/sites/jsts/jp/gr/jsts/index.html
++++ b/sites/jsts/jp/gr/jsts/index.html
+@@ -104,6 +104,11 @@
+ 															歴代総会会長・開催地
+ 														</a>
+ 													</li>
++													<li>
++														<a href="about/award_rule.html" rel="noopener noreferrer">
++															学会賞規定
++														</a>
++													</li>
+ 													<li>
+ 														<a href="about/financial_affairs.html" rel="noopener noreferrer">
+ 															決算公告
+@@ -648,6 +653,11 @@
+ 														歴代総会会長・開催地
+ 													</a>
+ 												</li>
++												<li>
++													<a href="about/award_rule.html" rel="noopener noreferrer">
++														学会賞規定
++													</a>
++												</li>
+ 												<li>
+ 													<a href="about/financial_affairs.html" rel="noopener noreferrer">
+ 														決算公告

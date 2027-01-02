@@ -1,0 +1,202 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 295992cef..8548fbff7 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1303,8 +1303,8 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="https://medical-tribune.co.jp/special/2026/mt/seminar/?blogid=20&amp;entryid=624996" rel="noopener noreferrer">
+-									<img alt="内科医のための外科手技④誘導バナー" src="https://asset.mtweb.jp/media/2026/12/23181223/crsl_bn_MTwebinar_20261224_w840_h210-3.jpg">
++								<a href="https://www.mt-meet.org/" rel="noopener noreferrer">
++									<img alt="MT-MEET誘導バナー" src="https://asset.mtweb.jp/media/2026/07/22163236/crsl_mtmeet_bn_w840h210_1.png">
+ 								</a>
+ 							</div>
+ 							<div>
+@@ -1489,13 +1489,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連" src="https://asset.mtweb.jp/media/2026/12/25112320/000841_ft.jpeg">
++																<img alt="子どもに酒を口にさせると将来の飲酒リスクが高まるかも" src="https://asset.mtweb.jp/media/2026/12/25143504/000842_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627485" rel="noopener noreferrer">
+-																			高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627539" rel="noopener noreferrer">
++																			子どもに酒を口にさせると将来の飲酒リスクが高まるかも
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1538,13 +1538,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="無症候性AFにアブレーションを行うべきか" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
++																<img alt="災害時に「使える」医療DXの有用性と限界を実証" src="https://asset.mtweb.jp/media/2026/12/23105313/71428_photo01-1.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=627035" rel="noopener noreferrer">
+-																			無症候性AFにアブレーションを行うべきか
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626670" rel="noopener noreferrer">
++																			災害時に「使える」医療DXの有用性と限界を実証
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1587,13 +1587,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="年表で振り返る2026年" src="https://asset.mtweb.jp/media/2026/12/11131936/com_insight2026rinsyou_thum_w440h275.png">
++																<img alt="高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連" src="https://asset.mtweb.jp/media/2026/12/25112320/000841_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625708" rel="noopener noreferrer">
+-																			年表で振り返る2026年
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627485" rel="noopener noreferrer">
++																			高齢者の足の末梢神経機能低下は死亡リスクの上昇と関連
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1636,20 +1636,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="PM2.5への長期曝露で血圧は上がるか" src="https://asset.mtweb.jp/media/2026/06/19141047/com_dr_kojima_thum_w440h275.jpg">
++																<img alt="無症候性AFにアブレーションを行うべきか" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626570" rel="noopener noreferrer">
+-																			PM2.5への長期曝露で血圧は上がるか
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=627035" rel="noopener noreferrer">
++																			無症候性AFにアブレーションを行うべきか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-24
++																			2026-12-25
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1685,20 +1685,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="診察前の「患者向けAI要約」で外来はどう変わる？" src="https://asset.mtweb.jp/media/2026/09/16123947/com_digitalhealth26_thum_w440h275-1.png">
++																<img alt="年表で振り返る2026年" src="https://asset.mtweb.jp/media/2026/12/11131936/com_insight2026rinsyou_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625408" rel="noopener noreferrer">
+-																			診察前の「患者向けAI要約」で外来はどう変わる？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625708" rel="noopener noreferrer">
++																			年表で振り返る2026年
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-24
++																			2026-12-25
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1734,13 +1734,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="更年期の片頭痛で何を見極めるか" src="https://asset.mtweb.jp/media/2026/12/17092925/com_jhs54_thum_w440h275.png">
++																<img alt="PM2.5への長期曝露で血圧は上がるか" src="https://asset.mtweb.jp/media/2026/06/19141047/com_dr_kojima_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626863" rel="noopener noreferrer">
+-																			更年期の片頭痛で何を見極めるか
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=626570" rel="noopener noreferrer">
++																			PM2.5への長期曝露で血圧は上がるか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1783,13 +1783,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																<img alt="診察前の「患者向けAI要約」で外来はどう変わる？" src="https://asset.mtweb.jp/media/2026/09/16123947/com_digitalhealth26_thum_w440h275-1.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=626524" rel="noopener noreferrer">
+-																			〔10pt進呈〕中永士師明氏が、クマ外傷では外見だけで重症度を判断せず、慎重に評価する必要があるとした理由として「正しい」ものは？【MT医療検定 No.160】（12/30まで）
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625408" rel="noopener noreferrer">
++																			診察前の「患者向けAI要約」で外来はどう変わる？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1880,10 +1880,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									5
+ 																								</span>
+ 																								<span>
+-																									2件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1931,10 +1931,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									26
++																									30
+ 																								</span>
+ 																								<span>
+-																									26件「いいね！」されています
++																									30件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1982,10 +1982,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									26
++																									29
+ 																								</span>
+ 																								<span>
+-																									26件「いいね！」されています
++																									29件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2032,10 +2032,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									15
++																									16
+ 																								</span>
+ 																								<span>
+-																									15件「いいね！」されています
++																									16件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

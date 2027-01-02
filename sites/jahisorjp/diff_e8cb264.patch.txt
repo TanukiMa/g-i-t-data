@@ -1,0 +1,36 @@
+diff --git a/sites/jahisorjp/jp/jahis/index.html b/sites/jahisorjp/jp/jahis/index.html
+index 6cc47c077..a02622319 100644
+--- a/sites/jahisorjp/jp/jahis/index.html
++++ b/sites/jahisorjp/jp/jahis/index.html
+@@ -314,14 +314,6 @@
+ 								</h2>
+ 								<table>
+ 									<tbody>
+-										<tr>
+-											<th>
+-												2026/12/17
+-											</th>
+-											<td>
+-												12月23日（水）にサーバのメンテナンスを実施します＜17時30分～19時00分の間つながらない状況が発生します＞
+-											</td>
+-										</tr>
+ 										<tr>
+ 											<th>
+ 												2026/12/15
+@@ -512,6 +504,16 @@
+ 												</a>
+ 											</td>
+ 										</tr>
++										<tr>
++											<th>
++												2025/08/28
++											</th>
++											<td>
++												<a href="https://www.jahis.jp/sections/id=574?contents_type=29" rel="noopener noreferrer">
++													「JAHIS医療情報システムにおける無線通信技術利用ガイド」(セキュリティ委員会 セキュアトークンWG)を掲載しました
++												</a>
++											</td>
++										</tr>
+ 									</tbody>
+ 								</table>
+ 							</div>

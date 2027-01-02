@@ -1,0 +1,38 @@
+diff --git a/sites/radiology/jp/radiology/index.html b/sites/radiology/jp/radiology/index.html
+index 48d1632b2..97867b09a 100644
+--- a/sites/radiology/jp/radiology/index.html
++++ b/sites/radiology/jp/radiology/index.html
+@@ -533,6 +533,16 @@
+ 								[TRS] ASCI 2027 & TRC 2027
+ 							</a>
+ 						</dd>
++						<dt>
++							<time>
++								2026年11月19日
++							</time>
++						</dt>
++						<dd>
++							<a href="member_info/aosr.html" rel="noopener noreferrer">
++								[AOSR] AsiaSafe
++							</a>
++						</dd>
+ 						<dt>
+ 							<time>
+ 								2026年11月13日
+@@ -573,16 +583,6 @@
+ 								デジタル画像の取り扱いに関するガイドライン4.0版および診断用ディスプレイに関する指針
+ 							</a>
+ 						</dd>
+-						<dt>
+-							<time>
+-								2026年11月05日
+-							</time>
+-						</dt>
+-						<dd>
+-							<a href="next/info/20261105.html" rel="noopener noreferrer">
+-								JRS-NEXT 施設紹介、医学生・研修医へのメッセージ
+-							</a>
+-						</dd>
+ 					</dl>
+ 					<p>
+ 						<a href="past_info.html" rel="noopener noreferrer">

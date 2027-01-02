@@ -1,0 +1,380 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index c812b5e3a..6def09be4 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1464,13 +1464,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善" src="https://asset.mtweb.jp/media/2026/12/18163102/ChatGPT-Image-20261218_sICASxPCSK9i.jpg">
++																<img alt="子宮収縮薬、説明と胎児監視の遵守を！" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626383" rel="noopener noreferrer">
+-																			PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626819" rel="noopener noreferrer">
++																			子宮収縮薬、説明と胎児監視の遵守を！
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1513,13 +1513,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ADHDのゲーム・ギャンブル障害、女性に特有の臨床像" src="https://asset.mtweb.jp/media/2026/12/19130315/ChatGPT-Image-20261219_addictive-disorders.jpg">
++																<img alt="インフルいまだ全国で猛威、年末も注意を" src="https://asset.mtweb.jp/media/2026/07/14185544/com_weeklyreport_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626491" rel="noopener noreferrer">
+-																			ADHDのゲーム・ギャンブル障害、女性に特有の臨床像
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626875" rel="noopener noreferrer">
++																			インフルいまだ全国で猛威、年末も注意を
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1562,20 +1562,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="https://asset.mtweb.jp/media/2026/12/10194225/com_dr_kobayashi_thum_w440h275-300x188-1.jpg">
++																<img alt="PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善" src="https://asset.mtweb.jp/media/2026/12/18163102/ChatGPT-Image-20261218_sICASxPCSK9i.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
+-																			潰瘍性大腸炎、どこまで寛解を目指すべきか？
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626383" rel="noopener noreferrer">
++																			PCSK9阻害薬で頭蓋内狭窄患者の早期予後が改善
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-21
++																			2026-12-22
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1611,20 +1611,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="膀胱がんへのBCG日本株、米国株に非劣性" src="https://asset.mtweb.jp/media/2026/12/20173444/ChatGPT-Image-20261220_NMIBC-x-BCG.jpg">
++																<img alt="ADHDのゲーム・ギャンブル障害、女性に特有の臨床像" src="https://asset.mtweb.jp/media/2026/12/19130315/ChatGPT-Image-20261219_addictive-disorders.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626505" rel="noopener noreferrer">
+-																			膀胱がんへのBCG日本株、米国株に非劣性
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626491" rel="noopener noreferrer">
++																			ADHDのゲーム・ギャンブル障害、女性に特有の臨床像
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-21
++																			2026-12-22
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1660,13 +1660,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="腰痛による障害負担、危険因子の構造に変化" src="https://asset.mtweb.jp/media/2026/12/18143041/ChatGPT-Image-20261216_low-back-pain.jpg">
++																<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="https://asset.mtweb.jp/media/2026/12/10194225/com_dr_kobayashi_thum_w440h275-300x188-1.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626333" rel="noopener noreferrer">
+-																			腰痛による障害負担、危険因子の構造に変化
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																			潰瘍性大腸炎、どこまで寛解を目指すべきか？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1709,13 +1709,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="「ドラマーの呪い」を否定、死亡率はボーカルが最高" src="https://asset.mtweb.jp/media/2026/12/18135336/ChatGPT-Image-20261218_Drummers-died.jpg">
++																<img alt="膀胱がんへのBCG日本株、米国株に非劣性" src="https://asset.mtweb.jp/media/2026/12/20173444/ChatGPT-Image-20261220_NMIBC-x-BCG.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626319" rel="noopener noreferrer">
+-																			「ドラマーの呪い」を否定、死亡率はボーカルが最高
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626505" rel="noopener noreferrer">
++																			膀胱がんへのBCG日本株、米国株に非劣性
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1758,13 +1758,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="2型糖尿病、死亡の最大の予測因子は腎機能低下" src="https://asset.mtweb.jp/media/2026/12/17185733/T2DM-Survival_TOP.jpg">
++																<img alt="腰痛による障害負担、危険因子の構造に変化" src="https://asset.mtweb.jp/media/2026/12/18143041/ChatGPT-Image-20261216_low-back-pain.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626134" rel="noopener noreferrer">
+-																			2型糖尿病、死亡の最大の予測因子は腎機能低下
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626333" rel="noopener noreferrer">
++																			腰痛による障害負担、危険因子の構造に変化
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
+-																					<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="/assets/images/rensai/doceye/thumbnails/小林拓（消化器）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626875" rel="noopener noreferrer">
++																					<img alt="インフルいまだ全国で猛威、年末も注意を" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626875" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-21
++																							2026-12-22
+ 																						</time>
+ 																						<h2>
+-																							潰瘍性大腸炎、どこまで寛解を目指すべきか？
++																							インフルいまだ全国で猛威、年末も注意を
+ 																						</h2>
+ 																						<p>
+-																							VERDICT試験が示したこと、示せなかったこと
++																							【感染症動向調査第50週：12月7～13日】
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1845,20 +1845,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									0
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									28
++																									5
+ 																								</span>
+ 																								<span>
+-																									28件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+-																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
++																					<img alt="潰瘍性大腸炎、どこまで寛解を目指すべきか？" src="/assets/images/rensai/doceye/thumbnails/小林拓（消化器）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625206" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-19
++																							2026-12-21
+ 																						</time>
+ 																						<h2>
+-																							指南㉕なぜ、何人採用しても「人が足りない」のか？
++																							潰瘍性大腸炎、どこまで寛解を目指すべきか？
+ 																						</h2>
+ 																						<p>
+-																							基礎から始める組織マネジメント♯07 採用戦略
++																							VERDICT試験が示したこと、示せなかったこと
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1896,20 +1896,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									8
++																									5
+ 																								</span>
+ 																								<span>
+-																									8件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									40
++																									31
+ 																								</span>
+ 																								<span>
+-																									40件「いいね！」されています
++																									31件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1926,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+-																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-18
++																							2026-12-19
+ 																						</time>
+ 																						<h2>
+-																							心不全も高血圧も、絶対リスクでこそ見える治療像
++																							指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																						</h2>
+ 																						<p>
+-																							相対リスクのみに注目する危うさ
++																							基礎から始める組織マネジメント♯07 採用戦略
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1947,20 +1947,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									8
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									8件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									34
++																									43
+ 																								</span>
+ 																								<span>
+-																									34件「いいね！」されています
++																									43件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1977,19 +1977,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+-																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							高齢者の肺炎球菌ワクチン定期接種が変わった！
++																							心不全も高血圧も、絶対リスクでこそ見える治療像
+ 																						</h2>
+ 																						<p>
+-																							莢膜多糖体型から結合型ワクチンへ
++																							相対リスクのみに注目する危うさ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1998,10 +1998,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									7
++																									5
+ 																								</span>
+ 																								<span>
+-																									7件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+@@ -2028,19 +2028,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+-																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							継続できない痤瘡治療、患者はSNSで何を見ているか
++																							高齢者の肺炎球菌ワクチン定期接種が変わった！
+ 																						</h2>
+ 																						<p>
+-																							デジタルコンテンツと治療アドヒアランス
++																							莢膜多糖体型から結合型ワクチンへ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2049,20 +2049,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									7
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									7件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									37
++																									34
+ 																								</span>
+ 																								<span>
+-																									37件「いいね！」されています
++																									34件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

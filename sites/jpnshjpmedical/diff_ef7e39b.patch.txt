@@ -1,0 +1,126 @@
+diff --git a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+index 6fd3779c6..a51ea721d 100644
+--- a/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
++++ b/sites/jpnshjpmedical/jp/jpnsh/medical-ind-html.html
+@@ -145,6 +145,47 @@
+ 							</div>
+ 						</div>
+ 					</div>
++					<div>
++						<span>
++							<span>
++								<a href="https://note.com/jsh_officialnote" rel="noopener noreferrer">
++									<img alt="" src="images/ic_note.png" title="">
++								</a>
++							</span>
++							<span>
++								<a href="https://www.youtube.com/channel/UCp9uKbr1NHtoMdVqWCtJjVg" rel="noopener noreferrer">
++									<img alt="" src="images/ic_yt01.png" title="">
++								</a>
++							</span>
++							<span>
++								<a href="https://www.youtube.com/channel/UC7ytIXmu83C5BAlqpEpIuLg" rel="noopener noreferrer">
++									<img alt="" src="images/ic_yt02.png" title="">
++								</a>
++							</span>
++						</span>
++						<span>
++							<span>
++								<a href="https://www.facebook.com/jpnsh1979/" rel="noopener noreferrer">
++									<img alt="" src="images/ic_fb.png" title="">
++								</a>
++							</span>
++							<span>
++								<a href="https://x.com/JSHypertension" rel="noopener noreferrer">
++									<img alt="" src="images/ic_x.png" title="">
++								</a>
++							</span>
++							<span>
++								<a href="https://www.jpnsh.jp/10_facts.html" rel="noopener noreferrer">
++									<img alt="高血圧の10のファクト" src="images/10s_fact_link_s.jpg" title="高血圧の10のファクト">
++								</a>
++							</span>
++							<span>
++								<a href="https://www.jpnsh.jp/topics/844.html" rel="noopener noreferrer">
++									<img alt="血圧を適切に保つための10のヒント" src="images/10s_hint.png" title="血圧を適切に保つための10のヒント">
++								</a>
++							</span>
++						</span>
++					</div>
+ 					<div>
+ 						<div>
+ 							<ul>
+@@ -4069,32 +4110,49 @@
+ 								</dl>
+ 							</div>
+ 						</div>
+-						<div>
+-							<div>
+-								<div>
+-									<div>
+-										<img alt="Facebook" src="images/f_logo.png">
+-									</div>
+-									<div>
+-										<blockquote cite="https://www.facebook.com/jpnsh1979/">
+-											<a href="https://www.facebook.com/jpnsh1979/" rel="noopener noreferrer">
+-												日本高血圧学会 Japan Society of Hypertension
+-											</a>
+-										</blockquote>
+-									</div>
+-								</div>
+-								<div>
+-									<div>
+-										<img alt="Twitter" src="images/t_logo.png">
+-									</div>
+-									<a href="https://twitter.com/JSHypertension?ref_src=twsrc%5Etfw" rel="noopener noreferrer">
+-										Tweets by JSHypertension
+-									</a>
+-								</div>
+-							</div>
+-						</div>
+ 					</div>
+ 				</div>
++				<div>
++					<span>
++						<span>
++							<a href="https://note.com/jsh_officialnote" rel="noopener noreferrer">
++								<img alt="" src="images/ic_note.png" title="">
++							</a>
++						</span>
++						<span>
++							<a href="https://www.youtube.com/channel/UCp9uKbr1NHtoMdVqWCtJjVg" rel="noopener noreferrer">
++								<img alt="" src="images/ic_yt01.png" title="">
++							</a>
++						</span>
++						<span>
++							<a href="https://www.youtube.com/channel/UC7ytIXmu83C5BAlqpEpIuLg" rel="noopener noreferrer">
++								<img alt="" src="images/ic_yt02.png" title="">
++							</a>
++						</span>
++					</span>
++					<span>
++						<span>
++							<a href="https://www.facebook.com/jpnsh1979/" rel="noopener noreferrer">
++								<img alt="" src="images/ic_fb.png" title="">
++							</a>
++						</span>
++						<span>
++							<a href="https://x.com/JSHypertension" rel="noopener noreferrer">
++								<img alt="" src="images/ic_x.png" title="">
++							</a>
++						</span>
++						<span>
++							<a href="https://www.jpnsh.jp/10_facts.html" rel="noopener noreferrer">
++								<img alt="高血圧の10のファクト" src="images/10s_fact_link_s.jpg" title="高血圧の10のファクト">
++							</a>
++						</span>
++						<span>
++							<a href="https://www.jpnsh.jp/topics/844.html" rel="noopener noreferrer">
++								<img alt="血圧を適切に保つための10のヒント" src="images/10s_hint.png" title="血圧を適切に保つための10のヒント">
++							</a>
++						</span>
++					</span>
++				</div>
+ 				<div>
+ 					<div>
+ 						<ul>

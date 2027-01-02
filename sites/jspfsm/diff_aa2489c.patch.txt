@@ -1,0 +1,30 @@
+diff --git a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+index f79a67f10..5719285f9 100644
+--- a/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
++++ b/sites/jspfsm/jp/ac/umin/plaza/jspfsm.html
+@@ -189,6 +189,12 @@
+ 							新着情報
+ 						</h2>
+ 						<ul>
++							<li>
++								<a href="recent-topics/index.htm" rel="noopener noreferrer">
++									体力医科学に関する最近のトピック
++								</a>
++								を掲載しました。（2026/12/17）
++							</li>
+ 							<li>
+ 								「
+ 								<a href="region/program/chushikoku_98_1.htm" rel="noopener noreferrer">
+@@ -216,12 +222,6 @@
+ 								</a>
+ 								（2026/11/27）
+ 							</li>
+-							<li>
+-								<a href="recent-topics/index.htm" rel="noopener noreferrer">
+-									体力医科学に関する最近のトピック
+-								</a>
+-								を掲載しました。（2026/11/19）
+-							</li>
+ 							<li>
+ 								<a href="topic/20261117.htm" rel="noopener noreferrer">
+ 									日本医学会連合　領域横断的連携活動事業（TEAM事業）に採択されました！

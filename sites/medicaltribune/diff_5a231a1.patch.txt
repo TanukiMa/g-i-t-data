@@ -1,0 +1,275 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 7ba50f22e..ea27870f8 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1298,8 +1298,8 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="https://www.mt-meet.org/" rel="noopener noreferrer">
+-									<img alt="MT-MEET誘導バナー" src="https://asset.mtweb.jp/media/2026/07/22163236/crsl_mtmeet_bn_w840h210_1.png">
++								<a href="https://medical-tribune.co.jp/special/2026/mt/seminar/?blogid=20&amp;entryid=623580" rel="noopener noreferrer">
++									<img alt="眼科診療パキコロイド誘導バナー" src="https://asset.mtweb.jp/media/2026/12/07103513/076_MT-MEET_RealEyeCases09_bn_w840h210-1.jpg">
+ 								</a>
+ 							</div>
+ 							<div>
+@@ -1336,15 +1336,6 @@
+ 							<p>
+ 								MTウェブからのお知らせ
+ 							</p>
+-							<div>
+-								<div>
+-									<a href="https://medical-tribune.zendesk.com/hc/ja/articles/63954735826201" rel="noopener noreferrer">
+-										〔重要〕「Medical Tribuneウェブ会員利用規約」改定のお知らせ
+-										<i>
+-										</i>
+-									</a>
+-								</div>
+-							</div>
+ 							<div>
+ 								<div>
+ 									<a href="https://medical-tribune.zendesk.com/hc/ja/articles/63494979456281-%E4%B8%80%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-2026-10-22" rel="noopener noreferrer">
+@@ -1354,15 +1345,6 @@
+ 									</a>
+ 								</div>
+ 							</div>
+-							<div>
+-								<div>
+-									<a href="https://medical-tribune.zendesk.com/hc/ja/articles/58110870449945" rel="noopener noreferrer">
+-										≪重要≫各種ギフト券の交換レート変更について（2026/7/1～）
+-										<i>
+-										</i>
+-									</a>
+-								</div>
+-							</div>
+ 						</div>
+ 					</div>
+ 					<ul>
+@@ -1397,13 +1379,6 @@
+ 																<p>
+ 																	MTウェブからのお知らせ
+ 																</p>
+-																<div>
+-																	<a href="https://medical-tribune.zendesk.com/hc/ja/articles/63954735826201" rel="noopener noreferrer">
+-																		〔重要〕「Medical Tribuneウェブ会員利用規約」改定のお知らせ
+-																		<i>
+-																		</i>
+-																	</a>
+-																</div>
+ 																<div>
+ 																	<a href="https://medical-tribune.zendesk.com/hc/ja/articles/63494979456281-%E4%B8%80%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-2026-10-22" rel="noopener noreferrer">
+ 																		一部サービスのメンテナンスについて【2026/10/22】
+@@ -1411,13 +1386,6 @@
+ 																		</i>
+ 																	</a>
+ 																</div>
+-																<div>
+-																	<a href="https://medical-tribune.zendesk.com/hc/ja/articles/58110870449945" rel="noopener noreferrer">
+-																		≪重要≫各種ギフト券の交換レート変更について（2026/7/1～）
+-																		<i>
+-																		</i>
+-																	</a>
+-																</div>
+ 															</div>
+ 														</div>
+ 														<div>
+@@ -1500,13 +1468,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="血漿p-tau217高値で認知機能障害リスク上昇" src="https://asset.mtweb.jp/media/2026/11/29155452/ChatGPT-Image-20261129_p-tau217.jpg">
++																<img alt="COPDの多次元的診断基準で死亡高リスク例を同定" src="https://asset.mtweb.jp/media/2026/12/02190353/ChatGPT-Image-20261201_Muitidimensional-COPD.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623400" rel="noopener noreferrer">
+-																			血漿p-tau217高値で認知機能障害リスク上昇
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624005" rel="noopener noreferrer">
++																			COPDの多次元的診断基準で死亡高リスク例を同定
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1549,20 +1517,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="家庭血圧発祥の研究「大迫研究」が40周年" src="/assets/images/rensai/thumbnails/com_multi_hum_w440h275.jpg">
++																<img alt="血漿p-tau217高値で認知機能障害リスク上昇" src="https://asset.mtweb.jp/media/2026/11/29155452/ChatGPT-Image-20261129_p-tau217.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
+-																			家庭血圧発祥の研究「大迫研究」が40周年
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623400" rel="noopener noreferrer">
++																			血漿p-tau217高値で認知機能障害リスク上昇
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-05
++																			2026-12-07
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1598,20 +1566,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="日本人医師のスタチン処方は不十分か" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
++																<img alt="家庭血圧発祥の研究「大迫研究」が40周年" src="https://asset.mtweb.jp/media/2026/11/07091611/70959_TOP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
+-																			日本人医師のスタチン処方は不十分か
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623515" rel="noopener noreferrer">
++																			家庭血圧発祥の研究「大迫研究」が40周年
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-04
++																			2026-12-05
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1647,13 +1615,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="英国の若年女性、HPV16／18型感染が86％減" src="https://asset.mtweb.jp/media/2026/12/03174310/ChatGPT-Image-20261203_HPV1618.jpg">
++																<img alt="日本人医師のスタチン処方は不十分か" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624152" rel="noopener noreferrer">
+-																			英国の若年女性、HPV16／18型感染が86％減
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623918" rel="noopener noreferrer">
++																			日本人医師のスタチン処方は不十分か
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1696,13 +1664,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【熊本地震】問われる「医療を止めない」備え" src="https://asset.mtweb.jp/media/2026/11/03154228/com_insight2026rinsyou_kasaokaPH_thum_w440h275.png">
++																<img alt="英国の若年女性、HPV16／18型感染が86％減" src="https://asset.mtweb.jp/media/2026/12/03174310/ChatGPT-Image-20261203_HPV1618.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
+-																			【熊本地震】問われる「医療を止めない」備え
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=624152" rel="noopener noreferrer">
++																			英国の若年女性、HPV16／18型感染が86％減
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1745,13 +1713,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【血液学の進歩】広がる選択肢、問われる次の一手" src="https://asset.mtweb.jp/media/2026/12/01142512/com_insight2026_rinsyo_takaori_thum_w440h275.png">
++																<img alt="【熊本地震】問われる「医療を止めない」備え" src="https://asset.mtweb.jp/media/2026/11/03154228/com_insight2026rinsyou_kasaokaPH_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623578" rel="noopener noreferrer">
+-																			【血液学の進歩】広がる選択肢、問われる次の一手
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623354" rel="noopener noreferrer">
++																			【熊本地震】問われる「医療を止めない」備え
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1794,13 +1762,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="花茶や緑茶を飲む高齢者は抑うつリスク低い" src="https://asset.mtweb.jp/media/2026/12/02114427/AdobeStock_436572402-scaled.jpeg">
++																<img alt="【血液学の進歩】広がる選択肢、問われる次の一手" src="https://asset.mtweb.jp/media/2026/12/01142512/com_insight2026_rinsyo_takaori_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623819" rel="noopener noreferrer">
+-																			花茶や緑茶を飲む高齢者は抑うつリスク低い
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623578" rel="noopener noreferrer">
++																			【血液学の進歩】広がる選択肢、問われる次の一手
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1891,10 +1859,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									27
++																									30
+ 																								</span>
+ 																								<span>
+-																									27件「いいね！」されています
++																									30件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1942,10 +1910,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									27
++																									40
+ 																								</span>
+ 																								<span>
+-																									27件「いいね！」されています
++																									40件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1993,10 +1961,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									26
++																									34
+ 																								</span>
+ 																								<span>
+-																									26件「いいね！」されています
++																									34件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2044,10 +2012,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									27
++																									34
+ 																								</span>
+ 																								<span>
+-																									27件「いいね！」されています
++																									34件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2095,10 +2063,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									23
++																									33
+ 																								</span>
+ 																								<span>
+-																									23件「いいね！」されています
++																									33件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

@@ -1,0 +1,13 @@
+diff --git a/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html b/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
+index 3c5ee6656..94a97ed92 100644
+--- a/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
++++ b/sites/jpn-geriat-soc/jp/or/jpn-geriat-soc/index.html
+@@ -390,7 +390,7 @@
+ 									</a>
+ 								</div>
+ 								<div>
+-									<a href="shukai_tihou/tihoukai/future_index.html#hokuriku" rel="noopener noreferrer">
++									<a href="shukai_tihou/tihoukai/hokuriku/index.html" rel="noopener noreferrer">
+ 										<img alt="第37回北陸地方会" src="common/images/hokuriku37_01.png">
+ 									</a>
+ 								</div>

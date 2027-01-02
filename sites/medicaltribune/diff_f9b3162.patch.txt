@@ -1,0 +1,383 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 7a5ffc2b1..24060ba08 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月18日の新着ニュース
++															12月19日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ファリシマブ、投与間隔延長しても視力改善が維持" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
++																<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="https://asset.mtweb.jp/media/2026/12/07174711/com_mizohiro_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626268" rel="noopener noreferrer">
+-																			ファリシマブ、投与間隔延長しても視力改善が維持
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																			指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-18
++																			2026-12-19
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,13 +1513,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="腰痛診療に「機能的レジリエンス」の新視点" src="https://asset.mtweb.jp/media/2026/12/10094207/com_swj2026_thum_w440h275.png">
++																<img alt="重症インフルへのタミフルで死亡増、有害性の懸念" src="https://asset.mtweb.jp/media/2026/12/18112853/ChatGPT-Image-20261218_Oseltamivir.jpg.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626102" rel="noopener noreferrer">
+-																			腰痛診療に「機能的レジリエンス」の新視点
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626276" rel="noopener noreferrer">
++																			重症インフルへのタミフルで死亡増、有害性の懸念
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
++																<img alt="ファリシマブ、投与間隔延長しても視力改善が維持" src="https://asset.mtweb.jp/media/2026/12/18092533/com_65moumaku_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+-																			心不全も高血圧も、絶対リスクでこそ見える治療像
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626268" rel="noopener noreferrer">
++																			ファリシマブ、投与間隔延長しても視力改善が維持
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,13 +1611,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="マンモグラフィが冠動脈疾患の早期発見の手がかりに" src="https://asset.mtweb.jp/media/2026/12/18115532/000796_ft.jpeg">
++																<img alt="腰痛診療に「機能的レジリエンス」の新視点" src="https://asset.mtweb.jp/media/2026/12/10094207/com_swj2026_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626282" rel="noopener noreferrer">
+-																			マンモグラフィが冠動脈疾患の早期発見の手がかりに
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626102" rel="noopener noreferrer">
++																			腰痛診療に「機能的レジリエンス」の新視点
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1660,13 +1660,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="https://asset.mtweb.jp/media/2026/12/15165020/com_insight2026_drseki_thum_w440h275.png">
++																<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="https://asset.mtweb.jp/media/2026/06/05131311/com_watch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+-																			高齢者の肺炎球菌ワクチン定期接種が変わった！
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																			心不全も高血圧も、絶対リスクでこそ見える治療像
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1709,13 +1709,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="https://asset.mtweb.jp/media/2026/06/18130059/com_dr_hashiro_thum_w440h275.jpg">
++																<img alt="マンモグラフィが冠動脈疾患の早期発見の手がかりに" src="https://asset.mtweb.jp/media/2026/12/18115532/000796_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+-																			継続できない痤瘡治療、患者はSNSで何を見ているか
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626282" rel="noopener noreferrer">
++																			マンモグラフィが冠動脈疾患の早期発見の手がかりに
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="人助けはストレスを伴っても心の充実につながる？" src="https://asset.mtweb.jp/media/2026/12/17180958/000800_ft.jpeg">
++																<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="https://asset.mtweb.jp/media/2026/12/15165020/com_insight2026_drseki_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626234" rel="noopener noreferrer">
+-																			人助けはストレスを伴っても心の充実につながる？
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																			高齢者の肺炎球菌ワクチン定期接種が変わった！
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-17
++																			2026-12-18
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月18日の新着連載
++															12月19日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+-																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
++																					<img alt="指南㉕なぜ、何人採用しても「人が足りない」のか？" src="/assets/images/rensai/thumbnails/com_mizohiro_thum_w440h275_new.png">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624497" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-18
++																							2026-12-19
+ 																						</time>
+ 																						<h2>
+-																							心不全も高血圧も、絶対リスクでこそ見える治療像
++																							指南㉕なぜ、何人採用しても「人が足りない」のか？
+ 																						</h2>
+ 																						<p>
+-																							相対リスクのみに注目する危うさ
++																							基礎から始める組織マネジメント♯07 採用戦略
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1845,20 +1845,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									6
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									6件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									27
+ 																								</span>
+ 																								<span>
+-																									3件「いいね！」されています
++																									27件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,19 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+-																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
++																					<img alt="心不全も高血圧も、絶対リスクでこそ見える治療像" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625765" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							高齢者の肺炎球菌ワクチン定期接種が変わった！
++																							心不全も高血圧も、絶対リスクでこそ見える治療像
+ 																						</h2>
+ 																						<p>
+-																							莢膜多糖体型から結合型ワクチンへ
++																							相対リスクのみに注目する危うさ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1926,19 +1926,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+-																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
++																					<img alt="高齢者の肺炎球菌ワクチン定期接種が変わった！" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624063" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							継続できない痤瘡治療、患者はSNSで何を見ているか
++																							高齢者の肺炎球菌ワクチン定期接種が変わった！
+ 																						</h2>
+ 																						<p>
+-																							デジタルコンテンツと治療アドヒアランス
++																							莢膜多糖体型から結合型ワクチンへ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1947,20 +1947,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									6
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									6件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									19
++																									13
+ 																								</span>
+ 																								<span>
+-																									19件「いいね！」されています
++																									13件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1977,19 +1977,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
+-																					<img alt="「LP（a）低下もCVイベント抑制せず」はなぜ？" src="/assets/images/thumbnails/com_kaigaiwatch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-17
++																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							「LP（a）低下もCVイベント抑制せず」はなぜ？
++																							継続できない痤瘡治療、患者はSNSで何を見ているか
+ 																						</h2>
+ 																						<p>
+-																							ネガティブRCTに見る患者選択の落とし穴｜AHA 2026
++																							デジタルコンテンツと治療アドヒアランス
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1998,20 +1998,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									2
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									34
++																									20
+ 																								</span>
+ 																								<span>
+-																									34件「いいね！」されています
++																									20件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2028,18 +2028,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625422" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
++																					<img alt="「LP（a）低下もCVイベント抑制せず」はなぜ？" src="/assets/images/thumbnails/com_kaigaiwatch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625422" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-17
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）
++																							「LP（a）低下もCVイベント抑制せず」はなぜ？
+ 																						</h2>
+ 																						<p>
++																							ネガティブRCTに見る患者選択の落とし穴｜AHA 2026
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2048,20 +2049,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									4
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									36
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									36件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

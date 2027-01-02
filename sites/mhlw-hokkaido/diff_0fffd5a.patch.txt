@@ -1,0 +1,225 @@
+diff --git a/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html b/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
+index edeb7ef47..f0bd510d0 100644
+--- a/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
++++ b/sites/mhlw-hokkaido/jp/go/mhlw/kouseikyoku/hokkaido.html
+@@ -796,15 +796,14 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/hokkaido/newpage_00796.html" rel="noopener noreferrer">
++										<a href="/hokkaido/gyomu/bu_ka/hoken_nenkin/tuti_zimurenraku.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月21日
++													2026年12月25日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+-															<img alt="重要" src="/common/img/icn_important.svg">
+ 															その他
+ 														</span>
+ 													</span>
+@@ -812,35 +811,35 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													厚生局になりすました不審メールにご注意ください。
++													私的年金制度に関係する各機関において、サイバーセキュリティ対策の徹底をお願いします。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
++										<a href="/hokkaido/newpage_00796.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月15日
++													2026年12月21日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															申請・届出
++															その他
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
++													厚生局になりすました不審メールにご注意ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月15日
+@@ -856,38 +855,38 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
++													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/r08kaitei.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月9日
++													2026年12月15日
+ 												</time>
+ 												<em>
+ 													<span>
+ 														<span>
+ 															<img alt="重要" src="/common/img/icn_important.svg">
+-															医療機関等
++															申請・届出
+ 														</span>
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													施設基準の経過措置に関する届出等についての通知を掲載しました
++													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/newpage_00770.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/r08kaitei.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月1日
++													2026年12月9日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -900,7 +899,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局等の皆様へ
++													施設基準の経過措置に関する届出等についての通知を掲載しました
+ 												</span>
+ 											</div>
+ 										</a>
+@@ -929,26 +928,26 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
++										<a href="/hokkaido/gyomu/bu_ka/hoken_nenkin/tuti_zimurenraku.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月15日
++													2026年12月25日
+ 												</time>
+ 												<em>
+ 													<span>
+-														申請・届出
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
++													私的年金制度に関係する各機関において、サイバーセキュリティ対策の徹底をお願いします。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_ns.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月15日
+@@ -961,54 +960,54 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
++													訪問看護ステーションの『基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/info/tsuchi/index.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/shisetsukijyun_iryoukikan.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月15日
+ 												</time>
+ 												<em>
+ 													<span>
+-														通知・通達
++														申請・届出
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													医療保険関係通知等を掲載しています。
++													保険医療機関・保険薬局の『施設基準の受理状況』はこちらからご確認ください。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/hoken-kikan.html" rel="noopener noreferrer">
++										<a href="/hokkaido/info/tsuchi/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月10日
++													2026年12月15日
+ 												</time>
+ 												<em>
+ 													<span>
+-														医療機関等
++														通知・通達
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局等の管内指定状況等について
++													医療保険関係通知等を掲載しています。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/hokkaido/iryo_shido/r08kaitei.html" rel="noopener noreferrer">
++										<a href="/hokkaido/iryo_shido/hoken-kikan.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月9日
++													2026年12月10日
+ 												</time>
+ 												<em>
+ 													<span>
+@@ -1018,7 +1017,7 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													施設基準の経過措置に関する届出等についての通知を掲載しました
++													保険医療機関・保険薬局等の管内指定状況等について
+ 												</span>
+ 											</div>
+ 										</a>

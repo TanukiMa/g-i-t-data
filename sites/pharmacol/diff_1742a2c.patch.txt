@@ -1,0 +1,44 @@
+diff --git a/sites/pharmacol/jp/or/pharmacol/index.html b/sites/pharmacol/jp/or/pharmacol/index.html
+index 0febb80f8..e5fd49754 100644
+--- a/sites/pharmacol/jp/or/pharmacol/index.html
++++ b/sites/pharmacol/jp/or/pharmacol/index.html
+@@ -939,6 +939,19 @@
+ 							お知らせ
+ 						</h2>
+ 						<ul>
++							<li>
++								<a href="https://pharmacol.or.jp/2026/12/20261221.html" rel="noopener noreferrer">
++									<span>
++										事務局からのお知らせ
++									</span>
++									<span>
++										2026年12月21日(月)
++									</span>
++									<p>
++										株式会社羊土社と本会とのコラボ企画「治療の常識を変えたすごい薬」の連載開始について
++									</p>
++								</a>
++							</li>
+ 							<li>
+ 								<a href="https://pharmacol.or.jp/2026/12/post-94.html" rel="noopener noreferrer">
+ 									<span>
+@@ -991,19 +1004,6 @@
+ 									</p>
+ 								</a>
+ 							</li>
+-							<li>
+-								<a href="https://pharmacol.or.jp/2026/12/post-89.html" rel="noopener noreferrer">
+-									<span>
+-										公募情報
+-									</span>
+-									<span>
+-										2026年12月 4日(金)
+-									</span>
+-									<p>
+-										松山大学薬学部（薬理学研究室）　特別任用助教の公募について
+-									</p>
+-								</a>
+-							</li>
+ 						</ul>
+ 						<div>
+ 							<a href="/information.html" rel="noopener noreferrer">

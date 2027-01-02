@@ -1,0 +1,345 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 62b268113..1ff582641 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1531,13 +1531,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="【循環器内科・小島淳】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11113003/com_ceupdate_kojimaph_thum_w440h275.jpg">
++																<img alt="【消化器外科・岩井拓磨】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/14131136/com_ceupdate_iwai_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
+-																			【循環器内科・小島淳】が読み解く重要論文3選
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624682" rel="noopener noreferrer">
++																			【消化器外科・岩井拓磨】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1580,20 +1580,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																<img alt="【循環器内科・小島淳】が読み解く重要論文3選" src="https://asset.mtweb.jp/media/2026/12/11113003/com_ceupdate_kojimaph_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
+-																			〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
++																			【循環器内科・小島淳】が読み解く重要論文3選
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-28
++																			2026-12-29
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1629,13 +1629,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="医師も人ごとではない男性不妊" src="https://asset.mtweb.jp/media/2026/10/02110059/com_normalinterv_thum_w440h275-1-300x188-1.jpg">
++																<img alt="〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
+-																			医師も人ごとではない男性不妊
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
++																			〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1678,13 +1678,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="前立腺がんの核医学治療、普及への鍵は" src="https://asset.mtweb.jp/media/2026/12/24115903/627282_fig02.jpg">
++																<img alt="医師も人ごとではない男性不妊" src="https://asset.mtweb.jp/media/2026/10/02110059/com_normalinterv_thum_w440h275-1-300x188-1.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627282" rel="noopener noreferrer">
+-																			前立腺がんの核医学治療、普及への鍵は
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
++																			医師も人ごとではない男性不妊
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1727,13 +1727,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="進行がん免疫療法、分子適合度が高い例で転帰良好" src="https://asset.mtweb.jp/media/2026/12/22192910/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-22-19.28.48.png">
++																<img alt="前立腺がんの核医学治療、普及への鍵は" src="https://asset.mtweb.jp/media/2026/12/24115903/627282_fig02.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627032" rel="noopener noreferrer">
+-																			進行がん免疫療法、分子適合度が高い例で転帰良好
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627282" rel="noopener noreferrer">
++																			前立腺がんの核医学治療、普及への鍵は
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1776,13 +1776,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="乾癬患者へ、「もう少し良くしたい」を医師に伝えて" src="https://asset.mtweb.jp/media/2026/12/25170121/71450_photo01_v2.jpg">
++																<img alt="進行がん免疫療法、分子適合度が高い例で転帰良好" src="https://asset.mtweb.jp/media/2026/12/22192910/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-12-22-19.28.48.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626499" rel="noopener noreferrer">
+-																			乾癬患者へ、「もう少し良くしたい」を医師に伝えて
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627032" rel="noopener noreferrer">
++																			進行がん免疫療法、分子適合度が高い例で転帰良好
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1825,13 +1825,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="補助人工心臓で心機能が回復、心臓移植を回避できる可能性" src="https://asset.mtweb.jp/media/2026/12/25183740/000839_ft.jpeg">
++																<img alt="乾癬患者へ、「もう少し良くしたい」を医師に伝えて" src="https://asset.mtweb.jp/media/2026/12/25170121/71450_photo01_v2.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=627622" rel="noopener noreferrer">
+-																			補助人工心臓で心機能が回復、心臓移植を回避できる可能性
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626499" rel="noopener noreferrer">
++																			乾癬患者へ、「もう少し良くしたい」を医師に伝えて
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1891,19 +1891,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
+-																					<img alt="【循環器内科・小島淳】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624682" rel="noopener noreferrer">
++																					<img alt="【消化器外科・岩井拓磨】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624682" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-29
+ 																						</time>
+ 																						<h2>
+-																							【循環器内科・小島淳】が読み解く重要論文3選
++																							【消化器外科・岩井拓磨】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
+-																							桜十字健康医科学研究所 エグゼクティブディレクター
++																							日本医科大学 消化器外科 病院講師
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1922,10 +1922,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									1
+ 																								</span>
+ 																								<span>
+-																									4件「いいね！」されています
++																									1件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1942,18 +1942,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
++																					<img alt="【循環器内科・小島淳】が読み解く重要論文3選" src="/assets/images/thumbnails/com_ceupdate_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625118" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-28
++																							2026-12-29
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）
++																							【循環器内科・小島淳】が読み解く重要論文3選
+ 																						</h2>
+ 																						<p>
++																							桜十字健康医科学研究所 エグゼクティブディレクター
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1972,10 +1973,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									14
++																									12
+ 																								</span>
+ 																								<span>
+-																									14件「いいね！」されています
++																									12件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1992,19 +1993,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
+-																					<img alt="医師も人ごとではない男性不妊" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=627445" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-28
+ 																						</time>
+ 																						<h2>
+-																							医師も人ごとではない男性不妊
++																							〔10pt進呈〕柳沢正史氏がオレキシンと睡眠との関連を発見する直接のきっかけとなった研究は？【MT医療検定 No.161】（1/4まで）
+ 																						</h2>
+ 																						<p>
+-																							男性不妊診療の壁に直面、専門クリニックでの診療を続ける理由 永尾光一氏に聞く（後編）
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2013,20 +2013,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									0
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									17
++																									21
+ 																								</span>
+ 																								<span>
+-																									17件「いいね！」されています
++																									21件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2043,19 +2043,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626296" rel="noopener noreferrer">
+-																					<img alt="男性不妊、治せる原因を見逃していないか" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
++																					<img alt="医師も人ごとではない男性不妊" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626296" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626305" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-25
++																							2026-12-28
+ 																						</time>
+ 																						<h2>
+-																							男性不妊、治せる原因を見逃していないか
++																							医師も人ごとではない男性不妊
+ 																						</h2>
+ 																						<p>
+-																							精索静脈瘤治療の意義 永尾光一氏に聞く（前編）
++																							男性不妊診療の壁に直面、専門クリニックでの診療を続ける理由 永尾光一氏に聞く（後編）
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2074,10 +2074,10 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									36
++																									32
+ 																								</span>
+ 																								<span>
+-																									36件「いいね！」されています
++																									32件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2094,19 +2094,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=627035" rel="noopener noreferrer">
+-																					<img alt="無症候性AFにアブレーションを行うべきか" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626296" rel="noopener noreferrer">
++																					<img alt="男性不妊、治せる原因を見逃していないか" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=627035" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=626296" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-25
+ 																						</time>
+ 																						<h2>
+-																							無症候性AFにアブレーションを行うべきか
++																							男性不妊、治せる原因を見逃していないか
+ 																						</h2>
+ 																						<p>
+-																							世界に先駆けた日本の研究から
++																							精索静脈瘤治療の意義 永尾光一氏に聞く（前編）
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2115,20 +2115,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									5
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									5件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									30
++																									36
+ 																								</span>
+ 																								<span>
+-																									30件「いいね！」されています
++																									36件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

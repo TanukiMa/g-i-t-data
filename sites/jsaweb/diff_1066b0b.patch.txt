@@ -1,0 +1,62 @@
+diff --git a/sites/jsaweb/jp/jsaweb/index.html b/sites/jsaweb/jp/jsaweb/index.html
+index f3d16d214..02715c740 100644
+--- a/sites/jsaweb/jp/jsaweb/index.html
++++ b/sites/jsaweb/jp/jsaweb/index.html
+@@ -340,6 +340,11 @@
+ 									学術大会賞
+ 								</a>
+ 							</div>
++							<div>
++								<a href="https://www.jsaweb.jp/modules/award/index.php?content_id=40" rel="noopener noreferrer">
++									サノフィ優秀論文賞
++								</a>
++							</div>
+ 							<div>
+ 								<a href="https://www.jsaweb.jp/modules/award/index.php?content_id=38" rel="noopener noreferrer">
+ 									JSA Young Investigator Travel Grant
+@@ -590,6 +595,16 @@
+ 							</a>
+ 						</div>
+ 						<div>
++							<div>
++								<div>
++									2026.12.7
++								</div>
++								<div>
++									<a href="https://www.jsaweb.jp/modules/news_topics/index.php?content_id=1134" rel="noopener noreferrer">
++										サノフィ優秀論文賞（2027年）　募集のお知らせ
++									</a>
++								</div>
++							</div>
+ 							<div>
+ 								<div>
+ 									2026.12.3
+@@ -680,16 +695,6 @@
+ 									</a>
+ 								</div>
+ 							</div>
+-							<div>
+-								<div>
+-									2026.10.30
+-								</div>
+-								<div>
+-									<a href="https://www.jsaweb.jp/modules/news_topics/index.php?content_id=1124" rel="noopener noreferrer">
+-										『アナフィラキシーガイドライン2022（2026年改訂版）』発行のご案内
+-									</a>
+-								</div>
+-							</div>
+ 						</div>
+ 					</div>
+ 				</div>
+@@ -1251,6 +1256,11 @@
+ 						学術大会賞
+ 					</a>
+ 				</li>
++				<li>
++					<a href="https://www.jsaweb.jp/modules/award/index.php?content_id=40" rel="noopener noreferrer">
++						サノフィ優秀論文賞
++					</a>
++				</li>
+ 				<li>
+ 					<a href="https://www.jsaweb.jp/modules/award/index.php?content_id=38" rel="noopener noreferrer">
+ 						JSA Young Investigator Travel Grant

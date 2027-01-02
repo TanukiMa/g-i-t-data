@@ -1,0 +1,547 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 96f711431..fb999475c 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -352,6 +352,16 @@
+ 																			おすすめ
+ 																		</span>
+ 																	</div>
++																	<li>
++																		<a href="/special/feature/insight2026/" rel="noopener noreferrer">
++																			<div>
++																				<img alt="サービス" src="https://asset.mtweb.jp/media/2026/12/01103816/com_insight2026_thum_w440h275-1.png">
++																				<div>
++																					2026年の医療を総括
++																				</div>
++																			</div>
++																		</a>
++																	</li>
+ 																	<li>
+ 																		<a href="/special/feature/cephalalgia2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -382,16 +392,6 @@
+ 																			</div>
+ 																		</a>
+ 																	</li>
+-																	<li>
+-																		<a href="/special/feature/allergy2026/" rel="noopener noreferrer">
+-																			<div>
+-																				<img alt="サービス" src="https://asset.mtweb.jp/media/2026/07/27102957/com_allergie2026_thum_w440h275.png">
+-																				<div>
+-																					日常診療で役立つアレルギー対応のキホン
+-																				</div>
+-																			</div>
+-																		</a>
+-																	</li>
+ 																</div>
+ 																<div>
+ 																	<div>
+@@ -399,6 +399,16 @@
+ 																			2026年
+ 																		</span>
+ 																	</div>
++																	<li>
++																		<a href="/special/feature/cephalalgia2026/" rel="noopener noreferrer">
++																			<div>
++																				<span>
++																					12月
++																				</span>
++																				年末特集 IN：SIGHT2026
++																			</div>
++																		</a>
++																	</li>
+ 																	<li>
+ 																		<a href="/special/feature/cephalalgia2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -415,7 +425,7 @@
+ 																				<span>
+ 																					10月
+ 																				</span>
+-																				激変するレジメンと副作用対策・他科連携のリアル
++																				血液がん・乳がん特集
+ 																			</div>
+ 																		</a>
+ 																	</li>
+@@ -425,10 +435,12 @@
+ 																				<span>
+ 																					9月
+ 																				</span>
+-																				生涯を通じた予防医療のインフラとして
++																				ワクチン特集
+ 																			</div>
+ 																		</a>
+ 																	</li>
++																</div>
++																<div>
+ 																	<li>
+ 																		<a href="/special/feature/allergy2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -439,8 +451,6 @@
+ 																			</div>
+ 																		</a>
+ 																	</li>
+-																</div>
+-																<div>
+ 																	<li>
+ 																		<a href="/special/feature/masld2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -471,6 +481,8 @@
+ 																			</div>
+ 																		</a>
+ 																	</li>
++																</div>
++																<div>
+ 																	<li>
+ 																		<a href="/special/feature/medicalfees2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -481,8 +493,6 @@
+ 																			</div>
+ 																		</a>
+ 																	</li>
+-																</div>
+-																<div>
+ 																	<li>
+ 																		<a href="/special/feature/undouki2026/" rel="noopener noreferrer">
+ 																			<div>
+@@ -505,8 +515,6 @@
+ 																	</li>
+ 																	<li>
+ 																	</li>
+-																	<li>
+-																	</li>
+ 																</div>
+ 																<div>
+ 																	<div>
+@@ -981,6 +989,20 @@
+ 													2026年
+ 												</span>
+ 											</div>
++											<li>
++												<a href="/special/feature/insight2026/" rel="noopener noreferrer">
++													<p>
++														<span>
++															12月
++														</span>
++														年末特集 IN：SIGHT2026
++														<span>
++															<span>
++															</span>
++														</span>
++													</p>
++												</a>
++											</li>
+ 											<li>
+ 												<a href="/special/feature/cephalalgia2026/" rel="noopener noreferrer">
+ 													<p>
+@@ -1001,7 +1023,7 @@
+ 														<span>
+ 															10月
+ 														</span>
+-														激変するレジメンと副作用対策・他科連携のリアル
++														血液がん・乳がん特集
+ 														<span>
+ 															<span>
+ 															</span>
+@@ -1015,7 +1037,7 @@
+ 														<span>
+ 															9月
+ 														</span>
+-														生涯を通じた予防医療のインフラとして
++														ワクチン特集
+ 														<span>
+ 															<span>
+ 															</span>
+@@ -1271,8 +1293,8 @@
+ 					<div>
+ 						<div>
+ 							<div>
+-								<a href="https://medical-tribune.co.jp/special/feature/cephalalgia2026/" rel="noopener noreferrer">
+-									<img alt="片頭痛特集" src="https://asset.mtweb.jp/media/2026/11/02084633/crsl_mohcgrp_bn_w840h210-1.png">
++								<a href="https://medical-tribune.co.jp/special/feature/insight2026/" rel="noopener noreferrer">
++									<img alt="年末特集" src="https://asset.mtweb.jp/media/2026/11/20131259/crsl_insight2026_bn_w840h210.png">
+ 								</a>
+ 							</div>
+ 							<div>
+@@ -1281,8 +1303,8 @@
+ 								</a>
+ 							</div>
+ 							<div>
+-								<a href="https://medical-tribune.co.jp/special/society_report/2026/jddw/?utm_source=carousel&amp;utm_medium=mtw&amp;utm_campaign=jddw2026" rel="noopener noreferrer">
+-									<img alt="JDDW2026" src="https://asset.mtweb.jp/media/2026/08/01081626/crsl_jddw2026_bn_w840h210.jpg">
++								<a href="https://medical-tribune.co.jp/service/quiz/lp/" rel="noopener noreferrer">
++									<img alt="MT医療ウェビナー" src="https://asset.mtweb.jp/media/2026/03/23124251/crsl_webinar_bn_w840h210-2.jpg">
+ 								</a>
+ 							</div>
+ 						</div>
+@@ -1478,13 +1500,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="生成AIで変わる医療、変わらない医療" src="https://asset.mtweb.jp/media/2026/11/27153643/com_insight2026_syakai_thum_w440h275.png">
++																<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="https://asset.mtweb.jp/media/2026/06/19144940/com_dr_iwata_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+-																			生成AIで変わる医療、変わらない医療
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
++																			AmpCリスクの高い腸内細菌目にはセフェピム一択？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1527,13 +1549,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="青少年の脳振盪、有酸素運動で回復が早まる？" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
++																<img alt="生成AIで変わる医療、変わらない医療" src="https://asset.mtweb.jp/media/2026/11/27153643/com_insight2026_syakai_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623489" rel="noopener noreferrer">
+-																			青少年の脳振盪、有酸素運動で回復が早まる？
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
++																			生成AIで変わる医療、変わらない医療
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1576,20 +1598,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="クマ外傷、重症でも救命の可能性" src="https://asset.mtweb.jp/media/2026/11/27165135/com_insight2026rinsyou_drnakae_thum_w440h275.png">
++																<img alt="青少年の脳振盪、有酸素運動で回復が早まる？" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
+-																			クマ外傷、重症でも救命の可能性
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623489" rel="noopener noreferrer">
++																			青少年の脳振盪、有酸素運動で回復が早まる？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-11-30
++																			2026-12-01
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1625,13 +1647,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="ジアゼパム院外点鼻でてんかん重積の6割が停止" src="https://asset.mtweb.jp/media/2026/11/29150142/ChatGPT_20261129_diazepam-nasal-spray.jpg">
++																<img alt="クマ外傷、重症でも救命の可能性" src="https://asset.mtweb.jp/media/2026/11/27165135/com_insight2026rinsyou_drnakae_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623396" rel="noopener noreferrer">
+-																			ジアゼパム院外点鼻でてんかん重積の6割が停止
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
++																			クマ外傷、重症でも救命の可能性
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1674,13 +1696,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="先生は大丈夫？ eGFRをめぐる10の誤解" src="https://asset.mtweb.jp/media/2026/11/28133833/ChatGPT-Image-20261128_10myths.jpg">
++																<img alt="ジアゼパム院外点鼻でてんかん重積の6割が停止" src="https://asset.mtweb.jp/media/2026/11/29150142/ChatGPT_20261129_diazepam-nasal-spray.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623383" rel="noopener noreferrer">
+-																			先生は大丈夫？ eGFRをめぐる10の誤解
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623396" rel="noopener noreferrer">
++																			ジアゼパム院外点鼻でてんかん重積の6割が停止
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1723,13 +1745,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="インフルエンザワクチンの有効率、想定を下回ることも多い" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
++																<img alt="先生は大丈夫？ eGFRをめぐる10の誤解" src="https://asset.mtweb.jp/media/2026/11/28133833/ChatGPT-Image-20261128_10myths.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623496" rel="noopener noreferrer">
+-																			インフルエンザワクチンの有効率、想定を下回ることも多い
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623383" rel="noopener noreferrer">
++																			先生は大丈夫？ eGFRをめぐる10の誤解
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1772,13 +1794,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="11月30日を「亜鉛の日」に制定、積極的な測定を啓発" src="https://asset.mtweb.jp/media/2026/11/30114713/70900_fig01.jpg">
++																<img alt="インフルエンザワクチンの有効率、想定を下回ることも多い" src="https://asset.mtweb.jp/media/2026/11/30145454/000631_ft.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623410" rel="noopener noreferrer">
+-																			11月30日を「亜鉛の日」に制定、積極的な測定を啓発
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=623496" rel="noopener noreferrer">
++																			インフルエンザワクチンの有効率、想定を下回ることも多い
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1838,19 +1860,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+-																					<img alt="生成AIで変わる医療、変わらない医療" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
++																					<img alt="AmpCリスクの高い腸内細菌目にはセフェピム一択？" src="/assets/images/rensai/doceye/thumbnails/岩田健太郎（感染症）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622564" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							生成AIで変わる医療、変わらない医療
++																							AmpCリスクの高い腸内細菌目にはセフェピム一択？
+ 																						</h2>
+ 																						<p>
+-																							「MedGen Japan」で注目、ニヒンメディアCEO・安藤孝太氏に聞く
++																							リアルワールドデータでの検証
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1859,20 +1881,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									1
++																									0
+ 																								</span>
+ 																								<span>
+-																									1件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									5
+ 																								</span>
+ 																								<span>
+-																									2件「いいね！」されています
++																									5件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1889,19 +1911,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
+-																					<img alt="クマ外傷、重症でも救命の可能性" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
++																					<img alt="生成AIで変わる医療、変わらない医療" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623145" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-30
++																							2026-12-01
+ 																						</time>
+ 																						<h2>
+-																							クマ外傷、重症でも救命の可能性
++																							生成AIで変わる医療、変わらない医療
+ 																						</h2>
+ 																						<p>
+-																							鍵は初期対応と多科連携
++																							「MedGen Japan」で注目、ニヒンメディアCEO・安藤孝太氏に聞く
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1910,20 +1932,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									2
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									2件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									18
++																									10
+ 																								</span>
+ 																								<span>
+-																									18件「いいね！」されています
++																									10件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1940,19 +1962,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
+-																					<img alt="Retatrutideが結ぶ「肥満」と「循環器」" src="/assets/images/rensai/doceye/thumbnails/小島淳（循環器）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
++																					<img alt="クマ外傷、重症でも救命の可能性" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623306" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-28
++																							2026-11-30
+ 																						</time>
+ 																						<h2>
+-																							Retatrutideが結ぶ「肥満」と「循環器」
++																							クマ外傷、重症でも救命の可能性
+ 																						</h2>
+ 																						<p>
+-																							TRIUMPH-1試験から考える減量の利益と治療の調整
++																							鍵は初期対応と多科連携
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1991,19 +2013,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
+-																					<img alt="扁桃切除がIgA腎症の予防策に？" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
++																					<img alt="Retatrutideが結ぶ「肥満」と「循環器」" src="/assets/images/rensai/doceye/thumbnails/小島淳（循環器）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=622637" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-11-27
++																							2026-11-28
+ 																						</time>
+ 																						<h2>
+-																							扁桃切除がIgA腎症の予防策に？
++																							Retatrutideが結ぶ「肥満」と「循環器」
+ 																						</h2>
+ 																						<p>
+-																							韓国300万例研究でクローズアップ
++																							TRIUMPH-1試験から考える減量の利益と治療の調整
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2012,20 +2034,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									6
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									6件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									42
++																									44
+ 																								</span>
+ 																								<span>
+-																									42件「いいね！」されています
++																									44件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2042,19 +2064,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=619902" rel="noopener noreferrer">
+-																					<img alt="「呼吸している」のに心停止？  その瞬間を見抜けるか" src="/assets/images/rensai/doceye/thumbnails/齋田良知（整形外科）.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
++																					<img alt="扁桃切除がIgA腎症の予防策に？" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=619902" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=622756" rel="noopener noreferrer">
+ 																						<time>
+ 																							2026-11-27
+ 																						</time>
+ 																						<h2>
+-																							「呼吸している」のに心停止？  その瞬間を見抜けるか
++																							扁桃切除がIgA腎症の予防策に？
+ 																						</h2>
+ 																						<p>
+-																							スペインでのサッカー選手死亡事故と、心停止48例の動画解析から
++																							韓国300万例研究でクローズアップ
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2063,20 +2085,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									4
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									37
++																									42
+ 																								</span>
+ 																								<span>
+-																									37件「いいね！」されています
++																									42件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2484,6 +2506,16 @@
+ 												</p>
+ 											</div>
+ 										</div>
++										<div>
++											<div>
++												<a href="/special/feature/insight2026/" rel="noopener noreferrer">
++													<img alt="2026年の医療を総括" src="https://asset.mtweb.jp/media/2026/12/01112907/rcol_insight2026_bn_w450h120-3.png">
++												</a>
++											</div>
++											<p>
++												2026年の医療を総括
++											</p>
++										</div>
+ 										<div>
+ 											<div>
+ 												<a href="/special/feature/cephalalgia2026/" rel="noopener noreferrer">

@@ -1,0 +1,107 @@
+diff --git a/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html b/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
+index f6c48c394..fe8b2329b 100644
+--- a/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
++++ b/sites/mhlw-tokaihokuriku/jp/go/mhlw/kouseikyoku/tokaihokuriku.html
+@@ -981,26 +981,26 @@
+ 								</div>
+ 								<ul>
+ 									<li>
+-										<a href="/tokaihokuriku/iryo_hoken/santei/index.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/gyomu/bu_ka/nenkin_shinsa/shingikai.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月16日
++													2026年12月20日
+ 												</time>
+ 												<em>
+ 													<span>
+-														通知・通達
++														その他
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													診療報酬の算定・施設基準の届出関係の通知を新たに掲載しました。
++													東海北陸地方年金記録訂正審議会（部会）を更新しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/iryo_hoken/gigi/index.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/iryo_hoken/santei/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月16日
+@@ -1013,32 +1013,32 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													疑義解釈資料関係の通知を新たに掲載しました。
++													診療報酬の算定・施設基準の届出関係の通知を新たに掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/saiyo/index_00004.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/iryo_hoken/gigi/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月14日
++													2026年12月16日
+ 												</time>
+ 												<em>
+ 													<span>
+-														採用情報
++														通知・通達
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													指導医療官
++													疑義解釈資料関係の通知を新たに掲載しました。
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/saiyo/index.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/saiyo/index_00004.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+ 													2026年12月14日
+@@ -1051,26 +1051,26 @@
+ 											</div>
+ 											<div>
+ 												<span>
+-													採用情報
++													指導医療官
+ 												</span>
+ 											</div>
+ 										</a>
+ 									</li>
+ 									<li>
+-										<a href="/tokaihokuriku/newpage_00843.html" rel="noopener noreferrer">
++										<a href="/tokaihokuriku/saiyo/index.html" rel="noopener noreferrer">
+ 											<div>
+ 												<time>
+-													2026年12月10日
++													2026年12月14日
+ 												</time>
+ 												<em>
+ 													<span>
+-														その他
++														採用情報
+ 													</span>
+ 												</em>
+ 											</div>
+ 											<div>
+ 												<span>
+-													保険医療機関・保険薬局の「施設基準の受理状況」及び訪問看護ステーションの「基準の受理状況」について更新しました。
++													採用情報
+ 												</span>
+ 											</div>
+ 										</a>

@@ -1,0 +1,44 @@
+diff --git a/sites/kankyokansenorg/org/kankyokansen/index.html b/sites/kankyokansenorg/org/kankyokansen/index.html
+index f102f6b05..791673f9f 100644
+--- a/sites/kankyokansenorg/org/kankyokansen/index.html
++++ b/sites/kankyokansenorg/org/kankyokansen/index.html
+@@ -490,6 +490,19 @@
+ 									各種委員会からのお知らせ・ご報告等
+ 								</h2>
+ 								<div>
++									<div>
++										<span>
++											地域セミナー
++										</span>
++									</div>
++									<div>
++										<a href="https://www.kankyokansen.org/news/20261214-2/" rel="noopener noreferrer">
++											地域セミナー（関東ブロック）開催のお知らせ
++										</a>
++										<span>
++											（2026年12月14日			）
++										</span>
++									</div>
+ 									<div>
+ 										<span>
+ 											地域セミナー
+@@ -607,19 +620,6 @@
+ 											（2026年9月7日							）
+ 										</span>
+ 									</div>
+-									<div>
+-										<span>
+-											地域セミナー
+-										</span>
+-									</div>
+-									<div>
+-										<a href="https://www.kankyokansen.org/news/20260903/" rel="noopener noreferrer">
+-											地域セミナー（甲信越・北陸ブロック）開催のお知らせ
+-										</a>
+-										<span>
+-											（2026年9月3日							）
+-										</span>
+-									</div>
+ 								</div>
+ 							</div>
+ 							<div>

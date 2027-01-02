@@ -1,0 +1,437 @@
+diff --git a/sites/medicaltribune/jp/co/medical-tribune/index.html b/sites/medicaltribune/jp/co/medical-tribune/index.html
+index 9a0f064ec..3c7e29331 100644
+--- a/sites/medicaltribune/jp/co/medical-tribune/index.html
++++ b/sites/medicaltribune/jp/co/medical-tribune/index.html
+@@ -1447,7 +1447,7 @@
+ 														新着記事一覧
+ 														<br>
+ 														<span>
+-															12月17日の新着ニュース
++															12月18日の新着ニュース
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1464,20 +1464,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="妊娠高血圧と児の運動発達遅延、在胎週数が媒介" src="https://asset.mtweb.jp/media/2026/12/15185200/ChatGPT-Image-20261215_HDP.jpg">
++																<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="https://asset.mtweb.jp/media/2026/06/18130059/com_dr_hashiro_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625794" rel="noopener noreferrer">
+-																			妊娠高血圧と児の運動発達遅延、在胎週数が媒介
++																		<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																			継続できない痤瘡治療、患者はSNSで何を見ているか
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-17
++																			2026-12-18
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1513,13 +1513,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="膠原病の再燃、過度の労作が最大の誘因" src="https://asset.mtweb.jp/media/2026/12/16143120/ChatGPT-Image-20261216_SARD.jpg">
++																<img alt="人助けはストレスを伴っても心の充実につながる？" src="https://asset.mtweb.jp/media/2026/12/17180958/000800_ft.jpeg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625880" rel="noopener noreferrer">
+-																			膠原病の再燃、過度の労作が最大の誘因
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626234" rel="noopener noreferrer">
++																			人助けはストレスを伴っても心の充実につながる？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1562,13 +1562,13 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="心筋梗塞入院中のインフルワクチンで全死亡リスク半減" src="https://asset.mtweb.jp/media/2026/12/14161252/ChatGPT-Image-20261214_Influenzae.jpg">
++																<img alt="「LP（a）低下もCVイベント抑制せず」はなぜ？" src="https://asset.mtweb.jp/media/2026/09/08184545/com_kaigaiwatch_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625517" rel="noopener noreferrer">
+-																			心筋梗塞入院中のインフルワクチンで全死亡リスク半減
++																		<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
++																			「LP（a）低下もCVイベント抑制せず」はなぜ？
+ 																		</a>
+ 																	</div>
+ 																</h2>
+@@ -1611,20 +1611,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="高齢者RSVワクチン接種後のギラン・バレー、過剰リスクは小" src="https://asset.mtweb.jp/media/2026/12/15190615/ChatGPT-Image-20261214_RSV-Vaccine.jpg">
++																<img alt="CKD、正常アルブミン尿でも高値は予後不良" src="https://asset.mtweb.jp/media/2026/12/16193355/ChatGPT20261216_ACRxCKD.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625800" rel="noopener noreferrer">
+-																			高齢者RSVワクチン接種後のギラン・バレー、過剰リスクは小
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626044" rel="noopener noreferrer">
++																			CKD、正常アルブミン尿でも高値は予後不良
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-16
++																			2026-12-17
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1660,20 +1660,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="「減量」は腰痛患者を救うか？" src="https://asset.mtweb.jp/media/2026/12/10094207/com_swj2026_thum_w440h275.png">
++																<img alt="〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625808" rel="noopener noreferrer">
+-																			「減量」は腰痛患者を救うか？
++																		<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625422" rel="noopener noreferrer">
++																			〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-16
++																			2026-12-17
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1709,20 +1709,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="母乳の取り違えに注意！" src="https://asset.mtweb.jp/media/2026/08/03123551/com__w440h275-3.jpg">
++																<img alt="群発頭痛と診断する前に、器質的病変の除外を" src="https://asset.mtweb.jp/media/2026/12/17092925/com_jhs54_thum_w440h275.png">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625879" rel="noopener noreferrer">
+-																			母乳の取り違えに注意！
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=626059" rel="noopener noreferrer">
++																			群発頭痛と診断する前に、器質的病変の除外を
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-16
++																			2026-12-17
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1758,20 +1758,20 @@
+ 																</div>
+ 															</div>
+ 															<div>
+-																<img alt="デジタルゲームで認知症高齢者の焦燥行動が軽減か" src="https://asset.mtweb.jp/media/2026/12/16141849/000751_ft.jpeg">
++																<img alt="妊娠高血圧と児の運動発達遅延、在胎週数が媒介" src="https://asset.mtweb.jp/media/2026/12/15185200/ChatGPT-Image-20261215_HDP.jpg">
+ 															</div>
+ 															<div>
+ 																<h2>
+ 																	<div>
+-																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625892" rel="noopener noreferrer">
+-																			デジタルゲームで認知症高齢者の焦燥行動が軽減か
++																		<a href="https://medical-tribune.co.jp/news/articles/?blogid=7&amp;entryid=625794" rel="noopener noreferrer">
++																			妊娠高血圧と児の運動発達遅延、在胎週数が媒介
+ 																		</a>
+ 																	</div>
+ 																</h2>
+ 																<div>
+ 																	<div>
+ 																		<time>
+-																			2026-12-16
++																			2026-12-17
+ 																		</time>
+ 																	</div>
+ 																	<div>
+@@ -1804,7 +1804,7 @@
+ 														新着連載
+ 														<br>
+ 														<span>
+-															12月17日の新着連載
++															12月18日の新着連載
+ 														</span>
+ 													</h2>
+ 													<div>
+@@ -1824,19 +1824,19 @@
+ 																	<div>
+ 																		<div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625658" rel="noopener noreferrer">
+-																					<img alt="インフル8万例超、8道県で警報レベルに" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
++																					<img alt="継続できない痤瘡治療、患者はSNSで何を見ているか" src="/assets/images/rensai/doceye/thumbnails/羽白誠（皮膚科／心療内科）.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625658" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/theme/doctors-eye/articles/?blogid=11&amp;entryid=625296" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-15
++																							2026-12-18
+ 																						</time>
+ 																						<h2>
+-																							インフル8万例超、8道県で警報レベルに
++																							継続できない痤瘡治療、患者はSNSで何を見ているか
+ 																						</h2>
+ 																						<p>
+-																							【感染症動向調査第49週：11月30日～12月6日】
++																							デジタルコンテンツと治療アドヒアランス
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1845,20 +1845,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									3
++																									1
+ 																								</span>
+ 																								<span>
+-																									3件のコメントが投稿されています
++																									1件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									39
++																									3
+ 																								</span>
+ 																								<span>
+-																									39件「いいね！」されています
++																									3件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1875,18 +1875,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625417" rel="noopener noreferrer">
+-																					<img alt="〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
++																					<img alt="「LP（a）低下もCVイベント抑制せず」はなぜ？" src="/assets/images/thumbnails/com_kaigaiwatch_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625417" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624343" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-15
++																							2026-12-17
+ 																						</time>
+ 																						<h2>
+-																							〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）
++																							「LP（a）低下もCVイベント抑制せず」はなぜ？
+ 																						</h2>
+ 																						<p>
++																							ネガティブRCTに見る患者選択の落とし穴｜AHA 2026
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1895,20 +1896,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									0
++																									4
+ 																								</span>
+ 																								<span>
+-																									0件のコメントが投稿されています
++																									4件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									23
++																									10
+ 																								</span>
+ 																								<span>
+-																									23件「いいね！」されています
++																									10件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1925,19 +1926,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623809" rel="noopener noreferrer">
+-																					<img alt="「謎を解く」基礎研究が、睡眠医療を変えた" src="/assets/images/rensai/thumbnails/com_normalinterv_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625422" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=623809" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625422" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-14
++																							2026-12-17
+ 																						</time>
+ 																						<h2>
+-																							「謎を解く」基礎研究が、睡眠医療を変えた
++																							〔10pt進呈〕小児の皮膚疾患に伴う心理的負担への対応について、羽白誠氏が症状の評価だけでは十分な対応が難しいと指摘した理由は？【MT医療検定 No.158】（12/23まで）
+ 																						</h2>
+ 																						<p>
+-																							ラスカー賞受賞の柳沢正史氏が語る研究の未来
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -1946,20 +1946,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									5
++																									0
+ 																								</span>
+ 																								<span>
+-																									5件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									42
++																									9
+ 																								</span>
+ 																								<span>
+-																									42件「いいね！」されています
++																									9件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -1976,23 +1976,19 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624866" rel="noopener noreferrer">
+-																					<img alt="革新的新薬のヒントは、診察室にある医療現場の声を開発につなげる、バイエルの取り組み" src="/assets/images/thumbnails/com_Exective_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625658" rel="noopener noreferrer">
++																					<img alt="インフル8万例超、8道県で警報レベルに" src="/assets/images/rensai/thumbnails/com_weeklyreport_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=624866" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625658" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-14
++																							2026-12-15
+ 																						</time>
+ 																						<h2>
+-																							革新的新薬のヒントは、診察室にある
+-																							<br>
+-																							医療現場の声を開発につなげる、バイエルの取り組み
++																							インフル8万例超、8道県で警報レベルに
+ 																						</h2>
+ 																						<p>
+-																							バイエル薬品株式会社 執行役員 メディカルアフェアーズ本部長
+-																							<br>
+-																							カントリーメディカルディレクター 山中聡氏
++																							【感染症動向調査第49週：11月30日～12月6日】
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2001,20 +1997,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									2
++																									3
+ 																								</span>
+ 																								<span>
+-																									2件のコメントが投稿されています
++																									3件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									30
++																									39
+ 																								</span>
+ 																								<span>
+-																									30件「いいね！」されています
++																									39件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>
+@@ -2031,19 +2027,18 @@
+ 																				</div>
+ 																			</div>
+ 																			<div>
+-																				<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625009" rel="noopener noreferrer">
+-																					<img alt="心不全治療の「進歩」は「恩恵」をもたらしたか" src="/assets/images/rensai/thumbnails/com_watch_thum_w440h275.jpg">
++																				<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625417" rel="noopener noreferrer">
++																					<img alt="〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）" src="/assets/images/thumbnails/com_kentei_thum_w440h275.jpg">
+ 																				</a>
+ 																				<div>
+-																					<a href="https://medical-tribune.co.jp/rensai/articles/?blogid=11&amp;entryid=625009" rel="noopener noreferrer">
++																					<a href="https://medical-tribune.co.jp/service/quiz/articles/?blogid=11&amp;entryid=625417" rel="noopener noreferrer">
+ 																						<time>
+-																							2026-12-11
++																							2026-12-15
+ 																						</time>
+ 																						<h2>
+-																							心不全治療の「進歩」は「恩恵」をもたらしたか
++																							〔10pt進呈〕コリバクチンの研究結果を踏まえ、須田竜一郎氏が将来の大腸がん予防につながる可能性があるとする小児期医療における取り組みは？【MT医療検定 No.157】（12/21まで）
+ 																						</h2>
+ 																						<p>
+-																							臨床試験評価に「患者視点」の必要性
+ 																						</p>
+ 																					</a>
+ 																					<div>
+@@ -2052,20 +2047,20 @@
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									4
++																									0
+ 																								</span>
+ 																								<span>
+-																									4件のコメントが投稿されています
++																									0件のコメントが投稿されています
+ 																								</span>
+ 																							</span>
+ 																							<span>
+ 																								<i>
+ 																								</i>
+ 																								<span>
+-																									45
++																									23
+ 																								</span>
+ 																								<span>
+-																									45件「いいね！」されています
++																									23件「いいね！」されています
+ 																								</span>
+ 																							</span>
+ 																						</div>

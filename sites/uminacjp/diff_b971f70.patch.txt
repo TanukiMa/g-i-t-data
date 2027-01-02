@@ -1,0 +1,166 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 04b489bfb..c55d03444 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -872,6 +872,12 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						研究助成：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018175" rel="noopener noreferrer">
++							サムコ科学技術振興財団 2027年度 第11回 薄膜技術に関する研究助成
++						</a>
++					</li>
+ 					<li>
+ 						研究助成：
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017845" rel="noopener noreferrer">
+@@ -914,12 +920,6 @@
+ 							福田記念医療技術振興財団 第37回(2026年度)　国際交流助成事業（研究者招聘）【後期分】
+ 						</a>
+ 					</li>
+-					<li>
+-						研究助成：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018233" rel="noopener noreferrer">
+-							三菱財団 第58回（2027年度）三菱財団自然科学研究助成（一般助成、若手助成）
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="https://center9.umin.ac.jp/personal/list" rel="noopener noreferrer">
+@@ -998,75 +998,99 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						独立行政法人国立病院機構（京都医療センター臨床研究センター）呼吸器内科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072826" rel="noopener noreferrer">
+-							肺NTM症空間Omics解析
++						青森県立保健大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072676" rel="noopener noreferrer">
++							大学生のライフプランと健康に関する教育研究
++						</a>
++					</li>
++					<li>
++						医療法人三慧会 IVFなんばクリニック：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072801" rel="noopener noreferrer">
++							PGT-A単一胚移植患者の腟内細菌叢研究
++						</a>
++					</li>
++					<li>
++						Takeda General HospitalDepartment of Anesthesiology：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073104" rel="noopener noreferrer">
++							術前D-dimer値による下肢静脈エコー適正化研究（TAKEDA Study）
++						</a>
++					</li>
++					<li>
++						東京科学大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000057195" rel="noopener noreferrer">
++							義歯安定剤の使用量の違いによる効果の解析
++						</a>
++					</li>
++					<li>
++						畿央大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073113" rel="noopener noreferrer">
++							脳卒中後肩痛に対する低出力レーザーの効果検証
+ 						</a>
+ 					</li>
+ 					<li>
+-						北海道大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073055" rel="noopener noreferrer">
+-							遠隔でのロコトレの効果
++						虎の門病院消化器外科：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073109" rel="noopener noreferrer">
++							食道がん手術後の下痢予防ビフィズス菌試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						福島県立医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073081" rel="noopener noreferrer">
+-							呼吸法の違いによる胸壁の動きと胸部MRIの画質
++						株式会社EPデータウィーブ：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073117" rel="noopener noreferrer">
++							女性アスリートを対象とした研究食品の摂取による影響の確認
+ 						</a>
+ 					</li>
+ 					<li>
+-						順天堂大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072838" rel="noopener noreferrer">
+-							大規模言語モデルなど機械学習に基づく自動採点機を用いた小論文評価法に関する検証
++						理研ビタミン株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073116" rel="noopener noreferrer">
++							加齢に伴う顔面骨の変化に関する観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						社会医療法人 製鉄記念八幡病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072898" rel="noopener noreferrer">
+-							心房細動カテーテル治療の成績に関する研究
++						横浜市立大学放射線診断学/Department of Diagnostic Radiology：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073075" rel="noopener noreferrer">
++							新しいCTによる動脈検査の研究まとめ
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本体育大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073098" rel="noopener noreferrer">
+-							精神的ストレスを伴う長時間座位のEMS研究
++						兵庫医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073108" rel="noopener noreferrer">
++							AI併用下部消化管内視鏡検査が施行医のストレスに及ぼす影響：前向きランダム化クロスオーバー試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						大垣市民病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073099" rel="noopener noreferrer">
+-							急性期病棟のリハビリ・栄養・口腔ケア一体的体制の前後比較研究
++						兵庫医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073106" rel="noopener noreferrer">
++							AI併用上部消化管内視鏡検査が施行医のストレスに及ぼす影響：前向きランダム化クロスオーバー試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						群馬パース大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073101" rel="noopener noreferrer">
+-							留学生を対象とした3Dプリント技術学習プログラムの検討
++						東京大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000069506" rel="noopener noreferrer">
++							睡眠コーチアプリ（MiraSleep）の効果及び個別化ロジック改善のための研究―睡眠アプリMiraSleep の実証試験―
+ 						</a>
+ 					</li>
+ 					<li>
+-						サントリーグローバルイノベーションセンター株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073027" rel="noopener noreferrer">
+-							食品摂取と筋力トレーニングの併用が上腕周囲径に及ぼす影響の検討
++						ロート製薬株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073073" rel="noopener noreferrer">
++							試験食品摂取による聞こえの改善効果を評価する試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本臨床内科医会 インフルエンザ研究班：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073105" rel="noopener noreferrer">
+-							インフルエンザワクチンおよびCOVID-19 ワクチンに関する前向き観察研究
++						総合病院土浦協同病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073133" rel="noopener noreferrer">
++							経皮的冠動脈インターベンション（PCI）周術期における単球／リンパ球比の持続的高値、冠微小循環障害および長期予後
+ 						</a>
+ 					</li>
+ 					<li>
+-						日本福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073110" rel="noopener noreferrer">
+-							BDMS-GC回復期研究
++						早稲田大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073134" rel="noopener noreferrer">
++							心拍感覚変調の研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						順天堂大学医学部附属順天堂東京江東高齢者医療センター：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073111" rel="noopener noreferrer">
+-							遠隔SPPB測定研究
++						株式会社麻生（株式会社麻生飯塚病院医学研究推進本部）リハビリテーション部：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073131" rel="noopener noreferrer">
++							肺がん術前プレハビリテーション研究
+ 						</a>
+ 					</li>
+ 				</ul>

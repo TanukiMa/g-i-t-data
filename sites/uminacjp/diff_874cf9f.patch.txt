@@ -1,0 +1,198 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 60f46b604..e5675b1b6 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -785,6 +785,18 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015773" rel="noopener noreferrer">
++							和歌山県立医科大学附属病院 看護部 看護部長公募
++						</a>
++					</li>
++					<li>
++						[教職員公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015731" rel="noopener noreferrer">
++							福島県立医科大学会津医療センター 呼吸器内科学講座 教授公募
++						</a>
++					</li>
+ 					<li>
+ 						[教職員公募]
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015771" rel="noopener noreferrer">
+@@ -833,18 +845,6 @@
+ 							大分大学医学部 医学科　脳神経外科学講座 教授公募
+ 						</a>
+ 					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015759" rel="noopener noreferrer">
+-							北海道大学病院 腫瘍内科 教授公募
+-						</a>
+-					</li>
+-					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015754" rel="noopener noreferrer">
+-							大学院歯学研究院 口腔健康科学分野 歯周病学教室 その他公募
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="http://www.umin.ac.jp/find/" rel="noopener noreferrer">
+@@ -872,6 +872,12 @@
+ 					</span>
+ 				</h2>
+ 				<ul>
++					<li>
++						研究助成：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00018450" rel="noopener noreferrer">
++							フォーデイズ自立支援協会 学術研究又は技術開発に携わる研究者に対する助成事業
++						</a>
++					</li>
+ 					<li>
+ 						研究助成：
+ 						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017785" rel="noopener noreferrer">
+@@ -914,12 +920,6 @@
+ 							循環器病研究振興財団 循環器疾患看護研究助成（2027年度）
+ 						</a>
+ 					</li>
+-					<li>
+-						研究論文作成支援：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/josei/select/index.cgi?kikan_cd=00017946" rel="noopener noreferrer">
+-							日本腎臓財団 J-DOPPS CLIP 2026
+-						</a>
+-					</li>
+ 				</ul>
+ 				<h2>
+ 					<a href="https://center9.umin.ac.jp/personal/list" rel="noopener noreferrer">
+@@ -998,87 +998,87 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						新潟医療福祉大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072927" rel="noopener noreferrer">
+-							学修記録アプリを活用した学びの記録研究
++						藤田医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072999" rel="noopener noreferrer">
++							新生児PIVC留置アルゴリズム研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						総合東京病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073103" rel="noopener noreferrer">
+-							GRC対話研究
++						内科阿部医院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073078" rel="noopener noreferrer">
++							不眠症合併の糖尿病患者に対するオレキシン受容体拮抗薬ボルノレキサントの影響
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京科学大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073135" rel="noopener noreferrer">
+-							中高年女性のbody imageと精神症状に関するwebアンケート研究
++						筑波大学附属病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072628" rel="noopener noreferrer">
++							膀胱の血流画像データベース研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						浅香山病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073049" rel="noopener noreferrer">
+-							認知症病棟における空気清浄機と呼吸器感染症の研究
++						福島県立医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072948" rel="noopener noreferrer">
++							糖尿病黄斑浮腫患者において、抗VEGF療法開始前の血清中性脂肪値が浮腫軽減後の硬性白斑の析出に与える影響の検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						東京大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073168" rel="noopener noreferrer">
+-							神経性過食症に対するオンライン認知行動療法研究
++						東京大学先端科学技術研究センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072641" rel="noopener noreferrer">
++							TOMONI研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						愛知医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073198" rel="noopener noreferrer">
+-							Syn-HCC RCT
++						関西医科大学リハビリテーション学部：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073217" rel="noopener noreferrer">
++							高次脳機能障害者及び介護者に対する包括的地域生活支援プログラム
+ 						</a>
+ 					</li>
+ 					<li>
+-						東邦大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073201" rel="noopener noreferrer">
+-							CTEPH-PMD研究
++						静岡県立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073220" rel="noopener noreferrer">
++							エネルギー消費および基質燃焼に対するNMNの効果
+ 						</a>
+ 					</li>
+ 					<li>
+-						株式会社バイオシスラボ：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073208" rel="noopener noreferrer">
+-							キクイモ粉末の摂取が腸内環境およびQOLに及ぼす影響
++						株式会社山田養蜂場本社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073182" rel="noopener noreferrer">
++							健康づくりプログラムによる健康意識や行動変化に関する調査
+ 						</a>
+ 					</li>
+ 					<li>
+-						Riseisha International College of Medicine and Sport：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073211" rel="noopener noreferrer">
+-							お灸とウェルビーイング研究
++						名古屋市立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073228" rel="noopener noreferrer">
++							健康支援デバイス社会実装研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						三菱商事ライフサイエンス株式会社：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073171" rel="noopener noreferrer">
+-							NMNサプリメント摂取が口腔の健康状態に及ぼす影響の検討
++						札幌医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073232" rel="noopener noreferrer">
++							ヒト陰茎への低強度体外衝撃波による組織学的変化の検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						九州大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073213" rel="noopener noreferrer">
+-							乳癌原発巣・転移巣ペア標本における膜関連タンパクの発現変動・局在変化と腫瘍免疫環境の解析
++						Mahatma Gandhi Medical College and Research Institute, Pondicherry：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000073231" rel="noopener noreferrer">
++							Oral Terbinafine vs Griseofulvin in Extensive dermatophytosis-RCT
+ 						</a>
+ 					</li>
+ 					<li>
+-						京都大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073215" rel="noopener noreferrer">
+-							検診受診女性における更年期の内分泌変化と代謝障害
++						Integrated Health Science株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073233" rel="noopener noreferrer">
++							酢酸含有飲料リアルワールド試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						名古屋市立大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073214" rel="noopener noreferrer">
+-							放射線防護衣インナー型補助具の検証
++						静岡県立大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073156" rel="noopener noreferrer">
++							抹茶入り緑茶摂取による精神的ストレスに与える影響
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人瑞心会渡辺病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073225" rel="noopener noreferrer">
+-							通いの場で将来のケアを考えるカードゲーム研究
++						ウィルファーム株式会社：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073235" rel="noopener noreferrer">
++							試験品のアンチエイジング効果検証試験: 単群非盲検試験
+ 						</a>
+ 					</li>
+ 				</ul>

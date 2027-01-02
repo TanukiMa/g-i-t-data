@@ -1,0 +1,22 @@
+diff --git a/sites/japanthyroid/jp/japanthyroid/index.html b/sites/japanthyroid/jp/japanthyroid/index.html
+index 67a2f6a0d..f691a2673 100644
+--- a/sites/japanthyroid/jp/japanthyroid/index.html
++++ b/sites/japanthyroid/jp/japanthyroid/index.html
+@@ -263,6 +263,17 @@
+ 								</p>
+ 								<div>
+ 									<dl>
++										<dt>
++											2026.12.14
++											<img alt="医師" height="15" src="img/mark_doctor.png" width="34">
++										</dt>
++										<dd>
++											<p>
++												<a href="doctor/information/index.html#20261211" rel="noopener noreferrer">
++													第42回甲状腺病態生理研究会のお知らせ
++												</a>
++											</p>
++										</dd>
+ 										<dt>
+ 											2026.08.24
+ 											<img alt="医師" height="15" src="img/mark_doctor.png" width="34">

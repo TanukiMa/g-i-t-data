@@ -1,0 +1,90 @@
+diff --git a/sites/jpeds/jp/or/jpeds/index.html b/sites/jpeds/jp/or/jpeds/index.html
+index f3a8fdb35..87bd5affc 100644
+--- a/sites/jpeds/jp/or/jpeds/index.html
++++ b/sites/jpeds/jp/or/jpeds/index.html
+@@ -1186,6 +1186,23 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/16
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/event" rel="noopener noreferrer">
++												イベント
++											</a>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/event/post-160646.html" rel="noopener noreferrer">
++												2027年度小児診療初期対応（JPLS）コース開催計画について
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2019,23 +2036,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/10/01
+-											</time>
+-										</td>
+-										<td>
+-											<a href="/members-only/members-news" rel="noopener noreferrer">
+-												会員限定のお知らせ
+-											</a>
+-										</td>
+-										<td>
+-											<a href="/members-only/" rel="noopener noreferrer">
+-												会員専用ホームページに新しいお知らせを掲載しました
+-											</a>
+-										</td>
+-									</tr>
+ 								</tbody>
+ 							</table>
+ 							<div>
+@@ -2151,6 +2151,18 @@
+ 						<div>
+ 							<table>
+ 								<tbody>
++									<tr>
++										<td>
++											<time>
++												2026/12/16
++											</time>
++										</td>
++										<td>
++											<a href="https://www.jpeds.or.jp/news/event/post-160646.html" rel="noopener noreferrer">
++												2027年度小児診療初期対応（JPLS）コース開催計画について
++											</a>
++										</td>
++									</tr>
+ 									<tr>
+ 										<td>
+ 											<time>
+@@ -2223,18 +2235,6 @@
+ 											</a>
+ 										</td>
+ 									</tr>
+-									<tr>
+-										<td>
+-											<time>
+-												2026/07/30
+-											</time>
+-										</td>
+-										<td>
+-											<a href="https://www.jpeds.or.jp/news/event/post-158522.html" rel="noopener noreferrer">
+-												第20回思春期医学臨床講習会（2026年10月18日(日)：大阪）の開催について
+-											</a>
+-										</td>
+-									</tr>
+ 								</tbody>
+ 							</table>
+ 							<div>

@@ -1,0 +1,374 @@
+diff --git a/sites/mhlw/jp/go/mhlw/index.html b/sites/mhlw/jp/go/mhlw/index.html
+index c79d00c65..8028a5bbb 100644
+--- a/sites/mhlw/jp/go/mhlw/index.html
++++ b/sites/mhlw/jp/go/mhlw/index.html
+@@ -1445,7 +1445,7 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/stf/newpage_78310.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78356.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1458,32 +1458,32 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第３回　厚生科学審議会医療用医薬品迅速・安定供給部会　資料
++																第44回労働政策審議会労働政策基本部会
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/kouseiroudoushou/saiyou/hijoukin/hj-syakai_engokyoku01-boueijimu.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78309.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	採用情報
++																	その他
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																採用情報（非常勤職員（社会・援護局（援護行政））募集情報）
++																令和８年度地域医療介護総合確保基金（医療分）の第２回内示について
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_78239.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78247.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1496,45 +1496,45 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第226回社会保障審議会医療保険部会（ペーパーレス）の開催について
++																第282回社会保障審議会介護給付費分科会（Web会議）を開催します
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_78280.html" rel="noopener noreferrer">
++													<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	審議会等
++																	統計情報
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																第143回社会保障審議会介護保険部会の資料について
++																令和８年上半期雇用動向調査結果の概況
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/shingi/shingi-hosho_126734.html" rel="noopener noreferrer">
++													<a href="https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/index.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+-																	審議会等
++																	統計情報
+ 																</span>
+ 															</em>
+ 														</div>
+ 														<div>
+ 															<span>
+-																社会保障審議会（介護保険部会）
++																令和８年労働組合基礎調査の概況
+ 															</span>
+ 														</div>
+ 													</a>
+@@ -1570,10 +1570,10 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/stf/newpage_78189.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78135.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月23日
++																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1583,16 +1583,16 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて
++																令和７年度「高齢者虐待の防止、高齢者の養護者に対する支援等に関する法律」に基づく対応状況等に関する調査結果
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_78185.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78346.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月23日
++																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1602,13 +1602,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																不安や悩みを抱える方への年末年始の相談について
++																介護報酬・障害福祉報酬改定について
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/houdou/1111212865_00045.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78189.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月23日
+@@ -1621,13 +1621,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します
++																委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77927.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78185.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月23日
+@@ -1640,13 +1640,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																技能実習法に基づく行政処分等を行いました
++																不安や悩みを抱える方への年末年始の相談について
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_77913.html" rel="noopener noreferrer">
++													<a href="/stf/houdou/1111212865_00045.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月23日
+@@ -1659,7 +1659,7 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																労災保険料の算定に用いる労災保険率等の改定を行います
++																食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します
+ 															</span>
+ 														</div>
+ 													</a>
+@@ -1695,7 +1695,7 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/stf/newpage_78310.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78356.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1708,13 +1708,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第３回　厚生科学審議会医療用医薬品迅速・安定供給部会　資料
++																第44回労働政策審議会労働政策基本部会
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_78239.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78247.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1727,13 +1727,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第226回社会保障審議会医療保険部会（ペーパーレス）の開催について
++																第282回社会保障審議会介護給付費分科会（Web会議）を開催します
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_78280.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_77949.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1746,13 +1746,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																第143回社会保障審議会介護保険部会の資料について
++																第７７回厚生科学審議会疾病対策部会難病対策委員会・第８回社会保障審議会小児慢性特定疾病対策部会小児慢性特定疾病対策委員会（合同開催）
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/shingi/shingi-hosho_126734.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78310.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1765,13 +1765,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																社会保障審議会（介護保険部会）
++																第３回　厚生科学審議会医療用医薬品迅速・安定供給部会　資料
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/newpage_76119.html" rel="noopener noreferrer">
++													<a href="/stf/newpage_78239.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月24日
+@@ -1784,7 +1784,7 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																労働基準法における「労働者」に関する研究会 第７回資料
++																第226回社会保障審議会医療保険部会（ペーパーレス）の開催について
+ 															</span>
+ 														</div>
+ 													</a>
+@@ -1820,10 +1820,10 @@
+ 										<div>
+ 											<ul>
+ 												<li>
+-													<a href="/kouseiroudoushou/kanbumeibo/index.html" rel="noopener noreferrer">
++													<a href="https://www.mhlw.go.jp/iryouhoken_otc/index.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月21日
++																2026年12月24日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1833,13 +1833,13 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																令和８年12月21日付幹部名簿
++																OTC類似薬の保険給付見直し 特設サイト
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="https://www.mhlw.go.jp/web_magazine/" rel="noopener noreferrer">
++													<a href="/kouseiroudoushou/kanbumeibo/index.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+ 																2026年12月21日
+@@ -1852,16 +1852,16 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																WEBマガジン「厚生労働」（特集[地域を支える民生委員・前編]更新）
++																令和８年12月21日付幹部名簿
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html" rel="noopener noreferrer">
++													<a href="https://www.mhlw.go.jp/web_magazine/" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月18日
++																2026年12月21日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1871,16 +1871,16 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました
++																WEBマガジン「厚生労働」（特集[地域を支える民生委員・前編]更新）
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/shinsei_boshu/choutatsujouhou/chotatu/j-wto-iken/newpage_10555.html" rel="noopener noreferrer">
++													<a href="/stf/seisakunitsuite/bunya/houkokusuunosuii_00007.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月17日
++																2026年12月18日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1890,16 +1890,16 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																労働保険適用徴収システムに係る工程管理等支援業務一式（令和９年度開始）
++																インフルエンザ・新型コロナウイルス感染症の定点当たり報告数の推移を更新しました
+ 															</span>
+ 														</div>
+ 													</a>
+ 												</li>
+ 												<li>
+-													<a href="/stf/shinsei_boshu/choutatsujouhou/chotatu/e-oth-kikakukoubo/newpage_10556.html" rel="noopener noreferrer">
++													<a href="/stf/shinsei_boshu/choutatsujouhou/chotatu/j-wto-iken/newpage_10555.html" rel="noopener noreferrer">
+ 														<div>
+ 															<time>
+-																2026年12月16日
++																2026年12月17日
+ 															</time>
+ 															<em>
+ 																<span>
+@@ -1909,7 +1909,7 @@
+ 														</div>
+ 														<div>
+ 															<span>
+-																公募公示（中国残留邦人集団一時帰国事業）
++																労働保険適用徴収システムに係る工程管理等支援業務一式（令和９年度開始）
+ 															</span>
+ 														</div>
+ 													</a>

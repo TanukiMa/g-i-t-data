@@ -1,0 +1,27 @@
+diff --git a/sites/kekkaku/jp/gr/kekkaku/index.html b/sites/kekkaku/jp/gr/kekkaku/index.html
+index b3b4ab96d..dda76ecb0 100644
+--- a/sites/kekkaku/jp/gr/kekkaku/index.html
++++ b/sites/kekkaku/jp/gr/kekkaku/index.html
+@@ -195,6 +195,22 @@
+ 				メンテナンス期間中は、会員共通のID・パスワードでご覧いただけます。ID・パスワードは会員マイページにログイン後の「お知らせ」に掲載しております（会員マイページのログインID・パスワードとは異なります）。
+ 			</p>
+ 		</div>
++		<h2>
++			学会への入会を希望する方へ
++		</h2>
++		<p>
++			下記のサイトから入会の手続きをお願いいたします。
++			<br>
++			不明な点がありましたら、下記の「お問い合わせ」までご連絡ください。
++		</p>
++		<p>
++			<a href="https://smms.kktcs.co.jp/smms2/entry/jstb" rel="noopener noreferrer">
++				入会の手続きを行う
++			</a>
++		</p>
++		<p>
++			会員管理システム（外部サイト）が開きます。
++		</p>
+ 		<h2>
+ 			学会公式SNS
+ 		</h2>

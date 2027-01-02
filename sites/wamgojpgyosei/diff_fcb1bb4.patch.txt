@@ -1,0 +1,75 @@
+diff --git a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+index a62087e7a..2d5f8c6c0 100644
+--- a/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
++++ b/sites/wamgojpgyosei/jp/go/wam/gyoseiShiryou-top.html
+@@ -2055,8 +2055,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
+-																					麻しん最新情報（令和8年12月15日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23179&amp;ct=030100130" rel="noopener noreferrer" title="風しん最新情報（令和8年12月15日更新）">
++																					風しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2125,12 +2125,12 @@
+ 																				<div>
+ 																				</div>
+ 																				<div>
+-																					高齢・介護
++																					医療
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou-files/documents/2026/1215091259283/ksvol.1559.pdf" rel="noopener noreferrer" title=" 介護保険最新情報Vol.1559（PDF：1.6MB） ">
+-																					介護保険最新情報Vol.1559（PDF：1.6MB）
++																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
++																					麻しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2330,8 +2330,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
+-																					麻しん最新情報（令和8年12月15日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23179&amp;ct=030100130" rel="noopener noreferrer" title="風しん最新情報（令和8年12月15日更新）">
++																					風しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2354,8 +2354,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23171&amp;ct=030010150" rel="noopener noreferrer" title="第197回 先進医療技術審査部会（令和8年12月11日開催）">
+-																					第197回 先進医療技術審査部会（令和8年12月11日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23180&amp;ct=030100110" rel="noopener noreferrer" title="麻しん最新情報（令和8年12月15日更新）">
++																					麻しん最新情報（令和8年12月15日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2366,8 +2366,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23173&amp;ct=030100310" rel="noopener noreferrer" title="インフルエンザ最新情報（令和8年12月11日更新）">
+-																					インフルエンザ最新情報（令和8年12月11日更新）
++																				<a href="/gyoseiShiryou/detail?gno=23171&amp;ct=030010150" rel="noopener noreferrer" title="第197回 先進医療技術審査部会（令和8年12月11日開催）">
++																					第197回 先進医療技術審査部会（令和8年12月11日開催）
+ 																				</a>
+ 																			</td>
+ 																		</tr>
+@@ -2378,8 +2378,8 @@
+ 																				</div>
+ 																			</td>
+ 																			<td>
+-																				<a href="/gyoseiShiryou/detail?gno=23139&amp;ct=030100360" rel="noopener noreferrer" title="第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）">
+-																					第24回 新型インフルエンザ等対策推進会議（令和8年12月7日開催）
++																				<a href="/gyoseiShiryou/detail?gno=23173&amp;ct=030100310" rel="noopener noreferrer" title="インフルエンザ最新情報（令和8年12月11日更新）">
++																					インフルエンザ最新情報（令和8年12月11日更新）
+ 																				</a>
+ 																			</td>
+ 																		</tr>

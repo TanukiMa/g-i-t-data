@@ -1,0 +1,25 @@
+diff --git a/sites/amedgojp/jp/go/amed/index.html b/sites/amedgojp/jp/go/amed/index.html
+index 66b794a4c..5bc5a0965 100644
+--- a/sites/amedgojp/jp/go/amed/index.html
++++ b/sites/amedgojp/jp/go/amed/index.html
+@@ -619,6 +619,11 @@
+ 												<img alt="令和8年度「AMED再生・細胞医療・遺伝子治療公開シンポジウム」開催のお知らせ令和9年1月30日（土）13時00分～16時20分" src="/content/000169438.png">
+ 											</a>
+ 										</li>
++										<li>
++											<a href="/news/event/lcsymposium20270122.html" rel="noopener noreferrer">
++												<img alt="ライフコースを通じた健康とウェルビーイングの実現　～ライフコースアプローチ研究が拓く疾患メカニズムの解明と先制医療への展開～」開催のお知らせ令和9年1月22日（金）13時00分～16時00分" src="/content/000168897.png">
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/news/program/su20270115.html" rel="noopener noreferrer">
+ 												<img alt="「AMED事務処理実務講習会（スタートアップ等向け）」（令和9年1月15日開催）開催のお知らせ令和9年1月15日（金） 13時30分～15時30分 AMED本部201会議室" src="/content/000169965.png">
+@@ -635,7 +640,7 @@
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="https://www.amed.go.jp/news/event/id3_2027020225.html" rel="noopener noreferrer">
++											<a href="/news/event/id3_2027020225.html" rel="noopener noreferrer">
+ 												<img alt="「AMED創薬ブースター説明会」開催のお知らせ第1回 令和9年2月2日（火）15時00分～16時00分  第2回 令和9年2月25日（木）17時00分～18時00分" src="/content/000169966.png">
+ 											</a>
+ 										</li>

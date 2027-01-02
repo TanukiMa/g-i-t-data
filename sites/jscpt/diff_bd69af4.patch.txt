@@ -1,0 +1,52 @@
+diff --git a/sites/jscpt/jp/jscpt/index.html b/sites/jscpt/jp/jscpt/index.html
+index 2688cccf0..d6d508bd4 100644
+--- a/sites/jscpt/jp/jscpt/index.html
++++ b/sites/jscpt/jp/jscpt/index.html
+@@ -667,6 +667,23 @@
+ 				学会からのお知らせ
+ 			</h2>
+ 			<ul>
++				<li>
++					<div>
++						2026.12.21
++						<span>
++							学会より
++						</span>
++					</div>
++					<p>
++						学会の認める研修会・講習会に以下が認められました。
++						<br>
++						<a href="https://www.jscpt.jp/profession/crc/training?sid=crc617" rel="noopener noreferrer">
++							第19回中国地区臨床研究・治験活性化連絡協議会
++						</a>
++					</p>
++					<p>
++					</p>
++				</li>
+ 				<li>
+ 					<div>
+ 						2026.12.16
+@@ -758,23 +775,6 @@
+ 					<p>
+ 					</p>
+ 				</li>
+-				<li>
+-					<div>
+-						2026.11.11
+-						<span>
+-							学会より
+-						</span>
+-					</div>
+-					<p>
+-						学会の認める研修会・講習会に以下が認められました。
+-						<br>
+-						<a href="https://www.jscpt.jp/profession/crc/training?sid=crc613" rel="noopener noreferrer">
+-							臨床研究支援専門職養成講座
+-						</a>
+-					</p>
+-					<p>
+-					</p>
+-				</li>
+ 			</ul>
+ 			<a href="https://www.jscpt.jp/info/news/" rel="noopener noreferrer">
+ 				学会からのお知らせ一覧

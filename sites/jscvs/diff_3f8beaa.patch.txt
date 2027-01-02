@@ -1,0 +1,34 @@
+diff --git a/sites/jscvs/jp/or/jscvs/index.html b/sites/jscvs/jp/or/jscvs/index.html
+index 518c1a210..de84bd7f9 100644
+--- a/sites/jscvs/jp/or/jscvs/index.html
++++ b/sites/jscvs/jp/or/jscvs/index.html
+@@ -139,6 +139,14 @@
+ 						お知らせ
+ 					</h3>
+ 					<div>
++						<a href="https://jscvs.or.jp/info/20261201/" rel="noopener noreferrer">
++							<time>
++								2026.12.01
++							</time>
++							<h3>
++								フィブリノゲン製剤登録施設制度～2027年度 登録申請の受付開始のご案内
++							</h3>
++						</a>
+ 						<a href="https://jscvs.or.jp/info/20261127/" rel="noopener noreferrer">
+ 							<time>
+ 								2026.11.27
+@@ -179,14 +187,6 @@
+ 								ロボット心臓手術関連学会協議会「暫定認定医・認定医および指導医・プロクター制度（新）基準」および申請に関するご案内
+ 							</h3>
+ 						</a>
+-						<a href="https://jscvs.or.jp/info/20261112/" rel="noopener noreferrer">
+-							<time>
+-								2026.11.12
+-							</time>
+-							<h3>
+-								2027年度特定行為研修修了看護師登録申請開始のお知らせ
+-							</h3>
+-						</a>
+ 					</div>
+ 					<a href="https://jscvs.or.jp/info" rel="noopener noreferrer">
+ 						<img src="https://jscvs.or.jp/wp-content/themes/amnk/images/tdot-icon.svg">

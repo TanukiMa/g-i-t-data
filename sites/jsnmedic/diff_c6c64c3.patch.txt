@@ -1,0 +1,22 @@
+diff --git a/sites/jsnmedic/jp/or/jsn/medic.html b/sites/jsnmedic/jp/or/jsn/medic.html
+index d38b9530e..f4ea198d6 100644
+--- a/sites/jsnmedic/jp/or/jsn/medic.html
++++ b/sites/jsnmedic/jp/or/jsn/medic.html
+@@ -70,7 +70,7 @@
+ 										</a>
+ 										<a href="/jsninfo/about/executive/" rel="noopener noreferrer">
+ 											<span>
+-												役員一覧
++												役員一覧・各委員会
+ 											</span>
+ 										</a>
+ 										<a href="/jsninfo/coi/" rel="noopener noreferrer">
+@@ -585,7 +585,7 @@
+ 									</li>
+ 									<li>
+ 										<a href="/jsninfo/about/executive/" rel="noopener noreferrer">
+-											役員一覧
++											役員一覧・各委員会
+ 										</a>
+ 									</li>
+ 									<li>

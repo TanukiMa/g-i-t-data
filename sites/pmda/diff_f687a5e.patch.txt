@@ -1,0 +1,198 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 282c26cf4..808330ff3 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2368,6 +2368,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/mhlw-released/0001.html" rel="noopener noreferrer">
++												<p>
++													2026年12月22日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++												<p>
++													2026年12月22日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他2件
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/procurements/public-bidding/general-competition/1717.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2531,22 +2563,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月18日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													クラスI回収 該当回収品目　照射濃厚血小板-LRBS「日赤」
+-												</p>
+-											</a>
+-										</li>
+ 										<li>
+ 											<a href="/review-services/drug-reviews/review-information/p-drugs/0028.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2678,22 +2694,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html" rel="noopener noreferrer">
+-												<p>
+-													2026年12月16日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2889,7 +2889,7 @@
+ 								<div>
+ 									<ul>
+ 										<li>
+-											<a href="/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/mhlw-released/0001.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+@@ -2900,62 +2900,78 @@
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました
++													「タブネオスカプセル10mgに係る製造販売承認の取消し等について」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/ctp/0006.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+ 												<p>
+-													再生
++													医薬品
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました
++													クラスI回収 該当回収品目　照射赤血球液-LR「日赤」、他2件
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/devices/0090.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/drugs/adr-info/malfunctions-combination-drugs/0001.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+ 												<p>
+-													医療機器
++													医薬品
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました
++													「不具合が疑われる症例報告に関する情報（コンビネーション製品）」に2026年8月分の情報を追加しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/ctp/0006.html" rel="noopener noreferrer">
+ 												<p>
+ 													2026年12月22日
+ 												</p>
+ 												<p>
+-													医薬品
++													再生
+ 												</p>
+ 												<p>
+ 													New
+ 												</p>
+ 												<p>
+-													「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました
++													「不具合が疑われる症例報告に関する情報（再生医療等製品）」に2026年8月分の情報を追加しました
+ 												</p>
+ 											</a>
+ 										</li>
+ 										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
++											<a href="/safety/info-services/devices/0090.html" rel="noopener noreferrer">
+ 												<p>
+-													2026年12月18日
++													2026年12月22日
++												</p>
++												<p>
++													医療機器
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「不具合が疑われる症例報告に関する情報（医療機器）」に2026年8月分の情報を追加しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html" rel="noopener noreferrer">
++												<p>
++													2026年12月22日
+ 												</p>
+ 												<p>
+ 													医薬品
+@@ -2964,7 +2980,7 @@
+ 													New
+ 												</p>
+ 												<p>
+-													クラスI回収 該当回収品目　照射濃厚血小板-LRBS「日赤」
++													「製薬企業からの適正使用等に関するお知らせ」に「エドルミズ錠50mgの適正使用に関するお願い」を掲載しました
+ 												</p>
+ 											</a>
+ 										</li>

@@ -1,0 +1,187 @@
+diff --git a/sites/pmda/jp/go/pmda/index.html b/sites/pmda/jp/go/pmda/index.html
+index 6881733cc..fcad2f565 100644
+--- a/sites/pmda/jp/go/pmda/index.html
++++ b/sites/pmda/jp/go/pmda/index.html
+@@ -2354,6 +2354,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
++												<p>
++													2026年12月7日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/risk-communications/0001.html" rel="noopener noreferrer">
++												<p>
++													2026年12月7日
++												</p>
++												<p>
++													安全
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「医薬品に関する評価中のリスク等の情報について」を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/review-services/drug-reviews/about-reviews/devices/0048.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2386,6 +2418,22 @@
+ 												</p>
+ 											</a>
+ 										</li>
++										<li>
++											<a href="/relief-services/infections/0032.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													救済
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													生物由来製品等の一覧を更新しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/about-pmda/news-release/0105.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2635,48 +2683,6 @@
+ 												</p>
+ 											</a>
+ 										</li>
+-										<li>
+-											<a href="/safety/info-services/drugs/calling-attention/revision-based-on-the-consultation/0001.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月30日
+-												</p>
+-												<p>
+-													安全
+-												</p>
+-												<p>
+-													New
+-												</p>
+-												<p>
+-													添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/review-services/trials/0016.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月30日
+-												</p>
+-												<p>
+-													審査
+-												</p>
+-												<p>
+-													人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました
+-												</p>
+-											</a>
+-										</li>
+-										<li>
+-											<a href="/int-activities/int-harmony/ich/0107.html" rel="noopener noreferrer">
+-												<p>
+-													2026年11月30日
+-												</p>
+-												<p>
+-													国際
+-												</p>
+-												<p>
+-													ICH M13A「即放性経口固形製剤の生物学的同等性ガイドライン」が発出されました
+-												</p>
+-											</a>
+-										</li>
+ 									</ul>
+ 									<div>
+ 										<div>
+@@ -2928,6 +2934,38 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/revision-of-precautions/0375.html" rel="noopener noreferrer">
++												<p>
++													2026年12月7日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													使用上の注意の改訂指示通知（医薬品）2026年12月7日付（厚生労働省より発出）を掲載しました
++												</p>
++											</a>
++										</li>
++										<li>
++											<a href="/safety/info-services/drugs/calling-attention/risk-communications/0001.html" rel="noopener noreferrer">
++												<p>
++													2026年12月7日
++												</p>
++												<p>
++													医薬品
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													「医薬品に関する評価中のリスク等の情報について」を掲載しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/safety/info-services/drugs/calling-attention/recall-info/0002.html" rel="noopener noreferrer">
+ 												<p>
+@@ -2984,9 +3022,6 @@
+ 												<p>
+ 													医薬品
+ 												</p>
+-												<p>
+-													New
+-												</p>
+ 												<p>
+ 													添付文書改訂相談に基づく添付文書改訂（医薬品）を掲載しました
+ 												</p>
+@@ -3088,6 +3123,22 @@
+ 							<div>
+ 								<div>
+ 									<ul>
++										<li>
++											<a href="/relief-services/infections/0032.html" rel="noopener noreferrer">
++												<p>
++													2026年12月4日
++												</p>
++												<p>
++													救済
++												</p>
++												<p>
++													New
++												</p>
++												<p>
++													生物由来製品等の一覧を更新しました
++												</p>
++											</a>
++										</li>
+ 										<li>
+ 											<a href="/relief-services/adr-sufferers/0043.html" rel="noopener noreferrer">
+ 												<p>

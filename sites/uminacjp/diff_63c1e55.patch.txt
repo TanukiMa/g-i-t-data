@@ -1,0 +1,246 @@
+diff --git a/sites/uminacjp/jp/ac/umin/index.html b/sites/uminacjp/jp/ac/umin/index.html
+index 41e44e29a..f463c2d0d 100644
+--- a/sites/uminacjp/jp/ac/umin/index.html
++++ b/sites/uminacjp/jp/ac/umin/index.html
+@@ -46,17 +46,6 @@
+ 			</div>
+ 			<div>
+ 				<div>
+-					<div>
+-						<a href="https://www.umin.ac.jp/img/christmas/2026ChristmasCard.png
+-" rel="noopener noreferrer">
+-							<img alt="クリスマスカード" src="https://www.umin.ac.jp/img/christmas/2026ChristmasBanner.png
+-" width="100%">
+-							<br>
+-							クリスマスカード
+-						</a>
+-						<p>
+-						</p>
+-					</div>
+ 					<div>
+ 						<div>
+ 							<div>
+@@ -792,63 +781,63 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015813" rel="noopener noreferrer">
+-							国立大学法人岡山大学 学術研究院保健学域 保健学専攻 放射線技術科学分野 医用情報理工学領域 教授公募
++						[その他公募]
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015812" rel="noopener noreferrer">
++							国立研究開発法人医薬基盤・健康・栄養研究所 食品保健機能研究センター食品分析・表示研究室研究員の公募 研究員等公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015803" rel="noopener noreferrer">
+-							名古屋大学 大学院医学系研究科　総合保健学専攻　バイオメディカルイメージング情報科学 助教公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015811" rel="noopener noreferrer">
++							防衛医科大学校 病院形成外科 助教公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015798" rel="noopener noreferrer">
+-							岡山大学大学院医歯薬学総合研究科 医歯薬学専攻医学系講座脳神経内科学分野 教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015810" rel="noopener noreferrer">
++							防衛医科大学校 防衛医学研究センター国際交流研究官 助教公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015783" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 助教公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015809" rel="noopener noreferrer">
++							神戸大学医学部附属病院 看護部 副看護部長公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015782" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 講師公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015813" rel="noopener noreferrer">
++							国立大学法人岡山大学 学術研究院保健学域 保健学専攻 放射線技術科学分野 医用情報理工学領域 教授公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015781" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 准教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015803" rel="noopener noreferrer">
++							名古屋大学 大学院医学系研究科　総合保健学専攻　バイオメディカルイメージング情報科学 助教公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015780" rel="noopener noreferrer">
+-							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015798" rel="noopener noreferrer">
++							岡山大学大学院医歯薬学総合研究科 医歯薬学専攻医学系講座脳神経内科学分野 教授公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015778" rel="noopener noreferrer">
+-							国立大学法人鹿児島大学 看護学専攻成育看護学講座（小児看護学） 准教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015783" rel="noopener noreferrer">
++							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 助教公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015597" rel="noopener noreferrer">
+-							鹿児島大学 大学院医歯学総合研究科　循環器・呼吸器病学講座　血管代謝病態解析学分野 教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015782" rel="noopener noreferrer">
++							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 講師公募
+ 						</a>
+ 					</li>
+ 					<li>
+ 						[教職員公募]
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015805" rel="noopener noreferrer">
+-							群馬大学 大学院保健学研究科　看護学（地域・在宅看護学） 准教授公募
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/rocols/ro_view.cgi?ID=015781" rel="noopener noreferrer">
++							帝京平成大学 健康医療スポーツ学部医療スポーツ学科動物医療コース 准教授公募
+ 						</a>
+ 					</li>
+ 				</ul>
+@@ -1004,99 +993,81 @@
+ 				</h2>
+ 				<ul>
+ 					<li>
+-						no sponsor：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000070121" rel="noopener noreferrer">
+-							W-V vs Push-up Co-contraction Study
+-						</a>
+-					</li>
+-					<li>
+-						伊勢赤十字病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073074" rel="noopener noreferrer">
+-							Efficacy of ROLM in patients with a BEST-J score of 3 or higher
+-						</a>
+-					</li>
+-					<li>
+-						東北大学東北大学病院矯正歯科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073286" rel="noopener noreferrer">
+-							かみ合わせが悪いと咀嚼時脳血流が低下し、それとともに認知機能が悪影響を受けるかどうかの調査
++						岩手医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072691" rel="noopener noreferrer">
++							ICU全身振動刺激試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						四国大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073263" rel="noopener noreferrer">
+-							大学生アスリート個別栄養サポート研究
++						東京科学大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073298" rel="noopener noreferrer">
++							産後女性における尿ナトリウム/カリウム比と血圧変化との関連：前向きコホート研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						兵庫県はりま姫路総合医療センター（研究部）：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073255" rel="noopener noreferrer">
+-							CARDIO-LOCO試験
++						日本医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073340" rel="noopener noreferrer">
++							Flexible Hook持針器の検討
+ 						</a>
+ 					</li>
+ 					<li>
+-						Kouhoukai Takagi Hospital：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073343" rel="noopener noreferrer">
+-							ビデオ喉頭鏡 AceScope を使用した救急救命士の気管挿管実習における、効果的な画像描出法の研究
++						名古屋葵大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073372" rel="noopener noreferrer">
++							匂いの絵本研究2
+ 						</a>
+ 					</li>
+ 					<li>
+-						新潟大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073300" rel="noopener noreferrer">
+-							バーチャルリアリティを用いた妊娠期からの夫婦相互理解プログラムに関する研究
++						順天堂大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073380" rel="noopener noreferrer">
++							活動期潰瘍性大腸炎患者を対象としたA-FMT療法後の長期経過に関する多施設共同観察研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						大阪けいさつ病院循環器内科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072354" rel="noopener noreferrer">
+-							VISION 30 study
++						常磐大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073379" rel="noopener noreferrer">
++							介入による前後比較試験
+ 						</a>
+ 					</li>
+ 					<li>
+-						広島大学病院障害者歯科：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073351" rel="noopener noreferrer">
+-							精神鎮静法応用による血管抵抗と脈波への影響
++						神戸大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073378" rel="noopener noreferrer">
++							神経内分泌腫瘍の悪性度研究
+ 						</a>
+ 					</li>
+ 					<li>
+-						畿央大学大学院健康科学研究科/Graduate School of Health Sciences：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073358" rel="noopener noreferrer">
+-							AIS日本語版の作成と検証
+-						</a>
+-					</li>
+-					<li>
+-						湘南茅ケ崎よろづ診療所：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073359" rel="noopener noreferrer">
+-							スマートフォン画像を用いた筋肉量評価AIモデルの開発およびGLIMに関する多施設前向き観察研究
++						札幌医科大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073381" rel="noopener noreferrer">
++							手－膝法による腰部脊柱管狭窄症の診断と治療の最適化
+ 						</a>
+ 					</li>
+ 					<li>
+-						ユーシービージャパン株式会社メディカルアフェアーズ本部  希少疾患メディカルアフェアーズ部：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073364" rel="noopener noreferrer">
+-							日本人MOGAD患者における診断から再発予防治療に至るまでの経過に関するインタビュー研究
++						独立行政法人地域医療機能推進機構 大阪病院：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073382" rel="noopener noreferrer">
++							VALVE-CT Study
+ 						</a>
+ 					</li>
+ 					<li>
+-						札幌医科大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073366" rel="noopener noreferrer">
+-							口腔外科手術説明ツールの開発
++						社会福祉法人シナプス 埼玉精神神経センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073383" rel="noopener noreferrer">
++							ズツノート労働損失研究A
+ 						</a>
+ 					</li>
+ 					<li>
+-						Fuyang People's Hospital：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000073367" rel="noopener noreferrer">
+-							Sedation during blood purification in the ICU
++						社会福祉法人シナプス 埼玉精神神経センター：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073384" rel="noopener noreferrer">
++							ズツノート労働損失研究B
+ 						</a>
+ 					</li>
+ 					<li>
+-						東北大学：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073371" rel="noopener noreferrer">
+-							肺移植患者の在宅6分間歩行アプリ研究
++						一般社団法人　日本移植学会：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073362" rel="noopener noreferrer">
++							免疫グロブリン製剤を用いた腎臓以外の臓器に対する脱感作療法の実態調査
+ 						</a>
+ 					</li>
+ 					<li>
+-						医療法人仁寿会 石川病院：
+-						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000073349" rel="noopener noreferrer">
+-							首への電気刺激と飲み込み機能に関する研究
++						日本体育大学：
++						<a href="https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr_view.cgi?recptno=R000072362" rel="noopener noreferrer">
++							中高年者のトレーニング頻度分布研究
+ 						</a>
+ 					</li>
+ 				</ul>
